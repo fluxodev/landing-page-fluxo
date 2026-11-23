@@ -1,121 +1,49 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
+import { Menu, X } from "lucide-react";
 import Button from "../ui/Button";
 
+const navigation = [
+  { label: "Soluções", href: "/#solucoes" },
+  { label: "Como trabalhamos", href: "/#processo" },
+  { label: "Projeto", href: "/#projeto" },
+];
+
 export default function Header() {
-  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const pathname = usePathname();
-
   useEffect(() => {
-    function handleScroll() {
-      setScrolled(window.scrollY > 0);
-    }
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const links = [
-    { name: "Início", href: "/" },
-    { name: "Sobre", href: "/about-us" },
-    { name: "Serviços", href: "/services" },
-    // { name: "Cases", href: "/cases" },
-  ];
+    if (!menuOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => { if (event.key === "Escape") setMenuOpen(false); };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [menuOpen]);
 
   return (
-    <header
-      className={`
-        fixed top-0 left-0 w-full h-[90px] z-50
-        flex items-center transition-all duration-300
-        backdrop-blur-md bg-white/90 text-black
-        border-b border-neutral-300
-${scrolled ? "shadow-md border-opacity-100" : "shadow-none border-opacity-0"}
-
-      `}
-    >
-      <div className="w-full max-w-[1400px] mx-auto px-[50px] md:px-[100px] flex items-center justify-between">
-        <Link href="/" className="flex items-center">
-          <Image
-            src="/Fluxo-logo-site.png"
-            alt="Logo Fluxo"
-            width={120}
-            height={40}
-          />
+    <header className="site-header">
+      <div className="site-header-inner">
+        <Link href="/" className="site-logo" aria-label="Fluxo, início" onClick={() => setMenuOpen(false)}>
+          <Image src="/Fluxo-logo-site.png" alt="" width={160} height={40} priority />
         </Link>
-
-        <nav className="hidden md:flex items-center gap-10 font-medium">
-          {links.map((item) => {
-            const isActive = pathname === item.href;
-
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`
-                  transition
-                  ${isActive ? "text-[#38b6ff] font-semibold" : "hover:text-[#007cc4]"}
-                `}
-              >
-                {item.name}
-              </Link>
-            );
-          })}
+        <nav className="desktop-nav" aria-label="Navegação principal">
+          {navigation.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}
         </nav>
-
-        <div className="hidden md:flex items-center gap-4">
-          <Button href="/quote">Contato</Button>
+        <div className="desktop-contact">
+          <Button href="mailto:contatoagenciafluxo@sejafluxo.com?subject=Projeto%20sob%20medida" variant="arrow">Vamos conversar</Button>
         </div>
-
-        <button
-          className="md:hidden text-3xl"
-          onClick={() => setMenuOpen(!menuOpen)}
-        >
-          {menuOpen ? "✕" : "☰"}
+        <button type="button" className="menu-toggle" aria-label={menuOpen ? "Fechar menu" : "Abrir menu"} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen((open) => !open)}>
+          {menuOpen ? <X aria-hidden="true" size={25} /> : <Menu aria-hidden="true" size={25} />}
         </button>
       </div>
-
-      <AnimatePresence>
-        {menuOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.25 }}
-            className="md:hidden w-full bg-white/95 backdrop-blur-md absolute top-[90px] left-0 shadow-lg border-b border-neutral-200"
-          >
-            <nav className="flex flex-col items-center gap-4 py-6 font-medium">
-              {links.map((item) => {
-                const isActive = pathname === item.href;
-
-                return (
-                  <motion.button
-                    key={item.href}
-                    onClick={() => setMenuOpen(false)}
-                    className={`
-                      w-[85%] py-3 rounded-lg text-center transition
-                      ${
-                        isActive
-                          ? "bg-blue-100 text-[#38b6ff] font-semibold"
-                          : "text-black hover:bg-neutral-100"
-                      }
-                    `}
-                  >
-                    <Link href={item.href}>{item.name}</Link>
-                  </motion.button>
-                );
-              })}
-
-              <Button variant="arrow" href="/quote">Entre em contato</Button>
-            </nav>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {menuOpen && (
+        <nav id="mobile-navigation" className="mobile-nav" aria-label="Navegação mobile">
+          {navigation.map((item) => <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</Link>)}
+          <a href="mailto:contatoagenciafluxo@sejafluxo.com?subject=Projeto%20sob%20medida" onClick={() => setMenuOpen(false)}>Vamos conversar <span aria-hidden="true">↗</span></a>
+        </nav>
+      )}
     </header>
   );
 }
