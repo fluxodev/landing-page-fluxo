@@ -3,6 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Ghost, Home, ArrowLeft } from 'lucide-react';
+import Link from 'next/link';
 
 const NotFound: React.FC = () => {
   return (
@@ -72,13 +73,13 @@ const NotFound: React.FC = () => {
             <ArrowLeft className="w-4 h-4" />
             Voltar
           </button>
-          <a 
+          <Link 
             href="/" 
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#38b6ff] hover:bg-[#008cdd] text-white font-medium py-3 px-8 rounded-full transition-all hover:scale-105 shadow-lg hover:shadow-blue-200"
           >
             <Home className="w-4 h-4" />
             Ir para o início
-          </a>
+          </Link>
         </motion.div>
       </div>
 
