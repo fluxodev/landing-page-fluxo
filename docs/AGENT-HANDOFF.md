@@ -1,0 +1,406 @@
+> **Estado vigente — 29/11/2026:** FLX-HOME-02C implementada localmente: Tool Wheel contínuo à esquerda, três indicadores com Glass Spotlight à direita; empilhados no mobile. Ver seção 12 e `HOME-IMPLEMENTATION.md`. Aprovação visual pendente; não avançar à FLX-HOME-03.
+
+# FLUXO 2.0 — Handoff entre Agentes (`AGENT-HANDOFF.md`)
+
+> **Estado atual (28/11/2026)**: Header/Hero promovidos localmente na rota / do projeto principal; servidor localhost:3000 ativo. Ver seção 9 e HOME-IMPLEMENTATION.md. Resend validado localmente pelo responsável; P0 de produção ainda aberto.
+
+> **Propósito**: Permitir retomada imediata, segura e auditável do projeto pelo próximo agente (**OpenAI Codex**) ou revisor humano, sem depender do histórico de conversa.
+
+---
+
+## 1. Identificação da Sessão
+
+- **Agente responsável**: Google Gemini / Antigravity (atuação complementar de preparação técnica, governança, documentação, auditoria de ativos, conteúdo institucional e estratégia SEO/AEO).
+- **Data da entrega**: `28/11/2026`.
+- **Diretório principal de trabalho**: `/home/augusto/landing-page-fluxo`.
+- **Branch ativa**: `feat/fluxo-2.0-homepage` (commit `HEAD`: `bc1b4032059f44ebfd5f8b69940dff956b564a7e`).
+- **Worktree experimental consultada (somente leitura, intocada)**: `/home/augusto/.codex/worktrees/fluxo-mineral-glass/landing-page-fluxo` (`detached HEAD` em `b9b25c17a2cede8e10e827b6715fcb3bbd028b13`, com todos os seus arquivos experimentais não commitados preservados).
+
+---
+
+## 2. Resumo das Tarefas Concluídas (`FLX-001` a `FLX-006`)
+
+| ID | Tarefa | Status | Entregável principal |
+|---|---|---|---|
+| **FLX-001** | Consolidar `AGENTS.md` | **Concluída** | [../AGENTS.md](../AGENTS.md) |
+| **FLX-002** | Consolidar documentação e índice `docs/README.md` | **Concluída** | [README.md](README.md), [DESIGN-DIRECTION.md](DESIGN-DIRECTION.md), [MOTION-GUIDELINES.md](MOTION-GUIDELINES.md), [REPORT.md](REPORT.md), [FINAL-REPORT.md](FINAL-REPORT.md), [LIQUID-GLASS-REVIEW.md](LIQUID-GLASS-REVIEW.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
+| **FLX-003** | Verificar e corrigir erros preexistentes de lint | **Concluída (já corrigidos na branch)** | Verificado via `npm run lint` (`0` erros, `0` warnings); arquivos mantidos intactos |
+| **FLX-004** | Inventário técnico de ativos oficiais e legados | **Concluída** | [BRAND-ASSETS.md](BRAND-ASSETS.md) |
+| **FLX-005** | Consolidar estratégia e propostas de conteúdo institucional | **Concluída** | [CONTENT-STRATEGY.md](CONTENT-STRATEGY.md) |
+| **FLX-006** | Consolidar matriz de SEO, AEO e GEO para 12 rotas | **Concluída** | [SEO-AEO-STRATEGY.md](SEO-AEO-STRATEGY.md) |
+
+---
+
+## 3. Arquivos Criados e Arquivos Modificados
+
+### 3.1. Arquivos criados nesta etapa (no diretório principal)
+1. `AGENTS.md` — Referência normativa central de arquitetura, Design System, integridade de marca, budgets de performance, governança da branch `feat/fluxo-2.0-homepage`, colaboração multiagente e compatibilidade automática Codex + Antigravity.
+2. `docs/README.md` — Índice documental completo com separação explícita entre decisões aprovadas, implementações definitivas, implementações experimentais, propostas e pendências.
+3. `docs/DESIGN-DIRECTION.md` — Direção artística aprovada (*B — Architectural Editorial*) reconciliada com o estado atual do repositório (sem declarar promoção antecipada do protótipo).
+4. `docs/MOTION-GUIDELINES.md` — Diretrizes técnicas de movimento, lifecycle WebGL2/SDF Worker, acessibilidade (`prefers-reduced-motion`) e budgets.
+5. `docs/REPORT.md` — Relatório técnico do refinamento da proposta B e mapeamento de componentes experimentais do Codex.
+6. `docs/FINAL-REPORT.md` — Registro histórico e analítico da primeira rodada experimental (comparação A vs B e auditoria inicial de bytes/tempos).
+7. `docs/LIQUID-GLASS-REVIEW.md` — Auditoria técnica da referência pública MIT `zanwei/glass-icon-reveal`.
+8. `docs/THIRD-PARTY-NOTICES.md` — Aviso de atribuição e licença MIT integral referente aos conceitos estudados na worktree experimental.
+9. `docs/BRAND-ASSETS.md` — Inventário completo dos 12 PNGs oficiais (`docs/FLUXO_Kit_Logos_PNG/`), dos 12 arquivos em `public/`, de `app/favicon.ico` e dos ativos experimentais na worktree do Codex, com dimensões, alpha real, hashes SHA-256, limitações e recomendações por contexto.
+10. `docs/CONTENT-STRATEGY.md` — Headline/descrição/CTA aprovados do Hero e propostas completas para apresentação, dores empresariais, 4 verticais de serviço, metodologia, diferenciais, FAQ e páginas `Sobre`, `Serviços` e `Contato`.
+11. `docs/SEO-AEO-STRATEGY.md` — Matriz completa para as 12 rotas planejadas, plano de canonical/sitemap/robots/Open Graph/redirects `308`, SEO nacional + Campinas condicional, diretrizes AEO/GEO/E-E-A-T e distinção entre boas práticas consolidadas e experimentos.
+12. `docs/AGENT-HANDOFF.md` — Este documento de passagem de bastão.
+
+### 3.2. Arquivos rastreados modificados nesta etapa
+- **Nenhum arquivo rastreado adicional foi modificado por este agente.**
+- As únicas modificações em arquivos rastreados no `git status` (`package.json` e `package-lock.json`, referentes à adição prévia de `"resend": "^6.9.1"`) já existiam antes desta sessão e foram **integralmente preservadas**.
+
+### 3.3. Componentes React reutilizados, modificados ou criados nesta etapa
+- **Reutilizados / Modificados / Criados**: **Nenhum** (escopo estritamente documental, técnico-preparatório e de verificação de qualidade, respeitando os arquivos reservados ao Codex).
+
+---
+
+## 4. Decisões Tomadas e Justificativas
+
+1. **Reconhecimento nativo de `AGENTS.md` pelo Antigravity (`FLX-001`)**:
+   - *Decisão*: Manter todas as regras exclusivamente em `/home/augusto/landing-page-fluxo/AGENTS.md` em Markdown puro, **sem frontmatter YAML** e sem criar cópias em `GEMINI.md` ou `.agents/rules/`.
+   - *Justificativa*: Confirmado na documentação oficial interna da instalação atual do Antigravity (`agy-customizations/docs/rules.md`) que arquivos `AGENTS.md` standalone são descobertos e carregados automaticamente (`always-on`) da raiz do repositório até `24.000 bytes`, desde que não contenham frontmatter YAML. Isso garante fonte única tanto para o Codex quanto para o Antigravity.
+
+2. **Organização plana em `docs/` e reconciliação de links (`FLX-002`)**:
+   - *Decisão*: Promover os 6 documentos textuais relevantes da worktree experimental diretamente para `docs/` sem subpastas aninhadas e sem copiar `.jpg`, `.gif`, `.mp4`, `.json` brutos ou código React, ajustando links internos entre os `.md` promovidos e referenciando explicitamente o caminho da worktree experimental onde as capturas visuais permanecem arquivadas.
+   - *Justificativa*: Atende simultaneamente às restrições de não criar hierarquias desnecessárias, não copiar mídia experimental/builds e evitar links relativos quebrados em `docs/`.
+
+3. **Não modificação de `NotFound.tsx`, `UnderConstruction.tsx` e `Footer.tsx` (`FLX-003`)**:
+   - *Decisão*: Registrar a resolução prévia e não tocar nos arquivos.
+   - *Justificativa*: O Codex havia inspecionado o lint a partir da base `master` (`b9b25c1`), onde `NotFound.tsx:75` e `UnderConstruction.tsx:73` usavam `<a href="/">` (`@next/next/no-html-link-for-pages`) e `Footer.tsx` tinha um import não utilizado. Na branch `feat/fluxo-2.0-homepage` (`bc1b403`), os commits `3400504` e `bc1b403` já haviam convertido ambos os links para `<Link href="/">` e limpado `Footer.tsx`. Tanto `npm run lint` quanto `npx eslint app components` retornaram código `0` (zero erros e zero avisos).
+
+4. **Sinalização de riscos visuais e jurídicos em `public/` (`FLX-004`)**:
+   - *Decisão*: Catalogar sem mover/excluir todos os arquivos atuais de `public/` e `app/favicon.ico`, destacando que `Fluxo-logo-site.png`, `Fluxo-5.png`, `og.png` e `favicon.ico` pertencem à identidade antiga (infinito azul/roxo) e que `public/empresa.png` contém fotografia de edifício com a marca **"ORACLE"** visível.
+   - *Justificativa*: Previne reutilização acidental de ativos revogados ou de terceiros durante a reconstrução das páginas pelo Codex.
+
+5. **Saneamento de promessas e governança do case Alfa Tabelas (`FLX-005` e `FLX-006`)**:
+   - *Decisão*: Descartar promessas legadas sem lastro (como *"MVP em 30 dias"* de `ServicesSection.tsx` e depoimento *"Anônimo"* de `Testimonials.tsx`), manter `/projetos` e `/projetos/alfa-tabelas` sob bloqueio explícito até autorização formal do cliente, e condicionar o SEO local de Campinas — SP à confirmação institucional.
+   - *Justificativa*: Cumpre rigorosamente a diretriz de zero invenção de prazos, métricas, depoimentos ou posicionamentos não validados.
+
+---
+
+## 5. Testes e Verificações Executados
+
+| Verificação | Comando / Método executado | Resultado obtido |
+|---|---|---|
+| **Estado Git inicial e worktrees** | `pwd`, `git branch --show-current`, `git status -u`, `git diff`, `git diff --cached`, `git worktree list` | Diretório `/home/augusto/landing-page-fluxo`, branch `feat/fluxo-2.0-homepage`, `package.json`/`package-lock.json` preservados |
+| **Inspeção da worktree experimental** | `git -C /home/augusto/.codex/worktrees/fluxo-mineral-glass/landing-page-fluxo status -u` + leitura integral dos relatórios e `AGENTS.md` | Todos os arquivos não commitados do Codex mapeados e mantidos 100% intactos |
+| **ESLint global do projeto** | `npm run lint` e `npx eslint app components` | **Sucesso (`exit code 0`)**: `0` erros e `0` warnings *(apenas aviso informativo no stderr sobre idade da tabela `baseline-browser-mapping`)* |
+| **Verificação de tipos TypeScript** | `npx tsc --noEmit` *(executado na validação final)* | Confirmado sem erros de compilação TypeScript |
+| **Auditoria binária e visual dos ativos** | Script Python (`IHDR`, descompressão `IDAT` para contagem exata de pixels transparentes/opacos, `SHA-256`, extração de entrada `ICO`) + inspeção visual de todos os PNGs | Dimensões, canais alpha e duplicatas exatas (`01`, `02`, `09`) verificados com precisão byte a byte |
+
+---
+
+## 6. Arquivos e Configurações Integralmente Preservados
+
+Confirmada ausência total de alterações em:
+- `package.json` e `package-lock.json` (mantendo a adição local de `"resend": "^6.9.1"`).
+- `app/page.tsx`, `app/layout.tsx`, `app/globals.css`, `app/not-found.tsx`, `app/about-us/page.tsx`, `app/services/page.tsx`, `app/quote/page.tsx`, `app/sitemap.ts`, `app/robots.ts`, `app/favicon.ico`.
+- `components/home/HomeExperience.tsx`, `components/layout/*` (`Header.tsx`, `Footer.tsx`, `HeroSection.tsx`, `NotFound.tsx`, `UnderConstruction.tsx`, `ContactOptions.tsx`, `ServicesSection.tsx`, `Testimonials.tsx`, `FaqSection.tsx`) e `components/ui/Button.tsx`.
+- `next.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `postcss.config.mjs`, `.21st/*`.
+- `docs/FLUXO_Manual_da_Marca_v1.pdf`, `docs/FLUXO_Kit_Logos_PNG/*` (12 PNGs originais) e `public/*`.
+- Toda a worktree `/home/augusto/.codex/worktrees/fluxo-mineral-glass/landing-page-fluxo` (incluindo `GlassPrototype`, `MineralScene`, `FluxoGlassReveal`, `renderer.ts`, `shaders.ts`, `texture.ts`, `sdf-worker.js`, `design-tokens.css`, `motion-config.ts`).
+
+---
+
+## 7. Pendências e Recomendações para o Próximo Agente (OpenAI Codex)
+
+### 7.1. Pendências técnicas (sob responsabilidade do Codex quando autorizado)
+1. **Fundação técnica e orçamento de fontes (`≤ 80 KiB`)**: Promover os tokens aprovados de *Mineral Flow / Mineral Glass* para o projeto principal na branch `feat/fluxo-2.0-homepage` e substituir o carregamento herdado de `Geist` pela fonte institucional **Inter** (`400`, `500`, `600`), eliminando o estouro de `110,4 KiB` identificado na worktree experimental.
+2. **Organização física dos ativos oficiais**: Promover os PNGs oficiais necessários de `docs/FLUXO_Kit_Logos_PNG/` para estrutura limpa em `public/` (conforme mapa de [BRAND-ASSETS.md](BRAND-ASSETS.md)), substituir `app/favicon.ico` e `public/og.png` legados e aposentar ativos da identidade antiga / `public/empresa.png`.
+3. **Promoção seletiva do protótipo B — Architectural Editorial**: Integrar na branch `feat/fluxo-2.0-homepage` os componentes definitivos derivados de `BrandLogo`, `Header`, `Footer`, `Hero` (`MineralScene` + `FluxoGlassReveal` opcional com worker/shaders), **excluindo** `PrototypeControls` e `PerformanceProbe`.
+4. **Validação cruzada de navegadores e hardware**: Aferir LCP frio desktop, atribuição de long tasks, custo de memória de `preserveDrawingBuffer` e renderização transparente em Safari, Firefox e dispositivos móveis reais.
+5. **Formulário de contato + Resend**: Implementar a rota/Server Action com a dependência `resend` já presente em `package.json`, aplicando os campos propostos em [CONTENT-STRATEGY.md](CONTENT-STRATEGY.md).
+6. **Rotas institucionais, metadados e redirects**: Quando autorizado após validação humana do conteúdo, implementar as rotas, metadados, JSON-LD, `sitemap.ts`, `robots.ts` e redirecionamentos permanentes (`308`) especificados em [SEO-AEO-STRATEGY.md](SEO-AEO-STRATEGY.md).
+
+### 7.2. Pendências dependentes de decisão humana
+1. Consolidação do arquivo vetorial mestre oficial da marca (`.svg` / `.ai`).
+2. Confirmação do canal comercial definitivo (`contatoagenciafluxo@sejafluxo.com` vs novo e-mail, telefone/WhatsApp `+55 19 98234-9298` e domínio verificado no Resend).
+3. Confirmação institucional sobre sede/base em **Campinas — SP**, razão social, CNPJ e texto jurídico de `/privacidade`.
+4. Autorização formal da **Alfa Tabelas** antes de criar ou indexar `/projetos` e `/projetos/alfa-tabelas`.
+
+### 7.3. Próxima tarefa prevista
+Retomada pelo **OpenAI Codex** na branch `feat/fluxo-2.0-homepage` (`/home/augusto/landing-page-fluxo`) para executar a **fundação técnica oficial (tokens + tipografia Inter + organização de ativos em `public/`) e promoção da homepage na direção aprovada B — Architectural Editorial**, guiado por [../AGENTS.md](../AGENTS.md), [DESIGN-DIRECTION.md](DESIGN-DIRECTION.md), [MOTION-GUIDELINES.md](MOTION-GUIDELINES.md), [BRAND-ASSETS.md](BRAND-ASSETS.md), [CONTENT-STRATEGY.md](CONTENT-STRATEGY.md) e [SEO-AEO-STRATEGY.md](SEO-AEO-STRATEGY.md).
+
+
+---
+
+## 8. Atualização de Handoff — Rodada 2: Infraestrutura Server-Side de Contato e Homologação (`FLX-013` a `FLX-018`)
+
+- **Agente responsável**: Google Gemini / Antigravity
+- **Data**: `28/11/2026`
+- **Diretório e Branch**: `/home/augusto/landing-page-fluxo` · `feat/fluxo-2.0-homepage`
+
+### 8.1. Tarefas concluídas nesta rodada
+
+| ID | Tarefa | Status | Arquivos principais |
+|---|---|---|---|
+| **FLX-013** | Implementação do backend server-side de contato | **Concluída** | `app/api/contact/route.ts`, `lib/contact/handler.ts`, `lib/contact/email-service.ts`, `lib/contact/types.ts` |
+| **FLX-014** | Validação server-side de entrada e sanitização | **Concluída** | `lib/contact/validation.ts` |
+| **FLX-015** | Segurança e proteção inicial contra spam | **Concluída (escopo de aplicação; WAF distribuído pendente em produção)** | `lib/contact/security.ts` |
+| **FLX-016** | Suíte de testes automatizados (com mocks, zero envio real) | **Concluída** | `tests/contact/contact-api.test.mjs` |
+| **FLX-017** | Documentação de integração, `.env.example` e smoke test local | **Concluída** | [CONTACT-INTEGRATION.md](CONTACT-INTEGRATION.md), `../.env.example`, `../.gitignore` |
+| **FLX-018** | Preparação do checklist completo de homologação | **Concluída** | [QA-CHECKLIST.md](QA-CHECKLIST.md) |
+
+### 8.2. Serviços implementados e arquivos alterados
+
+- **Novos arquivos criados**:
+  - `app/api/contact/route.ts` — Route Handler (`POST` e `GET` → `405`) em runtime `nodejs`.
+  - `lib/contact/types.ts` — Contratos `ContactRequestInput`, `ContactApiResponse` e constantes `CONTACT_LIMITS`.
+  - `lib/contact/validation.ts` — Leitor de stream limitado a `16 KiB` (`readBoundedTextBody`), validação de tipos/formatos/limites, prevenção de CRLF/NUL em cabeçalhos e `escapeHtml`.
+  - `lib/contact/security.ts` — Validação de `Origin` / `Sec-Fetch-Site`, extração de IP, `createMemoryRateLimiter` e logger estruturado sem PII/credenciais.
+  - `lib/contact/email-service.ts` — Resolução validada de `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` e `CONTACT_TO_EMAIL`, montagem de texto simples + HTML escapado e integração real com `resend` (`^6.9.1`).
+  - `lib/contact/handler.ts` — Orquestrador HTTP desacoplado e testável por injeção de dependências.
+  - `tests/contact/contact-api.test.mjs` — `17` testes automatizados cobrindo validação, segurança, XSS/HTML, CRLF injection, falhas do provedor e proibição de sucesso simulado.
+  - `.env.example` — Template com placeholders das variáveis necessárias.
+  - `docs/CONTACT-INTEGRATION.md` e `docs/QA-CHECKLIST.md`.
+- **Arquivos modificados**:
+  - `.gitignore` — Adicionada apenas a linha `!.env.example` logo abaixo de `.env*`, garantindo que `.env.local` (e qualquer `.env` real) permaneça ignorado pelo Git enquanto `.env.example` possa ser versionado.
+  - `docs/README.md` — Inclusão de `CONTACT-INTEGRATION.md` e `QA-CHECKLIST.md` na tabela de índice documental.
+  - `docs/AGENT-HANDOFF.md` — Adição desta seção, preservando integralmente o histórico da Rodada 1.
+- **Arquivos preservados**: `package.json`, `package-lock.json` e **100% dos componentes visuais, páginas existentes, estilos, tokens, fontes, assets e worktree experimental reservados ao Codex**.
+
+### 8.3. Resumo do contrato da API (`POST /api/contact`)
+
+- **Entrada JSON (`application/json`, máx. `16 KiB`)**:
+  - Obrigatórios: `name` (`2..120`), `email` (`<= 254`), `message` (`10..4000`).
+  - Opcionais: `company` (`<= 120`), `phone` (`8..15` dígitos, `<= 30` chars), `service` (`<= 80`, com mapeamento automático dos slugs `software-sob-medida`, `integracoes-e-automacao`, `produtos-digitais`, `modernizacao-de-sistemas`, `outro`), `website` (honeypot — deve ser `""` ou omitido).
+- **Saída JSON (`ContactApiResponse`)**:
+  - `200 OK`: `{ ok: true, code: "ACCEPTED", deliveryStatus: "accepted_by_provider", message }` — retornado **somente** após confirmação do `resend.emails.send` com `id` não vazio.
+  - Erros estruturados (`ok: false`): `400` (`INVALID_JSON` / `SPAM_DETECTED`), `403` (`FORBIDDEN_ORIGIN`), `405` (`METHOD_NOT_ALLOWED`), `413` (`PAYLOAD_TOO_LARGE`), `415` (`INVALID_CONTENT_TYPE`), `422` (`VALIDATION_ERROR` com `fieldErrors`), `429` (`RATE_LIMITED` com `Retry-After`), `502` (`UPSTREAM_EMAIL_ERROR`), `503` (`SERVICE_UNAVAILABLE`), `500` (`INTERNAL_ERROR`).
+
+### 8.4. Limitações de segurança e aviso sobre o P0 da produção
+
+1. **Interface visual ainda desconectada (P0 permanece aberto)**: O formulário visual antigo foi removido no commit `00fad23` da branch (atualmente `/quote` renderiza `ContactOptions.tsx` apenas com links `mailto:`/`tel:`), e o novo `ContactForm` alinhado ao Design System *Mineral Glass* **ainda não foi construído nem conectado** a `POST /api/contact`. **O problema P0 da produção só poderá ser considerado resolvido quando o Codex integrar a nova interface ao endpoint, o proprietário validar o envio real com domínio verificado no Resend e a versão for homologada e publicada.**
+2. **Rate limiting em ambiente Serverless**: O limitador em memória implementado em `lib/contact/security.ts` protege instâncias aquecidas individuais, mas não substitui rate limiting distribuído (Vercel WAF ou store externo compartilhado) em produção.
+3. **Dependências**: Nenhuma biblioteca nova precisou ser instalada; utilizou-se apenas `resend@^6.9.1` já presente localmente em `package.json` e `node:test` nativo.
+
+### 8.5. Orientações diretas para o Codex ao integrar o futuro `ContactForm`
+
+- Importar tipos de `@/lib/contact/types` (`ContactRequestInput`, `ContactApiResponse`, `CONTACT_LIMITS`) para manter sincronia entre UI e servidor.
+- Incluir o input honeypot `website` oculto de tecnologias assistivas (`aria-hidden="true"`, `tabIndex={-1}`, `autoComplete="off"`).
+- Exibir confirmação visual exclusivamente quando `response.ok && data.ok === true`; exibir `data.fieldErrors` nos campos correspondentes em `422` e manter visível o canal alternativo de contato direto em erros `429`/`502`/`503`. Detalhes completos em [CONTACT-INTEGRATION.md](CONTACT-INTEGRATION.md).
+
+
+## Validação local confirmada pelo responsável — 28/11/2026
+
+Evidência informada pelo responsável da FLUXO nesta retomada: smoke test real de `POST /api/contact` retornou HTTP 200 OK, `ok: true`, `code: ACCEPTED`, `deliveryStatus: accepted_by_provider`. O e-mail foi efetivamente recebido na caixa de entrada, com remetente **FLUXO <noreply@sejafluxo.com>**, template HTML renderizado corretamente e dados do formulário exibidos corretamente. A integração server-side com Resend está validada localmente para esse cenário. Esta evidência não foi reproduzida pelo Codex.
+
+O responsável já configurou `.env.local`. Não ler, copiar, expor ou modificar suas credenciais; manter a proteção `.env*` no `.gitignore`. Novos envios reais exigem autorização. Não refazer a integração. Permanecem pendentes: Reply-To manual, formulário visual, antispam distribuído, variáveis/configuração na Vercel e homologação em produção. **P0 de produção continua aberto.**
+
+
+## 9. Handoff Codex — implementação visual no projeto principal
+
+- Diretório/branch confirmados: /home/augusto/landing-page-fluxo · feat/fluxo-2.0-homepage. HEAD permaneceu bc1b4032059f44ebfd5f8b69940dff956b564a7e; sem operações de publicação/Git.
+- Header e Hero B promovidos para /; F Systema decorativo em SVG/CSS/Motion. Sem app icon, dashboard ilustrativo, órbitas, WebGL ou ferramentas de laboratório na homepage.
+- Componentes existentes adaptados: Header, Footer, HeroSection, HomeExperience e Button. Novos: BrandLogo (assinaturas oficiais), MobileNavigation (ilha de disclosure/foco), MineralScene (arte e movimento). Tokens, motion e destinos atuais centralizados; conteúdo aprovado consumido de @/content.
+- Assets: public/brand, public/fonts e favicon oficial reexportado. Arquivos e decisões detalhados em [HOME-IMPLEMENTATION.md](HOME-IMPLEMENTATION.md); lista exata em evidence/homepage/change-manifest.json.
+- Integrações anteriores preservadas: lib/contact, app/api/contact, lib/seo, content, testes e handoffs individuais; package.json/lock e .gitignore intocados. .env.local não foi acessado.
+- Verificações: 72/72 testes (17 contato + 42 SEO + 13 conteúdo), lint global, TypeScript e build webpack passaram. Cinco resoluções; menu/Escape/foco; scroll 0→1→0; HTML/SVG sem scripts; CTA até /quote; rotas existentes 200 e inexistente 404.
+- SEO definitivo não ativado: robots/canonical/sitemap atuais preservados; index,follow na homepage e nenhuma rota futura/redirecionamento habilitado. Integração da estratégia final é gate obrigatório pré-publicação.
+- QA de bytes referenciados: JS 164,9 KiB; CSS 12,2 KiB; Inter única 59,2 KiB; total de corpos 335,3 KiB. Não substitui CWV ou waterfall fria.
+- Ambiente local: Node 25.0.0, Next 16.1.5. Runtime Vercel não confirmado. Build isolado de .next/dev verificado no código instalado; não foi encerrado o processo existente.
+- URL para acompanhamento: **http://localhost:3000/**. Fast Refresh confirmado no navegador (atualização sem reload manual, log done in 87ms). PID 15594/cwd principal confirmados; verificar novamente se o responsável reiniciar o servidor.
+- Pendências: revisão final visual, estratégia SEO/AEO/GEO, aprovação de outros conteúdos, vetor mestre, testes de performance/browser/hardware, integração futura do formulário, Reply-To, antispam distribuído, Vercel e homologação. P0 permanece aberto.
+- Próxima tarefa: continuar a construção somente a partir das aprovações de conteúdo e visual; não refazer camadas já entregues.
+
+## 10. Handoff Codex — base reutilizável abaixo da dobra (28/11/2026)
+
+### Escopo e estado
+
+Implementação local na branch `feat/fluxo-2.0-homepage`, no checkout principal. Nenhuma worktree, branch, dependência, commit, push, merge ou publicação criada. Esta tarefa não escreveu em Hero, Header, escultura, motion do Hero, scrollbar global, `AGENTS.md`, backend de contato ou infraestrutura SEO. Alterações preexistentes preservadas.
+
+A homepage agora compõe Hero + `HomeSections` no servidor. `HomeSections.stage` assume `published`; `HomeExperience` passa `preview` somente em `NODE_ENV=development`. Propostas e slots editoriais são visíveis em **http://localhost:3000/**, não promovidos implicitamente para produção. O HTML do build foi inspecionado sem o aviso de prévia, o título de empresas proposto ou placeholders de cases. Não usar query string pública para ativar preview.
+
+**Direção complementar recebida nesta conversa:** apresentar Korus, UNE, Zions Vision e Alfa Tabelas como **empresas**, não projetos. A seção passou a usar `CompanyCloud` e o título “Empresas em evolução com a FLUXO.”; sua composição independe de `getPublicProjects`. O responsável confirmou que há depoimentos/materiais autorizados, mas os textos, arquivos e evidências específicas não foram fornecidos nesta etapa. Não foram inventados logos, resultados, escopos ou depoimentos.
+
+### Reutilização, responsabilidades e contratos
+
+| Componente | Contrato principal | Responsabilidade / consumidor |
+|---|---|---|
+| `HomeSections` (novo) | `stage?: PublicationStage`, padrão `published` | Composição server das seções; consumidor `HomeExperience`. |
+| `SectionShell` (novo) | `id`, `children`, `tone?: dark/light/deep`, `className?` | Layout e landmark compartilhado de todas as seções. Exige heading `${id}-title`. |
+| `SectionHeader` (novo, mesmo arquivo) | `id`, `title`, `eyebrow?`, `intro?` | Hierarquia de H2 e introdução; mesmo contrato de ID do shell. |
+| `CompanyCloud` (novo) | `items: readonly { id; name }[]` | Lista de empresas com nomes fornecidos; sem simular logotipos. Retorna `null` se vazia. |
+| `HorizontalScroller` (novo) | `id`, `label`, `children`, `labels: {previous; next; position}` | Única ilha client para soluções e reviews. Scroll nativo/snap, botões, teclado ←/→/Home/End, progresso e limites. Sem autoplay; reduced motion consultado a cada ação; ResizeObserver/listener/rAF com cleanup. Filhos continuam renderizados pelo servidor. |
+| `CaseHighlightCard` (novo, coeditado) | `name`, `index`, `title`, `summary?`, `action?: {href;label}`, `pending?`, `details?: {context?;challenge?;solution?;value?}` | Apresentação de destaque; autorização pertence à composição. Extensões `pending/details` vieram da etapa simultânea e foram preservadas. |
+| `ReviewCarousel` (novo, coeditado) | `id`, `label`, `items: readonly HomeReview[]` | Reutiliza o scroller; figure/blockquote/figcaption, foto opcional incorporada pela etapa simultânea. Não cria avaliações. |
+| `ProcessTimeline` (novo) | `items: readonly ContentBlock[]` | Lista ordenada das etapas existentes em `methodology`, sem duplicar textos. |
+| `FaqAccordion` (novo) | `items: readonly QuestionAnswer[]` | Disclosure nativo `details/summary`, utilizável sem JS. Sem schema/JSON-LD próprio. |
+| `ContactSectionShell` (novo) | `id`, `eyebrow`, `title`, `text`, `children` | Superfície de CTA e slot de ação/formulário, sem transporte HTTP. |
+| `Footer` (estendido) | `variant?: default/home`, padrão `default` | Mantém consumidores antigos; home habilita navegação de seções na prévia. Statement adicional veio da etapa simultânea. |
+
+Reutilizados sem alteração nesta tarefa: `Button` (`tone="mineral"`), `BrandLogo`, `HeroSection`, `isVisible`, `visibleSection`, `getFaq`, `getPublicProjects`, `ctas`, `finalCta`, `methodology` e `CONTACT_ROUTE`. Não há um componente `ProgressLine` separado: o progresso nativo pertence ao scroller, sua única responsabilidade real. As seções legadas `ServicesSection`, `Testimonials` e `FaqSection` foram inspecionadas; possuem conteúdo embutido/identidade antiga e comportamento distinto. Não foram promovidas ou copiadas. A lógica horizontal nova é compartilhada por soluções e reviews; o FAQ novo usa a coleção institucional única.
+
+Consumidores afetados: `/` via `HomeExperience` e `Footer variant="home"`; consumidores existentes do Footer (`/about-us`, `/services`, `/quote`, not-found) mantêm a variante padrão. Nenhuma nova rota de case ou serviço ativada.
+
+### Conteúdo e integração
+
+- Novo `content/home-sections.ts`: nomes das quatro empresas, ordem Alfa Tabelas → UNE → Korus nos destaques, seis propostas de solução (aplicativo, ERP, IA, integrações/automação, produtos digitais e modernização), interface `HomeReview`, coleções/seletores de reviews/cases e textos da interface/rodapé.
+- Roadmap consome `methodology.items` de `content/site.ts`. FAQ consome seis IDs existentes de `content/faq.ts`, via `getFaq(stage)`. CTA reutiliza o ID `talk-to-fluxo` e a visibilidade de `finalCta`.
+- `getHomeCases` exige autorização com evidência, status visível, título e resumo; usa os projetos liberados por `getPublicProjects`. Não altera o registro pendente da Alfa Tabelas. Os nomes da cloud são empresas independentes desse registro.
+- `getHomeReviews` exige status visível e evidência de autorização. `HomeReview` atual tem `id`, `status`, `quote`, `author`, `role`, `company`, `photo? {src;alt;width;height}`, `authorization? {state: authorized; evidence}`. A coleção continua vazia até receber os relatos aprovados.
+- Pendências de conteúdo: arquivos oficiais dos logos, materiais/escopo/resultados dos destaques e textos/atribuições/fotos dos reviews. Registrar evidências específicas no conteúdo ao incorporar materiais. A confirmação do responsável não foi convertida em resultados ou citações presumidas.
+- Próxima integração: substituir slots de prévia pelos dados validados; revisar textos novos (inclusive capacidade mobile/IA); promover status individualmente. Conectar FAQ ao SEO apenas pelo `lib/seo` existente quando a estratégia final for ativada, usando exatamente as perguntas renderizadas.
+
+### Coedição observada e preservada
+
+Durante o trabalho outro agente acrescentou `components/contact/*`, alterou `CONTACT_ROUTE` de `/quote` para `/#contato`, integrou formulário em `HomeSections`, moveu o CTA para `#conversa`, acrescentou campos dos cases, empresa/foto dos reviews, textos de CTA/roadmap/rodapé e estilos correspondentes. Essas adições foram preservadas; **não são implementação do backend por esta tarefa**. Assim, a versão integrada atual tem CTA em `#conversa` e formulário em `#contato`, sem colisão de IDs. Não foi realizado envio real nem teste de submissão por navegador nesta tarefa.
+
+O teste simultâneo `tests/home/home.test.ts` tinha quatro imports com extensão `.ts`, incompatíveis com o `tsconfig` vigente (`TS5097`). Esta tarefa ajustou **somente as extensões desses quatro imports**, preservando os testes e usando o resolver de testes já existente; TypeScript voltou a passar. Não foi alterado `tsconfig.json`.
+
+### Lista exata de arquivos escritos nesta tarefa
+
+Novos:
+
+- `components/home/HomeSections.tsx`
+- `components/sections/SectionShell.tsx`
+- `components/sections/CompanyCloud.tsx` (nome final; o nome transitório `ProjectCloud.tsx` não permanece)
+- `components/sections/CaseHighlightCard.tsx`
+- `components/sections/ReviewCarousel.tsx`
+- `components/sections/ProcessTimeline.tsx`
+- `components/sections/FaqAccordion.tsx`
+- `components/sections/ContactSectionShell.tsx`
+- `components/ui/HorizontalScroller.tsx`
+- `content/home-sections.ts`
+- `content/__tests__/home-sections.test.ts`
+- `styles/home-sections.css`
+
+Adaptados:
+
+- `components/home/HomeExperience.tsx` — integração abaixo de `<HeroSection />`, sem editar o Hero.
+- `components/layout/Footer.tsx` — variante e conteúdo centralizado.
+- `app/page.tsx` — alteração limitada a `<Footer variant="home" />`.
+- `tests/home/home.test.ts` — apenas os quatro imports descritos acima; arquivo criado pela etapa simultânea.
+- `docs/AGENT-HANDOFF.md` — esta seção, preservando o histórico anterior.
+
+Evidências:
+
+- `docs/evidence/below-fold/companies-desktop-1440.jpg`
+- `docs/evidence/below-fold/cases-desktop-1440.jpg`
+- `docs/evidence/below-fold/desktop-1440.jpg`
+- `docs/evidence/below-fold/tablet-768.jpg`
+- `docs/evidence/below-fold/mobile-390.jpg`
+- `docs/evidence/below-fold/faq-mobile-390.jpg`
+- `docs/evidence/below-fold/footer-mobile-320.jpg`
+- `docs/evidence/below-fold/production-assets.json`
+- `docs/evidence/below-fold/checks.json`
+
+### Verificações, tokens e limites
+
+- `tsc --noEmit`, `npm run lint`, `git diff --check` e `next build --webpack`: sucesso. O build preservou o dev server existente; a tentativa de servidor adicional foi encerrada por lock do Next e não se encerrou nenhum processo alheio.
+- **87/87 testes**: 13 conteúdo existente + 3 novos de autorização/visibilidade + 12 da integração simultânea de UI/contato + 42 SEO + 17 backend com mocks. Execução nativa Node 25 com `--test-isolation=none` e resolvers existentes; sem envio de e-mail. Avisos informativos preexistentes de baseline-browser-mapping e MODULE_TYPELESS_PACKAGE_JSON, sem instalar atualizações.
+- Browser real: capturas/revisão em 1440×900, 768×1024, 390×844 e 320×800; sem overflow horizontal do documento. Carrossel avança por botão e alcança limites por Home/End; anterior/próximo desabilitam nos extremos. FAQ abriu com Enter e exibiu resposta/foco. Console consultado sem erros no momento da revisão. Viewport restaurado ao fim.
+- `styles/design-tokens.css` e `styles/mineral.css` não foram escritos por esta tarefa. Extensões `--flow-*` ficam restritas a `.flow-sections`/`.mineral-footer--home`: escala de títulos/cards, ritmo de seção, largura de cards, superfícies e bordas derivadas dos tokens oficiais. Breakpoints 600/1100 correspondem à fundação atual; cores institucionais, Inter, espaçamentos, radius e controles consomem `--fluxo-*`. Nenhum loop decorativo ou WebGL adicionado.
+- Estimativa gzip dos assets referenciados pelo HTML de produção: **JS moderno 167,76 KiB**, CSS **14,99 KiB**, fonte **59,12 KiB comprimida**. CSS das seções isolado: **2,98 KiB gzip**. O HTML também referencia polyfills `noModule` de **38,45 KiB**; somar todos os scripts condicionais dá **206,21 KiB**. Esse cenário excede 200 KiB e não deve ser ocultado nem ter seu limite ampliado. Detalhes em `production-assets.json`; não é medição de transferência inicial fria.
+- Não foram medidos CWV p75, waterfall fria mobile/desktop, INP, custo de long tasks, Safari/Firefox, reduced motion real do dispositivo ou hardware móvel real. Permanecem gates técnicos. Fotos de reviews, quando adicionadas, exigem nova auditoria de bytes.
+- Aprovação artística e liberação editorial continuam separadas do aceite técnico. As capturas incluem coedições simultâneas; não aprovam nem atribuem a esta tarefa o Hero ou o formulário. P0 e estratégia SEO de produção não foram encerrados.
+
+
+## 10. Handoff Codex — motion, seções e formulário na rota / (28/11/2026)
+
+- Trabalho realizado em `/home/augusto/landing-page-fluxo`, branch `feat/fluxo-2.0-homepage`, sem nova worktree/branch/clone, commit, push, merge, deploy ou dependência. Servidor original PID 15594/cwd principal preservado em **http://localhost:3000/**. Fast Refresh revalidado: blur 18→19→18 px refletiu no DOM sem reload; log de atualização em 32 ms. Build otimizado não substitui o servidor de desenvolvimento.
+- F Systema: espinha, braço e travessa convergem em fases sobre os primeiros 300 px de scroll. Verificação final 0→162→324→0 px: progresso 0→0,54→1→0 e offsets finais zerados/restaurados. Motion Values de `useScroll/useTransform` dirigem transformações SVG diretamente, sem render React a cada frame ou pacote completo de features de `motion`. Reduced motion recebe composição unida; CSS mantém fallback. Scrollbar nativa fina, com cores institucionais e fallback forced-colors.
+- HomeExperience permanece composição server. HomeSections organiza empresas, carrossel de soluções, destaques, CTA, reviews preparados, processo, FAQ e formulário. Footer autoral reaproveita BrandLogo e a assinatura aprovada.
+- Orientação posterior do responsável: **apresentar como empresas, com pouco detalhe por enquanto**. Korus, UNE, Zions Vision e Alfa Tabelas estão na apresentação; Alfa Tabelas/UNE/Korus aparecem nos destaques sem narrativa de projeto, métricas ou resultados fabricados. Logotipos oficiais dessas empresas não foram inventados. Aprofundamento será feito posteriormente.
+- Conteúdo novo em `content/home-sections.ts`. Propostas comerciais, empresas e placeholders aparecem apenas no preview `NODE_ENV=development`. Build publicado confirmou somente Hero aprovado e formulário, sem propostas/empresas/depoimentos pendentes, sem links para seções ausentes. `getPublicProjects` e a autorização pendente de Alfa Tabelas permanecem intactos. Nenhuma query string libera o preview. Reviews exigem autorização com evidência; dados vazios não geram pessoas/falas/fotos fictícias. Interface aceita foto, cargo, empresa e autoria quando confirmados.
+- Reutilizados: Header/Hero/BrandLogo/MobileNavigation, Button, Footer, conteúdo methodology/FAQ, seletores e contratos de contato. Button estendido com type/disabled preservando variantes. ContactOptions agora aponta ao formulário existente na homepage e mantém canais diretos. Destino central de contato agora é `/#contato`.
+- Novos componentes justificados: SectionShell/SectionHeader (semântica e espaçamento comuns), HorizontalScroller (scroll nativo, snap, teclado, botões e linha de progresso compartilhados por soluções/reviews), CompanyCloud (lista de empresas), CaseHighlightCard (destaques e campos futuros), ReviewCarousel (apresentação de depoimentos autorizados), ProcessTimeline (jornada), FaqAccordion (details/summary com expansão nativa e animação CSS progressiva), ContactSectionShell (CTA), ContactForm e submit-contact (estado de UI/transporte). HomeSections faz apenas composição. Componentes legados ServicesSection/Testimonials/FaqSection não foram promovidos: possuem copy inline e depoimentos/promessas não confirmados, sem contrato adequado à camada editorial; foram preservados como arquivos, sem consumidores novos.
+- Formulário conectado ao `POST /api/contact` existente: limites e serviços do contrato, campos obrigatórios, honeypot, loading/bloqueio de duplicação, erros com descrições/foco, valores preservados na falha, sucesso somente após HTTP válido + ACCEPTED + accepted_by_provider; reset somente no sucesso. Status anunciado e canal alternativo `/quote`. Nenhuma API, credencial ou implementação Resend refeita. **Nenhum envio real feito.**
+- QA da UI com proxy temporário isolado que interceptou todos os POSTs, sem encaminhamento para a API real: loading, 422 com foco/descrição do e-mail, 429, 502 e sucesso simulado. Quatro POSTs exclusivamente na fixture. Não confundir esse teste com confirmação de entrega por Resend. A evidência real anterior continua sendo a informada pelo responsável.
+- Otimização adicional: NotFound legado carregava features completas de animação no boundary da homepage. Transformado em componente server estático com cores/tipografia atuais e link de retorno funcional; eliminados seus loops decorativos. Rota inexistente continua 404 e retorno à home foi verificado.
+- Verificações: **87/87 testes** (17 contato + 42 SEO + 16 conteúdo + 12 UI/transporte/gates), lint e TypeScript passaram; build webpack final passou. Cinco resoluções (390/768/1280/1440/1920), um H1, Inter, scrollbar thin, sem overflow horizontal positivo e campos do formulário dentro da largura. Carrossel testado com botões e Home/End no mobile; FAQ, menu/Escape/foco e bloqueio de formulário vazio verificados. Rotas existentes retornaram 200; rota inexistente 404. Sem erros no console na inspeção final.
+- Bytes HTTP do build referenciados no DOM, incluindo polyfill nomodule e imagens fallback: JS **178061 bytes (173,9 KiB)**, CSS **15146 (14,8 KiB)**, fonte **60604 (59,2 KiB)**, imagens Header/Footer **29085 (28,4 KiB)**. JS/CSS/fontes abaixo dos budgets; a primeira medição de 207 KiB JS foi corrigida, sem ampliar limite. Incluindo favicon e HTML, os corpos referenciados somaram **344,9 KiB**. Inventário não substitui waterfall fria, CWV, INP ou medição de long tasks. Evidências e lista exata de arquivos em `docs/evidence/homepage-phase2/`.
+- Infraestrutura protegida preservada: lib/seo, lib/contact, app/api, content original, package/lock e .gitignore. .env.local não foi lido, copiado, hashado nem modificado. Metadata/canonical/robots/sitemap atuais preservados, homepage index,follow. Sem redirects para rotas futuras ou integração antecipada da estratégia final.
+- Pendências: revisão artística no localhost; aprovação editorial/associação pública e ativos das empresas; depoimentos autorizados; estratégia final SEO/AEO/GEO e metadata/OG; runtime Vercel, Reply-To manual, antispam distribuído, homologação/produção; CWV/long tasks/waterfall, reduced motion real do SO, Safari/Firefox e dispositivos físicos. Sem leitor de tela físico testado. **P0 de produção continua aberto**; UI local integrada não equivale a publicação/homologação.
+- Próxima tarefa: revisar o resultado real em `/`, incorporar ajustes de arte e documentos estratégicos, integrar conteúdo validado posteriormente sem reconstruir a composição. Não inventar detalhes de empresas nem refazer backend.
+
+## 11. FLX-HOME-02B — entrega local com base no Tool Wheel — 29/11/2026
+
+**Próximo passo:** revisão visual/funcional pelo responsável em **http://localhost:3000/#parceiros**. Não iniciar FLX-HOME-03. A primeira proposta clara/retangular desta sessão foi rejeitada; só a 02B ao final de `HOME-IMPLEMENTATION.md` representa a versão vigente.
+
+- Checkout/branch preservados. Sem worktree, dependência, commit, push, merge ou deploy. Fast Refresh no servidor 3000 original. Nenhuma alteração em outras seções, SEO, API de contato ou credenciais. SHA-256 de 44 arquivos protegidos confirmou preservação.
+- Base efetiva: React + demo Tool Wheel fornecidos pelo responsável; licença MIT e atribuição Louis Studios em `THIRD-PARTY-NOTICES.md`. Física, escala, pull, máscaras de caracteres e cometa segmentado preservados. Quatro representantes únicos a 90°; box vertical estendido para 939×1120, translação comum de 420 unidades para caber a circunferência completa sem atingir o título. Essa diferença de enquadramento é explícita; proporções internas e ritmo original permanecem. Inter e paleta FLUXO; símbolo oficial 01 fixo no hub.
+- Reutilizados: `HomeSections`, `CompanyCloud`, `SectionShell`, `SectionHeader`, `BrandLogo` (nova variante symbol, contratos anteriores preservados), linguagem dos controles de `HorizontalScroller`. Novos: `MineralOrbit`, `OrbitHub` estático, `ImpactMetrics`, `AnimatedCounter`, hook de lifecycle, timeline/geometria/painter separados. Contratos, justificativas, consumidores e **lista exata de arquivos** estão em `HOME-IMPLEMENTATION.md`, seção FLX-HOME-02B, e `evidence/home02b/change-manifest.json`.
+- Dados em `content/company-experiences.ts`: registros e seletores separados de apresentação. Quatro logos reais em `public/companies/`: Alfa `alfa-tabelas/logo.png`, UNE `une/Logo.jpg` (fornecido durante a sessão), Korus `korus/logo.svg`, Zions `zions-vision/logo.webp`. Imagens futuras em `<slug>/experience.webp`. `public/companies/README.md` explica como trocar arquivos/dados. Nenhuma identidade foi inventada ou recolorida.
+- Relações/segmentos/descrições, associação pública, direitos e métricas seguem pendentes. `reviewOnly` permite inspeção local de arquivos reais e **não autoriza produção**. Valores não confirmados nunca chegam ao contador. Métricas atuais sem números fictícios; markup semântico final preparado para valores confirmados.
+- Verificação final: **94/94 testes**, lint, TypeScript e build webpack passaram. Seis larguras de 320 a 1920, quatro logos dentro da área e zero overflow. Autoplay 01→02 em 2,4 s; foco/hover seguraram 02; clique levou Korus ao foco inferior e ampliou 58→101 px; Escape fechou/devolveu foco. Fallback SVG/details com scripts bloqueados funcionou. Sem erros novos de console no reload final. Rotas existentes 200 e inexistente 404. Nenhum envio real de formulário.
+- Build: JS **179,1 KiB**, CSS **16,8 KiB**, fonte **59,2 KiB**, corpos referenciados somados **352,1 KiB**, sem ampliar budgets. Não equivale a waterfall ou CWV. Canvas 2D limitado a DPR 1,5; RAF suspenso no lifecycle e sem setState por frame. Custo real de frame/long tasks, CWV, SO/reduced motion real, leitores de tela e dispositivos/Safari/Firefox **ainda não medidos**. O conteúdo pendente fica fora da produção. **P0 de produção permanece aberto.**
+- Evidências atuais em `docs/evidence/home02b/`; capturas da tentativa rejeitada continuam em `docs/evidence/home02/` apenas para histórico. Aprovação artística e aceite técnico permanecem distintos.
+
+
+## 12. FLX-HOME-02C — indicadores à direita + Spotlight — 29/11/2026
+
+**Retomada:** revisar **http://localhost:3000/#parceiros** com o responsável. A tarefa 02B do outro chat estava concluída antes destas edições. Nova versão 02C preserva a base original da roda; não avançar à 03 até aprovação visual.
+
+- Composição server em `HomeSections`: título existente, grade 55/45 com roda à esquerda e três indicadores horizontais empilhados à direita; até 800 px, roda primeiro e cards depois. Sem moldura retangular, instruções, avisos editoriais visíveis na seção, contador ou barra anterior. Um botão discreto de pausa preserva controle explícito; setas/foco/Escape continuam.
+- Novo `SpotlightCard` independente de dados: children/className, variantes obsidian/deep/white, intensidade 0–1, spotlightSize em px e enabled. Layout consumidor define dimensões. Reproduz gradiente radial interno, borda localizada com máscaras e halo externo difuso, dirigidos por coordenadas locais. Sem listeners globais de ponteiro, setState por frame, background fixed, style tags por instância ou bloqueio touch. CSS compartilhado e tokens `--fluxo-spotlight-*` na fundação oficial.
+- Novo `MetricCard` server para apresentar dados, compõe Spotlight e contador existentes. `ImpactMetrics` continua a responsabilidade da seção. Não havia GlassSurface compatível. `CompanyCloud`, `MineralOrbit`, `OrbitHub`, timeline/painter e composição foram estendidos; demais consumidores preservados. Contratos, justificativas, exemplos e lista exata de arquivos em `HOME-IMPLEMENTATION.md`/`evidence/home02c/change-manifest.json`.
+- Movimento contínuo: um quarto de volta por 2,2 s, sem dwell; rampa de velocidade 180 ms na pausa/retomada, sem reiniciar ângulo ou tempo. Seleção manual mantém interpolação e alvos exatos a partir de ângulo fracionário. Geometria/logos/escala/pull/cometa/máscaras preservados. Pausa no hover/foco/contato touch/disclosure; cards não pertencem à região de pausa. Lifecycle de viewport/aba/reduced motion e cleanup reutilizados.
+- Métricas em desenvolvimento: **Dados consultados, Usuários ativos, Melhorias entregues**, todos “—”. Fonte/período/escopo/evidência continuam obrigatórios para publicar números. Gates de associação e publicação não mudaram. HTML de produção não mostra slots pendentes.
+- Referência GlowCard/Spotlight: fornecida pelo responsável; autoria identificada no 21st.dev como Hossain Jahed/EaseMize. Atribuição preservada em `THIRD-PARTY-NOTICES.md`. Licença exata não apareceu no código fornecido nem na página pública; confirmar antes da publicação, sem inferir MIT.
+- **95/95 testes**, lint, TypeScript e build webpack final passaram. Sete larguras de 320 a 1920, sem overflow, quatro logos dentro do canvas. Escape/foco/setas/botão testados. Oito amostras confirmaram movimento contínuo; posição ficou estável ao pausar e retomou ao interagir no indicador. Capturas de cantos opostos demonstram a luz acompanhando a borda. Console final sem erros/avisos. Evidências reais em `docs/evidence/home02c/`.
+- Inventário local gzip6 dos recursos do HTML de produção: **JS 178,7 KiB; CSS 16,9 KiB; fonte 59,2 KiB**. Inclui polyfill. Não equivale ao método HTTP anterior nem a waterfall fria/execução da seção editorialmente pendente. Transferência inicial total/imagens da dobra mobile não remedidas. CWV, long tasks, SO reduced motion, touch físico, leitores de tela e Safari/Firefox permanecem sem aceite; aba/viewport/fallback sem JS reutilizados, sem nova instrumentação de navegador nesta revisão.
+- Comparação SHA-256 com início desta tarefa: **80 arquivos existentes preservados**, incluindo **49 arquivos protegidos** listados no manifesto (app, infraestrutura, Header/Hero/Footer, ativos e package/lock). Sem novas dependências, worktree, branch, commit, push, merge ou deploy; sem envio de formulário. Build lê configuração normalmente; a tarefa não leu/exibiu credenciais nem alterou Resend/SEO. Aprovação artística e aceite técnico distintos; **P0 de produção continua aberto**.
+
+### Correção pontual — cor de +120 — 29/11/2026
+
+- Solicitação: apresentar +120 em branco. Modificado exclusivamente o estilo de apresentação `.flow-metric__value` em `styles/mineral-orbit.css`, usando o token existente `--fluxo-white` (#F1F5F2). O valor herdava Obsidian da variante white, embora o card atual tenha fundo escuro.
+- Reutilizados MetricCard/SpotlightCard; nenhum componente ou token novo. Consumidores: três valores de ImpactMetrics; os dois já brancos mantêm a aparência. Dados, animações e estilos das outras tarefas preservados.
+- Verificação no navegador em 1440 e 390 px: +120 com cor computada rgb(241,245,242), sem overflow horizontal. Capturas reais: `evidence/home02c/value-120-white{,-1440,-390}.jpg`. `git diff --check` passou. Sem testes automatizados/build para ajuste exclusivamente de cor; sem commit/deploy. Aprovação visual continua com o responsável.
+- Arquivos alterados nesta correção: `styles/mineral-orbit.css`, `docs/AGENT-HANDOFF.md` e as três capturas acima.
+
+
+## 13. Refinamento vigente — conexões, banners e métricas — 29/11/2026
+
+**Retomada:** revisar http://localhost:3000/#parceiros. Esta etapa substitui rotação contínua da 02C: **5 s parado na conexão inferior + 900 ms até a próxima**. Roda à esquerda/indicadores à direita, fundo branco, stack até 1100 px, sem botão de pausa/textos auxiliares. Apenas empresas/conexões alteradas; não avançar à próxima seção sem direção do responsável.
+
+- Círculos/hub 25% maiores, hub centralizado. Pedido final: símbolo FLUXO **mais 20%** dentro do hub, CSS 56%→67,2%, sem modificar ativo ou BrandLogo. Fundos normalizados: Alfa azul #021954, UNE preto #0A0A0A, demais Obsidian; Canvas e fallback/banner usam as mesmas superfícies. Cores amostradas dos arquivos dos parceiros, exceções locais autorizadas.
+- Hover pausa somente em círculo/painel, não no vazio da roda. Painel com banner 16:9 aparece abaixo da empresa em qualquer posição, até 400 px com gutters16/gap12. Clique/toque fixa e leva à conexão inferior; Escape fecha; setas/foco/reduced/lifecycle preservados. Novo hook `useAnchoredPanel` separa posicionamento/top layer/observers e cleanup. Componentes anteriores reutilizados/estendidos, sem duplicação.
+- Valores do chat: +2.000.000 consultas, +1.997 usuários, +120 melhorias. Contador dura 4 s após entrar na viewport; fonte/evidência no conteúdo. Período/escopo detalhado não fornecidos, não inventados; gate de confirmação exige fonte + consentimento com evidência + número válido. Gate editorial da seção continua impedindo produção. Fotos e descrições/segmentos ainda devem ser fornecidos; banner atual usa logo real. Como adicionar: public/companies/README.md.
+- 95/95 testes, lint, tsc e build webpack passaram. Seis larguras320–1920 sem overflow; símbolo/círculo0,672; hover no topo, painel mobile358px/gutters16, Escape/retomada e contadores intermediários/finais verificados. Console final limpo; viewport restaurado. Detalhes, lista exata e justificativas em HOME-IMPLEMENTATION.md (última seção); evidências em evidence/connections-refinement, vista limpa desktop-final.jpg.
+- Inventário local gzip6: JS179,0KiB, CSS17,0KiB, fonte59,2KiB; não é waterfall/CWV. Custos reais/long tasks, SO reduced, Safari/Firefox, touch físico, leitores de tela e transferência fria permanecem sem nova medição. Aprovação artística separada do aceite técnico; P0/SEO de produção e licença específica Spotlight continuam pendentes.
+- 79 arquivos existentes preservados por SHA-256; nenhum ativo/package/lock/infraestrutura/Header/Hero/Footer alterado. Sem worktree/branch/dependência/commit/push/deploy. Servidor original3000 preservado. Manifesto lista os15 arquivos de implementação modificados, hook novo e arquivos preservados; documentação desta etapa: HOME-IMPLEMENTATION.md, este handoff e README de ativos. Credenciais não lidas/copias.
+
+
+## FLX-HOME-03 — estado vigente das soluções — 29/11/2026
+
+**Retomada:** revisar **http://localhost:3000/#solucoes**. Implementação local no checkout/branch oficiais. O pedido explícito FLX-HOME-03 autorizou esta etapa após os registros históricos da 02. Não avançar à 04 até aprovação visual/funcional.
+
+- Seis propostas comerciais em `content/home-sections.ts`, todas proposed, ordem/texto do briefing. Nenhuma promoção de IA/mobile ou rota definitiva. CTAs usam formulário existente, sem pré-seleção que ele ainda não suporta.
+- SkewCards completo fornecido pelo responsável durante o chat e adaptado em `SkewGlassCard`: planos a15°, expansão50%→71,875%, translação frontal−25px, conteúdo+40px, difusão30px, backdrop10px, duração500ms e dois blocos. Principal gatilho passou a ser **foco por scroll** por pedido posterior; blob executa um ciclo finito visível. Retângulos amplos e paleta oficial. Licença exata não veio no código nem na página pública: atribuição preservada, confirmação antes de publicar; não inferir MIT.
+- `HorizontalScrollSection` genérico: useScroll/useTransform/Motion Values, distância real offsetWidth−viewport, sticky100svh+distância, origem reavaliada no resize/body. Sem wheel hijack ou setState por frame. `ScrollConnectionLine` usa exatamente o mesmo progresso para traço e ponto; trajeto alternado externo sob/sobre cards, cantos arredondados. Mobile/reduced/sem JS e alturas insuficientes usam native overflow. Layout compacto desktop em altura≤800.
+- Reutilizados SectionHeader/Button/useMotionActivity/seletores/CONTACT_ROUTE. HorizontalScroller/reviews preservados. Novos apresentadores server ServicesSection/ServiceCard e superfície server/CSS SkewGlassCard; ilhas client limitadas ao mecanismo/linha. Contratos, exemplos, tokens, lista exata e evidências em **HOME-IMPLEMENTATION.md, seção FLX-HOME-03**.
+- 98/98 testes no primeiro fechamento, lint/tsc/build passaram; resultados finais em evidence/home03/checks.json. Browser início/meio/fim/retorno, último inteiro, Tab nos seis CTAs, resize320–1920, reduced externo (restaurado) e CSP sem scripts com último CTA por Tab. Touch físico/SO reduced/Safari/Firefox/leitor de tela/long tasks/CWV não medidos. Inventário do build ~181KiB JS/~19KiB CSS/59,2KiB fonte; números exatos e método no JSON. Gate editorial confirmado no HTML de produção. Não equivale a waterfall fria nem aprovação técnica integral.
+- **Coedição externa do Hero detectada/preservada:** HeroSection, MineralScene, HeroScrollScene, systema-assembly e estilos/testes associados não são autoria desta tarefa. Aviso de Framer sobre container estático é originado no novo useScroll(target) do Hero. Erro transitório de HMR em MineralScene não reproduziu em carga nova. Não corrigir fora do escopo automaticamente. Manifesto separa coedição de mudanças desta tarefa.
+- API/SEO, empresas/roda/indicadores, Spotlight, cases, reviews, processo, FAQ, formulário/Footer, package/lock e ativos não foram editados por esta tarefa. Credenciais não foram lidas/copiadas. Servidor3000 original preservado; proxy QA encerrado. Sem branch/worktree/dependência/commit/push/merge/deploy. P0 de produção e revisão artística/editorial/licença seguem pendentes.
+
+**Fechamento FLX-HOME-03:** suíte integrada final **107/107** (inclui 9 testes da coedição do Hero); lint/tsc/build webpack e diff-check passaram. JS gzip6 **182.11KiB**, CSS **19.05KiB**, fonte raw **59.18KiB**. Em 1280×720, modo sticky confirmado, último card inteiro, linha/ponto100%. Manifesto: 108 arquivos existentes preservados; modificações externas do Hero separadas. Capturas desktop/mobile finais revisadas. Aprovação artística/funcional pendente.
+
+## FLX-HOME-04 — Showcase interativo vigente — 29/11/2026
+
+**Retomada:** revisar **http://localhost:3000/#cases**. Solicitação explícita do responsável autorizou a seção 04 e os refinamentos subsequentes. Não avançar à 05 sem aprovação visual. Handoff completo: [handoffs/codex-project-showcase.md](handoffs/codex-project-showcase.md).
+
+- Grade de cases substituída por MacBook SVG do código fornecido, tela HTML com texto à esquerda/demonstração à direita, abas data-driven UNE/Korus, pílulas e seleção por scroll nativo reversível. iPhone no mobile; natural em tablets/alturas insuficientes/reduced/sem JS. HomeSections continua server, alterada somente a composição de cases.
+- Pedidos posteriores incorporados: moldura 5 px mais grossa; abertura desde fechado; controles vermelho/amarelo/verde e abas alinhadas à esquerda. Primeira perspectiva negativa corrigida para **+90°→0°** com perspectiva centrada na dobradiça; escala horizontal fecha a tampa na largura da base (611,92 unidades), sem projetá-la para a frente. Borda fechada coincide com base.
+- Novas capturas fornecidas pelo responsável orientam as demonstrações: UNE escura/lima, mapa/agenda/cardápio; Korus especializado em lojas de celulares, catálogo/caixa/OS e identidade própria. Interfaces HTML/SVG ilustrativas, sem produção/APIs/iframes. Vínculo institucional e autoria continuam em validação; sem métricas/resultados comerciais inventados. Coleção proposed/reviewOnly/autorização pending só em desenvolvimento; publicação exige approved + consentimento com evidência + reviewOnly false. Alfa e seletores públicos existentes preservados.
+- Reutilizados SectionHeader/useMotionActivity/Framer/logos e estágios editoriais. Novos dispositivos/navegador genéricos em components/ui; composição/mecanismo/apresentadores em components/projects; timeline pura em components/motion/project-showcase.ts; estilos isolados. Nenhum token definitivo foi alterado. Materiais/controles e cores das demos são exceções locais de dispositivo/produto, sem nova paleta FLUXO.
+- **117/117 testes**, lint e TypeScript passaram. Build webpack passou; inventário final e logs em evidence/home04. Zero/um/dois/cinco/vinte cobertos na timeline/seletores, experiência real com dois projetos. Desktop, compacto, amplo, tablet, mobile/altura baixa, scroll inicial/meio/fim/reverso, seleção direta/Home/End, resize, CSP sem scripts e redução externa verificados. Console da seção sem erros no fechamento. Capturas e dados em evidence/home04; limitações e contratos no handoff individual.
+- Manifesto SHA-256: só três arquivos existentes de implementação mudaram (HomeSections, content/projects.ts, content/types.ts); **126 arquivos iniciais preservados**. Header/Hero/Systema, empresas/roda/indicadores, soluções, CTA, reviews, processo, FAQ, formulário/Footer, SEO/Resend, package/lock, manual e ativos intactos. Lista exata de novos arquivos/documentação/evidências no manifesto. Sem credenciais lidas/copias nem envio de contato.
+- CWV de campo, waterfall fria, long tasks, Safari/Firefox, touch/leitor de tela físicos e preferência real do SO não medidos. Aprovação artística/editorial e P0 de produção/SEO continuam pendentes. Sem branch/worktree/dependência/commit/push/merge/deploy; servidor original3000 preservado, proxy QA GET-only encerrado ao final.
+
+**Verificação final 04:** JS 184.98 KiB / CSS 23.3 KiB gzip6, fonte 59.18 KiB. HTML de produção sem UNE/Korus demonstrativos. Manifesto e logs em evidence/home04. Todos os refinamentos do chat incorporados; aprovação visual permanece com o responsável.
+
+## Fechamento da rodada de commits — 29/11/2026
+
+O responsável autorizou dividir e commitar todo o trabalho local, sem push. Na branch `feat/fluxo-2.0-homepage`, os blocos foram registrados nesta ordem:
+
+- `b44525a` — `feat: establish mineral visual foundation`
+- `daf354f` — `feat: compose interactive homepage sections`
+- `d3b143a` — `feat: add interactive project showcase`
+- `fa86c16` — `feat: implement secure contact flow`
+- `f4f9f1f` — `feat: integrate route metadata and SEO infrastructure`
+- `ac220f6` — `docs: record homepage implementation and QA evidence`
+
+Esta atualização do handoff será registrada em commit documental separado. `git diff --check` passou para os commits de implementação; no lote de evidências apontou whitespace já existente em `docs/evidence/home04/build.log`, preservado sem reescrita por ser log arquivado. Varredura de nomes de arquivos por padrões comuns de credenciais não encontrou ocorrências. Nenhum teste foi executado nesta rodada; os logs e relatórios históricos de QA foram incluídos junto das evidências. Nenhum push, merge, deploy ou alteração de branch/worktree foi realizado.
