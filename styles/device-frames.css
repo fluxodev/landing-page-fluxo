@@ -1,0 +1,23 @@
+/* Device geometry/materials are isolated artwork from the supplied SVG, not brand tokens. */
+.macbook-pro { position:relative; margin-inline:auto; perspective:1600px; perspective-origin:50% 90.6925%; color:var(--fluxo-white); }
+.macbook-pro__lid { position:absolute; inset:0; transform-origin:50% 90.6925%; backface-visibility:hidden; transform:scaleX(var(--device-lid-scale,1)) rotateX(var(--device-open-angle,0deg)); }
+.macbook-pro__art { position:absolute; inset:0; width:100%; height:100%; display:block; pointer-events:none; }
+.macbook-pro__screen { position:absolute; left:11.464615%; top:5.33%; width:77.110769%; height:80.9625%; overflow:hidden; border:5px solid #000; border-radius:1%; background:var(--fluxo-surface-paper); color:var(--fluxo-obsidian); }
+.macbook-pro__notch { z-index:2; }
+.macbook-pro__base { z-index:3; }
+.iphone-frame { position:relative; width:320px; max-width:100%; padding:30px 9px 20px; border:3px solid #8f9091; border-radius:44px; background:#111; box-shadow:var(--fluxo-shadow-glass); }
+.iphone-frame__screen { overflow:hidden; border-radius:22px; background:var(--fluxo-surface-paper); }
+.iphone-frame__island { position:absolute; width:76px; height:18px; top:8px; left:calc(50% - 38px); border-radius:20px; background:#000; }
+.iphone-frame__home { position:absolute; bottom:7px; left:35%; width:30%; height:4px; background:var(--fluxo-white); border-radius:4px; }
+.project-browser { height:100%; display:flex; flex-direction:column; background:var(--fluxo-surface-paper); }
+.project-browser__bar { display:flex; align-items:center; flex-shrink:0; gap:var(--fluxo-space-6); min-height:52px; padding:10px var(--fluxo-space-4) 0; background:var(--fluxo-white); border-bottom:var(--fluxo-border-glass); }
+.project-browser__dots { display:flex; gap:6px; padding-bottom:8px; }
+.project-browser__dots i { width:9px; height:9px; border-radius:50%; background:#ff5f57; }
+.project-browser__dots i:nth-child(2) { background:#febc2e; }.project-browser__dots i:nth-child(3) { background:#28c840; }
+.project-browser__body { flex:1; min-height:0; }
+@media (prefers-reduced-motion:reduce) { .macbook-pro__lid { transform:none; } }
+
+/* macOS window-control colors and the black bezel are device artwork explicitly
+   requested by the owner; they are not additions to the FLUXO brand palette. */
+
+.macbook-pro__closed-edge { opacity:var(--device-closure,0); }
