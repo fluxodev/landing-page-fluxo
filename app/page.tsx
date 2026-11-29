@@ -15,5 +15,5 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <><Header /><main id="conteudo"><HomeExperience /></main><Footer /></>;
+  return <div className="mineral-home"><a className="mineral-skip" href="#conteudo">Pular para o conteúdo</a><Header placement="overlay" /><main id="conteudo" tabIndex={-1}><HomeExperience /></main><Footer variant="home" /></div>;
 }

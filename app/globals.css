@@ -19,13 +19,13 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: var(--font-inter), Inter, system-ui, sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", monospace;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 88px; }
-body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--fluxo-font-body); }
 button, input, textarea { font: inherit; }
 a { text-decoration: none; }
 :focus-visible { outline: 3px solid #dc8d32; outline-offset: 4px; }

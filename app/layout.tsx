@@ -1,5 +1,15 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import "./globals.css";
+import "../styles/design-tokens.css";
+import "../styles/mineral.css";
+
+const inter = localFont({
+  src: "../public/fonts/inter-latin.woff2",
+  variable: "--font-inter",
+  weight: "400 600",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: {
@@ -55,7 +65,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-br">
+    <html lang="pt-br" className={inter.variable}>
       <body className="antialiased">
         {children}
       </body>

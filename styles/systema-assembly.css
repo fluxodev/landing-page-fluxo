@@ -1,0 +1,45 @@
+/* Hero-only choreography. Identity, interface colors and typography use the
+ * shared foundation; these dimensions are isolated artistic stage decisions. */
+.mineral-hero.mineral-hero--assembly { display: block; height: auto; min-height: 0; }
+.systema-scroll { --assembly-travel: var(--assembly-desktop-travel); position: relative; height: auto; }
+.systema-stage { position: relative; isolation: isolate; display: flex; align-items: center; height: 100svh; min-height: 620px; }
+.systema-art { position: absolute; z-index: var(--fluxo-z-scene); pointer-events: none; width: min(49vw, 920px); right: 3.5%; top: 27%; }
+.systema-art svg { display: block; width: 100%; height: auto; overflow: visible; }
+.systema-art[data-layout=true] { inset: 0; width: 100%; height: 100%; }
+.systema-art[data-layout=true] svg { height: 100%; }
+.systema-float { transform-box: view-box; }
+.systema-art[data-enhanced=true] .systema-float {
+  animation: systema-ambient var(--float-duration) ease-in-out var(--float-delay) infinite both;
+  animation-play-state: paused;
+}
+.systema-art[data-ambient=true] .systema-float { animation-play-state: running; }
+@keyframes systema-ambient {
+  0%,100% { transform: translate(calc(var(--float-x) * -.5 * var(--assembly-float-weight, 0)),calc(var(--float-y) * -.5 * var(--assembly-float-weight, 0))) rotate(calc(var(--float-rotate) * -.5 * var(--assembly-float-weight, 0))); }
+  50% { transform: translate(calc(var(--float-x) * .5 * var(--assembly-float-weight, 0)),calc(var(--float-y) * .5 * var(--assembly-float-weight, 0))) rotate(calc(var(--float-rotate) * .5 * var(--assembly-float-weight, 0))); }
+}
+/* Reserve the travel before hydration; actual JS-off browsers get normal flow.
+ * An unsupported scripting query degrades to the static composition. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 680px) {
+  .systema-scroll:not([data-fits=false]) { height: calc(100svh + var(--assembly-travel)); }
+  .systema-scroll:not([data-fits=false]) .systema-stage { position: sticky; top: 0; }
+}
+@media (max-width: 1100px) {
+  .systema-scroll { --assembly-travel: var(--assembly-compact-travel); }
+  .systema-stage { align-items: start; }
+  .systema-art { width: 70vw; top: auto; bottom: 2%; right: 10%; }
+}
+@media (max-width: 700px) {
+  .systema-scroll { --assembly-travel: var(--assembly-compact-travel); }
+  .mineral-hero--assembly .mineral-hero-copy { padding-top: 145px; }
+  .mineral-hero--assembly .mineral-hero-copy h1 { font-size: clamp(38px,12.3vw,48px); }
+  .systema-art { width: 90%; right: 5%; top: auto; bottom: 14px; }
+}
+@media (max-height: 720px) and (max-width: 700px) {
+  .mineral-hero--assembly .mineral-hero-copy { padding-top: 110px; }
+  .mineral-hero--assembly .mineral-hero-copy h1 { font-size: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .systema-scroll { height: auto!important; }
+  .systema-stage { position: relative!important; }
+  .systema-float { animation: none!important; transform: none!important; }
+}
