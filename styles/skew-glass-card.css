@@ -1,0 +1,49 @@
+/* SkewCards / Gradient Card Showcase by Le Thanh, supplied by owner.
+   15° planes, 50% initial width, expansion/translation, .5s rhythm and two floats.
+   Geometry is proportional to the original 320 × 400; no external reflow. */
+.skew-glass {
+  --skew-gradient: var(--fluxo-skew-gradient-mineral);
+  --skew-plane-left: 15.625%;
+  --skew-plane-width: 50%;
+  --skew-angle: var(--fluxo-skew-angle);
+  --skew-front-x: 0px;
+  --skew-front-scale: .8;
+  --skew-content-y: 0px;
+  --skew-float-opacity: 0;
+  position: relative;
+  isolation: isolate;
+  min-height: 320px;
+}
+.skew-glass--mint { --skew-gradient: var(--fluxo-skew-gradient-mint); }
+.skew-glass--mist { --skew-gradient: var(--fluxo-skew-gradient-mist); }
+.skew-glass__plane { position: absolute; top: 0; bottom: 0; left: var(--skew-plane-left); width: var(--skew-plane-width); border-radius: var(--fluxo-skew-radius); transform: skewX(var(--skew-angle)); background: var(--skew-gradient); transition: transform var(--fluxo-duration-skew), left var(--fluxo-duration-skew), width var(--fluxo-duration-skew); pointer-events: none; }
+.skew-glass__plane--diffuse { filter: blur(var(--fluxo-skew-blur)); }
+.skew-glass__front { position: relative; height: 100%; z-index: var(--fluxo-z-content); transform: translateX(var(--skew-front-x)); transition: transform var(--fluxo-duration-skew); }
+.skew-glass__front::before { content: ""; position: absolute; inset: 0; border: var(--fluxo-border-glass); border-radius: var(--fluxo-skew-radius); background: var(--fluxo-skew-front); backdrop-filter: blur(var(--fluxo-skew-glass-blur)); box-shadow: var(--fluxo-skew-front-shadow); transform: scaleY(var(--skew-front-scale)); transform-origin: top; transition: transform var(--fluxo-duration-skew); }
+.skew-glass__content { position: relative; padding: var(--fluxo-skew-content-inset) var(--fluxo-skew-content-gutter) var(--fluxo-skew-content-reserve); transform: translateY(var(--skew-content-y)); transition: transform var(--fluxo-duration-skew); }
+.skew-glass__floats { position: absolute; inset: 0; pointer-events: none; z-index: var(--fluxo-z-scene); }
+.skew-glass__floats span { position: absolute; width: 100px; height: 100px; border-radius: var(--fluxo-skew-radius); background: var(--fluxo-skew-float); backdrop-filter: blur(var(--fluxo-skew-glass-blur)); box-shadow: var(--fluxo-skew-shadow); opacity: var(--skew-float-opacity); transform: scale(var(--skew-float-opacity)); transition: opacity var(--fluxo-duration-skew-float), transform var(--fluxo-duration-skew); }
+.skew-glass__floats span:first-child { top: -50px; left: 15.625%; }
+.skew-glass__floats span:last-child { bottom: -50px; right: 15.625%; transition-duration: var(--fluxo-duration-skew); }
+.skew-glass[data-active=true], .horizontal-scroll__item[data-active=true] .skew-glass, .skew-glass:focus-within {
+  --skew-plane-left: 6.25%; --skew-plane-width: 71.875%; --skew-angle: 0deg; --skew-front-x: -25px; --skew-front-scale: 1; --skew-float-opacity: 1; --skew-content-y: var(--fluxo-skew-content-shift);
+}
+/* A single original blob cycle on activation, never a permanent loop. */
+@keyframes mineral-skew-blob { 0%, 100% { translate: 0 10px; } 50% { translate: -10px 0; } }
+.horizontal-scroll[data-motion-active=true] .horizontal-scroll__item[data-active=true] .skew-glass__floats span { animation: mineral-skew-blob var(--fluxo-duration-skew-blob) ease-in-out 1; }
+.horizontal-scroll__item[data-active=true] .skew-glass__floats span:last-child { animation-direction: reverse; }
+@media (max-width: 600px) {
+  .skew-glass { --skew-front-x: 0px !important; }
+  .skew-glass__content { padding-inline: var(--fluxo-space-6); }
+  .skew-glass__floats span { width: 72px; height: 72px; }
+  .skew-glass__floats span:first-child { top: -36px; }
+  .skew-glass__floats span:last-child { bottom: -36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skew-glass *, .skew-glass *::before { animation: none !important; transition: none !important; }
+  .skew-glass { --skew-front-x: 0px !important; }
+}
+.horizontal-scroll[data-reduced=true] .skew-glass *, .horizontal-scroll[data-reduced=true] .skew-glass *::before { animation: none !important; transition: none !important; }
+@supports not (backdrop-filter: blur(1px)) {
+  .skew-glass__front::before { background: var(--fluxo-obsidian); }
+}

@@ -1,0 +1,98 @@
+/* Tool Wheel by Louis Studios, MIT. Original design units and responsive scaling. */
+.flow-partners {
+  --wheel-extra: 0px;
+  /* Partner artwork surfaces sampled from supplied assets, independent of FLUXO brand tokens. */
+  --orbit-alfa-surface: #021954;
+  --orbit-une-surface: #0A0A0A;
+  --orbit-disc-size: calc(100cqw * 90 / 939);
+  --orbit-hub-size: calc(100cqw * 156.25 / 939);
+  --orbit-info-width: 270px;
+  --orbit-info-height: 280px;
+  --orbit-line: color-mix(in srgb, var(--fluxo-deep) 18%, transparent);
+  --orbit-panel: var(--fluxo-surface-paper);
+  --orbit-light: var(--fluxo-white);
+  --orbit-shadow: 0 3px 6px color-mix(in srgb, var(--fluxo-obsidian) 12%, transparent), 0 1px 2px color-mix(in srgb, var(--fluxo-obsidian) 22%, transparent);
+  --orbit-panel-shadow: 0 16px 48px color-mix(in srgb, var(--fluxo-deep) 12%, transparent);
+  --orbit-z-item: 2;
+  --orbit-z-panel: 6;
+  --orbit-blur: 8px;
+  --orbit-metric-min: 156px;
+  --orbit-metric-value: clamp(36px, 11cqw, 68px);
+  background: var(--fluxo-surface-paper);
+}
+.flow-partners__composition { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: var(--fluxo-space-12); }
+.flow-companies-wheel { min-width: 0; position: relative; container-type: inline-size; }
+.flow-partners > .flow-section__inner > .flow-section__header { max-width: 860px; margin-bottom: var(--fluxo-space-8); }
+.mineral-orbit { position: relative; outline-offset: var(--fluxo-space-1); }
+.mineral-orbit__experience { margin: 0 auto; padding: 0; }
+.mineral-orbit__canvas { position: relative; width: 100%; height: 100cqw; background: var(--fluxo-surface-paper); }
+.mineral-orbit__paint { position: absolute; inset: 0; width: 100%; height: 100%; display: none; pointer-events: none; }
+.mineral-orbit[data-renderer="canvas2d"] .mineral-orbit__paint { display: block; }
+.mineral-orbit__rings { position: absolute; visibility: hidden; pointer-events: none; border: 1px solid var(--orbit-line); }
+.mineral-orbit__fallback { position: absolute; top: var(--wheel-extra); left: 0; width: 100%; height: calc(100% - var(--wheel-extra)); stroke: var(--orbit-line); stroke-width: 1; pointer-events: none; }
+.mineral-orbit__fallback-halo { fill: var(--orbit-panel); }
+.mineral-orbit[data-renderer="canvas2d"] .mineral-orbit__fallback { display: none; }
+.mineral-orbit__hub { position: absolute; left: 49.95%; top: 49.95cqw; transform: translate(-50%, -50%); width: var(--orbit-hub-size); height: var(--orbit-hub-size); background: var(--orbit-light); border-radius: 50%; box-shadow: var(--orbit-shadow); display: grid; place-items: center; pointer-events: none; }
+.mineral-orbit__hub .mineral-brand-symbol { width: 67.2%; height: auto; }
+.mineral-orbit__items { padding: 0; margin: 0; list-style: none; }
+.mineral-orbit__arm { position: absolute; width: var(--orbit-disc-size); height: var(--orbit-disc-size); margin-left: calc(var(--orbit-disc-size) / -2); margin-top: calc(var(--orbit-disc-size) / -2); z-index: var(--orbit-z-item); list-style: none; cursor: pointer; border-radius: 50%; }
+.mineral-orbit__arm::-webkit-details-marker { display: none; }
+.mineral-orbit__disc { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; --orbit-company-surface: var(--orbit-light); background: var(--orbit-company-surface); color: var(--fluxo-obsidian); box-shadow: var(--orbit-shadow); }
+.mineral-orbit__disc[data-selected="true"] { transform: translate(-50%, -50%) scale(var(--orbit-active-scale)); }
+.mineral-orbit__disc[data-surface="dark"] { --orbit-company-surface: var(--fluxo-obsidian); }
+.mineral-orbit__disc[data-surface="blue"] { --orbit-company-surface: var(--orbit-alfa-surface); }
+.mineral-orbit__disc[data-surface="black"] { --orbit-company-surface: var(--orbit-une-surface); }
+.mineral-orbit[data-renderer="canvas2d"] .mineral-orbit__disc, .mineral-orbit[data-renderer="canvas2d"] .mineral-orbit__hub { background: transparent; box-shadow: none; }
+.mineral-orbit__face { display: grid; place-items: center; width: 64%; height: 64%; transition: transform var(--fluxo-duration-interface) var(--fluxo-ease-interface); }
+.mineral-orbit__face img { width: 100%; height: 100%; object-fit: contain; }
+.mineral-orbit__name { text-align: center; font-size: clamp(12px, 2.2cqw, 17px); font-weight: var(--fluxo-weight-interface); line-height: 1.1; }
+.mineral-orbit details[open] .mineral-orbit__face, .mineral-orbit__arm:hover .mineral-orbit__face { transform: scale(1.08); }
+.mineral-orbit__arm:focus-visible { outline: 1px solid var(--fluxo-mint); outline-offset: var(--fluxo-space-1); }
+.mineral-orbit details[open] .mineral-orbit__disc { outline: 1px solid var(--fluxo-mint); outline-offset: var(--fluxo-space-1); }
+.mineral-orbit__panel { position: absolute; left: 0; top: calc(100% + var(--fluxo-space-4)); width: min(400px, 100%); overflow: hidden; z-index: var(--orbit-z-panel); background: var(--orbit-panel); color: var(--fluxo-obsidian); border: 1px solid var(--orbit-line); border-radius: var(--fluxo-radius-surface); box-shadow: var(--orbit-panel-shadow); padding: 0; backdrop-filter: blur(var(--orbit-blur)); }
+.mineral-orbit__panel .flow-eyebrow { font-size: 10px; padding-right: var(--fluxo-space-4); margin-bottom: var(--fluxo-space-4); }
+.mineral-orbit__panel h3 { font-size: 24px; }
+.mineral-orbit__description { color: var(--fluxo-deep); font-size: var(--fluxo-text-small); line-height: var(--flow-leading); margin: var(--fluxo-space-4) 0 var(--fluxo-space-6); }
+.mineral-orbit__panel dl { display: grid; gap: var(--fluxo-space-4); margin: 0; }
+.mineral-orbit__panel dt { color: var(--fluxo-deep); font-size: 11px; margin-bottom: var(--fluxo-space-1); }
+.mineral-orbit__panel dd { margin: 0; font-size: var(--fluxo-text-small); }
+.mineral-orbit__panel a { display: inline-flex; gap: var(--fluxo-space-2); margin-top: var(--fluxo-space-6); color: var(--fluxo-deep); text-decoration: underline; text-underline-offset: var(--fluxo-space-1); }
+.mineral-orbit__image { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--fluxo-radius-control); margin-bottom: var(--fluxo-space-6); }
+.mineral-orbit__close { display: none; position: absolute; right: var(--fluxo-space-1); top: var(--fluxo-space-1); width: 44px; height: 44px; align-items: center; justify-content: center; color: var(--fluxo-deep); background: transparent; border: 0; border-radius: var(--fluxo-radius-control); cursor: pointer; }
+.mineral-orbit[data-enhanced] .mineral-orbit__close { display: flex; }
+.flow-impact { min-width: 0; }
+.flow-impact__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--fluxo-space-4); }
+.flow-metric { container-type: inline-size; min-height: var(--orbit-metric-min); }
+.flow-metric__body { position: relative; overflow: hidden; border-radius: inherit; min-height: var(--orbit-metric-min); padding: var(--fluxo-space-6) var(--fluxo-space-8); display: flex; flex-direction: column; justify-content: center; }
+.flow-metric__value { color: var(--fluxo-white); font-size: var(--orbit-metric-value); font-weight: var(--fluxo-weight-body); line-height: 1; letter-spacing: var(--flow-heading-tracking); margin: 0 0 var(--fluxo-space-3); font-variant-numeric: tabular-nums; }
+.flow-metric h3 { position: relative; font-size: var(--fluxo-text-body); font-weight: var(--fluxo-weight-interface); margin: 0; color: var(--spotlight-muted); }
+.flow-metric__source { margin: var(--fluxo-space-4) 0 0; color: var(--fluxo-silver); font-size: 11px; line-height: var(--flow-leading); }
+/* Isolated mineral facets: art dimensions do not define layout or interaction. */
+.flow-metric__art { position: absolute; width: 180px; height: 160px; top: -20px; right: -30px; transform: rotate(-30deg); opacity: .06; pointer-events: none; }
+.flow-metric__art span { position: absolute; width: 110px; height: 50px; background: var(--fluxo-mint); transform: skewX(-30deg); }
+.flow-metric__art span:nth-child(2) { top: 55px; left: 30px; }
+.flow-metric__art span:nth-child(3) { top: 110px; left: 0; }
+@media (max-width: 1100px) {
+  .flow-partners__composition { gap: var(--fluxo-space-6); }
+  .flow-metric__body { padding-inline: var(--fluxo-space-6); }
+}
+@media (max-width: 1100px) {
+  .flow-partners__composition { grid-template-columns: minmax(0, 1fr); gap: var(--fluxo-space-8); }
+  .flow-companies-wheel { width: 100%; max-width: 600px; margin-inline: auto; }
+  .mineral-orbit__panel { top: calc(100% + var(--fluxo-space-4)); }
+}
+@media (max-width: 600px) {
+  .flow-metric__body { padding: var(--fluxo-space-6); }
+}
+@media (prefers-reduced-motion: reduce) { .mineral-orbit__face { transition: none; } }
+/* Context expands below the actual company circle. Native popover lifts it above section clipping. */
+.mineral-orbit__panel[data-anchored] { max-width: none; z-index: var(--fluxo-z-menu); }
+.company-info__banner { display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 9; background: var(--fluxo-white); border-bottom: 1px solid var(--orbit-line); }
+.company-info__banner > img { width: 100%; height: 100%; object-fit: cover; }
+.company-info__banner--logo > img { width: 38%; height: 65%; object-fit: contain; }
+.company-info__banner--logo[data-surface="dark"] { background: var(--fluxo-obsidian); }
+.company-info__banner--logo[data-surface="blue"] { background: var(--orbit-alfa-surface); }
+.company-info__banner--logo[data-surface="black"] { background: var(--orbit-une-surface); }
+.company-info__body { padding: var(--fluxo-space-6); }
+.mineral-orbit__close { background: var(--fluxo-surface-paper); border: 1px solid var(--orbit-line); }
+.mineral-orbit:not([data-enhanced]):has(details[open]) .mineral-orbit__experience { padding-bottom: calc(var(--orbit-info-height) + var(--fluxo-space-12)); }

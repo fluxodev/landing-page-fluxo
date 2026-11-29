@@ -1,0 +1,25 @@
+/* Rectangular composition; dimensions isolated from the generic scroll mechanism. */
+.services-section { --services-card-height: clamp(340px, 40svh, 400px); --horizontal-gap: clamp(64px, 6vw, 96px); }
+.services-section .flow-section__header { max-width: none; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(220px, .65fr); align-items: end; gap: var(--fluxo-space-8); }
+.services-section h2 { max-width: 900px; font-size: clamp(40px, 5vw, 76px); font-weight: var(--fluxo-weight-display); line-height: var(--flow-heading-leading); letter-spacing: var(--flow-heading-tracking); margin: 0; text-wrap: balance; }
+.services-section .flow-section__intro { margin: 0 0 var(--fluxo-space-2); max-width: 340px; }
+.services-section .skew-glass { height: 100%; min-height: var(--services-card-height); }
+.flow-service-card { display: flex; flex-direction: column; align-items: flex-start; min-height: calc(var(--services-card-height) - var(--fluxo-skew-content-inset) - var(--fluxo-skew-content-reserve)); min-width: 0; }
+.services-section h3 { font-size: clamp(25px, 2.3vw, 34px); font-weight: var(--fluxo-weight-interface); line-height: var(--flow-heading-leading); letter-spacing: var(--flow-heading-tracking); margin: 0; text-wrap: balance; }
+.flow-service-card .flow-eyebrow { color: var(--fluxo-mint); margin-bottom: var(--fluxo-space-6); }
+.flow-service-card__description { color: var(--fluxo-white); line-height: var(--flow-leading); margin: var(--fluxo-space-4) 0 var(--fluxo-space-6); font-size: var(--fluxo-text-body); }
+.flow-service-card .mineral-button { margin-top: auto; background: var(--fluxo-white); color: var(--fluxo-obsidian); padding: var(--fluxo-space-3) var(--fluxo-space-4); font-size: var(--fluxo-text-small); }
+.flow-service-card__illustration { margin-bottom: var(--fluxo-space-4); }
+@media (min-width: 900px) and (max-height: 800px) {
+  .services-section { --horizontal-stage-padding: var(--fluxo-space-6); --horizontal-track-padding: calc(var(--fluxo-space-12) + var(--fluxo-space-2)); }
+  .services-section h2 { font-size: clamp(40px, 4vw, 56px); }
+  .services-section .flow-section__header { margin-bottom: var(--fluxo-space-4); }
+}
+@media (max-width: 899px) {
+  .services-section .flow-section__header { display: block; }
+  .services-section .flow-section__intro { margin-top: var(--fluxo-space-6); }
+}
+@media (max-width: 600px) {
+  .services-section { --services-card-height: 420px; }
+  .services-section h3 { font-size: 27px; }
+}

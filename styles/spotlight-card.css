@@ -1,0 +1,61 @@
+/* GlowCard optical layers adapted to local coordinates and shared Mineral Flow tokens. */
+.mineral-spotlight {
+  --spotlight-active: 0;
+  --spotlight-x: 50%;
+  --spotlight-y: 50%;
+  --spotlight-base: var(--fluxo-spotlight-surface);
+  --spotlight-ink: var(--fluxo-white);
+  --spotlight-muted: var(--fluxo-silver);
+  --spotlight-hotspot: var(--fluxo-white);
+  --spotlight-opacity: calc(var(--spotlight-active) * var(--spotlight-intensity, var(--fluxo-spotlight-intensity)));
+  --spotlight-radius: var(--spotlight-size, var(--fluxo-spotlight-size));
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  border: var(--fluxo-border-glass);
+  border-radius: var(--fluxo-radius-surface);
+  background: var(--spotlight-base);
+  background-color: var(--fluxo-obsidian);
+  color: var(--spotlight-ink);
+  box-shadow: var(--fluxo-shadow-glass);
+  backdrop-filter: blur(var(--fluxo-blur));
+}
+.mineral-spotlight--deep { --spotlight-base: var(--fluxo-spotlight-surface-deep); }
+.mineral-spotlight--white { --spotlight-base: var(--fluxo-spotlight-surface-mist); }
+.mineral-spotlight::before, .mineral-spotlight::after, .mineral-spotlight__halo {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: var(--spotlight-opacity);
+  transition: opacity var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+/* Soft light on the glass itself. */
+.mineral-spotlight::before {
+  inset: 0;
+  background: radial-gradient(circle var(--spotlight-radius) at var(--spotlight-x) var(--spotlight-y), var(--fluxo-spotlight-fill), transparent);
+}
+/* Two concentric light fields: mineral tint plus the smaller white hot spot. */
+.mineral-spotlight::after, .mineral-spotlight__halo::before {
+  inset: calc(-1 * var(--fluxo-spotlight-border));
+  border: var(--fluxo-spotlight-border) solid transparent;
+  background:
+    radial-gradient(circle calc(var(--spotlight-radius) * .5) at var(--spotlight-x) var(--spotlight-y), var(--spotlight-hotspot), transparent),
+    radial-gradient(circle calc(var(--spotlight-radius) * .75) at var(--spotlight-x) var(--spotlight-y), var(--fluxo-mint), transparent);
+  background-origin: border-box;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+.mineral-spotlight__halo { inset: 0; filter: blur(var(--fluxo-spotlight-glow-blur)); }
+.mineral-spotlight__halo::before { content: ""; position: absolute; border-radius: inherit; border-width: var(--fluxo-spotlight-glow-width); }
+.mineral-spotlight__content { position: relative; height: 100%; z-index: 1; border-radius: inherit; }
+.mineral-spotlight[data-spotlight-enabled="false"] { --spotlight-opacity: 0; }
+@supports not ((mask-composite: exclude) or (-webkit-mask-composite: xor)) {
+  .mineral-spotlight::after, .mineral-spotlight__halo { display: none; }
+}
+@media (prefers-reduced-motion: reduce), (hover: none), (pointer: coarse) {
+  .mineral-spotlight { --spotlight-opacity: 0; }
+  .mineral-spotlight::before, .mineral-spotlight::after, .mineral-spotlight__halo { transition: none; }
+}
