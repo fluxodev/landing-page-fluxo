@@ -1,0 +1,68 @@
+[
+  {
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "logos": 4,
+    "metrics": 3,
+    "overflow": 0,
+    "stageHeight": 466.90625,
+    "stageWidth": 310,
+    "width": 320
+  },
+  {
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "logos": 4,
+    "metrics": 3,
+    "overflow": 0,
+    "stageHeight": 518.609375,
+    "stageWidth": 380,
+    "width": 390
+  },
+  {
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "logos": 4,
+    "metrics": 3,
+    "overflow": 0,
+    "stageHeight": 795.640625,
+    "stageWidth": 667.0625,
+    "width": 768
+  },
+  {
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "logos": 4,
+    "metrics": 3,
+    "overflow": 0,
+    "stageHeight": 906.484375,
+    "stageWidth": 760,
+    "width": 1280
+  },
+  {
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "logos": 4,
+    "metrics": 3,
+    "overflow": 0,
+    "stageHeight": 906.484375,
+    "stageWidth": 760,
+    "width": 1440
+  },
+  {
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "logos": 4,
+    "metrics": 3,
+    "overflow": 0,
+    "stageHeight": 906.484375,
+    "stageWidth": 760,
+    "width": 1920
+  }
+]

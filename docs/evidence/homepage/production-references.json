@@ -1,0 +1,26 @@
+{
+  "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+  "fonts": [
+    "/_next/static/media/04fcf0bdec6bf144-s.p.woff2"
+  ],
+  "icons": [
+    "/favicon.ico?53bfbbe36efe7f6a"
+  ],
+  "images": [
+    "/_next/image?url=%2Fbrand%2F09-Logo-horizontal-fundos-escuros.png&w=3840&q=75",
+    "/_next/image?url=%2Fbrand%2F02-Logo-horizontal-colorida.png&w=3840&q=75"
+  ],
+  "robots": "index, follow",
+  "scripts": [
+    "/_next/static/chunks/4bd1b696-096d35a2bd1da3af.js",
+    "/_next/static/chunks/794-39dc6c71d28718bc.js",
+    "/_next/static/chunks/main-app-f01e1c40bdbf2a89.js",
+    "/_next/static/chunks/713-dc019a4ecc749c72.js",
+    "/_next/static/chunks/app/page-c39fd804e77c094c.js",
+    "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+    "/_next/static/chunks/webpack-6dfcaf06c352a5bb.js"
+  ],
+  "styles": [
+    "/_next/static/css/ff72d132308bd178.css"
+  ]
+}

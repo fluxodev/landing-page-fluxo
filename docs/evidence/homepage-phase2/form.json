@@ -1,0 +1,31 @@
+[
+  {
+    "busy": "false",
+    "description": "contact-email-error",
+    "email": "<redacted>",
+    "focused": "contact-email",
+    "invalid": "true",
+    "kind": "422",
+    "name": "QA 422",
+    "status": "Revise os campos."
+  },
+  {
+    "alternative": "/quote",
+    "kind": "429",
+    "name": "QA 429",
+    "status": "Aguarde antes de tentar novamente."
+  },
+  {
+    "kind": "502",
+    "name": "QA 502",
+    "status": "Não foi possível enviar. Tente outro canal."
+  },
+  {
+    "busy": "false",
+    "focused": "status",
+    "kind": "success",
+    "message": "",
+    "name": "",
+    "status": "Mensagem enviada. Vamos conversar sobre o seu desafio."
+  }
+]

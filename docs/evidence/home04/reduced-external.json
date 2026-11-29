@@ -1,0 +1,15 @@
+{
+  "lidTransform": "none",
+  "mode": "false",
+  "overflow": -10,
+  "panels": [
+    {
+      "hidden": false,
+      "name": "UNE"
+    },
+    {
+      "hidden": false,
+      "name": "Korus"
+    }
+  ]
+}

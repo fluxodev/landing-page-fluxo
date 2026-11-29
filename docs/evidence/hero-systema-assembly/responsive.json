@@ -1,0 +1,219 @@
+[
+  {
+    "first": {
+      "ambient": "true",
+      "ctaBottom": 525.4375,
+      "faces": 5,
+      "fits": "true",
+      "headline": "Software sob medida.Negócios em evolução.",
+      "height": 740,
+      "overflow": -10,
+      "position": "sticky",
+      "trackHeight": 1480,
+      "width": 320
+    },
+    "last": {
+      "artRect": {
+        "bottom": 740,
+        "height": 740,
+        "left": 0,
+        "right": 310,
+        "top": 0,
+        "width": 310,
+        "x": 0,
+        "y": 0
+      },
+      "bodyWidth": 310,
+      "nextTop": 814,
+      "p": 1,
+      "stageTop": 0,
+      "y": 666
+    }
+  },
+  {
+    "first": {
+      "ambient": "true",
+      "ctaBottom": 535.546875,
+      "faces": 5,
+      "fits": "true",
+      "headline": "Software sob medida.Negócios em evolução.",
+      "height": 844,
+      "overflow": -10,
+      "position": "sticky",
+      "trackHeight": 1688,
+      "width": 390
+    },
+    "last": {
+      "artRect": {
+        "bottom": 844,
+        "height": 844,
+        "left": 0,
+        "right": 380,
+        "top": 0,
+        "width": 380,
+        "x": 0,
+        "y": 0
+      },
+      "bodyWidth": 380,
+      "nextTop": 928,
+      "p": 1,
+      "stageTop": 0,
+      "y": 760
+    }
+  },
+  {
+    "first": {
+      "ambient": "true",
+      "ctaBottom": 458.375,
+      "faces": 5,
+      "fits": "true",
+      "headline": "Software sob medida.Negócios em evolução.",
+      "height": 1024,
+      "overflow": -10,
+      "position": "sticky",
+      "trackHeight": 2048,
+      "width": 768
+    },
+    "last": {
+      "artRect": {
+        "bottom": 1024,
+        "height": 1024,
+        "left": 0,
+        "right": 758,
+        "top": 0,
+        "width": 758,
+        "x": 0,
+        "y": 0
+      },
+      "bodyWidth": 758,
+      "nextTop": 1126,
+      "p": 1,
+      "stageTop": 0,
+      "y": 922
+    }
+  },
+  {
+    "first": {
+      "ambient": "true",
+      "ctaBottom": 487.9375,
+      "faces": 5,
+      "fits": "true",
+      "headline": "Software sob medida.Negócios em evolução.",
+      "height": 768,
+      "overflow": -10,
+      "position": "sticky",
+      "trackHeight": 1536,
+      "width": 1024
+    },
+    "last": {
+      "artRect": {
+        "bottom": 768,
+        "height": 768,
+        "left": 0,
+        "right": 1014,
+        "top": 0,
+        "width": 1014,
+        "x": 0,
+        "y": 0
+      },
+      "bodyWidth": 1014,
+      "nextTop": 845,
+      "p": 0.999710648148148,
+      "stageTop": 0,
+      "y": 691
+    }
+  },
+  {
+    "first": {
+      "ambient": "true",
+      "ctaBottom": 590.609375,
+      "faces": 5,
+      "fits": "true",
+      "headline": "Software sob medida.Negócios em evolução.",
+      "height": 800,
+      "overflow": -10,
+      "position": "sticky",
+      "trackHeight": 1760,
+      "width": 1280
+    },
+    "last": {
+      "artRect": {
+        "bottom": 800,
+        "height": 800,
+        "left": 0,
+        "right": 1270,
+        "top": 0,
+        "width": 1270,
+        "x": 0,
+        "y": 0
+      },
+      "bodyWidth": 1270,
+      "nextTop": 896,
+      "p": 1,
+      "stageTop": 0,
+      "y": 864
+    }
+  },
+  {
+    "first": {
+      "ambient": "true",
+      "ctaBottom": 739.578125,
+      "faces": 5,
+      "fits": "true",
+      "headline": "Software sob medida.Negócios em evolução.",
+      "height": 1080,
+      "overflow": -10,
+      "position": "sticky",
+      "trackHeight": 2376,
+      "width": 1920
+    },
+    "last": {
+      "artRect": {
+        "bottom": 1080,
+        "height": 1080,
+        "left": 0,
+        "right": 1910,
+        "top": 0,
+        "width": 1910,
+        "x": 0,
+        "y": 0
+      },
+      "bodyWidth": 1910,
+      "nextTop": 1210,
+      "p": 0.9996570644718792,
+      "stageTop": 0,
+      "y": 1166
+    }
+  },
+  {
+    "first": {
+      "ambient": "false",
+      "ctaBottom": 411.640625,
+      "faces": 5,
+      "fits": "false",
+      "headline": "Software sob medida.Negócios em evolução.",
+      "height": 600,
+      "overflow": -10,
+      "position": "relative",
+      "trackHeight": 620,
+      "width": 390
+    },
+    "last": {
+      "artRect": {
+        "bottom": 620,
+        "height": 620,
+        "left": 0,
+        "right": 380,
+        "top": 0,
+        "width": 380,
+        "x": 0,
+        "y": 0
+      },
+      "bodyWidth": 380,
+      "nextTop": 620,
+      "p": 1,
+      "stageTop": 0,
+      "y": 0
+    }
+  }
+]

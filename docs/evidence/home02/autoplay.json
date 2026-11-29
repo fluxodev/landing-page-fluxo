@@ -1,0 +1,29 @@
+{
+  "offscreen": {
+    "glow": "paused",
+    "running": "false"
+  },
+  "autoBefore": {
+    "index": "04 / 04",
+    "running": "true"
+  },
+  "intermediate": {
+    "matrices": [
+      "matrix(1, 0, 0, 1, 147.195, 173.465)",
+      "matrix(1, 0, 0, 1, -173.465, 147.195)",
+      "matrix(1, 0, 0, 1, -147.195, -173.465)",
+      "matrix(1, 0, 0, 1, 173.465, -147.195)"
+    ],
+    "running": "true"
+  },
+  "autoAfter": {
+    "hub": "none",
+    "index": "03 / 04",
+    "matrices": [
+      "matrix(1, 0, 0, 1, 0, 227.5)",
+      "matrix(1, 0, 0, 1, -227.5, 0)",
+      "matrix(1, 0, 0, 1, 0, -227.5)",
+      "matrix(1, 0, 0, 1, 227.5, 0)"
+    ]
+  }
+}

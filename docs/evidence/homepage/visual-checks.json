@@ -1,0 +1,77 @@
+{
+  "viewports": [
+    {
+      "canvasCount": 0,
+      "clientWidth": 390,
+      "ctaBottom": 535.671875,
+      "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+      "h1": 1,
+      "height": 844,
+      "mint": "rgb(102, 226, 197)",
+      "overflow": false,
+      "renderer": "svg",
+      "robots": "index, follow",
+      "width": 390
+    },
+    {
+      "canvasCount": 0,
+      "clientWidth": 768,
+      "ctaBottom": 458.375,
+      "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+      "h1": 1,
+      "height": 1024,
+      "mint": "rgb(102, 226, 197)",
+      "overflow": false,
+      "renderer": "svg",
+      "robots": "index, follow",
+      "width": 768
+    },
+    {
+      "canvasCount": 0,
+      "clientWidth": 1280,
+      "ctaBottom": 600.609375,
+      "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+      "h1": 1,
+      "height": 800,
+      "mint": "rgb(102, 226, 197)",
+      "overflow": false,
+      "renderer": "svg",
+      "robots": "index, follow",
+      "width": 1280
+    },
+    {
+      "canvasCount": 0,
+      "clientWidth": 1440,
+      "ctaBottom": 649.75,
+      "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+      "h1": 1,
+      "height": 900,
+      "mint": "rgb(102, 226, 197)",
+      "overflow": false,
+      "renderer": "svg",
+      "robots": "index, follow",
+      "width": 1440
+    },
+    {
+      "canvasCount": 0,
+      "clientWidth": 1920,
+      "ctaBottom": 739.578125,
+      "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+      "h1": 1,
+      "height": 1080,
+      "mint": "rgb(102, 226, 197)",
+      "overflow": false,
+      "renderer": "svg",
+      "robots": "index, follow",
+      "width": 1920
+    }
+  ],
+  "mobileMenu": {
+    "expanded": "false",
+    "focus": "Abrir menu"
+  },
+  "keyboardSkip": {
+    "focus": "conteudo",
+    "hash": "#conteudo"
+  }
+}

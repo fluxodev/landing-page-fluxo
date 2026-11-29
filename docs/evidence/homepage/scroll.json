@@ -1,0 +1,78 @@
+[
+  {
+    "name": "initial",
+    "parts": [
+      {
+        "part": "spine",
+        "style": null
+      },
+      {
+        "part": "upper-arm",
+        "style": "transform:translateX(9px) translateY(-6px);transform-origin:50% 50%;transform-box:fill-box"
+      },
+      {
+        "part": "crossbar",
+        "style": "transform:translateX(5px) translateY(7px);transform-origin:50% 50%;transform-box:fill-box"
+      }
+    ],
+    "progress": "0",
+    "scroll": 0
+  },
+  {
+    "name": "intermediate",
+    "parts": [
+      {
+        "part": "spine",
+        "style": null
+      },
+      {
+        "part": "upper-arm",
+        "style": "transform: translateX(4.5px) translateY(-3px); transform-origin: 50% 50%; transform-box: fill-box;"
+      },
+      {
+        "part": "crossbar",
+        "style": "transform: translateX(2.5px) translateY(3.5px); transform-origin: 50% 50%; transform-box: fill-box;"
+      }
+    ],
+    "progress": "0.5",
+    "scroll": 90
+  },
+  {
+    "name": "final",
+    "parts": [
+      {
+        "part": "spine",
+        "style": null
+      },
+      {
+        "part": "upper-arm",
+        "style": "transform: none; transform-origin: 50% 50%; transform-box: fill-box;"
+      },
+      {
+        "part": "crossbar",
+        "style": "transform: none; transform-origin: 50% 50%; transform-box: fill-box;"
+      }
+    ],
+    "progress": "1",
+    "scroll": 180
+  },
+  {
+    "name": "returned",
+    "parts": [
+      {
+        "part": "spine",
+        "style": null
+      },
+      {
+        "part": "upper-arm",
+        "style": "transform: translateX(9px) translateY(-6px); transform-origin: 50% 50%; transform-box: fill-box;"
+      },
+      {
+        "part": "crossbar",
+        "style": "transform: translateX(5px) translateY(7px); transform-origin: 50% 50%; transform-box: fill-box;"
+      }
+    ],
+    "progress": "0",
+    "scroll": 0
+  }
+]

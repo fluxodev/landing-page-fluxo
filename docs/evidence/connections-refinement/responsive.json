@@ -1,0 +1,110 @@
+[
+  {
+    "size": {
+      "width": 320,
+      "height": 800
+    },
+    "state": {
+      "background": "rgb(255, 255, 255)",
+      "columns": "262px",
+      "logoRatio": 0.6716845878136201,
+      "logos": 4,
+      "overflow": false,
+      "values": [
+        "+2.000.000",
+        "+1.997",
+        "+120"
+      ]
+    }
+  },
+  {
+    "size": {
+      "width": 390,
+      "height": 844
+    },
+    "state": {
+      "background": "rgb(255, 255, 255)",
+      "columns": "332px",
+      "logoRatio": 0.6718528995756718,
+      "logos": 4,
+      "overflow": false,
+      "values": [
+        "+2.000.000",
+        "+1.997",
+        "+120"
+      ]
+    }
+  },
+  {
+    "size": {
+      "width": 768,
+      "height": 1024
+    },
+    "state": {
+      "background": "rgb(255, 255, 255)",
+      "columns": "667.062px",
+      "logoRatio": 0.6719361402410393,
+      "logos": 4,
+      "overflow": false,
+      "values": [
+        "+2.000.000",
+        "+1.997",
+        "+120"
+      ]
+    }
+  },
+  {
+    "size": {
+      "width": 1280,
+      "height": 960
+    },
+    "state": {
+      "background": "rgb(255, 255, 255)",
+      "columns": "588.281px 481.344px",
+      "logoRatio": 0.6719373901932598,
+      "logos": 4,
+      "overflow": false,
+      "values": [
+        "+2.000.000",
+        "+1.997",
+        "+120"
+      ]
+    }
+  },
+  {
+    "size": {
+      "width": 1440,
+      "height": 1000
+    },
+    "state": {
+      "background": "rgb(255, 255, 255)",
+      "columns": "665.719px 544.688px",
+      "logoRatio": 0.6718838127467569,
+      "logos": 4,
+      "overflow": false,
+      "values": [
+        "+2.000.000",
+        "+1.997",
+        "+120"
+      ]
+    }
+  },
+  {
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "state": {
+      "background": "rgb(255, 255, 255)",
+      "columns": "721.594px 590.406px",
+      "logoRatio": 0.6719989595526076,
+      "logos": 4,
+      "overflow": false,
+      "values": [
+        "+2.000.000",
+        "+1.997",
+        "+120"
+      ]
+    }
+  }
+]

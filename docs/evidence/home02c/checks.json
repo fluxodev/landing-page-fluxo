@@ -1,0 +1,34 @@
+{
+  "tests": {
+    "passed": 95,
+    "failed": 0
+  },
+  "lint": "passed; only preexisting baseline-browser-mapping notice",
+  "typescript": "npx tsc --noEmit passed; final build TypeScript also passed",
+  "build": "npm run build -- --webpack passed",
+  "responsiveWidths": [
+    320,
+    390,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "overflow": 0,
+  "logos": 4,
+  "consoleErrorsAndWarnings": 0,
+  "keyboard": "Escape closes and restores Korus focus; ArrowRight selects Zions Vision; pause/resume button works",
+  "scopePreserved": true,
+  "notMeasured": [
+    "CWV p75",
+    "long tasks / CPU / GPU",
+    "cold HTTP transfer",
+    "real OS reduced motion toggle",
+    "physical touch device",
+    "screen reader",
+    "Safari / Firefox",
+    "live tab-hidden and offscreen pause instrumentation",
+    "no-JS browser verification for this revision"
+  ]
+}

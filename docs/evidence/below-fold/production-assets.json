@@ -1,0 +1,79 @@
+{
+  "kind": "referenced bodies from production HTML, gzip estimates; not a cold waterfall",
+  "draftTextPresent": false,
+  "assets": [
+    {
+      "path": "/_next/static/chunks/42-14b521aaf75fefe5.js",
+      "raw": 7929,
+      "gzip": 3401
+    },
+    {
+      "path": "/_next/static/chunks/4bd1b696-096d35a2bd1da3af.js",
+      "raw": 198486,
+      "gzip": 62324
+    },
+    {
+      "path": "/_next/static/chunks/713-dc019a4ecc749c72.js",
+      "raw": 23723,
+      "gzip": 8749
+    },
+    {
+      "path": "/_next/static/chunks/794-39dc6c71d28718bc.js",
+      "raw": 188151,
+      "gzip": 50982
+    },
+    {
+      "path": "/_next/static/chunks/832-49bdd2ea5bdb2e2b.js",
+      "raw": 114348,
+      "gzip": 37746
+    },
+    {
+      "path": "/_next/static/chunks/app/not-found-32d331d90f917555.js",
+      "raw": 5172,
+      "gzip": 1976
+    },
+    {
+      "path": "/_next/static/chunks/app/page-e5b383c4b225fd0a.js",
+      "raw": 13758,
+      "gzip": 4713
+    },
+    {
+      "path": "/_next/static/chunks/main-app-f01e1c40bdbf2a89.js",
+      "raw": 511,
+      "gzip": 222
+    },
+    {
+      "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "raw": 112594,
+      "gzip": 39373
+    },
+    {
+      "path": "/_next/static/chunks/webpack-184217c125afd4c8.js",
+      "raw": 3336,
+      "gzip": 1673
+    },
+    {
+      "path": "/_next/static/css/39f852e26264e2ad.css",
+      "raw": 13098,
+      "gzip": 2803
+    },
+    {
+      "path": "/_next/static/css/a8c4a76a3b9a5daa.css",
+      "raw": 55359,
+      "gzip": 12543
+    },
+    {
+      "path": "/_next/static/media/04fcf0bdec6bf144-s.p.woff2",
+      "raw": 60604,
+      "gzip": 60542
+    }
+  ],
+  "gzipKiB": {
+    ".js": 206.21,
+    ".css": 14.99,
+    ".woff2": 59.12
+  },
+  "homeSectionsCssGzipKiB": 2.98,
+  "modernJsGzipKiBExcludingNoModule": 167.76,
+  "noModuleGzipKiB": 38.45
+}

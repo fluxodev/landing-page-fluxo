@@ -1,0 +1,42 @@
+{
+  "motionSamples": [
+    {
+      "running": "true",
+      "transform": "translate(128.393px, 187.97px)"
+    },
+    {
+      "running": "true",
+      "transform": "translate(102.248px, 213.107px)"
+    },
+    {
+      "running": "true",
+      "transform": "translate(81.5018px, 238.756px)"
+    },
+    {
+      "running": "true",
+      "transform": "translate(63.9483px, 266.686px)"
+    },
+    {
+      "running": "true",
+      "transform": "translate(48.6267px, 299.56px)"
+    },
+    {
+      "running": "true",
+      "transform": "translate(38.5309px, 330.945px)"
+    },
+    {
+      "running": "true",
+      "transform": "translate(32.2309px, 363.306px)"
+    },
+    {
+      "running": "true",
+      "transform": "translate(29.8152px, 396.226px)"
+    }
+  ],
+  "pausedA": "translate(34.6495px, 451.718px)",
+  "pausedB": "translate(34.6495px, 451.718px)",
+  "resumed": {
+    "running": "true",
+    "transform": "translate(86.789px, 568.447px)"
+  }
+}

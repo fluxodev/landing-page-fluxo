@@ -1,0 +1,38 @@
+[
+  {
+    "faces": [
+      "transform:translate(-24px, 16px)",
+      "transform:translate(38px, -28px)",
+      "transform:translate(46px, 34px)"
+    ],
+    "p": "0",
+    "y": 0
+  },
+  {
+    "faces": [
+      "transform: translate(-9.3px, 6.2px);",
+      "transform: translate(11.6923px, -8.61538px);",
+      "transform: translate(24.8941px, 18.4px);"
+    ],
+    "p": "0.54",
+    "y": 162
+  },
+  {
+    "faces": [
+      "transform: translate(0px, 0px);",
+      "transform: translate(0px, 0px);",
+      "transform: translate(0px, 0px);"
+    ],
+    "p": "1",
+    "y": 324
+  },
+  {
+    "faces": [
+      "transform: translate(-24px, 16px);",
+      "transform: translate(38px, -28px);",
+      "transform: translate(46px, 34px);"
+    ],
+    "p": "0",
+    "y": 0
+  }
+]

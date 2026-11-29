@@ -1,0 +1,36 @@
+{
+  "beforeAuto": {
+    "index": "01 / 04",
+    "running": "true"
+  },
+  "afterAuto": {
+    "index": "02 / 04",
+    "items": [
+      {
+        "name": "Alfa Tabelas",
+        "transform": "translate(666.922px, 456.486px)",
+        "width": 58.265625
+      },
+      {
+        "name": "UNE",
+        "transform": "translate(329.042px, 743.036px)",
+        "width": 101.09375
+      },
+      {
+        "name": "Korus",
+        "transform": "translate(33.9936px, 456.486px)",
+        "width": 58.265594482421875
+      },
+      {
+        "name": "Zions Vision",
+        "transform": "translate(350.458px, 140.021px)",
+        "width": 58.265625
+      }
+    ],
+    "logos": 4,
+    "running": "true"
+  },
+  "holdBefore": "02 / 04",
+  "holdAfter": "02 / 04",
+  "finalErrors": []
+}

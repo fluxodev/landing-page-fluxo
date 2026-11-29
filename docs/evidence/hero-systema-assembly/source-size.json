@@ -1,0 +1,30 @@
+{
+  "method": "Source file gzip only, not emitted chunks, transfer, or production budget validation. No global build was run during parallel FLX-HOME-03 work.",
+  "files": [
+    {
+      "path": "components/layout/HeroSection.tsx",
+      "sourceBytes": 972,
+      "sourceGzip6Bytes": 513
+    },
+    {
+      "path": "components/motion/MineralScene.tsx",
+      "sourceBytes": 4101,
+      "sourceGzip6Bytes": 1518
+    },
+    {
+      "path": "components/motion/HeroScrollScene.tsx",
+      "sourceBytes": 4240,
+      "sourceGzip6Bytes": 1709
+    },
+    {
+      "path": "components/motion/systema-assembly.ts",
+      "sourceBytes": 6894,
+      "sourceGzip6Bytes": 2457
+    },
+    {
+      "path": "styles/systema-assembly.css",
+      "sourceBytes": 3001,
+      "sourceGzip6Bytes": 1002
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scripts": [
+    "/_next/static/chunks/4bd1b696-096d35a2bd1da3af.js",
+    "/_next/static/chunks/794-39dc6c71d28718bc.js",
+    "/_next/static/chunks/main-app-f01e1c40bdbf2a89.js",
+    "/_next/static/chunks/713-dc019a4ecc749c72.js",
+    "/_next/static/chunks/447-8b42699c2b70385d.js",
+    "/_next/static/chunks/42-14b521aaf75fefe5.js",
+    "/_next/static/chunks/app/page-d65e63e6c7bd3d42.js",
+    "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+    "/_next/static/chunks/webpack-184217c125afd4c8.js"
+  ],
+  "css": [
+    "/_next/static/css/dc622111d46e53ac.css",
+    "/_next/static/css/39f852e26264e2ad.css"
+  ],
+  "fonts": [
+    "/_next/static/media/04fcf0bdec6bf144-s.p.woff2"
+  ],
+  "images": [
+    "/_next/image?url=%2Fbrand%2F09-Logo-horizontal-fundos-escuros.png&w=3840&q=75",
+    "/_next/image?url=%2Fbrand%2F02-Logo-horizontal-colorida.png&w=3840&q=75"
+  ],
+  "sections": [
+    "inicio",
+    "contato"
+  ],
+  "links": [
+    "#conteudo",
+    "/",
+    "/#inicio",
+    "/#contato",
+    "/#contato",
+    "/quote",
+    "/",
+    "/#inicio",
+    "/#contato"
+  ],
+  "robots": "index, follow"
+}

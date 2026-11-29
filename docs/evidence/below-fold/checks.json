@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-28",
+  "branch": "feat/fluxo-2.0-homepage",
+  "checks": {
+    "typescript": "passed",
+    "lint": "passed",
+    "buildWebpack": "passed",
+    "diffCheck": "passed",
+    "tests": {
+      "content": 16,
+      "seo": 42,
+      "contactMocks": 17,
+      "concurrentUi": 12,
+      "total": 87
+    }
+  },
+  "browser": {
+    "widths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "horizontalDocumentOverflow": false,
+    "scroller": [
+      "next button",
+      "Home",
+      "End",
+      "boundary disabled states"
+    ],
+    "faq": "Enter opened native details",
+    "deviceMotionEmulation": "not measured",
+    "consoleErrorsAtReview": []
+  },
+  "protectedSnapshotDifferences": [
+    "app/page.tsx",
+    "lib/navigation.ts"
+  ],
+  "attribution": "app/page.tsx changed only Footer variant here; other differences belong to concurrent edits, not overwritten",
+  "content": "Company names supplied by owner; no invented case facts or reviews; editorial proposals remain development preview",
+  "screenshots": [
+    "docs/evidence/below-fold/cases-desktop-1440.jpg",
+    "docs/evidence/below-fold/companies-desktop-1440.jpg",
+    "docs/evidence/below-fold/desktop-1440.jpg",
+    "docs/evidence/below-fold/faq-mobile-390.jpg",
+    "docs/evidence/below-fold/footer-mobile-320.jpg",
+    "docs/evidence/below-fold/mobile-390.jpg",
+    "docs/evidence/below-fold/tablet-768.jpg"
+  ]
+}

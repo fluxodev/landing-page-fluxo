@@ -1,0 +1,240 @@
+{
+  "dwellSamples": [
+    {
+      "time": 1795975678922,
+      "state": {
+        "moving": "false",
+        "points": [
+          {
+            "name": "Alfa Tabelas",
+            "transform": "translate(556.064px, 300.728px)"
+          },
+          {
+            "name": "UNE",
+            "transform": "translate(277.269px, 525.158px)"
+          },
+          {
+            "name": "Korus",
+            "transform": "translate(45.393px, 300.728px)"
+          },
+          {
+            "name": "Zions Vision",
+            "transform": "translate(300.728px, 45.393px)"
+          }
+        ],
+        "running": "true",
+        "values": [
+          "+2.000.000",
+          "+1.997",
+          "+120"
+        ]
+      }
+    },
+    {
+      "time": 1795975679972,
+      "state": {
+        "moving": "false",
+        "points": [
+          {
+            "name": "Alfa Tabelas",
+            "transform": "translate(556.064px, 300.728px)"
+          },
+          {
+            "name": "UNE",
+            "transform": "translate(277.269px, 525.158px)"
+          },
+          {
+            "name": "Korus",
+            "transform": "translate(45.393px, 300.728px)"
+          },
+          {
+            "name": "Zions Vision",
+            "transform": "translate(300.728px, 45.393px)"
+          }
+        ],
+        "running": "true",
+        "values": [
+          "+2.000.000",
+          "+1.997",
+          "+120"
+        ]
+      }
+    },
+    {
+      "time": 1795975681250,
+      "state": {
+        "moving": "false",
+        "points": [
+          {
+            "name": "Alfa Tabelas",
+            "transform": "translate(556.064px, 300.728px)"
+          },
+          {
+            "name": "UNE",
+            "transform": "translate(277.269px, 525.158px)"
+          },
+          {
+            "name": "Korus",
+            "transform": "translate(45.393px, 300.728px)"
+          },
+          {
+            "name": "Zions Vision",
+            "transform": "translate(300.728px, 45.393px)"
+          }
+        ],
+        "running": "true",
+        "values": [
+          "+2.000.000",
+          "+1.997",
+          "+120"
+        ]
+      }
+    },
+    {
+      "time": 1795975682270,
+      "state": {
+        "moving": "true",
+        "points": [
+          {
+            "name": "Alfa Tabelas",
+            "transform": "translate(554.482px, 272.352px)"
+          },
+          {
+            "name": "UNE",
+            "transform": "translate(305.053px, 525.715px)"
+          },
+          {
+            "name": "Korus",
+            "transform": "translate(46.9747px, 329.105px)"
+          },
+          {
+            "name": "Zions Vision",
+            "transform": "translate(272.352px, 46.9747px)"
+          }
+        ],
+        "running": "true",
+        "values": [
+          "+2.000.000",
+          "+1.997",
+          "+120"
+        ]
+      }
+    },
+    {
+      "time": 1795975683293,
+      "state": {
+        "moving": "false",
+        "points": [
+          {
+            "name": "Alfa Tabelas",
+            "transform": "translate(300.728px, 45.393px)"
+          },
+          {
+            "name": "UNE",
+            "transform": "translate(556.064px, 300.728px)"
+          },
+          {
+            "name": "Korus",
+            "transform": "translate(277.269px, 525.158px)"
+          },
+          {
+            "name": "Zions Vision",
+            "transform": "translate(45.393px, 300.728px)"
+          }
+        ],
+        "running": "true",
+        "values": [
+          "+2.000.000",
+          "+1.997",
+          "+120"
+        ]
+      }
+    },
+    {
+      "time": 1795975684323,
+      "state": {
+        "moving": "false",
+        "points": [
+          {
+            "name": "Alfa Tabelas",
+            "transform": "translate(300.728px, 45.393px)"
+          },
+          {
+            "name": "UNE",
+            "transform": "translate(556.064px, 300.728px)"
+          },
+          {
+            "name": "Korus",
+            "transform": "translate(277.269px, 525.158px)"
+          },
+          {
+            "name": "Zions Vision",
+            "transform": "translate(45.393px, 300.728px)"
+          }
+        ],
+        "running": "true",
+        "values": [
+          "+2.000.000",
+          "+1.997",
+          "+120"
+        ]
+      }
+    },
+    {
+      "time": 1795975685343,
+      "state": {
+        "moving": "false",
+        "points": [
+          {
+            "name": "Alfa Tabelas",
+            "transform": "translate(300.728px, 45.393px)"
+          },
+          {
+            "name": "UNE",
+            "transform": "translate(556.064px, 300.728px)"
+          },
+          {
+            "name": "Korus",
+            "transform": "translate(277.269px, 525.158px)"
+          },
+          {
+            "name": "Zions Vision",
+            "transform": "translate(45.393px, 300.728px)"
+          }
+        ],
+        "running": "true",
+        "values": [
+          "+2.000.000",
+          "+1.997",
+          "+120"
+        ]
+      }
+    }
+  ],
+  "counterSamples": [
+    {
+      "time": 1795975701608,
+      "values": [
+        "+322.476",
+        "+322",
+        "+19"
+      ]
+    },
+    {
+      "time": 1795975703791,
+      "values": [
+        "+1.862.410",
+        "+1.860",
+        "+112"
+      ]
+    },
+    {
+      "time": 1795975705907,
+      "values": [
+        "+2.000.000",
+        "+1.997",
+        "+120"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "method": "Local production HTML asset references; JS/CSS gzip level 6; font raw. Image source sizes are NOT optimized HTTP transfer. Not a cold waterfall or CWV.",
+  "assets": [
+    {
+      "path": "/_next/static/chunks/447-8b42699c2b70385d.js",
+      "kind": "JS",
+      "bytes": 5651
+    },
+    {
+      "path": "/_next/static/chunks/490-6db74b5664255d8a.js",
+      "kind": "JS",
+      "bytes": 3531
+    },
+    {
+      "path": "/_next/static/chunks/4bd1b696-096d35a2bd1da3af.js",
+      "kind": "JS",
+      "bytes": 62479
+    },
+    {
+      "path": "/_next/static/chunks/713-dc019a4ecc749c72.js",
+      "kind": "JS",
+      "bytes": 8754
+    },
+    {
+      "path": "/_next/static/chunks/794-39dc6c71d28718bc.js",
+      "kind": "JS",
+      "bytes": 51125
+    },
+    {
+      "path": "/_next/static/chunks/app/page-d4a8844660006b56.js",
+      "kind": "JS",
+      "bytes": 10074
+    },
+    {
+      "path": "/_next/static/chunks/main-app-f01e1c40bdbf2a89.js",
+      "kind": "JS",
+      "bytes": 222
+    },
+    {
+      "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "kind": "JS",
+      "bytes": 39473
+    },
+    {
+      "path": "/_next/static/chunks/webpack-ecfbfdf1e2b5dfea.js",
+      "kind": "JS",
+      "bytes": 1673
+    },
+    {
+      "path": "/_next/static/css/63c02f6a1b650e18.css",
+      "kind": "CSS",
+      "bytes": 12459
+    },
+    {
+      "path": "/_next/static/css/67464faffd66a069.css",
+      "kind": "CSS",
+      "bytes": 4868
+    },
+    {
+      "path": "/_next/static/media/04fcf0bdec6bf144-s.p.woff2",
+      "kind": "fonts",
+      "bytes": 60604
+    }
+  ],
+  "totals": {
+    "JS": 182982,
+    "CSS": 17327,
+    "fonts": 60604
+  },
+  "imageSources": [
+    {
+      "path": "/brand/02-Logo-horizontal-colorida.png",
+      "sourceBytes": 61139
+    },
+    {
+      "path": "/brand/09-Logo-horizontal-fundos-escuros.png",
+      "sourceBytes": 52388
+    }
+  ],
+  "htmlGzip": 5915,
+  "favicon": 64310,
+  "unconfirmedMetricsInProduction": false
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "requested": 320,
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "metrics": 3,
+    "orbit": 262,
+    "overflow": 0,
+    "sectionIds": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 320
+  },
+  {
+    "requested": 390,
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "metrics": 3,
+    "orbit": 332,
+    "overflow": 0,
+    "sectionIds": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 390
+  },
+  {
+    "requested": 768,
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "metrics": 3,
+    "orbit": 650,
+    "overflow": 0,
+    "sectionIds": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 768
+  },
+  {
+    "requested": 1280,
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "metrics": 3,
+    "orbit": 650,
+    "overflow": 0,
+    "sectionIds": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 1280
+  },
+  {
+    "requested": 1440,
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "metrics": 3,
+    "orbit": 650,
+    "overflow": 0,
+    "sectionIds": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 1440
+  },
+  {
+    "requested": 1920,
+    "allFourInsideCanvas": true,
+    "companies": 4,
+    "h1": 1,
+    "metrics": 3,
+    "orbit": 650,
+    "overflow": 0,
+    "sectionIds": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 1920
+  }
+]

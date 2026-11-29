@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "scope": "FLX-HOME-02B",
+  "tests": {
+    "passed": 94,
+    "failed": 0
+  },
+  "lint": "passed",
+  "typescript": "passed",
+  "buildWebpack": "passed",
+  "responsiveWidths": [
+    320,
+    390,
+    768,
+    1280,
+    1440,
+    1920
+  ],
+  "horizontalOverflow": false,
+  "logos": 4,
+  "nativeDisclosureWithoutScripts": "passed via CSP proxy",
+  "keyboardEscape": "closes disclosure and returns focus",
+  "clickSelection": "Korus moved to bottom and grew 58 to 101 px",
+  "autoplay": "01 to 02 after 2.4 seconds; focus held 02 for 2.4 seconds",
+  "productionEditorialGates": "pending content excluded",
+  "unmeasured": [
+    "CWV field p75",
+    "cold waterfall",
+    "motion long tasks and frame CPU/GPU cost",
+    "physical touch devices",
+    "screen reader",
+    "live OS reduced-motion toggle",
+    "Safari and Firefox"
+  ],
+  "noNewDependencies": true,
+  "noCommitPushMergeDeploy": true
+}

@@ -1,0 +1,14 @@
+{
+  "productionGate": true,
+  "gzip6Bytes": {
+    "js": 189423,
+    "css": 23858,
+    "fonts": 60604
+  },
+  "KiB": {
+    "js": 184.98,
+    "css": 23.3,
+    "fonts": 59.18
+  },
+  "method": "Unique scripts/styles/fonts directly referenced by prerendered production HTML; gzip6 JS/CSS, raw WOFF2. Includes nomodule scripts. Not cold waterfall, field CWV, preview bundle or long task attribution."
+}
