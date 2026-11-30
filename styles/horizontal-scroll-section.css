@@ -21,7 +21,7 @@
 .horizontal-scroll__item { flex: 0 0 var(--horizontal-card-width); width: var(--horizontal-card-width); scroll-snap-align: center; scroll-margin-inline: var(--horizontal-gutter); min-width: 0; }
 .horizontal-scroll__item:focus-visible { outline: 2px solid var(--fluxo-mint); outline-offset: var(--fluxo-space-2); border-radius: var(--fluxo-radius-surface); }
 .horizontal-scroll[data-sticky=true] { height: calc(100svh + var(--horizontal-distance)); }
-.horizontal-scroll[data-sticky=true] .horizontal-scroll__stage { position: sticky; top: 0; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; }
+.horizontal-scroll[data-sticky=true] .horizontal-scroll__stage { position: sticky; top: 0; min-height: 100svh; padding-top: max(var(--horizontal-stage-padding), 84px); display: flex; flex-direction: column; justify-content: center; }
 .horizontal-scroll[data-sticky=true] .horizontal-scroll__viewport { overflow-x: hidden; scroll-snap-type: none; }
 .scroll-connection { position: absolute; inset: 0; overflow: visible; fill: none; pointer-events: none; }
 .scroll-connection__base { stroke: color-mix(in srgb, var(--fluxo-silver) 28%, transparent); stroke-width: 1; }

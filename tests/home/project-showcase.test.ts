@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { projects, getShowcaseProjects } from "../../content/projects";
-import { projectAtProgress, progressForProject, showcaseDistance, macbookLidScale, showcaseMotion } from "../../components/motion/project-showcase";
+import { projectAtProgress, progressForProject, showcaseDistance, showcaseMotion } from "../../components/motion/project-showcase";
 import type { Project } from "../../content/types";
 
 test("review demonstrations never become public without consent and editorial approval", () => {
@@ -41,9 +41,11 @@ test("out-of-range and invalid progress is bounded",()=>{
   assert.equal(progressForProject(5,2),progressForProject(1,2));
 });
 
-test("lid closes across the base and never exceeds its footprint during opening",()=>{
-  assert.equal(showcaseMotion.closedAngle,90);
-  assert.equal(macbookLidScale(0),1);
-  assert.ok(Math.abs(macbookLidScale(90)*518.52-611.92)<.0001);
-  for(let angle=0;angle<=90;angle++) assert.ok(macbookLidScale(angle)*518.52<=611.92+.0001);
+test("static device timeline allocates equal scroll segments from initial frame without opening delay", () => {
+  assert.equal("openingFraction" in showcaseMotion, false);
+  assert.equal("closedAngle" in showcaseMotion, false);
+  assert.equal(projectAtProgress(0, 2), 0);
+  assert.equal(projectAtProgress(.49, 2), 0);
+  assert.equal(projectAtProgress(.5, 2), 1);
+  assert.equal(projectAtProgress(1, 2), 1);
 });

@@ -1,13 +1,13 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { useMotionValue, useMotionValueEvent, useScroll, useTransform } from "framer-motion";
 import { useMotionActivity } from "@/components/motion/useMotionActivity";
-import { projectAtProgress, progressForProject, showcaseDistance, showcaseMotion, macbookLidScale } from "@/components/motion/project-showcase";
+import { projectAtProgress, progressForProject, showcaseDistance, showcaseMotion } from "@/components/motion/project-showcase";
 import { MacbookPro } from "@/components/ui/macbook-pro";
 import { IphoneFrame } from "@/components/ui/iphone-frame";
 import { BrowserFrame } from "@/components/ui/browser-frame";
+import { ProjectLogo } from "./ProjectPreviews";
 
 export interface ScrollProjectShowcaseProps {
   id: string;
@@ -31,8 +31,13 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, redu
   const travel = useMotionValue(0);
   const { scrollY } = useScroll();
   const progress = useTransform(() => travel.get() ? Math.min(1, Math.max(0, (scrollY.get() - origin.get()) / travel.get())) : 0);
-  const angle = useTransform(progress, [0, showcaseMotion.openingFraction], [showcaseMotion.closedAngle, 0]);
   const lift = useTransform(progress, [0, 1], [10, -10]);
+
+  function resetPanelScroll() {
+    stage.current?.querySelectorAll<HTMLElement>(".project-panel").forEach(panel => {
+      if (panel.scrollTop !== 0) panel.scrollTop = 0;
+    });
+  }
 
   function synchronize(value: number) {
     if (!geometry.enhanced || !active) return;
@@ -40,28 +45,22 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, redu
     if (index >= 0 && currentIndex.current !== index) {
       if (document.activeElement?.closest(".project-panel")) tabs.current?.querySelectorAll<HTMLElement>("a")[index]?.focus({ preventScroll: true });
       currentIndex.current = index;
+      resetPanelScroll();
       setSelected(index);
     }
   }
   useMotionValueEvent(progress, "change", synchronize);
-  useMotionValueEvent(angle, "change", value => { if (active && geometry.enhanced) {
-    host.current?.style.setProperty("--device-open-angle", `${value}deg`);
-    host.current?.style.setProperty("--device-lid-scale", String(macbookLidScale(value)));
-    host.current?.style.setProperty("--device-closure", String(Math.max(0, (value - 82) / 8)));
-  } });
   useMotionValueEvent(lift, "change", value => { if (active && geometry.enhanced) host.current?.style.setProperty("--project-lift", `${value}px`); });
 
   useEffect(() => {
     if (!active || !geometry.enhanced) return;
-    host.current?.style.setProperty("--device-open-angle", `${angle.get()}deg`);
-    host.current?.style.setProperty("--device-lid-scale", String(macbookLidScale(angle.get())));
-    host.current?.style.setProperty("--device-closure", String(Math.max(0, (angle.get() - 82) / 8)));
+    host.current?.style.setProperty("--project-lift", `${lift.get()}px`);
     const frame = requestAnimationFrame(() => {
       const index = projectAtProgress(progress.get(), items.length);
-      if (index >= 0 && currentIndex.current !== index) { currentIndex.current = index; setSelected(index); }
+      if (index >= 0 && currentIndex.current !== index) { currentIndex.current = index; resetPanelScroll(); setSelected(index); }
     });
     return () => cancelAnimationFrame(frame);
-  }, [active, geometry.enhanced, angle, progress, items.length]);
+  }, [active, geometry.enhanced, lift, progress, items.length]);
 
   useEffect(() => {
     const node = host.current;
@@ -90,6 +89,7 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, redu
   function select(index: number) {
     if (!items.length) return;
     currentIndex.current = index;
+    resetPanelScroll();
     setSelected(index);
     if (geometry.enhanced) {
       window.scrollTo({ top: Math.ceil(origin.get() + progressForProject(index, items.length) * travel.get()), behavior: "instant" });
@@ -116,7 +116,7 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, redu
                 aria-selected={geometry.enhanced ? selected === index : undefined} aria-controls={geometry.enhanced ? panelId(index) : undefined}
                 tabIndex={geometry.enhanced && selected !== index ? -1 : 0} data-selected={selected === index}
                 onClick={event => { if (geometry.enhanced) { event.preventDefault(); select(index); } }}>
-                {item.logo && <Image src={item.logo.src} alt="" width={22} height={22} />}<span>{item.name}</span>
+                {item.logo && <ProjectLogo logo={item.logo} brandId={item.id} size="tab" decorative />}<span>{item.name}</span>
               </a>)}
             </div>}>
               {panels.map((panel, index) => <div id={panelId(index)} key={items[index].id} className="project-panel" role={geometry.enhanced ? "tabpanel" : undefined} aria-labelledby={tabId(index)} hidden={geometry.enhanced && selected !== index} tabIndex={geometry.enhanced ? 0 : undefined}>{panel}</div>)}
@@ -124,7 +124,7 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, redu
           </IphoneFrame>
         </MacbookPro>
       </div>
-      <div className="project-showcase__footer"><span className="project-showcase__hint">{geometry.enhanced ? "Role para explorar · ou selecione uma aba" : "Explore os projetos"}</span><div className="project-progress" aria-label="Projetos disponíveis">{items.map((item,index) => <a key={item.id} href={`#${panelId(index)}`} aria-label={`Ver ${item.name}`} aria-current={geometry.enhanced && selected === index ? "step" : undefined} onClick={event=>{if(geometry.enhanced){event.preventDefault();select(index);}}}><span aria-hidden="true" />{String(index+1).padStart(2,"0")}</a>)}</div><span className="project-showcase__review">Demonstrações conceituais · em revisão</span></div>
+      {items.length > 1 && <nav className="project-progress" aria-label="Projetos disponíveis">{items.map((item, index) => <a key={item.id} href={`#${panelId(index)}`} aria-label={`Ver ${item.name}`} aria-current={geometry.enhanced && selected === index ? "step" : undefined} onClick={event => { if (geometry.enhanced) { event.preventDefault(); select(index); } }}><span aria-hidden="true" />{String(index + 1).padStart(2, "0")}</a>)}</nav>}
     </div>
   </section>;
 }

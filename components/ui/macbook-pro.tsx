@@ -30,7 +30,6 @@ export function MacbookPro({ width = 650, height = 400, src, children, className
       </svg>
     </div>
     <svg className="macbook-pro__base macbook-pro__art" width={width} height={height} viewBox="0 0 650 400" fill="none" aria-hidden="true">
-      <path className="macbook-pro__closed-edge" d="M19.04 362.77H630.96" stroke="#222" strokeWidth="4" />
       <path fill="#acadaf" d="M19.04,362.77h611.92v10.39c0,5.95-4.83,10.79-10.79,10.79H29.83c-5.95,0-10.79-4.83-10.79-10.79v-10.39h0Z" />
       <polygon fill="#b9b9bb" points="600.06 385.39 567.29 385.39 565.84 383.95 601.82 383.95 600.06 385.39" />
       <polygon fill="#292929" points="598.73 386.82 568.64 386.82 567.32 385.39 600.35 385.39 598.73 386.82" />

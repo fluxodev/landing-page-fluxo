@@ -28,6 +28,52 @@
 .skew-glass[data-active=true], .horizontal-scroll__item[data-active=true] .skew-glass, .skew-glass:focus-within {
   --skew-plane-left: 6.25%; --skew-plane-width: 71.875%; --skew-angle: 0deg; --skew-front-x: -25px; --skew-front-scale: 1; --skew-float-opacity: 1; --skew-content-y: var(--fluxo-skew-content-shift);
 }
+/* Compact variant for bounded viewports (e.g. Project Showcase left panel); zero outer overflow. */
+.skew-glass--compact {
+  min-height: 0;
+  padding: 10px 12px;
+}
+.skew-glass--compact[data-active=true], .skew-glass--compact:focus-within {
+  --skew-plane-left: 4%;
+  --skew-plane-width: 64%;
+  --skew-angle: -6deg;
+  --skew-front-x: 0px;
+  --skew-front-scale: 1;
+  --skew-float-opacity: .9;
+  --skew-content-y: 0px;
+}
+.skew-glass--compact .skew-glass__plane {
+  top: 6px;
+  bottom: 6px;
+  border-radius: 14px;
+  opacity: .72;
+}
+.skew-glass--compact .skew-glass__plane--diffuse {
+  filter: blur(24px);
+  opacity: .55;
+}
+.skew-glass--compact .skew-glass__front::before {
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgb(11 20 27 / .84), rgb(11 20 27 / .92));
+  border: 1px solid rgb(241 245 242 / .16);
+}
+.skew-glass--compact .skew-glass__content {
+  padding: var(--fluxo-space-4) var(--fluxo-space-6);
+}
+.skew-glass--compact .skew-glass__floats span {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid rgb(241 245 242 / .14);
+}
+.skew-glass--compact .skew-glass__floats span:first-child {
+  top: 0;
+  left: 8%;
+}
+.skew-glass--compact .skew-glass__floats span:last-child {
+  bottom: 0;
+  right: 8%;
+}
 /* A single original blob cycle on activation, never a permanent loop. */
 @keyframes mineral-skew-blob { 0%, 100% { translate: 0 10px; } 50% { translate: -10px 0; } }
 .horizontal-scroll[data-motion-active=true] .horizontal-scroll__item[data-active=true] .skew-glass__floats span { animation: mineral-skew-blob var(--fluxo-duration-skew-blob) ease-in-out 1; }

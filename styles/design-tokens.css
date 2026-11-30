@@ -22,9 +22,12 @@
   --fluxo-radius-control: 7px;
   --fluxo-radius-surface: 18px;
   --fluxo-border-glass: 1px solid rgb(163 179 185 / .22);
-  --fluxo-surface-frosted: rgb(11 20 27 / .84);
+  --fluxo-border-glass-light: 1px solid rgb(23 79 88 / .16);
+  --fluxo-surface-frosted: rgb(11 20 27 / .78);
+  --fluxo-surface-frosted-light: rgb(241 245 242 / .78);
   --fluxo-blur: 18px;
   --fluxo-shadow-glass: 0 14px 48px rgb(0 0 0 / .12), inset 0 1px 0 rgb(241 245 242 / .05);
+  --fluxo-shadow-glass-light: 0 12px 36px rgb(11 20 27 / .08), inset 0 1px 0 rgb(255 255 255 / .76);
   /* Reusable Spotlight surfaces; FLX-HOME-02C is the first consumer. */
   --fluxo-spotlight-surface: linear-gradient(120deg, rgb(23 79 88 / .18), rgb(11 20 27 / .76));
   --fluxo-spotlight-surface-deep: linear-gradient(120deg, rgb(23 79 88 / .42), rgb(11 20 27 / .8));
@@ -35,6 +38,18 @@
   --fluxo-spotlight-border: 1px;
   --fluxo-spotlight-glow-width: 10px;
   --fluxo-spotlight-glow-blur: 20px;
+  --fluxo-spotlight-surface-mineral: linear-gradient(130deg, rgb(23 79 88 / .84) 0%, rgb(16 54 62 / .88) 55%, rgb(11 20 27 / .9) 100%);
+  --fluxo-spotlight-compact-size: 170px;
+  --fluxo-spotlight-compact-radius: 14px;
+  --fluxo-spotlight-compact-border: 1px solid rgb(102 226 197 / .24);
+  --fluxo-spotlight-compact-glow-width: 6px;
+  --fluxo-spotlight-compact-glow-blur: 12px;
+  --fluxo-spotlight-compact-shadow: 0 12px 28px -10px rgb(11 20 27 / .3), inset 0 1px 0 rgb(241 245 242 / .15);
+  /* Reusable GlassPill tokens; FLX-HOME-04B is the first consumer. */
+  --fluxo-glass-pill-radius: 999px;
+  --fluxo-glass-pill-blur: 16px;
+  --fluxo-glass-pill-alpha-light: .56;
+  --fluxo-glass-pill-alpha-dark: .54;
   --fluxo-duration-interface: 180ms;
   /* FLX-HOME-03: optical states from the supplied SkewCards reference. */
   --fluxo-duration-skew: 500ms;

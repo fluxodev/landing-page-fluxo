@@ -22,6 +22,18 @@
 }
 .mineral-spotlight--deep { --spotlight-base: var(--fluxo-spotlight-surface-deep); }
 .mineral-spotlight--white { --spotlight-base: var(--fluxo-spotlight-surface-mist); }
+.mineral-spotlight--compact {
+  --spotlight-radius: var(--spotlight-size, var(--fluxo-spotlight-compact-size));
+  border-radius: var(--fluxo-spotlight-compact-radius);
+  border: var(--fluxo-spotlight-compact-border);
+  background: var(--fluxo-spotlight-surface-mineral);
+  background-color: transparent;
+  box-shadow: var(--fluxo-spotlight-compact-shadow);
+  backdrop-filter: blur(var(--fluxo-blur)) saturate(145%);
+  -webkit-backdrop-filter: blur(var(--fluxo-blur)) saturate(145%);
+}
+.mineral-spotlight--compact .mineral-spotlight__halo { filter: blur(var(--fluxo-spotlight-compact-glow-blur)); }
+.mineral-spotlight--compact .mineral-spotlight__halo::before { border-width: var(--fluxo-spotlight-compact-glow-width); }
 .mineral-spotlight::before, .mineral-spotlight::after, .mineral-spotlight__halo {
   content: "";
   position: absolute;
