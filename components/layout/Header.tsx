@@ -6,17 +6,17 @@ import HeaderSurfaceObserver from "./HeaderSurfaceObserver";
 import MobileNavigation from "./MobileNavigation";
 
 /** Shared persistent Header: fixed overlay on homepage, sticky flow on inner routes. */
-export default function Header({placement = "flow"}: {placement?: "flow" | "overlay"}) {
+export default function Header({placement = "flow", activePath}: {placement?: "flow" | "overlay"; activePath?: string}) {
   const initialSurface = placement === "overlay" ? "dark" : "light";
   return <header className={`mineral-header mineral-header--${placement}`} data-surface={initialSurface} data-scrolled="false">
     <HeaderSurfaceObserver />
     <Link className="mineral-logo-link" href="/" aria-label="FLUXO — início"><BrandLogo surface={initialSurface} adaptive priority/></Link>
     <div className="mineral-header-links">
       <nav className="mineral-desktop-navigation" aria-label="Navegação principal">
-        {primaryNavigation.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}
+        {primaryNavigation.map(item => <Link key={item.href} href={item.href} aria-current={activePath === item.href ? "page" : undefined}>{item.label}</Link>)}
       </nav>
       <Button href={CONTACT_ROUTE} variant="arrow" tone="mineral">Contato</Button>
-      <MobileNavigation/>
+      <MobileNavigation activePath={activePath}/>
     </div>
   </header>;
 }

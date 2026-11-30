@@ -5,7 +5,7 @@ import {Menu, X} from "lucide-react";
 import {CONTACT_ROUTE, primaryNavigation} from "@/lib/navigation";
 
 /** Disclosure island; Header, logo and desktop links remain server rendered. */
-export default function MobileNavigation() {
+export default function MobileNavigation({activePath}: {activePath?: string}) {
   const [open, setOpen] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
   const id = useId();
@@ -24,7 +24,7 @@ export default function MobileNavigation() {
       {open ? <X size={21} aria-hidden="true"/> : <Menu size={21} aria-hidden="true"/>}
     </button>
     {open && <nav id={id} className="mineral-mobile-panel" aria-label="Navegação mobile">
-      {primaryNavigation.map(item => <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>{item.label}</Link>)}
+      {primaryNavigation.map(item => <Link key={item.href} href={item.href} aria-current={activePath === item.href ? "page" : undefined} onClick={() => setOpen(false)}>{item.label}</Link>)}
       <Link href={CONTACT_ROUTE} onClick={() => setOpen(false)}>Contato <span aria-hidden="true">↗</span></Link>
     </nav>}
   </div>;

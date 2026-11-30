@@ -1,0 +1,461 @@
+/* FLX-HOME-10 — Mineral Glass Footer: 5-layer integrated architectural composition.
+ * Consumes shared Mineral Flow tokens (--fluxo-*) without introducing new brand colours. */
+
+.mineral-footer {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background-color: var(--fluxo-obsidian);
+  color: var(--fluxo-white);
+  font-family: var(--fluxo-font-body);
+}
+
+.mineral-footer :focus-visible {
+  outline: 2px solid var(--fluxo-mint);
+  outline-offset: 4px;
+}
+
+/* Layer 1 & 2: Static Fallback + GlassFold WebGL Canvas + Controlled Contrast Veil */
+.mineral-footer__backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: var(--fluxo-z-backdrop);
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+  background-color: var(--fluxo-obsidian);
+}
+
+.mineral-footer__fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 74% 62% at 18% 76%, rgb(23 79 88 / 0.62) 0%, transparent 66%),
+    radial-gradient(ellipse 68% 54% at 84% 26%, rgb(43 184 166 / 0.24) 0%, transparent 64%),
+    linear-gradient(165deg, var(--fluxo-obsidian) 0%, #0d222b 52%, var(--fluxo-obsidian) 100%);
+}
+
+.mineral-footer__fallback-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mineral-footer__canvas {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 420ms var(--fluxo-ease-interface);
+}
+
+.mineral-footer__canvas[data-rendered="true"] {
+  opacity: 1;
+}
+
+.mineral-footer__veil {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgb(11 20 27 / 0.34) 0%, transparent 24%),
+    radial-gradient(
+      ellipse 56% 46% at 50% 47%,
+      rgb(11 20 27 / 0.48) 0%,
+      rgb(11 20 27 / 0.22) 56%,
+      transparent 86%
+    ),
+    linear-gradient(180deg, transparent 74%, rgb(11 20 27 / 0.76) 100%);
+}
+
+/* Content Shell (Layers 3, 4 & 5) */
+.mineral-footer__shell {
+  position: relative;
+  z-index: var(--fluxo-z-content);
+  width: 100%;
+  padding-inline: var(--fluxo-gutter);
+  padding-top: clamp(16px, 1.8vw, 26px);
+  padding-bottom: clamp(20px, 2.2vw, 28px);
+}
+
+.mineral-footer__inner {
+  max-width: 1360px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Layer 3: Upper Institutional Signature & Horizontal Navigation */
+.mineral-footer__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--fluxo-space-8);
+}
+
+.mineral-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 10px;
+  padding-right: 12px;
+  flex-shrink: 0;
+  border-radius: var(--fluxo-radius-control);
+  transition: opacity var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.mineral-footer__brand:hover {
+  opacity: 0.9;
+}
+
+.mineral-footer__brand .mineral-brand {
+  width: 158px;
+  height: auto;
+}
+
+.mineral-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--fluxo-space-2) clamp(18px, 2.2vw, 34px);
+}
+
+.mineral-footer__nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 2px;
+  font-size: 14px;
+  font-weight: var(--fluxo-weight-interface);
+  letter-spacing: -0.01em;
+  color: color-mix(in srgb, var(--fluxo-white) 88%, var(--fluxo-silver));
+  text-shadow: 0 1px 12px rgb(11 20 27 / 0.55);
+  transition: color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.mineral-footer__nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 9px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--fluxo-mint), var(--fluxo-teal));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.mineral-footer__nav-link:hover,
+.mineral-footer__nav-link:focus-visible {
+  color: var(--fluxo-white);
+}
+
+.mineral-footer__nav-link:hover::after,
+.mineral-footer__nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Layer 4: Central Institutional Statement, Glass Social Channels & Primary Glass CTA */
+.mineral-footer__center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: clamp(46px, 5.2vw, 72px);
+  padding-bottom: clamp(40px, 4.5vw, 62px);
+}
+
+.mineral-footer__headline {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: clamp(34px, 4.5vw, 64px);
+  font-weight: var(--fluxo-weight-display);
+  line-height: 1.07;
+  letter-spacing: -0.048em;
+  color: var(--fluxo-white);
+  text-shadow: 0 4px 32px rgb(11 20 27 / 0.66);
+  max-width: 19ch;
+}
+
+.mineral-footer__headline-line {
+  display: block;
+}
+
+.mineral-footer__headline-accent {
+  color: var(--fluxo-mint);
+}
+
+.mineral-footer__subtitle {
+  margin: clamp(18px, 2vw, 24px) 0 0;
+  max-width: 46ch;
+  font-size: clamp(15.5px, 1.25vw, 18.5px);
+  font-weight: var(--fluxo-weight-body);
+  line-height: 1.62;
+  color: color-mix(in srgb, var(--fluxo-white) 80%, var(--fluxo-silver));
+  text-shadow: 0 2px 18px rgb(11 20 27 / 0.62);
+  text-wrap: pretty;
+}
+
+/* Glass Social / Direct Channel Buttons */
+.mineral-footer__socials {
+  list-style: none;
+  margin: clamp(28px, 3vw, 36px) 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.mineral-footer__social-item {
+  display: flex;
+}
+
+.glass-icon-link {
+  display: inline-flex;
+  border-radius: 999px;
+  color: var(--fluxo-white);
+  text-decoration: none;
+  transition: transform var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.glass-icon-link:hover {
+  transform: translateY(-2px);
+}
+
+.glass-icon-link .glass-icon-link__surface {
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: 1px solid rgb(241 245 242 / 0.2);
+  background: linear-gradient(145deg, rgb(23 79 88 / 0.54) 0%, rgb(11 20 27 / 0.72) 100%);
+  background-color: rgb(11 20 27 / 0.62);
+  box-shadow:
+    0 12px 28px -8px rgb(11 20 27 / 0.68),
+    inset 0 1px 0 rgb(241 245 242 / 0.22);
+}
+
+.glass-icon-link:hover .glass-icon-link__surface,
+.glass-icon-link:focus-visible .glass-icon-link__surface {
+  border-color: color-mix(in srgb, var(--fluxo-mint) 58%, rgb(241 245 242 / 0.28));
+  box-shadow:
+    0 14px 32px -8px rgb(11 20 27 / 0.78),
+    0 0 22px -6px rgb(102 226 197 / 0.34),
+    inset 0 1px 0 rgb(241 245 242 / 0.32);
+}
+
+.glass-icon-link__surface > .mineral-spotlight__content {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.glass-icon-link__glyph {
+  display: inline-grid;
+  place-items: center;
+  color: var(--fluxo-white);
+  transition: color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.glass-icon-link:hover .glass-icon-link__glyph,
+.glass-icon-link:focus-visible .glass-icon-link__glyph {
+  color: var(--fluxo-mint);
+}
+
+/* Primary Mineral Glass CTA */
+.mineral-footer__cta-wrap {
+  margin-top: clamp(22px, 2.4vw, 28px);
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.mineral-footer__cta {
+  min-height: 56px;
+  min-width: 312px;
+  padding-inline: 28px;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+
+.mineral-footer__sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Final legal information */
+.mineral-floor {
+  position: relative;
+  width: 100%;
+  margin-top: auto;
+}
+
+.mineral-floor__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--fluxo-space-4) var(--fluxo-space-8);
+  padding-top: 18px;
+}
+
+.mineral-floor__copyright {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--fluxo-silver);
+}
+
+.mineral-floor__copyright strong {
+  font-weight: var(--fluxo-weight-interface);
+  color: color-mix(in srgb, var(--fluxo-white) 90%, var(--fluxo-silver));
+}
+
+.mineral-floor__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--fluxo-space-2) var(--fluxo-space-6);
+}
+
+.mineral-floor__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 13px;
+  color: var(--fluxo-silver);
+  transition: color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.mineral-floor__link:hover,
+.mineral-floor__link:focus-visible {
+  color: var(--fluxo-mint);
+}
+
+/* Tablet Adaptation: keep BrandLogo + all 6 nav items on one crisp horizontal line */
+@media (max-width: 1024px) {
+  .mineral-footer__top {
+    align-items: center;
+    gap: var(--fluxo-space-4);
+  }
+
+  .mineral-footer__brand .mineral-brand {
+    width: 138px;
+  }
+
+  .mineral-footer__nav {
+    gap: 2px 15px;
+  }
+
+  .mineral-footer__nav-link {
+    font-size: 13px;
+  }
+
+  .mineral-footer__center {
+    padding-top: 44px;
+    padding-bottom: 40px;
+  }
+}
+
+/* Mobile Dedicated Composition */
+@media (max-width: 680px) {
+  .mineral-footer__shell {
+    padding-top: 20px;
+    padding-bottom: 24px;
+  }
+
+  .mineral-footer__top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--fluxo-space-4);
+  }
+
+  .mineral-footer__brand {
+    padding-right: 0;
+  }
+
+  .mineral-footer__brand .mineral-brand {
+    width: 136px;
+  }
+
+  .mineral-footer__nav {
+    justify-content: center;
+    gap: 2px 18px;
+  }
+
+  .mineral-footer__center {
+    padding-top: 40px;
+    padding-bottom: 38px;
+  }
+
+  .mineral-footer__headline {
+    font-size: clamp(29px, 8.6vw, 40px);
+    line-height: 1.1;
+    max-width: 16ch;
+  }
+
+  .mineral-footer__subtitle {
+    font-size: 15px;
+    max-width: 34ch;
+  }
+
+  .mineral-footer__cta-wrap {
+    width: 100%;
+  }
+
+  .mineral-footer__cta {
+    width: 100%;
+    max-width: 360px;
+    min-width: 0;
+    padding-inline: 20px;
+    justify-content: center;
+  }
+
+  .mineral-floor__bar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding-top: 16px;
+  }
+
+  .mineral-floor__links {
+    justify-content: center;
+  }
+}
+
+/* Accessibility & Progressive Degradation */
+@media (prefers-reduced-motion: reduce) {
+  .mineral-footer__canvas,
+  .glass-icon-link,
+  .mineral-footer__nav-link,
+  .mineral-footer__nav-link::after {
+    transition: none !important;
+  }
+
+  .glass-icon-link:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-icon-link .glass-icon-link__surface {
+    background: var(--fluxo-deep);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+}

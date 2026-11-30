@@ -81,10 +81,10 @@ export const testimonials: readonly TestimonialItem[] = [
     quote:
       "A FLUXO nasceu porque tecnologia só faz sentido quando caminha junto com quem vive a operação. Nosso compromisso nunca foi apenas entregar código, mas sentar do mesmo lado da mesa, entender o negócio de verdade e construir soluções que evoluem em parceria real.",
     author: "Matheus Pereira da Silva",
-    role: "Fundador · FLUXO",
+    role: "Co-fundador UNE",
     photo: {
       src: "/home/testimonial/matheus-silva.png",
-      alt: "Matheus Pereira da Silva, Fundador da FLUXO",
+      alt: "Matheus Pereira da Silva, Co-fundador da UNE",
       width: 1000,
       height: 1500,
       objectPosition: "50% 14%",
@@ -92,8 +92,8 @@ export const testimonials: readonly TestimonialItem[] = [
     fragment: "arm",
     glowTone: "mint",
     authorization: {
-      state: "pending",
-      pendingDecision: "Validar redação final do depoimento autoral do fundador.",
+      state: "authorized",
+      evidence: "Autorizado pelo Matheus",
     },
   },
   {
@@ -104,7 +104,7 @@ export const testimonials: readonly TestimonialItem[] = [
     quote:
       "Trabalhar com a FLUXO trouxe uma confiança que vai muito além da entrega técnica. Existe escuta genuína, visão prática de negócio e uma execução próxima em cada decisão importante do projeto.",
     author: "Parceiro convidado",
-    role: "Empreendedor · Parceiro de jornada",
+    role: "Empresa no ramo imobiliário",
     // Quando tiver a foto 1000x1500, descomente e aponte para public/home/testimonial/<arquivo>:
     // photo: {
     //   src: "/home/testimonial/nome-do-amigo.png",
@@ -128,7 +128,7 @@ export const testimonials: readonly TestimonialItem[] = [
     quote:
       "Desde o primeiro alinhamento tivemos clareza sobre cada etapa e acompanhamento constante na evolução do sistema. A proximidade do time transformou uma necessidade complexa em um resultado concreto para a nossa rotina.",
     author: "Cliente parceiro",
-    role: "Gestão e Operações · Empresa parceira",
+    role: "Diretor comercial do setor frigorífico",
     // Quando tiver a foto 1000x1500, descomente e aponte para public/home/testimonial/<arquivo>:
     // photo: {
     //   src: "/home/testimonial/terceira-pessoa.png",

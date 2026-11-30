@@ -1,0 +1,111 @@
+/* SystemaDivider: broad folded-glass transition derived from Systema geometry. */
+
+.systema-divider {
+  --systema-cap: var(--fluxo-obsidian);
+  position: relative;
+  z-index: var(--fluxo-z-divider);
+  width: 100%;
+  margin-top: -1px;
+  pointer-events: none;
+  user-select: none;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.systema-divider--light {
+  --systema-cap: var(--background, var(--fluxo-white));
+}
+
+.systema-divider--flip {
+  transform: scaleY(-1);
+  margin-top: 0;
+  margin-bottom: -1px;
+}
+
+.systema-divider__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.systema-divider__svg--desktop {
+  aspect-ratio: 1600 / 170;
+}
+
+.systema-divider__svg--mobile {
+  display: none;
+  aspect-ratio: 480 / 102;
+}
+
+.systema-divider__cap {
+  fill: var(--systema-cap);
+}
+
+.systema-divider__facet {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.systema-divider__gleam {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .systema-divider--animated .systema-divider__facet {
+      animation: systema-divider-plane linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 68%;
+    }
+
+    .systema-divider--animated .systema-divider__gleam {
+      stroke-dasharray: 0.24 1;
+      animation: systema-divider-gleam ease-out both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 82%;
+    }
+  }
+}
+
+@keyframes systema-divider-plane {
+  from {
+    opacity: 0.35;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes systema-divider-gleam {
+  0% {
+    opacity: 0;
+    stroke-dashoffset: 0.3;
+  }
+  28% {
+    opacity: 0.94;
+  }
+  100% {
+    opacity: 0.18;
+    stroke-dashoffset: -0.82;
+  }
+}
+
+@media (max-width: 640px) {
+  .systema-divider__svg--desktop {
+    display: none;
+  }
+
+  .systema-divider__svg--mobile {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .systema-divider__facet,
+  .systema-divider__gleam {
+    animation: none !important;
+    transform: none !important;
+  }
+}
