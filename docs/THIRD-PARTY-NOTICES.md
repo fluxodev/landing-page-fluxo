@@ -111,3 +111,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+---
+
+## FLX-HOME-06 — Warp Carousel — Louis Studios
+
+- Autor creditado no código fornecido pelo responsável: **Louis Studios** (`https://studios.lou15.com/?ref=21st-code`, `https://21st.dev/@louisstudios/components/warp-carousel`).
+- Adaptação efetiva em `components/home/TestimonialWarpStage.tsx`, `components/home/testimonial-card-painter.ts` e `components/home/testimonial-carousel-state.ts`: preservados o shader WebGL2 de lente grande-angular nas bordas laterais (`lensH`, `lensS`, dispersão cromática em 3 canais e `glowAt`), o fallback Canvas 2D em faixas afins, a interpolação B-spline de malha e a curva Hermite `spin` + drag com mola.
+- Alterações para a identidade FLUXO: geometria horizontal editorial (`412 × 240`), malhas B-spline na paleta oficial *Mineral Flow*, suporte a canal alpha pré-multiplicado para o recorte negativo ("mordida") do símbolo oficial *Systema* (`01-Simbolo-colorido.png`) no canto superior direito, retrato `1000 × 1500` aplicado diretamente na base do card sem sub-container, rotação automática a cada `15s` sem loop de `requestAnimationFrame` durante o repouso e suspensão automática fora da viewport/aba oculta/`prefers-reduced-motion`.
+- O código fornecido pelo responsável não inclui bloco textual explícito de licença; manter atribuição ao autor e confirmar a licença específica do componente antes da publicação em produção.
