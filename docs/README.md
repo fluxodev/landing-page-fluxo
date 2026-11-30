@@ -95,5 +95,5 @@ Para evitar ambiguidades entre agentes e revisores humanos, cada frente do proje
 - **Compatibilidade e GPU real**: Validar renderização transparente WebGL2, memória de `preserveDrawingBuffer`, LCP frio desktop e ausência de *long tasks* atribuíveis ao motion em Safari, Firefox e dispositivos móveis físicos.
 - **Ativos gráficos mestres**: Consolidar o arquivo vetorial mestre oficial da marca (`.svg` / `.ai`) e gerar imagem Open Graph (`1200×630`) e favicons definitivos na identidade *Systema / Mineral Flow*.
 - **Validações comerciais e jurídicas**:
-  - Autorização formal do cliente **Alfa Tabelas** antes de publicar estudo de caso (`/projetos/alfa-tabelas`) ou depoimento nominal na nova identidade.
+  - Autorização formal do cliente **Alfa Tabelas** antes de publicar estudo de caso (`/cases/alfa-tabelas`) ou depoimento nominal na nova identidade.
   - Confirmação institucional sobre endereço/atuação local em **Campinas — SP**, CNPJ/razão social, política de privacidade (`/privacidade`), telefone/WhatsApp oficial e entregabilidade do formulário de contato via **Resend**.

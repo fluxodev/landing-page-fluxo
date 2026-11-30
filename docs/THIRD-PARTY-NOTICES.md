@@ -121,3 +121,92 @@ SOFTWARE.
 - Adaptação efetiva em `components/home/TestimonialWarpStage.tsx`, `components/home/testimonial-card-painter.ts` e `components/home/testimonial-carousel-state.ts`: preservados o shader WebGL2 de lente grande-angular nas bordas laterais (`lensH`, `lensS`, dispersão cromática em 3 canais e `glowAt`), o fallback Canvas 2D em faixas afins, a interpolação B-spline de malha e a curva Hermite `spin` + drag com mola.
 - Alterações para a identidade FLUXO: geometria horizontal editorial (`412 × 240`), malhas B-spline na paleta oficial *Mineral Flow*, suporte a canal alpha pré-multiplicado para o recorte negativo ("mordida") do símbolo oficial *Systema* (`01-Simbolo-colorido.png`) no canto superior direito, retrato `1000 × 1500` aplicado diretamente na base do card sem sub-container, rotação automática a cada `15s` sem loop de `requestAnimationFrame` durante o repouso e suspensão automática fora da viewport/aba oculta/`prefers-reduced-motion`.
 - O código fornecido pelo responsável não inclui bloco textual explícito de licença; manter atribuição ao autor e confirmar a licença específica do componente antes da publicação em produção.
+
+
+---
+
+## FLX-HOME-10 — GlassFold / GradFlow — Meer Bahadin
+
+- **Autor**: Meer Bahadin (`meerbahadin`)
+- **Referências oficiais**: `https://gradflow.meerbahadin.dev` e `https://github.com/meerbahadin/gradflow` (distribuído também via `21st.dev`).
+- **Licença confirmada**: **MIT License** (verificada no repositório oficial `meerbahadin/gradflow`).
+- **Adaptação efetiva em `components/ui/glass-fold.tsx` e `components/motion/glass-fold-config.ts`**:
+  - Preservados integralmente o vertex shader e o fragment shader de 6 planos de vidro dobrados com composição screen blend (`body`, `fresnel`, `rim`, `inner`, `bloom` e `grain`), bem como a interface pública (`color1`, `color2`, `color3`, `speed`, `scale`, `noise`, `className`).
+  - Melhorias técnicas incorporadas para a arquitetura FLUXO *Mineral Glass*: paleta institucional *Mineral Flow* (`Deep Mineral`, `Obsidian`, `Flow Mint`), suporte a tokens CSS (`var(--fluxo-*)`), inicialização tardia próxima à viewport (`IntersectionObserver`), suspensão de `requestAnimationFrame` fora da viewport / aba oculta / `prefers-reduced-motion` / pausa acessível sem saltos de tempo, `ResizeObserver` com DPR e limite adaptativo de pixels por faixa de dispositivo, cache de uniforms estáticos, verificação explícita de shaders/programa/buffers sem non-null assertions, recuperação de `webglcontextlost`/`webglcontextrestored` e descarte completo dos recursos WebGL.
+
+### MIT License
+
+Copyright (c) meerbahadin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+---
+
+## FLX-HOME-09 — Contact With Globe / GlobeWireframe — ScrollX UI (Ahdeetai)
+
+- **Autor creditado**: **Ahdeetai / Aditya Kishore** — [ScrollX UI](https://scrollxui.dev) (`ContactWithGlobe` / `GlobeWireframe`, distribuído via 21st.dev e repositório open-source ScrollX UI sob **MIT License**).
+- **Adaptação efetiva**: `components/ui/GlobeWireframe.tsx`, `components/motion/globe-projection.ts`, `components/sections/ContactSection.tsx`, `components/contact/ContactChannels.tsx`, `components/contact/ContactForm.tsx`, `styles/globe-wireframe.css` e `styles/contact-section.css`.
+- **Alterações realizadas**: substituídas dependências externas (`d3`, `topojson-client`, `@radix-ui/react-separator`, `@radix-ui/react-slot`, `class-variance-authority`) e fetch de CDN externo por decodificador TopoJSON e projeção ortográfica esférica 3D próprios sem `setState` por frame e sem recriação de nós SVG; dados geográficos hospedados localmente em `public/data/geography/countries-110m.json`; cores genéricas `rose`/`zinc`, canais fictícios e formulário estático substituídos pela paleta institucional *Mineral Flow*, `SpotlightCard` (`variant="form"`), `GlassPill`, `Button` e integração real com `POST /api/contact` (Resend).
+
+### MIT License (ScrollX UI)
+
+Copyright (c) Aditya Kishore (Ahdeetai) / ScrollX UI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+---
+
+## Dados Geográficos (`public/data/geography/countries-110m.json`) — Natural Earth & world-atlas
+
+- **Base cartográfica**: [Natural Earth](https://www.naturalearthdata.com/) (`1:110m Cultural Vectors — Admin 0 Countries`) — **Domínio Público (*Public Domain*)**.
+- **Empacotamento TopoJSON**: `world-atlas@2` (`https://github.com/topojson/world-atlas`, `countries-110m.json`, `SHA-256: 2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8`) — **ISC License**.
+
+### ISC License (`world-atlas`)
+
+Copyright 2013-2019 Michael Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.

@@ -3,7 +3,8 @@
 > **Classificação documental**: Especificação estratégica e técnica (`FLX-006`).
 > - **Natureza**: Planejamento arquitetural de busca orgânica (SEO), motores de resposta (AEO) e mecanismos generativos (GEO) para o domínio `https://sejafluxo.com`.
 > - **Rigor factual**: Não foram inventados volumes de busca, estimativas de tráfego, rankings atuais ou posicionamentos em assistentes de IA.
-> - **Restrição desta etapa**: Nenhuma alteração foi realizada em `app/layout.tsx`, `app/sitemap.ts`, `app/robots.ts`, `next.config.ts` ou rotas do Next.js; a aplicação em código ocorrerá na etapa de fundação técnica.
+> - **Restrição desta etapa**: Nenhuma alteração foi realizada em `app/layout.tsx`, `app/sitemap.ts`, `app/robots.ts`, 
+ext.config.ts` ou rotas do Next.js; a aplicação em código ocorrerá na etapa de fundação técnica.
 
 ---
 
@@ -13,7 +14,7 @@
 A FLUXO atua em modelo B2B consultivo com capacidade de atendimento remoto em todo o território nacional (`pt-BR`, `areaServed: "BR"`). A arquitetura de páginas foi desenhada para capturar três níveis reais de intenção:
 
 1. **Intenção comercial direta (fundo de funil)**: Empresas procurando uma *software house* ou parceiro de engenharia para *desenvolvimento de software sob medida*, *integração de sistemas*, *criação de produto digital* ou *modernização de sistema legado*.
-2. **Intenção de avaliação e confiança (meio de funil)**: Decisores avaliando metodologia de trabalho (`/como-trabalhamos`), perfil técnico da empresa (`/sobre`) e evidências concretas de entrega (`/projetos`).
+2. **Intenção de avaliação e confiança (meio de funil)**: Decisores avaliando metodologia de trabalho (`/como-trabalhamos`), perfil técnico da empresa (`/sobre`) e evidências concretas de entrega (`/cases`).
 3. **Intenção de esclarecimento técnico-comercial (AEO / dúvidas decisórias)**: Perguntas objetivas sobre quando construir vs comprar SaaS, como integrar ERPs/CRMs existentes, governança de código e evolução pós-entrega.
 
 ### 1.2. SEO local para Campinas — SP (condicionado à confirmação institucional)
@@ -36,7 +37,7 @@ Atualmente, o repositório principal apresenta dois indícios locais: a menção
 - **Title sugerido**: `FLUXO | Desenvolvimento de Software Sob Medida e Sistemas` *(57 caracteres)*
 - **Meta description sugerida**: `Desenvolvimento de software sob medida, integrações e produtos digitais para transformar processos e acompanhar a evolução do seu negócio. Converse com a FLUXO.` *(160 caracteres)*
 - **Tópicos principais**: Proposta de valor central; sinais de gargalo operacional; 4 frentes de atuação (software sob medida, integrações/automação, produtos digitais, modernização); síntese de metodologia; FAQ objetivo; chamada comercial. *(Sem eyebrow "Software house independente" no Hero).*
-- **Links internos**: Saída contextual para `/servicos`, para as 4 subpáginas `/servicos/*`, `/como-trabalhamos`, `/sobre`, `/contato` e `/privacidade` (rodapé); link para `/projetos` apenas quando publicado.
+- **Links internos**: Saída contextual para `/servicos`, para as 4 subpáginas `/servicos/*`, `/como-trabalhamos`, `/sobre`, `/contato` e `/privacidade` (rodapé); link para `/cases` apenas quando publicado.
 - **Dados estruturados pertinentes**: `Organization` + `WebSite` (e `FAQPage` estritamente se o bloco de perguntas e respostas estiver 100% visível no HTML da página).
 - **CTA**: `Converse com a FLUXO.`
 - **Critérios de publicação**: Promoção do Hero *Mineral Glass* (direção aprovada B) pelo Codex, respeito aos budgets (`fontes ≤ 80 KiB`, `JS ≤ 200 KiB`) e validação dos canais de contato.
@@ -50,7 +51,7 @@ Atualmente, o repositório principal apresenta dois indícios locais: a menção
 - **Title sugerido**: `Sobre a FLUXO | Software House de Engenharia Sob Medida` *(55 caracteres)*
 - **Meta description sugerida**: `Conheça a visão de engenharia, os princípios técnicos e a forma de atuação da FLUXO no desenvolvimento e evolução de sistemas digitais sob demanda.` *(148 caracteres)*
 - **Tópicos principais**: Posicionamento institucional; filosofia de engenharia (*clareza antes do código*, *sobriedade técnica*, *evolução contínua*); liderança técnica / fundadores; modelo de atuação nacional (e base em Campinas — SP se confirmada).
-- **Links internos**: `/como-trabalhamos`, `/servicos`, `/projetos` (quando ativo) e `/contato`.
+- **Links internos**: `/como-trabalhamos`, `/servicos`, `/cases` (quando ativo) e `/contato`.
 - **Dados estruturados pertinentes**: `AboutPage` + referência `@id` à entidade `Organization` (incluindo `founder` / `sameAs` verificados, quando autorizados).
 - **CTA**: `Converse com a FLUXO.`
 - **Critérios de publicação**: Substituir em definitivo o estado `UnderConstruction` da antiga rota `/about-us` + ativar redirect `308`/`301` de `/about-us` para `/sobre`.
@@ -78,7 +79,7 @@ Atualmente, o repositório principal apresenta dois indícios locais: a menção
 - **Title sugerido**: `Desenvolvimento de Software Sob Medida para Empresas | FLUXO` *(60 caracteres)*
 - **Meta description sugerida**: `Projetamos e desenvolvemos sistemas web, portais e ferramentas internas aderentes às regras de negócio, permissões e fluxos da sua operação.` *(141 caracteres)*
 - **Tópicos principais**: Quando softwares de prateleira deixam de atender; tipos de sistemas construídos (painéis operacionais, portais B2B, fluxos internos); comparação objetiva *sob medida vs prateleira*; arquitetura, segurança e evolução; entregáveis do projeto.
-- **Links internos**: `/servicos`, `/servicos/integracoes-e-automacao`, `/servicos/modernizacao-de-sistemas`, `/como-trabalhamos`, `/projetos/alfa-tabelas` (somente após autorização) e `/contato`.
+- **Links internos**: `/servicos`, `/servicos/integracoes-e-automacao`, `/servicos/modernizacao-de-sistemas`, `/como-trabalhamos`, `/cases/alfa-tabelas` (somente após autorização) e `/contato`.
 - **Dados estruturados pertinentes**: `Service` (`serviceType: "Desenvolvimento de software sob medida"`, `provider` apontando para `@id` da `Organization`, `areaServed: "BR"`) + `BreadcrumbList` + `FAQPage` (se houver FAQ específico visível).
 - **CTA**: `Converse com a FLUXO sobre seu sistema.` / `Converse com a FLUXO.`
 - **Critérios de publicação**: Conteúdo próprio aprofundado (evitando duplicação rasa com a Home) e revisão responsiva.
@@ -128,27 +129,27 @@ Atualmente, o repositório principal apresenta dois indícios locais: a menção
 
 ---
 
-### 2.8. `/projetos` — Portfólio e Estudos de Caso
+### 2.8. `/cases` — Portfólio e Estudos de Caso
 - **Intenção de busca**: Avaliação de prova concreta (*portfólio FLUXO*, *cases de software sob medida*).
 - **H1 sugerido**: `Projetos construídos para operações e negócios reais.`
 - **Title sugerido**: `Projetos e Estudos de Caso de Software | FLUXO` *(46 caracteres)*
 - **Meta description sugerida**: `Conheça projetos e soluções de software sob medida desenvolvidos pela FLUXO, com contexto real de negócio, decisões de arquitetura e entregas.` *(142 caracteres)*
 - **Tópicos principais**: Lista curada de estudos de caso aprovados, explicando problema de negócio, solução de engenharia e arquitetura adotada.
-- **Links internos**: `/projetos/alfa-tabelas` (quando autorizado), `/servicos`, `/como-trabalhamos` e `/contato`.
+- **Links internos**: `/cases/alfa-tabelas` (quando autorizado), `/servicos`, `/como-trabalhamos` e `/contato`.
 - **Dados estruturados pertinentes**: `CollectionPage` + `BreadcrumbList`.
 - **CTA**: `Converse com a FLUXO.`
-- **Critérios de publicação (**BLOQUEIO ATIVO**)**: **Só publicar e indexar `/projetos` quando houver pelo menos 1 estudo de caso real formalmente autorizado pelo cliente.** Não publicar página vazia, "em construção" ou apenas com mockups fictícios indexáveis.
+- **Critérios de publicação (**BLOQUEIO ATIVO**)**: **Só publicar e indexar `/cases` quando houver pelo menos 1 estudo de caso real formalmente autorizado pelo cliente.** Não publicar página vazia, "em construção" ou apenas com mockups fictícios indexáveis.
 - **Dependências de conteúdo**: Autorização formal do case **Alfa Tabelas** (ou outros projetos reais aprovados).
 
 ---
 
-### 2.9. `/projetos/alfa-tabelas` — Estudo de Caso Alfa Tabelas
+### 2.9. `/cases/alfa-tabelas` — Estudo de Caso Alfa Tabelas
 - **Intenção de busca**: Prova de experiência real / E-E-A-T e busca nominal pelo case.
 - **H1 sugerido**: `Alfa Tabelas: software sob medida aplicado à operação.` *(ajustar ao escopo exato validado)*
 - **Title sugerido**: `Case Alfa Tabelas | Software Sob Medida na Prática | FLUXO` *(58 caracteres)*
 - **Meta description sugerida**: `Veja como a FLUXO estruturou e desenvolveu uma solução sob medida para o contexto operacional da Alfa Tabelas.` *(110 caracteres — expandir após validação dos fatos autorizados)*
 - **Tópicos principais**: Contexto da empresa cliente; desafio operacional anterior; decisões de engenharia e interface tomadas pela FLUXO; entregáveis implantados; aprendizados e evolução.
-- **Links internos**: `/projetos`, `/servicos/software-sob-medida`, `/como-trabalhamos` e `/contato`.
+- **Links internos**: `/cases`, `/servicos/software-sob-medida`, `/como-trabalhamos` e `/contato`.
 - **Dados estruturados pertinentes**: `Article` (ou `WebPage` de estudo de caso, com `author`/`publisher` apontando para `Organization` FLUXO e `about` descrevendo o escopo técnico) + `BreadcrumbList`.
 - **CTA**: `Converse com a FLUXO.`
 - **Critérios de publicação (**BLOQUEIO ESTRITO**)**: **Proibido publicar, rotear ou incluir no sitemap sem autorização expressa da Alfa Tabelas e aprovação humana integral do texto e imagens.**
@@ -211,8 +212,9 @@ Atualmente, o repositório principal apresenta dois indícios locais: a menção
   - Rotas legadas redirecionadas (`/about-us`, `/services`, `/quote`);
   - Rotas com placeholder `UnderConstruction`;
   - Rotas experimentais (`/prototype/*`);
-  - `/projetos` ou `/projetos/alfa-tabelas` enquanto não houver autorização formal.
-- Utilizar datas reais de revisão (`lastModified` fixado por atualização editorial real, evitando carimbar artificialmente `new Date()` a cada requisição se não houve alteração de conteúdo).
+  - `/cases` ou `/cases/alfa-tabelas` enquanto não houver autorização formal.
+- Utilizar datas reais de revisão (`lastModified` fixado por atualização editorial real, evitando carimbar artificialmente 
+ew Date()` a cada requisição se não houve alteração de conteúdo).
 
 ### 3.3. `robots.txt` (`app/robots.ts`)
 - Manter rastreamento aberto (`allow: '/'`) para mecanismos de busca e rastreadores legítimos de pesquisa/citação (`Googlebot`, `Bingbot`, `OAI-SearchBot`, `PerplexityBot`), pois bloquear rastreadores de busca impede exibição tanto na SERP tradicional quanto em respostas com link de atribuição.
@@ -225,7 +227,8 @@ Atualmente, o repositório principal apresenta dois indícios locais: a menção
 - Alinhar `openGraph.title`, `openGraph.description`, `openGraph.siteName: "FLUXO"`, `openGraph.locale: "pt_BR"` e `twitter.card: "summary_large_image"` com a mensagem real de cada página.
 - Remover `keywords` legadas de `app/layout.tsx` durante a refatoração de metadados (o Google Search Central documenta oficialmente que a meta tag `keywords` não é utilizada no ranqueamento).
 
-### 3.5. Plano de Redirecionamentos das Rotas Antigas (`next.config.ts`)
+### 3.5. Plano de Redirecionamentos das Rotas Antigas (
+ext.config.ts`)
 
 | Rota antiga existente no repositório | Rota nova planejada | Tipo HTTP | Condição de ativação |
 |---|---|---|---|
@@ -257,7 +260,7 @@ Em mercados B2B de engenharia de software, autoridade e confiança são constru�
 1. **Explicitação do método real**: Documentar com precisão técnica como ocorrem diagnóstico, recorte de escopo, validação, controle de versão, testes e entrada em produção (`/como-trabalhamos`).
 2. **Transparência sobre limites e escolhas**: Explicar abertamente quando **não** vale a pena construir um sistema do zero e quando uma integração resolve melhor o problema.
 3. **Identificação institucional verificável**: Razão social, CNPJ, localização confirmada, canais reais de contato e apresentação verdadeira dos responsáveis técnicos em `/sobre`.
-4. **Estudos de caso reais autorizados**: Publicação futura de `/projetos/alfa-tabelas` descrevendo contexto real, decisões de engenharia e entregáveis verificáveis, estritamente após aprovação do cliente.
+4. **Estudos de caso reais autorizados**: Publicação futura de `/cases/alfa-tabelas` descrevendo contexto real, decisões de engenharia e entregáveis verificáveis, estritamente após aprovação do cliente.
 
 ---
 
@@ -275,3 +278,6 @@ Fundamentado nas diretrizes públicas do **Google Search Central** (incluindo do
 | **Meta tag `keywords`** | **Obsoleta (Remover na fundação)** | Ignorada oficialmente pelo Google Search; não agrega valor e expõe lista estática desnecessária. |
 | **Formatação orientada a síntese generativa (respostas diretas de 40–60 palavras + tabelas comparativas)** | **Boa prática editorial / Emergente (AEO/GEO)** | Melhora escaneabilidade humana, acessibilidade cognitiva e facilita extração contextual por sistemas de resposta, embora não garanta citação automática. |
 | **Arquivo `/llms.txt`** | **Experimental (Opcional / Não prioritário)** | Proposta comunitária recente; não é requisito oficial do Google Search Central nem possui comprovação consolidada de uso pelos principais indexadores comerciais. Não priorizar sobre HTML semântico, sitemap e conteúdo real. |
+
+## Decisão de rota — 30/11/2026
+O responsável aprovou /cases como rota canônica, substituindo a proposta /projetos. Páginas individuais previstas: /cases/korus e /cases/une. A implementação atual é uma prévia restrita a development, com noindex e autorização comercial pendente. Não há redirecionamentos nesta etapa.

@@ -1,4 +1,4 @@
-> **Estado vigente — 29/11/2026:** Refinamento integrado do `Header` fixo adaptativo (`dark`/`light`) e da seção `FLX-HOME-04` (“Soluções que mudaram de patamar”) concluído localmente em `http://localhost:3000/`: Header persistente com troca automática da `BrandLogo`, MacBook estático com abas claras e interior Obsidian, coluna esquerda em `SkewGlassCard` + `SpotlightCard`, `GlassPill` refinado, logo vetorial do Korus corrigida e ausência de “Sobre esta demonstração” e de scrollbar interna. Ver seção 16 e [handoffs/gemini-project-showcase-refinement.md](handoffs/gemini-project-showcase-refinement.md).
+> **Estado vigente — 30/11/2026:** Refatoração da seção `#contato` (`FLX-HOME-09 | Contact With Globe`) com `GlobeWireframe` ortográfico local otimizado e `ContactForm` em *Mineral Glass* integrado ao `POST /api/contact` (Resend), além de `#processo` (`FLX-HOME-07`), Hero sem flash inicial e `#faq` (`FLX-HOME-08`), concluídos localmente em `http://localhost:3000/`. Ver seções 19, 20 e 21 e [handoffs/gemini-contact-with-globe.md](handoffs/gemini-contact-with-globe.md).
 
 # FLUXO 2.0 — Handoff entre Agentes (`AGENT-HANDOFF.md`)
 
@@ -444,3 +444,74 @@ Esta atualização do handoff será registrada em commit documental separado. `g
 - **Modificados:** `components/home/HomeSections.tsx` (apenas `#reviews`), `docs/THIRD-PARTY-NOTICES.md` (atribuição `WarpCarousel` — Louis Studios; licença específica a confirmar antes de produção) e `docs/AGENT-HANDOFF.md`.
 - **Reutilizados:** `SectionShell`/`SectionHeader`, `logoFragments` (`systema-assembly.ts`), `useMotionActivity`, `isVisible` e tokens `--fluxo-*`. Nenhum token global alterado; `public/home/testimonial/matheus-silva.png` (`1000 × 1500`) preservado integralmente.
 - **Verificações:** `111/111` testes automatizados passando (`content`, `lib/seo` e `tests/home`, incluindo `tests/home/testimonials.test.ts`), `npm run lint` com `0` erros/warnings e validação visual real em `http://localhost:3000/#reviews` (`1440×900` e `390×844`, `0` erros de console, `0` overflow horizontal). Erro `tsc` pré-existente restrito a `lib/contact/email-service.ts` (`TS2307: Cannot find module 'resend'`).
+
+
+## 19. FLX-HOME-07 — Refinamento da Seção de Metodologia "#processo" (Antigravity) — 30/11/2026
+
+**Retomada:** revisar `http://localhost:3000/#processo` (visível em `preview` / `NODE_ENV=development`; mantido sob gate editorial `proposed` em `published`). Handoff técnico detalhado em [handoffs/antigravity-process-methodology-refinement.md](handoffs/antigravity-process-methodology-refinement.md). Sem nova worktree, branch, dependência, commit, push, merge ou deploy; coedições paralelas no Hero e em `#faq` integralmente preservadas.
+
+- **Identidade escura contínua e refatoração in-place**: refatorada a seção existente `#processo` (*"UM CAMINHO COMPARTILHADO" / "Código é só uma parte do trabalho."*) para `tone="dark"` (`Obsidian` `#0B141B`), mantendo toda a sequência do CTA de 30 minutos (`#conversa`) até `#contato` na identidade escura *Mineral Glass* (com `Header` fixo permanecendo em `data-surface="dark"`).
+- **Conteúdo orientado a dados (`content/`)**: adicionados `MethodologyIcon` e `MethodologyStep` em `content/types.ts` e atualizadas as 5 etapas `proposed` em `content/site.ts` (`01` `Search` — *Imersão e descoberta*, `02` `PenTool` — *Estratégia e design*, `03` `Code2` — *Desenvolvimento*, `04` `Rocket` — *Validação e implantação*, `05` `TrendingUp` — *Evolução contínua*), sem promessas de SLA, garantia ou prazos comerciais.
+- **Reutilização obrigatória e linha luminosa compartilhada**:
+  - `SpotlightCard` estendido com `active?: boolean` opcional (zero impacto em `MetricCard` e `ProjectDescription`) e reutilizado por `ProcessStepCard` (Server Component).
+  - `ScrollConnectionLine` + `styles/scroll-connection.css` + `components/motion/scroll-connection.ts` compartilhados entre `#solucoes` e `#processo`, adicionando `processConnectionGeometry` e `resolveProcessProgress` para gerar um único `<path>` SVG contínuo que contorna externamente os cards inclinados sem cruzar textos, ícones ou faces.
+  - `ProcessSection` (Server Component, mantendo ícones `lucide-react` fora do bundle client) + `ProcessTimeline` (Client Component com `<ol>` semântico, `ResizeObserver` coalescido em `rAF`, scroll nativo reversível via `MotionValue` e zero `setState` por frame, além de suporte a `prefers-reduced-motion` e fallback estático sem JS).
+- **Verificações**: `119/119` testes automatizados passando, `npm run lint` com `0` erros/warnings, `git diff --check` limpo e validação em navegador real em `http://localhost:3000/#processo` (`1440×900`, `768×1024`, `390×844` e `320×800`, `0` erros de console, `0` overflow horizontal, avanço `0% → 100%` e retração reversível no scroll, além de teste dinâmico temporário com `3` e `6` etapas restaurado para as `5` oficiais).
+
+
+## 20. FLX-HOME-08 — Correção da Animação Inicial do Hero e Refatoração Editorial do FAQ (Antigravity) — 30/11/2026
+
+**Retomada:** revisar `http://localhost:3000/` (Hero no topo e durante o scroll) e `http://localhost:3000/#faq`. Handoff técnico completo em [handoffs/antigravity-hero-fix-and-faq-refactor.md](handoffs/antigravity-hero-fix-and-faq-refactor.md). Sem nova worktree, branch, dependência, commit, push, merge ou deploy; todas as seções anteriores e a entrega paralela de `#processo` (`FLX-HOME-07`) foram integralmente preservadas.
+
+- **Hero sem flash da logo completa no topo (`HeroScrollScene.tsx`, `MineralScene.tsx`, `styles/systema-assembly.css`)**:
+  - Identificado que o flash ocorria porque o SSR/pré-hidratação (`data-layout="false"`) renderizava os 5 paths unidos em `428×300` e o JSX pós-medição gravava `fragmentPose(..., 1, layout)` antes da execução pós-paint do `useEffect`.
+  - Adicionadas transformações CSS pré-hidratação para `.systema-art[data-layout=false]` (desktop, tablet e mobile) sob `@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 680px)` com `systema-ambient` ativo desde o primeiro paint, sincronização imediata via `useLayoutEffect` + `progress.jump(...)` (incluindo restauração de scroll em reload) e renderização JSX coerente com `progress.get()`, preservando integralmente o fallback estático sem JS / reduced motion.
+- **Componentes reutilizáveis `BrandImageMask`, `Accordion` e `FaqSection`**:
+  - `components/brand/logo-fragments.ts` estendido com `logoSymbolBounds` derivado das faces oficiais de `systema-assembly.ts`.
+  - Criados `components/ui/BrandImageMask.tsx` (fotografia única recortada no símbolo completo *Systema*, IDs SVG únicos via `useId()`, contorno mineral discreto opcional e fallback neutro), `components/ui/Accordion.tsx` (`Accordion` + `AccordionItem` com `<button type="button">`, `aria-expanded`/`aria-controls`, navegação por teclado, ícones `Plus`/`Minus` da Lucide, abertura única com fechamento total e CSS Grid `0fr → 1fr` mantendo 100% das respostas no HTML SSR), `components/sections/FaqSection.tsx`, `components/sections/faq-media.ts` e `styles/faq-section.css`.
+  - Reservado o caminho definitivo `public/images/faq/faq-portrait.webp` (`/images/faq/faq-portrait.webp`), com fallback automático temporário para `/home/cta-converse-especialista/fragmento-03.webp` (`33,8 KiB`, `0` erros 404).
+- **Conteúdo do FAQ e preparação SEO/AEO/GEO (`content/faq.ts`, `content/home-sections.ts`)**:
+  - Consolidadas as 9 perguntas e respostas na camada `content/faq.ts` sem duplicação e sem travessões, com seletor ordenado `getHomeFaq(stage)` mantendo itens `proposed` restritos à prévia (`getHomeFaq("published")` retorna `[]`) e prontos para `toQuestionAnswers` + `lib/seo/json-ld.ts` sem JSON-LD duplicado inline.
+- **Verificações**: `119/119` testes automatizados passando, `npm.cmd run lint` com `0` erros/warnings, `git diff --check` limpo e validação em navegador real em `http://localhost:3000/` e `/#faq` (`1440×900`, `768×1024` em duas colunas e `390×844` empilhado proporcional, `0` erros de console, `0` overflow horizontal e `0px` de deslocamento da fotografia ao expandir/recolher perguntas).
+
+
+## 21. FLX-HOME-09 — Seção de Contato "Contact With Globe" (`#contato`) (Antigravity) — 30/11/2026
+
+**Retomada:** revisar `http://localhost:3000/#contato` e realizar o teste manual autorizado pelo responsável. Handoff técnico detalhado em [handoffs/gemini-contact-with-globe.md](handoffs/gemini-contact-with-globe.md). Sem nova worktree, branch, dependência npm, commit, push, merge, deploy ou envio real pelo Resend; todas as demais seções e coedições preservadas integralmente.
+
+- **Composição editorial escura e fidelidade à referência**: refatorada exclusivamente a seção `#contato` em `ContactSection.tsx` (Server Component reutilizando `SectionShell` `tone="dark"`, `GlassPill` `variant="dark"`, `SpotlightCard` `variant="form"`, `ContactChannels` e `Button`), preservando a âncora `/#contato`, o fundo contínuo `Obsidian` (`#0B141B`), proporção ~45%/55% em desktop/tablet e empilhamento mobile orientado à conversão (`Headline → Canais → Formulário → Globo`).
+- **Globo ortográfico reutilizável sem novas dependências (`GlobeWireframe.tsx` + `globe-projection.ts`)**:
+  - Dados geográficos armazenados localmente em `public/data/geography/countries-110m.json` (*Natural Earth* em Domínio Público + `world-atlas@2` sob licença ISC registrada em `docs/THIRD-PARTY-NOTICES.md`), carregados sob demanda via `IntersectionObserver` (`rootMargin: "600px"`) com cache em módulo e fallback geográfico estático das Américas/Brasil para SSR, ausência de JS ou falha de carregamento.
+  - Projeção ortográfica esférica 3D em `Float32Array` (`< 0,5 ms`/frame) atualizando `<path>` SVG persistentes via `ref` (zero `setState` por frame, zero recriação de nós SVG, rotação delta-time independente de refresh rate, perspectiva inicial `[56, 22]` destacando Américas e Brasil em Flow Mint + Silver Mist, `touch-action: pan-y`, sem botão de pausa conforme solicitação do responsável e suspensão automática via `useMotionActivity` fora da viewport, aba oculta ou `prefers-reduced-motion`).
+- **Canais comerciais, soluções e integração `POST /api/contact`**:
+  - Canal de WhatsApp `(19) 92003-6598` (`https://wa.me/5519920036598`) centralizado em `conversationWhatsApp` + `WhatsAppIcon`; e-mail comercial mantido em `conditional` (oculto até confirmação do endereço definitivo, sem expor `noreply`).
+  - `ContactForm.tsx` e `submit-contact.ts` conectados ao contrato existente `POST /api/contact` (6 campos + honeypot `website`, opções de solução via `getContactSolutions(stage)` sem autopublicar itens `proposed` em produção, validação client/server sincronizada com `CONTACT_LIMITS`, bloqueio de duplo envio, preservação dos dados em erro e sucesso somente após `ACCEPTED` + `accepted_by_provider`).
+- **Verificações**: `125/125` testes automatizados passando (`0` falhas), `npm.cmd run lint` com `0` erros/warnings, `git diff --check` limpo e validação visual/responsiva em `http://localhost:3000/#contato` (`1440×900`, `768×1024`, `390×844` e `320×800`, `0` erros de console, `0` overflow horizontal).
+
+## 22. Ajustes de conexões e footer — 30/11/2026
+
+- **Escopo:** incluídas descrições curtas das quatro empresas em `content/company-experiences.ts`, exibidas pelo painel já existente de `CompanyCloud`/`MineralOrbit`. Mantidos os gates editoriais existentes da seção.
+- **Footer:** `SystemaDivider` redesenhado com curvas amplas e duas dobras translúcidas na paleta oficial; estilos responsivos em `styles/systema-divider.css`. Instagram confirmado pelo responsável como `@sejafluxo`, ativado em prévia e publicação por `content/home-sections.ts`. O botão “Converse com um especialista” permanece no WhatsApp e usa a seta existente como indicador; removido o glifo redundante do WhatsApp do botão em `components/layout/Footer.tsx`.
+- **Arquivos alterados nesta tarefa:** `content/company-experiences.ts`, `content/home-sections.ts`, `components/layout/Footer.tsx`, `components/ui/SystemaDivider.tsx`, `styles/systema-divider.css`, `tests/home/mineral-glass-footer.test.ts`, `docs/AGENT-HANDOFF.md`. Nenhum componente novo, token global, dependência, commit ou deploy.
+- **Verificações:** testes focados `9/9`, ESLint e `21st review` sem achados; revisão visual real no navegador local em desktop e 390 px. O painel da Korus mostrou o novo texto; as quatro descrições estavam no DOM, o link Instagram estava correto e a largura do documento em 390 px foi 380 px, sem overflow horizontal. `tsc --noEmit` falha na dependência `resend` ausente em `node_modules` (pendência preexistente). `next build` permaneceu em “Creating an optimized production build” sem novo resultado e foi interrompido; não há aceite de build nesta tarefa.
+
+## 22. FLX-CASES — Descoberta estratégica inicial — 30/11/2026
+
+Sem implementação nesta rodada, conforme a instrução final do briefing. Auditoria, conflitos de rota e posicionamento, ativos, riscos editoriais e perguntas pendentes estão em [handoffs/cases-discovery-2026-11-30.md](handoffs/cases-discovery-2026-11-30.md). Nenhum código, rota, dependência, branch, commit, push ou deploy foi alterado por esta rodada; alterações locais preexistentes foram preservadas.
+
+## 23. FLX-CASES-01 — Implementação e refinamentos autorizados — 30/11/2026
+
+Aprovação posterior autorizou implementação local em `/cases`, que substitui a pausa da seção 22. Hero com marcas flutuantes, BrowserFrame reaproveitado, Korus com screenshot sanitizado ampliado, grifos por scroll, indicadores reversíveis integrados e marcador de entrada no título. Removidos os textos de equipe/laboratório/legenda local conforme refinamentos do responsável. Gates comerciais preservados, preview só em development. **134/134 testes content/home/SEO**, lint e revisão 21st passaram; typecheck bloqueado por resend ausente e build por EPERM em `.next/types/app/api`. Inventário completo, evidências, contratos e limitações em [handoffs/cases-stage01.md](handoffs/cases-stage01.md). Sem deploy, commit, push, merge, dependências, branch ou worktree nova.
+
+## 23. Remoção da barra decorativa no footer — 30/11/2026
+
+- Pedido visual do responsável: remover a placa horizontal em perspectiva acima dos direitos autorais. `MineralGlassFloor.tsx` agora renderiza somente créditos e navegação legal; `styles/mineral-footer.css` teve os estilos exclusivos da placa removidos. Comentários de composição em `Footer.tsx` atualizados. Sem novos componentes, tokens ou dependências.
+- Arquivos alterados nesta tarefa: `components/layout/MineralGlassFloor.tsx`, `styles/mineral-footer.css`, `components/layout/Footer.tsx`, `docs/AGENT-HANDOFF.md`. Trabalho preexistente nos mesmos arquivos foi preservado.
+- Revisão visual real no navegador local em desktop e 390 px: placa ausente, créditos e contato visíveis, largura do documento 380 px em viewport 390 px. Revisão `21st` apontou apenas cores hardcoded preexistentes no CSS restante; nenhuma correção automática aplicada.
+
+## 24. Instagram institucional — 30/11/2026
+
+Campanha isolada em [marketing/instagram](../marketing/instagram/README.md). O README contém a lista dos cinco PNGs de publicação, a prévia, a legenda e as instruções para regenerar. Os novos arquivos de implementação são `src/pieces.jsx`, `src/print.css` e `scripts/export.cjs` nessa pasta. Este registro foi acrescentado à documentação compartilhada.
+
+As peças consomem BrandLogo, MineralScene, SectionHeader, BrowserFrame, os tokens e a Inter local. Os novos componentes locais tratam dos formatos estáticos, do diagrama e da paginação. O único consumidor é o exportador. Foram validados dimensões, perfil ICC sRGB, fontes, leitura a 360 px e recortes circulares a 96 e 32 px. Duas exportações sucessivas com rasterização por software produziram hashes SHA-256 idênticos para as cinco peças e a prévia. A aprovação artística cabe ao responsável pela marca.
+Atualização no fechamento: lint direcionado de Cases passou; lint global agora encontra 14 erros/1 aviso em marketing/instagram de outra frente. Arquivos de marketing preservados. Grifo de entrada confirmado no navegador em progresso intermediário de 17,56%.
