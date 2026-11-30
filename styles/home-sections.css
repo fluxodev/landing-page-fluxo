@@ -1,5 +1,5 @@
 /* Below-fold token extensions, scoped to their consumers; Hero tokens untouched. */
-.flow-sections, .mineral-footer--home {
+.flow-sections {
   --flow-section-space: clamp(64px, 8vw, 128px);
   --flow-title-size: clamp(32px, 4vw, 56px);
   --flow-card-title-size: clamp(24px, 2.4vw, 32px);
@@ -58,12 +58,6 @@
 .flow-review blockquote p { margin: 0; }
 .flow-review figcaption { display: flex; flex-direction: column; gap: var(--fluxo-space-2); margin-top: auto; }
 .flow-review figcaption span { color: var(--flow-muted); font-size: var(--fluxo-text-small); }
-.flow-roadmap .flow-section__inner, .flow-faq-section .flow-section__inner { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: var(--fluxo-space-12); }
-.flow-timeline { padding: 0; margin: 0; list-style: none; }
-.flow-timeline li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--fluxo-space-6); border-top: var(--flow-light-border); padding-block: var(--fluxo-space-8); }
-.flow-timeline__number { display: grid; place-items: center; align-self: start; min-width: 44px; min-height: 44px; border: var(--flow-light-border); border-radius: var(--fluxo-radius-control); color: var(--flow-muted); font-size: var(--fluxo-text-small); }
-.flow-timeline h3 { font-size: var(--flow-card-title-size); }
-.flow-timeline p { color: var(--flow-muted); line-height: var(--flow-leading); margin: var(--fluxo-space-4) 0 0; }
 .flow-faq__item { border-top: var(--flow-muted-border); }
 .flow-faq__item:last-child { border-bottom: var(--flow-muted-border); }
 .flow-faq summary { display: flex; justify-content: space-between; align-items: center; gap: var(--fluxo-space-6); list-style: none; cursor: pointer; padding-block: var(--fluxo-space-6); font-size: var(--fluxo-text-body); line-height: var(--flow-leading); font-weight: var(--fluxo-weight-interface); }
@@ -75,12 +69,8 @@
 .flow-faq details[open] .flow-faq__toggle::after { display: none; }
 .flow-faq__item > p { color: var(--flow-muted); line-height: var(--flow-leading); margin: 0 0 var(--fluxo-space-6); }
 .flow-section--light :focus-visible { outline-color: var(--fluxo-deep); }
-/* The shared Footer keeps its default contract; home adds local section navigation. */
-.mineral-footer--home { flex-wrap: wrap; }
-.mineral-footer--home nav { flex-wrap: wrap; gap: var(--fluxo-space-4) var(--fluxo-space-8); }
 @media (max-width: 1100px) {
   .flow-sections { --flow-card-width: min(70vw, 440px); }
-  .flow-roadmap .flow-section__inner, .flow-faq-section .flow-section__inner { grid-template-columns: minmax(0, 1fr); gap: var(--fluxo-space-6); }
 }
 @media (max-width: 600px) {
   .flow-sections { --flow-card-width: 88%; }
@@ -89,7 +79,6 @@
   .flow-company-cloud li:nth-child(3) { border-left: 0; }
   .flow-company-cloud li:nth-child(n+3) { border-top: var(--flow-muted-border); }
   .flow-solution, .flow-case, .flow-review { padding: var(--fluxo-space-6); }
-  .flow-timeline li { gap: var(--fluxo-space-4); }
   .flow-contact .mineral-button { width: 100%; }
 }
 
@@ -126,9 +115,6 @@
   .flow-faq details::details-content { overflow: clip; height: 0; opacity: 0; transition: height var(--fluxo-duration-interface) var(--fluxo-ease-interface), opacity var(--fluxo-duration-interface), content-visibility var(--fluxo-duration-interface) allow-discrete; }
   .flow-faq details[open]::details-content { height: auto; opacity: 1; }
 }
-.mineral-footer--home .flow-footer-statement { flex-basis: 100%; margin: 0 0 var(--fluxo-space-8); padding-bottom: var(--fluxo-space-12); border-bottom: var(--flow-light-border); font-size: clamp(36px, 7vw, 100px); line-height: var(--flow-heading-leading); letter-spacing: var(--flow-heading-tracking); font-weight: var(--fluxo-weight-display); }
-.mineral-footer--home .flow-footer-statement a { color: var(--fluxo-obsidian); display: flex; align-items: center; justify-content: space-between; gap: var(--fluxo-space-6); }
-.mineral-footer--home .flow-footer-statement span { color: var(--fluxo-deep); }
 @supports (backdrop-filter: blur(1px)) { .flow-form { backdrop-filter: blur(var(--fluxo-blur)); } }
 @media (max-width: 1100px) { .flow-contact-form .flow-section__inner { grid-template-columns: minmax(0, 1fr); gap: var(--fluxo-space-6); } }
 @media (max-width: 600px) { .flow-form { padding: var(--fluxo-space-6); } .flow-form__grid { grid-template-columns: minmax(0, 1fr); } .flow-form .mineral-button { width: 100%; } }

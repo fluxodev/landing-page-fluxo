@@ -135,10 +135,17 @@ test("published expõe apenas aprovado; preview adiciona propostas; pendentes nu
   assert.deepEqual(getFaq("published"), []);
   const previewFaq = getFaq("preview");
   assert.ok(previewFaq.length > 0);
-  for (const id of ["faq-budget", "faq-maintenance", "faq-intellectual-property"]) {
-    assert.ok(!previewFaq.some((f) => f.id === id), id);
+  assert.ok(!previewFaq.some((f) => f.id === "faq-intellectual-property"));
+  assert.equal(faqItems.find((f) => f.id === "faq-intellectual-property")?.status, "pending");
+  for (const id of ["faq-ai-agents", "faq-custom-erp", "faq-apps-platforms", "faq-budget", "faq-maintenance"]) {
+    const item = faqItems.find((f) => f.id === id);
+    assert.equal(item?.status, "proposed", `${id} deve ficar restrito à prévia até aprovação`);
+    assert.ok(item?.pendingDecision && item.pendingDecision.length > 10, `${id} deve registrar pendingDecision`);
   }
-  assert.equal(faqItems.find((f) => f.id === "faq-budget")?.status, "pending");
+  for (const item of faqItems) {
+    assert.doesNotMatch(item.answer, /[—–]/, `${item.id} não deve conter travessões na resposta`);
+  }
+  assert.equal(new Set(faqItems.map((f) => f.question.trim().toLowerCase())).size, faqItems.length, "sem perguntas duplicadas");
 });
 
 test("FAQ cobre os assuntos exigidos e serviços resolvem faq apenas visíveis", () => {
@@ -173,10 +180,17 @@ test("conteúdo não inventa preços, SLA, prazos fixos ou métricas", () => {
 
 test("seções da home: apresentação, problemas, metodologia, diferenciais e quantidades", () => {
   assert.equal(businessProblems.items.length, 4);
-  assert.equal(methodology.items.length, 4);
+  assert.equal(methodology.items.length, 5);
+  assert.deepEqual(
+    methodology.items.map((item) => item.icon),
+    ["Search", "PenTool", "Code2", "Rocket", "TrendingUp"],
+  );
+  assert.ok(methodology.items.every((item) => item.status === "proposed"));
   assert.equal(differentiators.items.length, 4);
   assert.equal(visibleSection(businessProblems, "published"), null);
   assert.equal(visibleSection(businessProblems, "preview")?.items.length, 4);
+  assert.equal(visibleSection(methodology, "published"), null);
+  assert.equal(visibleSection(methodology, "preview")?.items.length, 5);
   assert.equal(visibleSection(appliedExperience, "preview"), null);
 });
 

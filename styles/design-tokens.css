@@ -50,6 +50,20 @@
   --fluxo-glass-pill-blur: 16px;
   --fluxo-glass-pill-alpha-light: .56;
   --fluxo-glass-pill-alpha-dark: .54;
+  /* Reusable Glass Button & Icon Surface tokens; FLX-HOME-10 is the first consumer. */
+  --fluxo-glass-control-radius: 12px;
+  --fluxo-glass-button-bg:
+    radial-gradient(115% 140% at 50% 0%, rgb(102 226 197 / .28) 0%, rgb(43 184 166 / .12) 48%, transparent 82%),
+    linear-gradient(135deg, rgb(23 79 88 / .82) 0%, rgb(14 42 50 / .86) 52%, rgb(43 184 166 / .34) 100%);
+  --fluxo-glass-button-bg-hover:
+    radial-gradient(120% 150% at 50% 0%, rgb(102 226 197 / .4) 0%, rgb(43 184 166 / .2) 52%, transparent 86%),
+    linear-gradient(135deg, rgb(23 79 88 / .9) 0%, rgb(15 48 56 / .88) 48%, rgb(102 226 197 / .38) 100%);
+  --fluxo-glass-button-border: 1px solid rgb(102 226 197 / .58);
+  --fluxo-glass-button-border-hover: var(--fluxo-mint);
+  --fluxo-glass-button-shadow: 0 16px 40px -10px rgb(11 20 27 / .78), 0 0 30px -6px rgb(102 226 197 / .34), inset 0 1px 0 rgb(241 245 242 / .38), inset 0 -10px 24px rgb(102 226 197 / .18);
+  --fluxo-glass-button-shadow-hover: 0 20px 48px -10px rgb(11 20 27 / .86), 0 0 38px -4px rgb(102 226 197 / .52), inset 0 1px 0 rgb(241 245 242 / .52), inset 0 -12px 28px rgb(102 226 197 / .26);
+  --fluxo-z-backdrop: 0;
+  --fluxo-z-divider: 3;
   --fluxo-duration-interface: 180ms;
   /* FLX-HOME-03: optical states from the supplied SkewCards reference. */
   --fluxo-duration-skew: 500ms;
@@ -118,5 +132,4 @@
   .mineral-header .mineral-button { min-width: 0; padding-inline: var(--fluxo-space-3); gap: var(--fluxo-space-2); border: 0; background: transparent; color: var(--fluxo-white); }
   .mineral-hero-copy > p { margin-top: var(--fluxo-space-6) !important; max-width: 320px; }
   .mineral-hero-copy > .mineral-button { margin-top: var(--fluxo-space-6); height: 50px; }
-  .mineral-footer { flex-wrap: wrap; gap: var(--fluxo-space-8) !important; padding-block: var(--fluxo-space-12) !important; }
 }

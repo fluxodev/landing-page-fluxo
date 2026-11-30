@@ -23,10 +23,6 @@
 .horizontal-scroll[data-sticky=true] { height: calc(100svh + var(--horizontal-distance)); }
 .horizontal-scroll[data-sticky=true] .horizontal-scroll__stage { position: sticky; top: 0; min-height: 100svh; padding-top: max(var(--horizontal-stage-padding), 84px); display: flex; flex-direction: column; justify-content: center; }
 .horizontal-scroll[data-sticky=true] .horizontal-scroll__viewport { overflow-x: hidden; scroll-snap-type: none; }
-.scroll-connection { position: absolute; inset: 0; overflow: visible; fill: none; pointer-events: none; }
-.scroll-connection__base { stroke: color-mix(in srgb, var(--fluxo-silver) 28%, transparent); stroke-width: 1; }
-.scroll-connection__fill { stroke: var(--fluxo-mint); stroke-width: 2; filter: drop-shadow(0 0 4px var(--fluxo-teal)); }
-.scroll-connection__point { position: absolute; top: 0; left: 0; width: 6px; height: 6px; border-radius: 50%; background: var(--fluxo-white); box-shadow: 0 0 12px var(--fluxo-mint); }
 @media (max-width: 899px), (hover: none), (pointer: coarse) {
   .horizontal-scroll { --horizontal-card-width: min(78vw, 480px); --horizontal-gap: var(--fluxo-space-8); }
 }

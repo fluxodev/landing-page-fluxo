@@ -54,6 +54,16 @@ export const logoFragments: readonly LogoFragment[] = [
   fragment("crossbar", face("crossbar")),
 ];
 export const logoViewBox = { width: assembly.width, height: assembly.height } as const;
+
+/** Tight bounding box of the complete FLUXO Systema symbol across all official faces. */
+export const logoSymbolBounds: Bounds = (() => {
+  const minX = Math.min(...logoFragments.map(item => item.bounds.minX));
+  const minY = Math.min(...logoFragments.map(item => item.bounds.minY));
+  const maxX = Math.max(...logoFragments.map(item => item.bounds.minX + item.bounds.width));
+  const maxY = Math.max(...logoFragments.map(item => item.bounds.minY + item.bounds.height));
+  return { minX, minY, width: maxX - minX, height: maxY - minY };
+})();
+
 export const getLogoFragment = (id: LogoFragmentId) => {
   const found = logoFragments.find(item => item.id === id);
   if (!found) throw new Error(`Unknown logo fragment: ${id}`);

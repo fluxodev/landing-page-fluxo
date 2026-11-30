@@ -1,18 +1,100 @@
 import type { FaqItem } from "./types";
 
 /**
- * Coleção única de perguntas e respostas. Itens que dependem de decisão
- * comercial ou contratual ficam `pending` e não são exibidos até validação.
- * Fonte: docs/CONTENT-STRATEGY.md §3.9 (reconciliado e ampliado sem inventar condições).
+ * Coleção única de perguntas e respostas. Itens propostos permanecem restritos
+ * ao estágio `preview` até aprovação final; itens `pending` não são exibidos.
+ * Sem travessões nas respostas e sem promessas comerciais, preços ou prazos fixos.
  */
 export const faqItems: FaqItem[] = [
+  {
+    id: "faq-what-fluxo-does",
+    category: "geral",
+    status: "proposed",
+    question: "O que a FLUXO faz?",
+    answer:
+      "Desenvolvemos softwares sob medida para empresas que querem melhorar suas operações, conectar processos ou transformar uma ideia em um produto digital. Buscamos entender o seu negócio para construir uma solução que realmente faça sentido para ele.",
+  },
+  {
+    id: "faq-ai-agents",
+    category: "integracoes",
+    status: "proposed",
+    pendingDecision:
+      "Confirmar posicionamento e escopo comercial para projetos envolvendo agentes de inteligência artificial antes de promover para approved.",
+    question: "Vocês desenvolvem agentes de inteligência artificial?",
+    answer:
+      "Podemos avaliar como a inteligência artificial pode ajudar a sua empresa, seja automatizando tarefas, consultando informações ou auxiliando sua equipe em atividades do dia a dia. O primeiro passo é entender onde essa tecnologia pode gerar valor para o negócio.",
+  },
+  {
+    id: "faq-custom-erp",
+    category: "geral",
+    status: "proposed",
+    pendingDecision:
+      "Confirmar posicionamento comercial para sistemas ERP sob medida antes de promover para approved.",
+    question: "Vocês desenvolvem sistemas ERP sob medida?",
+    answer:
+      "Sim. Desenvolvemos sistemas de gestão pensados para a realidade de cada negócio. Podemos conectar áreas como estoque, vendas, financeiro e operações em uma solução adaptada à forma como sua empresa trabalha.",
+  },
+  {
+    id: "faq-apps-platforms",
+    category: "desenvolvimento",
+    status: "proposed",
+    pendingDecision:
+      "Confirmar formato comercial para avaliação e desenvolvimento de aplicativos móveis antes de promover para approved.",
+    question: "Vocês desenvolvem aplicativos e plataformas digitais?",
+    answer:
+      "Desenvolvemos plataformas web sob medida e avaliamos projetos de aplicativos conforme a necessidade do negócio. Podemos ajudar desde a estruturação da ideia até a construção da solução.",
+  },
+  {
+    id: "faq-timeline",
+    category: "prazos",
+    status: "proposed",
+    question: "Quanto tempo demora para desenvolver um software?",
+    answer:
+      "Depende da complexidade do projeto e das funcionalidades necessárias. Alguns sistemas são mais simples, enquanto outros exigem integrações e etapas adicionais. Depois de entendermos sua necessidade, conseguimos apresentar uma estimativa mais adequada.",
+  },
+  {
+    id: "faq-budget",
+    category: "orcamento",
+    status: "proposed",
+    pendingDecision:
+      "Confirmar modelos de contratação ativos e diretriz final de apresentação de investimento antes de promover para approved.",
+    question: "Quanto custa desenvolver um software sob medida?",
+    answer:
+      "Cada projeto possui necessidades diferentes. Por isso, o investimento depende do escopo, da complexidade e das tecnologias envolvidas. Nossa primeira conversa serve justamente para entender o que você precisa e definir os próximos passos.",
+  },
+  {
+    id: "faq-existing-systems",
+    category: "sistemas-existentes",
+    status: "proposed",
+    question: "Já tenho um sistema. A FLUXO pode me ajudar?",
+    answer:
+      "Sim. Não é necessário começar do zero. Podemos avaliar o sistema que sua empresa já utiliza, identificar oportunidades de melhoria e trabalhar na sua modernização, segurança, integração ou evolução.",
+  },
+  {
+    id: "faq-how-development-works",
+    category: "desenvolvimento",
+    status: "proposed",
+    question: "Como funciona o processo de desenvolvimento?",
+    answer:
+      "Começamos conhecendo o seu negócio e entendendo o problema. Depois, planejamos a solução, desenvolvemos as funcionalidades e validamos o resultado. A proposta é manter você próximo do projeto e tornar cada etapa clara.",
+  },
+  {
+    id: "faq-maintenance",
+    category: "manutencao",
+    status: "proposed",
+    pendingDecision:
+      "Definir condições contratuais de manutenção, acompanhamento pós-lançamento e SLA antes de promover para approved.",
+    question: "A FLUXO acompanha o software depois do lançamento?",
+    answer:
+      "O lançamento é uma etapa importante, mas o software pode continuar evoluindo conforme o negócio cresce. As condições de manutenção, acompanhamento e novas funcionalidades são definidas de acordo com as necessidades de cada projeto.",
+  },
   {
     id: "faq-when-custom",
     category: "geral",
     status: "proposed",
     question: "Quando vale mais a pena criar um software sob medida do que contratar uma ferramenta pronta?",
     answer:
-      "Quando a sua operação tem regras comerciais, cálculos, integrações ou fluxos de trabalho específicos que ferramentas padronizadas não atendem bem — gerando planilhas paralelas, retrabalho manual ou limites para crescer. Para processos comuns, já bem resolvidos por softwares de mercado, muitas vezes o melhor caminho é manter a ferramenta pronta e apenas integrá-la.",
+      "Quando a sua operação tem regras comerciais, cálculos, integrações ou fluxos de trabalho específicos que ferramentas padronizadas não atendem bem, gerando planilhas paralelas, retrabalho manual ou limites para crescer. Para processos comuns, já bem resolvidos por softwares de mercado, muitas vezes o melhor caminho é manter a ferramenta pronta e apenas integrá-la.",
   },
   {
     id: "faq-how-to-hire",
@@ -21,50 +103,6 @@ export const faqItems: FaqItem[] = [
     question: "Como começo uma conversa com a FLUXO?",
     answer:
       "Pelo contato: conte brevemente o contexto da sua empresa, o sistema que deseja construir ou o processo que precisa melhorar. Retornamos para agendar uma conversa objetiva de diagnóstico. Não é necessário ter um documento técnico fechado para a primeira conversa.",
-  },
-  {
-    id: "faq-how-development-works",
-    category: "desenvolvimento",
-    status: "proposed",
-    question: "Como funciona o desenvolvimento de um projeto?",
-    answer:
-      "O trabalho segue quatro etapas: diagnóstico do contexto, definição de arquitetura e escopo, construção iterativa com validação em ambiente de homologação, e implantação com evolução contínua. Você acompanha as decisões técnicas e valida entregas concretas ao longo do caminho.",
-  },
-  {
-    id: "faq-timeline",
-    category: "prazos",
-    status: "proposed",
-    question: "Quanto tempo leva para desenvolver um projeto sob medida?",
-    answer:
-      "O prazo varia conforme a extensão do escopo, a quantidade de integrações e a complexidade das regras de negócio. Em vez de prometer prazos genéricos antes de conhecer o cenário, fazemos o diagnóstico inicial e estruturamos entregas em etapas, colocando em operação primeiro o núcleo mais importante.",
-  },
-  {
-    id: "faq-budget",
-    category: "orcamento",
-    status: "pending",
-    pendingDecision:
-      "Confirmar modelos de contratação ativos (escopo fechado por fases, acompanhamento contínuo ou outros) e como o orçamento é apresentado. Não publicar valores.",
-    question: "Como funciona o orçamento e o formato de contratação?",
-    answer:
-      "O orçamento é dimensionado a partir do escopo mapeado no diagnóstico inicial. O formato de contratação é definido conforme a natureza da demanda.",
-  },
-  {
-    id: "faq-maintenance",
-    category: "manutencao",
-    status: "pending",
-    pendingDecision:
-      "Definir se há período de estabilização, garantia, suporte e SLA, e em quais condições. Não publicar prazos ou garantias sem aprovação dos sócios.",
-    question: "Como fica a manutenção e a evolução do sistema depois da entrega?",
-    answer:
-      "Software em uso real precisa acompanhar mudanças do negócio. As opções de acompanhamento após a entrada em produção são combinadas com o cliente.",
-  },
-  {
-    id: "faq-existing-systems",
-    category: "sistemas-existentes",
-    status: "proposed",
-    question: "Vocês trabalham com sistemas que já estão em uso na minha empresa?",
-    answer:
-      "Sim. Avaliamos o sistema atual e, quando faz sentido, propomos evoluí-lo por etapas em vez de substituí-lo por completo, sempre a partir de um diagnóstico do que existe hoje.",
   },
   {
     id: "faq-integrations",

@@ -1,0 +1,222 @@
+/* Editorial FAQ & Reusable Accordion styles.
+ * Consumes official Mineral Flow tokens; zero wrapping cards or decorative clutter. */
+
+.flow-accordion {
+  width: 100%;
+}
+
+.flow-accordion__item {
+  border-bottom: 1px solid color-mix(in srgb, var(--fluxo-silver) 20%, transparent);
+}
+
+.flow-accordion__item:first-child {
+  border-top: 1px solid color-mix(in srgb, var(--fluxo-silver) 20%, transparent);
+}
+
+.flow-accordion__heading {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: normal;
+}
+
+.flow-accordion__trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--fluxo-space-6);
+  padding: clamp(20px, 2vw, 25px) 0;
+  background: transparent;
+  border: 0;
+  border-radius: var(--fluxo-radius-control);
+  color: var(--fluxo-white);
+  font-family: var(--fluxo-font-body);
+  font-size: clamp(17px, 1.3vw, 19px);
+  font-weight: var(--fluxo-weight-interface);
+  line-height: 1.42;
+  letter-spacing: -0.02em;
+  text-align: left;
+  cursor: pointer;
+}
+
+.flow-accordion__trigger:focus-visible {
+  outline-offset: 2px;
+}
+
+.flow-accordion__question {
+  min-width: 0;
+  transition: color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.flow-accordion__trigger:hover .flow-accordion__question {
+  color: color-mix(in srgb, var(--fluxo-white) 72%, var(--fluxo-mint));
+}
+
+.flow-accordion__trigger[aria-expanded="true"] .flow-accordion__question {
+  color: var(--fluxo-mint);
+}
+
+.flow-accordion__icon {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  display: grid;
+  place-items: center;
+  color: var(--fluxo-mint);
+}
+
+.flow-accordion__icon-svg {
+  grid-area: 1 / 1;
+  transition:
+    transform 220ms var(--fluxo-ease-interface),
+    opacity 180ms var(--fluxo-ease-interface);
+}
+
+.flow-accordion__icon-svg--plus {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+.flow-accordion__icon-svg--minus {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.75);
+}
+
+.flow-accordion__item[data-open="true"] .flow-accordion__icon-svg--plus {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.75);
+}
+
+.flow-accordion__item[data-open="true"] .flow-accordion__icon-svg--minus {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+.flow-accordion__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    grid-template-rows 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 220ms var(--fluxo-ease-interface);
+}
+
+.flow-accordion__panel[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.flow-accordion__panel-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.flow-accordion__answer {
+  margin: 0;
+  padding: 0 clamp(20px, 3.5vw, 44px) clamp(22px, 2.2vw, 28px) 0;
+  color: var(--fluxo-silver);
+  font-size: var(--fluxo-text-body);
+  font-weight: var(--fluxo-weight-body);
+  line-height: 1.68;
+  max-width: 64ch;
+  text-wrap: pretty;
+}
+
+/* Homepage FAQ section composition: FAQ on the left (~58%), BrandImageMask on the right (~42%). */
+.flow-faq-section {
+  background: var(--fluxo-obsidian);
+  border-top-color: color-mix(in srgb, var(--fluxo-silver) 16%, transparent);
+  scroll-margin-top: 96px;
+}
+
+.flow-faq-section__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(44px, 5.5vw, 92px);
+}
+
+.flow-faq-section__content {
+  min-width: 0;
+}
+
+.flow-faq-section__header {
+  margin: 0 0 clamp(32px, 3.5vw, 48px);
+}
+
+.flow-faq-section__header h2 {
+  font-size: clamp(36px, 4.2vw, 58px);
+  font-weight: var(--fluxo-weight-display);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  color: var(--fluxo-white);
+  margin: 0;
+}
+
+.flow-faq-section__header h2 em {
+  font-style: normal;
+  color: var(--fluxo-mint);
+}
+
+.flow-faq-section__media {
+  position: sticky;
+  top: clamp(112px, 14vh, 152px);
+  align-self: start;
+  width: 100%;
+  max-width: 540px;
+  justify-self: end;
+  padding-top: clamp(8px, 2vw, 28px);
+}
+
+/* Tablet: keep two columns while preserving comfortable reading measure. */
+@media (max-width: 1100px) {
+  .flow-faq-section__layout {
+    grid-template-columns: minmax(0, 1.32fr) minmax(240px, 0.94fr);
+    gap: clamp(28px, 3.5vw, 48px);
+  }
+
+  .flow-faq-section__media {
+    max-width: 420px;
+  }
+}
+
+/* Mobile: stack title + accordion first, then proportional brand-masked photograph below. */
+@media (max-width: 740px) {
+  .flow-faq-section__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--fluxo-space-8);
+  }
+
+  .flow-faq-section__header {
+    margin-bottom: var(--fluxo-space-6);
+  }
+
+  .flow-faq-section__media {
+    position: static;
+    justify-self: center;
+    width: min(100%, 340px);
+    max-width: 340px;
+    padding-top: var(--fluxo-space-2);
+  }
+
+  .flow-accordion__trigger {
+    gap: var(--fluxo-space-4);
+    padding-block: 18px;
+  }
+
+  .flow-accordion__answer {
+    padding-right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-accordion__question,
+  .flow-accordion__icon-svg,
+  .flow-accordion__panel {
+    transition: none !important;
+  }
+}

@@ -1,8 +1,11 @@
 import type { QuestionAnswer } from "@/content";
+import Accordion from "@/components/ui/Accordion";
 
-export default function FaqAccordion({ items }: { items: readonly QuestionAnswer[] }) {
-  return <div className="flow-faq">{items.map((item) => <details key={item.id} className="flow-faq__item">
-    <summary>{item.question}<span aria-hidden="true" className="flow-faq__toggle" /></summary>
-    <p>{item.answer}</p>
-  </details>)}</div>;
+export interface FaqAccordionProps {
+  items: readonly QuestionAnswer[];
+  defaultOpenId?: string | null;
+}
+
+export default function FaqAccordion({ items, defaultOpenId = null }: FaqAccordionProps) {
+  return <Accordion items={items} defaultOpenId={defaultOpenId} />;
 }

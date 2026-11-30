@@ -41,6 +41,19 @@ export interface ContentBlock extends Reviewable {
   text: string;
 }
 
+/** Ícones Lucide suportados pelas etapas de metodologia (dados puros, sem importar React). */
+export type MethodologyIcon =
+  | "Search"
+  | "PenTool"
+  | "Code2"
+  | "Rocket"
+  | "TrendingUp";
+
+/** Etapa orientada a dados da jornada de desenvolvimento. */
+export interface MethodologyStep extends ContentBlock {
+  icon: MethodologyIcon;
+}
+
 /** Seção com título, introdução e blocos opcionais. */
 export interface ContentSection<TItem extends Reviewable = ContentBlock> extends Reviewable {
   id: string;

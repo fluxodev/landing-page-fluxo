@@ -17,22 +17,48 @@
   0%,100% { transform: translate(calc(var(--float-x) * -.5 * var(--assembly-float-weight, 0)),calc(var(--float-y) * -.5 * var(--assembly-float-weight, 0))) rotate(calc(var(--float-rotate) * -.5 * var(--assembly-float-weight, 0))); }
   50% { transform: translate(calc(var(--float-x) * .5 * var(--assembly-float-weight, 0)),calc(var(--float-y) * .5 * var(--assembly-float-weight, 0))) rotate(calc(var(--float-rotate) * .5 * var(--assembly-float-weight, 0))); }
 }
-/* Reserve the travel before hydration; actual JS-off browsers get normal flow.
- * An unsupported scripting query degrades to the static composition. */
+/* Reserve the travel and render the separated floating state from the very first
+ * SSR paint before JS hydrates; JS-off, short viewports and reduced-motion browsers
+ * keep the static united fallback. */
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 680px) {
   .systema-scroll:not([data-fits=false]) { height: calc(100svh + var(--assembly-travel)); }
   .systema-scroll:not([data-fits=false]) .systema-stage { position: sticky; top: 0; }
+  .systema-art[data-layout=false] { --assembly-float-weight: 1; }
+  .systema-art[data-layout=false] [data-systema-part] { transform-box: view-box; transform-origin: 0 0; }
+  .systema-art[data-layout=false] .systema-float {
+    animation: systema-ambient var(--float-duration) ease-in-out var(--float-delay) infinite both;
+    animation-play-state: running;
+  }
+  .systema-art[data-layout=false] [data-systema-part=spine] { transform: translate(-301.3px, 338px) rotate(-12deg) skewX(8deg) scale(.72) translate(-94.5px, -221px); }
+  .systema-art[data-layout=false] [data-systema-part=ramp] { transform: translate(-283.9px, -24.9px) rotate(14deg) skewX(-10deg) scale(.571) translate(-103px, -151px); }
+  .systema-art[data-layout=false] [data-systema-part=upper-arm] { transform: translate(318.8px, -8.1px) rotate(-16deg) skewX(12deg) scale(.64) translate(-289px, -82px); }
+  .systema-art[data-layout=false] [data-systema-part=crossbar] { transform: translate(318.8px, 328.8px) rotate(17deg) skewX(-9deg) scale(.7) translate(-277px, -202px); }
+  .systema-art[data-layout=false] [data-systema-part=fold] { transform: translate(214px, 158.3px) rotate(-9deg) skewX(7deg) scale(.74) translate(-224px, -151px); }
 }
 @media (max-width: 1100px) {
   .systema-scroll { --assembly-travel: var(--assembly-compact-travel); }
   .systema-stage { align-items: start; }
   .systema-art { width: 70vw; top: auto; bottom: 2%; right: 10%; }
 }
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 680px) and (max-width: 1100px) {
+  .systema-art[data-layout=false] [data-systema-part=spine] { transform: translate(-42.8px, 202.1px) rotate(-12deg) skewX(8deg) scale(.72) translate(-94.5px, -221px); }
+  .systema-art[data-layout=false] [data-systema-part=ramp] { transform: translate(-30.6px, -376.6px) rotate(14deg) skewX(-10deg) scale(.24) translate(-103px, -151px); }
+  .systema-art[data-layout=false] [data-systema-part=upper-arm] { transform: translate(379.1px, -376.6px) rotate(-16deg) skewX(12deg) scale(.2) translate(-289px, -82px); }
+  .systema-art[data-layout=false] [data-systema-part=crossbar] { transform: translate(375.3px, 202.1px) rotate(17deg) skewX(-9deg) scale(.7) translate(-277px, -202px); }
+  .systema-art[data-layout=false] [data-systema-part=fold] { transform: translate(318px, 97px) rotate(-9deg) skewX(7deg) scale(.74) translate(-224px, -151px); }
+}
 @media (max-width: 700px) {
   .systema-scroll { --assembly-travel: var(--assembly-compact-travel); }
   .mineral-hero--assembly .mineral-hero-copy { padding-top: 145px; }
   .mineral-hero--assembly .mineral-hero-copy h1 { font-size: clamp(38px,12.3vw,48px); }
   .systema-art { width: 90%; right: 5%; top: auto; bottom: 14px; }
+}
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 680px) and (max-width: 700px) {
+  .systema-art[data-layout=false] [data-systema-part=spine] { transform: translate(60px, 195px) rotate(-12deg) skewX(8deg) scale(.72) translate(-94.5px, -221px); }
+  .systema-art[data-layout=false] [data-systema-part=ramp] { transform: translate(48px, -545px) rotate(14deg) skewX(-10deg) scale(.27) translate(-103px, -151px); }
+  .systema-art[data-layout=false] [data-systema-part=upper-arm] { transform: translate(366px, -545px) rotate(-16deg) skewX(12deg) scale(.22) translate(-289px, -82px); }
+  .systema-art[data-layout=false] [data-systema-part=crossbar] { transform: translate(342px, 195px) rotate(17deg) skewX(-9deg) scale(.7) translate(-277px, -202px); }
+  .systema-art[data-layout=false] [data-systema-part=fold] { transform: translate(318px, 84px) rotate(-9deg) skewX(7deg) scale(.74) translate(-224px, -151px); }
 }
 @media (max-height: 720px) and (max-width: 700px) {
   .mineral-hero--assembly .mineral-hero-copy { padding-top: 110px; }

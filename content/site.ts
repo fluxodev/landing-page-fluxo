@@ -1,4 +1,10 @@
-import type { Cta, ContentSection, ContentBlock, Reviewable } from "./types";
+import type {
+  Cta,
+  ContentSection,
+  ContentBlock,
+  MethodologyStep,
+  Reviewable,
+} from "./types";
 
 export interface Hero extends Reviewable {
   /** Ausente por decisão aprovada: não há eyebrow acima do H1. */
@@ -138,7 +144,7 @@ export const appliedExperience: ContentSection = {
 };
 
 /** Metodologia (docs/CONTENT-STRATEGY.md §3.7). A ordem do array é a ordem das etapas. */
-export const methodology: ContentSection = {
+export const methodology: ContentSection<MethodologyStep> = {
   id: "methodology",
   status: "proposed",
   title: "Processo claro, do diagnóstico à evolução em uso.",
@@ -146,28 +152,39 @@ export const methodology: ContentSection = {
     "Você acompanha as decisões técnicas e valida entregas concretas ao longo do projeto, sem caixas-pretas.",
   items: [
     {
-      id: "diagnosis",
+      id: "immersion-discovery",
       status: "proposed",
-      title: "Diagnóstico do contexto",
-      text: "Ouvimos as pessoas envolvidas, mapeamos o fluxo atual, identificamos restrições técnicas e definimos qual problema precisa ser resolvido primeiro.",
+      icon: "Search",
+      title: "Imersão e descoberta",
+      text: "Antes de escrever a primeira linha de código, buscamos compreender seu negócio, seus processos e os desafios que precisam ser resolvidos. A tecnologia começa pelo entendimento do problema.",
     },
     {
-      id: "architecture-scope",
+      id: "strategy-design",
       status: "proposed",
-      title: "Arquitetura e definição de escopo",
-      text: "Organizamos prioridades, requisitos funcionais, integrações necessárias e entregas previstas em uma proposta objetiva.",
+      icon: "PenTool",
+      title: "Estratégia e design",
+      text: "Transformamos necessidades em um plano de execução, definindo prioridades, arquitetura, funcionalidades e experiências alinhadas aos objetivos do negócio.",
     },
     {
-      id: "iterative-build",
+      id: "development",
       status: "proposed",
-      title: "Construção iterativa e validação",
-      text: "Desenvolvemos em ciclos acompanháveis, com revisões frequentes em ambiente de homologação para ajustar detalhes antes da entrada em produção.",
+      icon: "Code2",
+      title: "Desenvolvimento",
+      text: "Construímos soluções com propósito, qualidade de engenharia e transparência, permitindo que você acompanhe a evolução do seu projeto ao longo do desenvolvimento.",
     },
     {
-      id: "deployment-evolution",
+      id: "validation-deployment",
       status: "proposed",
-      title: "Implantação e evolução contínua",
-      text: "Apoiamos a publicação segura, a transição de uso com a equipe e os próximos ciclos de melhoria conforme o negócio avança.",
+      icon: "Rocket",
+      title: "Validação e implantação",
+      text: "Validamos funcionalidades, segurança, desempenho e experiência de uso, preparando a solução para sua implantação e operação.",
+    },
+    {
+      id: "continuous-evolution",
+      status: "proposed",
+      icon: "TrendingUp",
+      title: "Evolução contínua",
+      text: "O lançamento não precisa ser o fim da jornada. Planejamos a evolução da tecnologia para acompanhar novas necessidades, oportunidades e o crescimento do negócio.",
     },
   ],
 };

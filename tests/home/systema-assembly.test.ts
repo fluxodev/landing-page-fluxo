@@ -48,3 +48,19 @@ test("dynamic viewport still completes before the next section enters",()=>{
  assert.equal(assemblyProgress(distance,0,distance),1);
  assert.equal(assemblyDistance(600,600,600),1);
 });
+
+test("top load maps to separated pose (progress 0) and restored scroll maps to exact intermediate/complete pose",()=>{
+ const distance=assemblyDistance(1980,900,900);
+ const topProgress=assemblyProgress(0,0,distance);
+ assert.equal(topProgress,0);
+ for(const face of fragments) {
+  const initial=fragmentPose(face,topProgress,desktop);
+  const united=fragmentPose(face,1,desktop);
+  assert.notDeepEqual(initial,united,`${face.id} must start separated at scrollY=0`);
+  assert.notEqual(initial.rotate,0,`${face.id} must preserve initial rotation at scrollY=0`);
+ }
+ const midProgress=assemblyProgress(distance*0.5,0,distance);
+ assert.equal(midProgress,0.5);
+ const endProgress=assemblyProgress(distance,0,distance);
+ assert.equal(endProgress,1);
+});

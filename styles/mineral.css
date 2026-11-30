@@ -58,6 +58,50 @@
 .mineral-button { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--fluxo-space-12); min-height: 50px; padding: 0 var(--fluxo-space-6); background: var(--fluxo-mint); color: var(--fluxo-obsidian); border: 1px solid var(--fluxo-mint); border-radius: var(--fluxo-radius-control); font-family: var(--fluxo-font-body); font-size: var(--fluxo-text-small); font-weight: var(--fluxo-weight-interface); line-height: 1.2; cursor: pointer; transition: border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface); }
 .mineral-button:hover { border-color: var(--fluxo-white); }
 .mineral-button--secondary { background: transparent; color: var(--fluxo-white); border-color: var(--fluxo-silver); }
+.mineral-button--glass {
+  gap: var(--fluxo-space-4);
+  min-height: 54px;
+  padding: 0 var(--fluxo-space-8);
+  border-radius: var(--fluxo-glass-control-radius);
+  border: var(--fluxo-glass-button-border);
+  background: var(--fluxo-glass-button-bg);
+  background-color: rgb(11 20 27 / .82);
+  color: var(--fluxo-white);
+  box-shadow: var(--fluxo-glass-button-shadow);
+  transition:
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    box-shadow var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    background var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+.mineral-button--glass .button-label--icon {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--fluxo-space-3);
+}
+.mineral-button--glass svg {
+  color: var(--fluxo-mint);
+  flex-shrink: 0;
+  transition: color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+.mineral-button--glass:hover {
+  border-color: var(--fluxo-glass-button-border-hover);
+  background: var(--fluxo-glass-button-bg-hover);
+  background-color: rgb(11 20 27 / .88);
+  box-shadow: var(--fluxo-glass-button-shadow-hover);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .mineral-button--glass {
+    backdrop-filter: blur(var(--fluxo-blur)) saturate(140%);
+    -webkit-backdrop-filter: blur(var(--fluxo-blur)) saturate(140%);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .mineral-button--glass {
+    background: var(--fluxo-deep);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
 .mineral-header .mineral-button { min-height: 44px; gap: var(--fluxo-space-6); background: transparent; border: 0; border-left: var(--fluxo-border-glass); border-radius: 0; color: var(--fluxo-white); transition: color var(--fluxo-duration-interface) var(--fluxo-ease-interface), border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface); }
 .mineral-header .mineral-button svg { color: var(--fluxo-mint); transition: color var(--fluxo-duration-interface) var(--fluxo-ease-interface); }
 .mineral-header[data-surface="light"] .mineral-button { color: var(--fluxo-obsidian); border-left: var(--fluxo-border-glass-light); }
@@ -84,13 +128,6 @@
 .mineral-hero-copy > .mineral-button { min-width: 248px; min-height: 54px; margin-top: 30px; }
 .mineral-scene { position: absolute; right: var(--fluxo-scene-right); top: var(--fluxo-scene-top); width: var(--fluxo-scene-width); z-index: var(--fluxo-z-scene); pointer-events: none; }
 .mineral-scene svg { display: block; width: 100%; height: auto; overflow: visible; }
-.mineral-footer { position: relative; display: flex; align-items: center; justify-content: space-between; gap: var(--fluxo-space-12); min-height: 220px; padding: 56px var(--fluxo-gutter); background: var(--fluxo-white); color: var(--fluxo-obsidian); font-family: var(--fluxo-font-body); }
-.mineral-footer-brand { max-width: 300px; }
-.mineral-footer-brand p { margin: var(--fluxo-space-6) 0 0; font-size: var(--fluxo-text-small); line-height: 1.6; }
-.mineral-footer :focus-visible { outline-color: var(--fluxo-deep); }
-.mineral-footer nav { display: flex; gap: var(--fluxo-space-8); font-size: var(--fluxo-text-small); }
-.mineral-footer nav a { padding-block: var(--fluxo-space-4); color: var(--fluxo-deep); }
-.mineral-footer small { font-size: 12px; color: var(--fluxo-deep); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .mineral-moving-face { transform: none !important; }
