@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-28",
+  "cwd": "/home/augusto/landing-page-fluxo",
+  "branch": "feat/fluxo-2.0-homepage",
+  "tests": {
+    "contact": 17,
+    "seo": 42,
+    "content": 16,
+    "formAndHome": 12,
+    "total": 87
+  },
+  "lint": "passed",
+  "typescript": "passed",
+  "webpackBuild": "passed",
+  "gitDiffCheck": "passed",
+  "realEmailSends": 0,
+  "fixturePostCount": 4,
+  "fastRefresh": {
+    "temporaryBlurToken": "18 -> 19 -> 18 px",
+    "withoutReload": true,
+    "loggedMs": 32
+  },
+  "temporaryServers": "3001 and 3002 stopped at close; original 3000 preserved",
+  "limitations": [
+    "No field CWV or cold waterfall",
+    "No physical screen reader or OS reduced-motion switch",
+    "Production P0 and final SEO strategy remain open"
+  ]
+}

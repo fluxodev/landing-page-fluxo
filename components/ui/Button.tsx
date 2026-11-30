@@ -1,72 +1,41 @@
-"use client";
-
-import { motion } from "framer-motion";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { ReactNode } from "react";
+﻿import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import clsx from "clsx";
+import type { ReactNode } from "react";
 
 interface ButtonProps {
   children: ReactNode;
   href?: string;
   onClick?: () => void;
-  variant?: "default" | "arrow";
+  variant?: "default" | "arrow" | "secondary" | "glass";
   className?: string;
+  tone?: "default" | "mineral";
+  type?: "button" | "submit";
+  disabled?: boolean;
+  /** Decorative leading icon (the label remains the accessible name). */
+  icon?: ReactNode;
+  /** Optional trailing arrow for variants such as `glass`. */
+  trailingArrow?: boolean;
+  /** Opens http(s) destinations in a new tab without leaking the opener. */
+  external?: boolean;
 }
 
-export default function Button({
-  children,
-  href,
-  onClick,
-  variant = "default",
-  className,
-}: ButtonProps) {
-  const baseClasses = clsx(
-    "relative inline-flex items-center justify-center rounded-xl px-6 h-12",
-    "font-medium text-white bg-[#38b6ff] hover:bg-[#008cdd] transition-colors",
-    "group",
-    className
+export default function Button({ children, href, onClick, variant = "default", className, tone = "default", type = "button", disabled = false, icon, trailingArrow = false, external = false }: ButtonProps) {
+  const classes = clsx(
+    tone === "mineral" ? "mineral-button" : "flux-button",
+    tone === "mineral"
+      ? (variant === "secondary" && "mineral-button--secondary") || (variant === "glass" && "mineral-button--glass")
+      : variant === "secondary"
+        ? "flux-button-secondary"
+        : "flux-button-primary",
+    className,
   );
-
-  const content = (
-    <>
-      {variant === "default" && <span>{children}</span>}
-
-      {variant === "arrow" && (
-        <div className="flex items-center gap-2 relative">
-          <span>{children}</span>
-
-          <motion.div
-            initial={{ x: 0 }}
-            whileHover={{ x: 6 }}
-            transition={{ type: "spring", stiffness: 300, damping: 20 }}
-            className="flex items-center"
-          >
-            <ArrowRight className="w-5 h-5" />
-          </motion.div>
-
-          <motion.div
-            initial={{ width: 0 }}
-            whileHover={{ width: 14 }}
-            transition={{ type: "spring", stiffness: 300, damping: 20 }}
-            className="absolute right-[-14px] top-0 bottom-0 bg-black rounded-r-xl"
-          />
-        </div>
-      )}
-    </>
-  );
+  const showArrow = variant === "arrow" || trailingArrow;
+  const content = <><span className={icon ? "button-label--icon" : undefined}>{icon}{children}</span>{showArrow && <ArrowUpRight aria-hidden="true" size={18} />}</>;
 
   if (href) {
-    return (
-      <Link href={href} className={baseClasses}>
-        {content}
-      </Link>
-    );
+    if (/^(mailto:|tel:|https?:)/.test(href)) return <a href={href} className={classes} {...(external && { target: "_blank", rel: "noopener noreferrer" })}>{content}</a>;
+    return <Link href={href} className={classes}>{content}</Link>;
   }
-
-  return (
-    <button onClick={onClick} className={baseClasses}>
-      {content}
-    </button>
-  );
+  return <button type={type} disabled={disabled} onClick={onClick} className={classes}>{content}</button>;
 }

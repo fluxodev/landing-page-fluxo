@@ -3,6 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Construction, ArrowLeft, Hammer } from 'lucide-react';
+import Link from 'next/link';
 
 const UnderConstruction: React.FC = () => {
   return (
@@ -70,13 +71,13 @@ const UnderConstruction: React.FC = () => {
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.4 }}
         >
-          <a 
+          <Link 
             href="/" 
             className="inline-flex items-center gap-2 bg-[#38b6ff] hover:bg-[#008cdd] text-white font-medium py-3 px-8 rounded-full transition-all hover:scale-105 shadow-lg hover:shadow-xl"
           >
             <ArrowLeft className="w-4 h-4" />
             Voltar para o início
-          </a>
+          </Link>
         </motion.div>
       </div>
 

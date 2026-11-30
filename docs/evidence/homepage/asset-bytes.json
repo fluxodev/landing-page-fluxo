@@ -1,0 +1,92 @@
+{
+  "method": "HTTP body bytes of DOM-referenced build assets, including image src fallback and nomodule/polyfill scripts; not a cold network waterfall or CWV measurement.",
+  "rows": [
+    {
+      "kind": "scripts",
+      "path": "/_next/static/chunks/4bd1b696-096d35a2bd1da3af.js",
+      "bytes": 62449,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "scripts",
+      "path": "/_next/static/chunks/713-dc019a4ecc749c72.js",
+      "bytes": 8780,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "scripts",
+      "path": "/_next/static/chunks/794-39dc6c71d28718bc.js",
+      "bytes": 51136,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "scripts",
+      "path": "/_next/static/chunks/app/page-c39fd804e77c094c.js",
+      "bytes": 4679,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "scripts",
+      "path": "/_next/static/chunks/main-app-f01e1c40bdbf2a89.js",
+      "bytes": 511,
+      "encoding": "identity"
+    },
+    {
+      "kind": "scripts",
+      "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 39627,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "scripts",
+      "path": "/_next/static/chunks/webpack-6dfcaf06c352a5bb.js",
+      "bytes": 1671,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "styles",
+      "path": "/_next/static/css/ff72d132308bd178.css",
+      "bytes": 12471,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "fonts",
+      "path": "/_next/static/media/04fcf0bdec6bf144-s.p.woff2",
+      "bytes": 60604,
+      "encoding": "identity"
+    },
+    {
+      "kind": "images",
+      "path": "/_next/image?url=%2Fbrand%2F02-Logo-horizontal-colorida.png&w=3840&q=75",
+      "bytes": 16472,
+      "encoding": "identity"
+    },
+    {
+      "kind": "images",
+      "path": "/_next/image?url=%2Fbrand%2F09-Logo-horizontal-fundos-escuros.png&w=3840&q=75",
+      "bytes": 15930,
+      "encoding": "identity"
+    },
+    {
+      "kind": "icons",
+      "path": "/favicon.ico?53bfbbe36efe7f6a",
+      "bytes": 64310,
+      "encoding": "identity"
+    },
+    {
+      "kind": "html",
+      "path": "/",
+      "bytes": 4675,
+      "encoding": "gzip"
+    }
+  ],
+  "totals": {
+    "scripts": 168853,
+    "styles": 12471,
+    "fonts": 60604,
+    "images": 32402,
+    "icons": 64310,
+    "html": 4675
+  },
+  "sumBodyBytes": 343315
+}

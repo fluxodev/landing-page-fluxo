@@ -1,0 +1,71 @@
+{
+  "summary": {
+    ".js": 186485,
+    ".css": 19506,
+    "font_raw": 60604,
+    "proposals_absent_in_production": true
+  },
+  "assets": [
+    {
+      "asset": "/_next/static/chunks/307-3fc9247021113667.js",
+      "bytes": 14323,
+      "gzip6": 5532
+    },
+    {
+      "asset": "/_next/static/chunks/4bd1b696-096d35a2bd1da3af.js",
+      "bytes": 198486,
+      "gzip6": 62479
+    },
+    {
+      "asset": "/_next/static/chunks/713-dc019a4ecc749c72.js",
+      "bytes": 23723,
+      "gzip6": 8754
+    },
+    {
+      "asset": "/_next/static/chunks/789-f8fc7d9a62013744.js",
+      "bytes": 7977,
+      "gzip6": 3419
+    },
+    {
+      "asset": "/_next/static/chunks/794-39dc6c71d28718bc.js",
+      "bytes": 188151,
+      "gzip6": 51125
+    },
+    {
+      "asset": "/_next/static/chunks/app/page-fba39a4446884c78.js",
+      "bytes": 40749,
+      "gzip6": 13808
+    },
+    {
+      "asset": "/_next/static/chunks/main-app-f01e1c40bdbf2a89.js",
+      "bytes": 511,
+      "gzip6": 222
+    },
+    {
+      "asset": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "gzip6": 39473
+    },
+    {
+      "asset": "/_next/static/chunks/webpack-26342e5801d05578.js",
+      "bytes": 3336,
+      "gzip6": 1673
+    },
+    {
+      "asset": "/_next/static/css/49da6198d416ce23.css",
+      "bytes": 35503,
+      "gzip6": 6888
+    },
+    {
+      "asset": "/_next/static/css/c9ae2b09d4450f19.css",
+      "bytes": 55161,
+      "gzip6": 12618
+    },
+    {
+      "asset": "/_next/static/media/04fcf0bdec6bf144-s.p.woff2",
+      "bytes": 60604,
+      "gzip6": 60542
+    }
+  ],
+  "method": "Local build assets referenced by production HTML; gzip level 6. Includes nomodule; not a cold HTTP waterfall or published preview runtime. Includes concurrent Hero changes."
+}

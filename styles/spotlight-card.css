@@ -1,0 +1,97 @@
+/* GlowCard optical layers adapted to local coordinates and shared Mineral Flow tokens. */
+.mineral-spotlight {
+  --spotlight-active: 0;
+  --spotlight-x: 50%;
+  --spotlight-y: 50%;
+  --spotlight-base: var(--fluxo-spotlight-surface);
+  --spotlight-ink: var(--fluxo-white);
+  --spotlight-muted: var(--fluxo-silver);
+  --spotlight-hotspot: var(--fluxo-white);
+  --spotlight-opacity: calc(var(--spotlight-active) * var(--spotlight-intensity, var(--fluxo-spotlight-intensity)));
+  --spotlight-radius: var(--spotlight-size, var(--fluxo-spotlight-size));
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  border: var(--fluxo-border-glass);
+  border-radius: var(--fluxo-radius-surface);
+  background: var(--spotlight-base);
+  background-color: var(--fluxo-obsidian);
+  color: var(--spotlight-ink);
+  box-shadow: var(--fluxo-shadow-glass);
+  backdrop-filter: blur(var(--fluxo-blur));
+  transition:
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    box-shadow var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    background var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+.mineral-spotlight[data-active="true"] {
+  border-color: color-mix(in srgb, var(--fluxo-mint) 36%, rgb(163 179 185 / .24));
+  background: var(--fluxo-spotlight-surface-deep);
+  background-color: var(--fluxo-obsidian);
+  box-shadow: var(--fluxo-shadow-glass), 0 0 28px color-mix(in srgb, var(--fluxo-teal) 10%, transparent);
+}
+.mineral-spotlight--deep { --spotlight-base: var(--fluxo-spotlight-surface-deep); }
+.mineral-spotlight--white { --spotlight-base: var(--fluxo-spotlight-surface-mist); }
+.mineral-spotlight--paper { --spotlight-base: var(--fluxo-white); --spotlight-ink: var(--fluxo-obsidian); --spotlight-muted: var(--fluxo-deep); background-color:var(--fluxo-surface-paper); border:var(--fluxo-border-glass-light); box-shadow:var(--fluxo-shadow-glass-light); }
+.mineral-spotlight--form {
+  --spotlight-base: linear-gradient(155deg, rgb(23 79 88 / .22) 0%, rgb(11 20 27 / .84) 54%, rgb(11 20 27 / .92) 100%);
+  --spotlight-intensity: .32;
+  --spotlight-radius: var(--spotlight-size, 320px);
+  box-shadow: var(--fluxo-shadow-glass), inset 0 1px 0 rgb(241 245 242 / .07);
+}
+.mineral-spotlight--form:focus-within {
+  --spotlight-opacity: 0;
+  border-color: color-mix(in srgb, var(--fluxo-silver) 30%, transparent);
+}
+.mineral-spotlight--form .mineral-spotlight__halo {
+  filter: blur(14px);
+}
+.mineral-spotlight--compact {
+  --spotlight-radius: var(--spotlight-size, var(--fluxo-spotlight-compact-size));
+  border-radius: var(--fluxo-spotlight-compact-radius);
+  border: var(--fluxo-spotlight-compact-border);
+  background: var(--fluxo-spotlight-surface-mineral);
+  background-color: transparent;
+  box-shadow: var(--fluxo-spotlight-compact-shadow);
+  backdrop-filter: blur(var(--fluxo-blur)) saturate(145%);
+  -webkit-backdrop-filter: blur(var(--fluxo-blur)) saturate(145%);
+}
+.mineral-spotlight--compact .mineral-spotlight__halo { filter: blur(var(--fluxo-spotlight-compact-glow-blur)); }
+.mineral-spotlight--compact .mineral-spotlight__halo::before { border-width: var(--fluxo-spotlight-compact-glow-width); }
+.mineral-spotlight::before, .mineral-spotlight::after, .mineral-spotlight__halo {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: var(--spotlight-opacity);
+  transition: opacity var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+/* Soft light on the glass itself. */
+.mineral-spotlight::before {
+  inset: 0;
+  background: radial-gradient(circle var(--spotlight-radius) at var(--spotlight-x) var(--spotlight-y), var(--fluxo-spotlight-fill), transparent);
+}
+/* Two concentric light fields: mineral tint plus the smaller white hot spot. */
+.mineral-spotlight::after, .mineral-spotlight__halo::before {
+  inset: calc(-1 * var(--fluxo-spotlight-border));
+  border: var(--fluxo-spotlight-border) solid transparent;
+  background:
+    radial-gradient(circle calc(var(--spotlight-radius) * .5) at var(--spotlight-x) var(--spotlight-y), var(--spotlight-hotspot), transparent),
+    radial-gradient(circle calc(var(--spotlight-radius) * .75) at var(--spotlight-x) var(--spotlight-y), var(--fluxo-mint), transparent);
+  background-origin: border-box;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+.mineral-spotlight__halo { inset: 0; filter: blur(var(--fluxo-spotlight-glow-blur)); }
+.mineral-spotlight__halo::before { content: ""; position: absolute; border-radius: inherit; border-width: var(--fluxo-spotlight-glow-width); }
+.mineral-spotlight__content { position: relative; height: 100%; z-index: 1; border-radius: inherit; }
+.mineral-spotlight[data-spotlight-enabled="false"] { --spotlight-opacity: 0; }
+@supports not ((mask-composite: exclude) or (-webkit-mask-composite: xor)) {
+  .mineral-spotlight::after, .mineral-spotlight__halo { display: none; }
+}
+@media (prefers-reduced-motion: reduce), (hover: none), (pointer: coarse) {
+  .mineral-spotlight { --spotlight-opacity: 0; }
+  .mineral-spotlight, .mineral-spotlight::before, .mineral-spotlight::after, .mineral-spotlight__halo { transition: none; }
+}

@@ -1,0 +1,13 @@
+{
+  "tests": {
+    "passed": 117,
+    "failed": 0
+  },
+  "lint": "passed",
+  "typescript": "passed",
+  "buildWebpack": "passed",
+  "diffCheck": "passed",
+  "developmentServer": "original localhost:3000 preserved; HTTP 200",
+  "temporaryNoScriptProxy": "closed",
+  "remaining": "Visual/editorial approval, publication consent, cold waterfall, field CWV, motion long tasks, physical touch/screen reader, OS reduced motion, Safari/Firefox"
+}

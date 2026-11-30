@@ -1,0 +1,102 @@
+[
+  {
+    "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+    "formControlsFit": true,
+    "h1": 1,
+    "height": 844,
+    "overflow": -10,
+    "scrollbar": "thin",
+    "sections": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 390
+  },
+  {
+    "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+    "formControlsFit": true,
+    "h1": 1,
+    "height": 1024,
+    "overflow": -10,
+    "scrollbar": "thin",
+    "sections": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 768
+  },
+  {
+    "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+    "formControlsFit": true,
+    "h1": 1,
+    "height": 800,
+    "overflow": -10,
+    "scrollbar": "thin",
+    "sections": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 1280
+  },
+  {
+    "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+    "formControlsFit": true,
+    "h1": 1,
+    "height": 900,
+    "overflow": -10,
+    "scrollbar": "thin",
+    "sections": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 1440
+  },
+  {
+    "font": "inter, \"inter Fallback\", Inter, system-ui, sans-serif",
+    "formControlsFit": true,
+    "h1": 1,
+    "height": 1080,
+    "overflow": -10,
+    "scrollbar": "thin",
+    "sections": [
+      "inicio",
+      "parceiros",
+      "solucoes",
+      "cases",
+      "conversa",
+      "reviews",
+      "processo",
+      "faq",
+      "contato"
+    ],
+    "width": 1920
+  }
+]

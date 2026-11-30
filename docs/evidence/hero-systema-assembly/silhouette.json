@@ -1,0 +1,11 @@
+{
+  "reference": "docs/FLUXO_Kit_Logos_PNG/01-Simbolo-colorido.png",
+  "referenceSha256": "aed85243907b0161e1fad1bea7e0d032e9196282978ac5423e7c2fbf221842b1",
+  "artSpace": [
+    428,
+    300
+  ],
+  "method": "Union of the five filled SVG paths rasterized at 428x300 using existing sharp, compared with official PNG alpha > 96; intersection / union. No color/material comparison implied.",
+  "silhouetteIoU": 0.9852403133979404,
+  "vectorMaster": false
+}

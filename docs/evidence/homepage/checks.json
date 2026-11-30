@@ -1,0 +1,17 @@
+{
+  "node": "25.0.0",
+  "next": "16.1.5",
+  "contactTests": 17,
+  "seoTests": 42,
+  "contentTests": 13,
+  "totalTestsPassed": 72,
+  "realEmailSendsByCodex": 0,
+  "eslint": "PASS",
+  "typescript": "PASS",
+  "buildWebpack": "PASS",
+  "devServerPreserved": true,
+  "devURL": "http://localhost:3000/",
+  "devCwd": "/home/augusto/landing-page-fluxo",
+  "fastRefresh": "Observed in live DOM without manual reload; done in 87ms",
+  "limits": "Local validation, not production homologation or field CWV"
+}

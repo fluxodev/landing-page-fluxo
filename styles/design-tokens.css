@@ -1,0 +1,135 @@
+:root {
+  --fluxo-obsidian: #0B141B;
+  --fluxo-deep: #174F58;
+  --fluxo-mint: #66E2C5;
+  --fluxo-white: #F1F5F2;
+  --fluxo-surface-paper: #FFFFFF;
+  --fluxo-silver: #A3B3B9;
+  --fluxo-teal: #2BB8A6;
+  --fluxo-font-body: var(--font-inter), Inter, system-ui, sans-serif;
+  --fluxo-weight-body: 400;
+  --fluxo-weight-interface: 500;
+  --fluxo-weight-display: 600;
+  --fluxo-text-body: 16px;
+  --fluxo-text-small: 13px;
+  --fluxo-space-1: 4px;
+  --fluxo-space-2: 8px;
+  --fluxo-space-3: 12px;
+  --fluxo-space-4: 16px;
+  --fluxo-space-6: 24px;
+  --fluxo-space-8: 32px;
+  --fluxo-space-12: 48px;
+  --fluxo-radius-control: 7px;
+  --fluxo-radius-surface: 18px;
+  --fluxo-border-glass: 1px solid rgb(163 179 185 / .22);
+  --fluxo-border-glass-light: 1px solid rgb(23 79 88 / .16);
+  --fluxo-surface-frosted: rgb(11 20 27 / .78);
+  --fluxo-surface-frosted-light: rgb(241 245 242 / .78);
+  --fluxo-blur: 18px;
+  --fluxo-shadow-glass: 0 14px 48px rgb(0 0 0 / .12), inset 0 1px 0 rgb(241 245 242 / .05);
+  --fluxo-shadow-glass-light: 0 12px 36px rgb(11 20 27 / .08), inset 0 1px 0 rgb(255 255 255 / .76);
+  /* Reusable Spotlight surfaces; FLX-HOME-02C is the first consumer. */
+  --fluxo-spotlight-surface: linear-gradient(120deg, rgb(23 79 88 / .18), rgb(11 20 27 / .76));
+  --fluxo-spotlight-surface-deep: linear-gradient(120deg, rgb(23 79 88 / .42), rgb(11 20 27 / .8));
+  --fluxo-spotlight-surface-mist: linear-gradient(120deg, rgb(163 179 185 / .12), rgb(23 79 88 / .22));
+  --fluxo-spotlight-fill: rgb(102 226 197 / .12);
+  --fluxo-spotlight-intensity: .85;
+  --fluxo-spotlight-size: 240px;
+  --fluxo-spotlight-border: 1px;
+  --fluxo-spotlight-glow-width: 10px;
+  --fluxo-spotlight-glow-blur: 20px;
+  --fluxo-spotlight-surface-mineral: linear-gradient(130deg, rgb(23 79 88 / .84) 0%, rgb(16 54 62 / .88) 55%, rgb(11 20 27 / .9) 100%);
+  --fluxo-spotlight-compact-size: 170px;
+  --fluxo-spotlight-compact-radius: 14px;
+  --fluxo-spotlight-compact-border: 1px solid rgb(102 226 197 / .24);
+  --fluxo-spotlight-compact-glow-width: 6px;
+  --fluxo-spotlight-compact-glow-blur: 12px;
+  --fluxo-spotlight-compact-shadow: 0 12px 28px -10px rgb(11 20 27 / .3), inset 0 1px 0 rgb(241 245 242 / .15);
+  /* Reusable GlassPill tokens; FLX-HOME-04B is the first consumer. */
+  --fluxo-glass-pill-radius: 999px;
+  --fluxo-glass-pill-blur: 16px;
+  --fluxo-glass-pill-alpha-light: .56;
+  --fluxo-glass-pill-alpha-dark: .54;
+  /* Reusable Glass Button & Icon Surface tokens; FLX-HOME-10 is the first consumer. */
+  --fluxo-glass-control-radius: 12px;
+  --fluxo-glass-button-bg:
+    radial-gradient(115% 140% at 50% 0%, rgb(102 226 197 / .28) 0%, rgb(43 184 166 / .12) 48%, transparent 82%),
+    linear-gradient(135deg, rgb(23 79 88 / .82) 0%, rgb(14 42 50 / .86) 52%, rgb(43 184 166 / .34) 100%);
+  --fluxo-glass-button-bg-hover:
+    radial-gradient(120% 150% at 50% 0%, rgb(102 226 197 / .4) 0%, rgb(43 184 166 / .2) 52%, transparent 86%),
+    linear-gradient(135deg, rgb(23 79 88 / .9) 0%, rgb(15 48 56 / .88) 48%, rgb(102 226 197 / .38) 100%);
+  --fluxo-glass-button-border: 1px solid rgb(102 226 197 / .58);
+  --fluxo-glass-button-border-hover: var(--fluxo-mint);
+  --fluxo-glass-button-shadow: 0 16px 40px -10px rgb(11 20 27 / .78), 0 0 30px -6px rgb(102 226 197 / .34), inset 0 1px 0 rgb(241 245 242 / .38), inset 0 -10px 24px rgb(102 226 197 / .18);
+  --fluxo-glass-button-shadow-hover: 0 20px 48px -10px rgb(11 20 27 / .86), 0 0 38px -4px rgb(102 226 197 / .52), inset 0 1px 0 rgb(241 245 242 / .52), inset 0 -12px 28px rgb(102 226 197 / .26);
+  --fluxo-z-backdrop: 0;
+  --fluxo-z-divider: 3;
+  --fluxo-duration-interface: 180ms;
+  /* FLX-HOME-03: optical states from the supplied SkewCards reference. */
+  --fluxo-duration-skew: 500ms;
+  --fluxo-duration-skew-float: 100ms;
+  --fluxo-duration-skew-blob: 2s;
+  --fluxo-skew-angle: 15deg;
+  --fluxo-skew-blur: 30px;
+  --fluxo-skew-glass-blur: 10px;
+  --fluxo-skew-radius: 8px;
+  --fluxo-skew-gradient-mineral: linear-gradient(315deg, var(--fluxo-deep), var(--fluxo-mint));
+  --fluxo-skew-gradient-mint: linear-gradient(315deg, var(--fluxo-mint), var(--fluxo-teal));
+  --fluxo-skew-gradient-mist: linear-gradient(315deg, var(--fluxo-deep), var(--fluxo-silver));
+  --fluxo-skew-front: rgb(11 20 27 / .78);
+  --fluxo-skew-float: rgb(241 245 242 / .1);
+  --fluxo-skew-shadow: 0 5px 15px rgb(11 20 27 / .08);
+  --fluxo-skew-front-shadow: 0 16px 40px rgb(11 20 27 / .25);
+  --fluxo-skew-content-shift: 40px;
+  --fluxo-skew-content-inset: 20px;
+  --fluxo-skew-content-gutter: 40px;
+  --fluxo-skew-content-reserve: 100px;
+  --fluxo-ease-interface: cubic-bezier(.2, 0, .2, 1);
+  --fluxo-z-scene: 1;
+  --fluxo-z-content: 5;
+  --fluxo-z-header: 30;
+  --fluxo-z-menu: 40;
+  --fluxo-z-skip: 100;
+  --fluxo-gutter: max(6%, calc((100vw - 1540px) / 2));
+  --fluxo-header-gutter: 56px;
+  --fluxo-header-top: 28px;
+  --fluxo-header-height: 86px;
+  --fluxo-logo-width: 158px;
+  --fluxo-hero-min-height: 820px;
+  --fluxo-copy-width: 55%;
+  --fluxo-copy-top: 72px;
+  --fluxo-title-size: clamp(48px, 5.2vw, 82px);
+  --fluxo-title-leading: 1.1;
+  --fluxo-scene-width: min(50vw, 920px);
+  --fluxo-scene-right: 2%;
+  --fluxo-scene-top: 24%;
+}
+/* Breakpoints centralized here. SVG coordinates are isolated art direction. */
+@media (min-width: 1700px) {
+  :root { --fluxo-copy-top: 56px; --fluxo-scene-top: 27%; }
+}
+@media (max-width: 1100px) {
+  :root {
+    --fluxo-header-gutter: 32px; --fluxo-hero-min-height: 980px;
+    --fluxo-copy-width: 86%; --fluxo-copy-top: 190px;
+    --fluxo-title-size: clamp(48px, 6vw, 68px);
+    --fluxo-scene-width: 82vw; --fluxo-scene-right: 4%; --fluxo-scene-top: 47%;
+  }
+  .mineral-hero { align-items: start !important; }
+}
+@media (max-width: 600px) {
+  :root {
+    --fluxo-gutter: 24px; --fluxo-header-gutter: 16px; --fluxo-header-top: 16px;
+    --fluxo-header-height: 68px; --fluxo-logo-width: 122px; --fluxo-radius-surface: 12px;
+    --fluxo-hero-min-height: 900px; --fluxo-copy-width: calc(100% - 48px);
+    --fluxo-copy-top: 145px; --fluxo-title-size: 48px; --fluxo-title-leading: 1.06;
+    --fluxo-scene-width: 390px; --fluxo-scene-right: 0px; --fluxo-scene-top: 61%;
+  }
+  .mineral-header { padding-inline: var(--fluxo-space-4) !important; }
+  .mineral-desktop-navigation { display: none !important; }
+  .mineral-mobile-navigation { display: block !important; }
+  .mineral-header-links { gap: var(--fluxo-space-2) !important; }
+  .mineral-header .mineral-button { min-width: 0; padding-inline: var(--fluxo-space-3); gap: var(--fluxo-space-2); border: 0; background: transparent; color: var(--fluxo-white); }
+  .mineral-hero-copy > p { margin-top: var(--fluxo-space-6) !important; max-width: 320px; }
+  .mineral-hero-copy > .mineral-button { margin-top: var(--fluxo-space-6); height: 50px; }
+}

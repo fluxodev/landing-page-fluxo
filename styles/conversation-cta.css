@@ -1,0 +1,69 @@
+/* FLX-HOME-05 — Conversation CTA. Colours, radius, spacing and easing come from the official tokens;
+   only editorial geometry (slot sizes/positions) lives here. Breakpoints match the foundation: 1100/600. */
+.flow-conversation {
+  --cta-stage-height: clamp(780px, 66vw, 960px);
+  --cta-outline-width: clamp(500px, 52vw, 760px);
+  --cta-content-width: 680px;
+  --logo-outline-width: 1.1;
+  position: relative; overflow: clip;
+  background: radial-gradient(ellipse 58% 52% at 50% 50%, color-mix(in srgb, var(--fluxo-deep) 40%, transparent), transparent 72%), var(--fluxo-obsidian);
+}
+.flow-conversation__stage { position: relative; display: grid; place-items: center; min-height: var(--cta-stage-height); isolation: isolate; }
+.flow-conversation__content { position: relative; z-index: 3; width: min(100%, var(--cta-content-width)); text-align: center; }
+.flow-conversation__content::before { content: ""; position: absolute; inset: -16% -22%; z-index: -1; pointer-events: none; background: radial-gradient(closest-side, color-mix(in srgb, var(--fluxo-obsidian) 74%, transparent), transparent); }
+.flow-conversation__outline { position: absolute; z-index: -2; left: 50%; top: 50%; width: var(--cta-outline-width); translate: -50% -50%; pointer-events: none; opacity: .8; }
+.flow-conversation .flow-section__header { max-width: none; margin: 0 auto var(--fluxo-space-8); }
+.flow-conversation h2 { font-size: clamp(30px, 3.5vw, 52px); text-shadow: 0 2px 24px color-mix(in srgb, var(--fluxo-obsidian) 80%, transparent); }
+.flow-conversation .flow-section__intro { max-width: 500px; margin-inline: auto; font-size: clamp(16px, 1.4vw, 19px); color: var(--fluxo-white); opacity: .88; }
+.flow-conversation__actions { display: flex; justify-content: center; }
+.flow-conversation__cta { min-width: 330px; min-height: 60px; gap: var(--fluxo-space-6); font-size: 15px; box-shadow: 0 0 0 6px color-mix(in srgb, var(--fluxo-mint) 14%, transparent), 0 14px 40px -12px color-mix(in srgb, var(--fluxo-mint) 55%, transparent); transition: border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface), box-shadow 300ms var(--fluxo-ease-interface), translate 300ms var(--fluxo-ease-interface); }
+.flow-conversation__cta:hover { translate: 0 -2px; box-shadow: 0 0 0 9px color-mix(in srgb, var(--fluxo-mint) 20%, transparent), 0 18px 48px -12px color-mix(in srgb, var(--fluxo-mint) 70%, transparent); }
+.flow-conversation__cta:focus-visible { outline: 2px solid var(--fluxo-white); outline-offset: 6px; }
+.flow-conversation__cta .button-label--icon { display: inline-flex; align-items: center; gap: var(--fluxo-space-3); }
+.flow-conversation__cta .button-label--icon svg { flex: none; }
+/* Screen-reader-only context: the new-tab destination is announced, not shown. */
+.flow-conversation__hint { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Desktop: open composition. Pieces sit at the four outer corners, with a wide clear margin around the message. */
+.flow-conversation__cluster { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.flow-conversation__slot { position: absolute; width: var(--slot-width); pointer-events: auto; }
+.flow-conversation__slot--fold { --slot-width: clamp(150px, 14vw, 215px); --drift: 22px; left: 2%; top: 0; }
+.flow-conversation__slot--arm { --slot-width: clamp(210px, 21vw, 320px); --drift: -28px; right: 1%; top: 3%; }
+.flow-conversation__slot--wing { --slot-width: clamp(150px, 14vw, 215px); --drift: -22px; left: 5%; bottom: 0; }
+.flow-conversation__slot--crossbar { --slot-width: clamp(210px, 20vw, 300px); --drift: 26px; right: 5%; bottom: 1%; }
+
+/* Scroll-linked reveal and drift: progressive enhancement, transform/opacity only, no JavaScript. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .flow-conversation__slot { animation: flow-cta-drift linear both; animation-timeline: view(); animation-range: cover; }
+    .flow-conversation__slot .logo-fragment__photo, .flow-conversation__slot .logo-fragment__edge { animation: flow-cta-reveal ease-out both; animation-timeline: view(); animation-range: entry 5% entry 85%; }
+    .flow-conversation .logo-outline path { stroke-dasharray: 1; animation: flow-cta-draw linear both; animation-timeline: view(); animation-range: entry 10% cover 40%; }
+  }
+}
+@keyframes flow-cta-drift { from { translate: 0 calc(var(--drift) * -1); } to { translate: 0 var(--drift); } }
+@keyframes flow-cta-reveal { from { opacity: 0; scale: .92; } to { opacity: 1; scale: 1; } }
+@keyframes flow-cta-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* Tablet: two pieces above and two below, separated from the message by a generous row gap. */
+@media (max-width: 1100px) {
+  .flow-conversation { --cta-outline-width: min(90%, 620px); --cta-row-gap: clamp(64px, 11vw, 112px); }
+  .flow-conversation__stage { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "fold arm" "content content" "wing crossbar"; gap: var(--cta-row-gap) var(--fluxo-space-6); min-height: 0; }
+  .flow-conversation__content { grid-area: content; justify-self: center; padding-block: var(--fluxo-space-8); }
+  .flow-conversation__cluster { display: contents; }
+  .flow-conversation__slot { position: relative; inset: auto; width: min(100%, var(--slot-width)); --drift: 8px; }
+  .flow-conversation__slot--fold { grid-area: fold; justify-self: start; --slot-width: min(28vw, 210px); }
+  .flow-conversation__slot--arm { grid-area: arm; justify-self: end; --slot-width: min(40vw, 310px); }
+  .flow-conversation__slot--wing { grid-area: wing; justify-self: start; --slot-width: min(28vw, 210px); }
+  .flow-conversation__slot--crossbar { grid-area: crossbar; justify-self: end; --slot-width: min(38vw, 290px); }
+}
+/* Mobile: smaller pieces, still separated from the message; the action spans the width. */
+@media (max-width: 600px) {
+  .flow-conversation { --cta-outline-width: 108%; --logo-outline-width: 1.6; --cta-row-gap: 56px; }
+  .flow-conversation__stage { column-gap: var(--fluxo-space-4); }
+  .flow-conversation__content { padding-block: var(--fluxo-space-6); }
+  .flow-conversation__slot--fold, .flow-conversation__slot--wing { --slot-width: 34vw; }
+  .flow-conversation__slot--arm, .flow-conversation__slot--crossbar { --slot-width: 46vw; }
+  .flow-conversation__actions, .flow-conversation__cta { width: 100%; min-width: 0; }
+  .flow-conversation__cta { padding-inline: var(--fluxo-space-4); }
+}
+@media (prefers-reduced-motion: reduce) { .flow-conversation__cta { transition: none; } .flow-conversation__cta:hover { translate: none; } }

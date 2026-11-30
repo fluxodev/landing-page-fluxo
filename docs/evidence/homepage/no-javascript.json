@@ -1,0 +1,10 @@
+{
+  "method": "CSP script-src 'none'; HTML/CSS/fonts/images remain enabled",
+  "result": {
+    "canvas": 0,
+    "cta": "/quote",
+    "h1": "Software sob medida.\nNegócios em evolução.",
+    "progress": "0",
+    "svg": 1
+  }
+}

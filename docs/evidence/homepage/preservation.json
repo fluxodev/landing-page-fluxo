@@ -1,0 +1,16 @@
+{
+  "protectedFilesChecked": 50,
+  "modifiedProtectedFiles": [],
+  "AGENTS": "Only appended implementation locations; prior instructions retained",
+  "envFiles": "Not read, copied, hashed or modified; ignore protection rechecked with git",
+  "developmentServer": [
+    {
+      "pid": "15594",
+      "cwd": "/home/augusto/landing-page-fluxo"
+    }
+  ],
+  "homepageHTTP": 200,
+  "referenceWorktree": "Read-only source in this task",
+  "branch": "feat/fluxo-2.0-homepage",
+  "head": "bc1b4032059f44ebfd5f8b69940dff956b564a7e"
+}

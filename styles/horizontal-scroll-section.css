@@ -1,0 +1,37 @@
+/* Generic geometry; the consumer supplies card width and visual identity. */
+.horizontal-scroll {
+  --horizontal-card-width: clamp(340px, 36vw, 540px);
+  --horizontal-gap: var(--fluxo-space-12);
+  --horizontal-gutter: var(--fluxo-gutter);
+  --horizontal-stage-padding: clamp(32px, 5svh, 56px);
+  --horizontal-track-padding: 72px;
+  --horizontal-line-clearance: 24px;
+  --horizontal-line-radius: 12px;
+  background: var(--fluxo-obsidian);
+  color: var(--fluxo-white);
+  position: relative;
+  scroll-margin-top: 0;
+}
+.horizontal-scroll__stage { padding-block: var(--horizontal-stage-padding); }
+.horizontal-scroll__heading { padding-inline: var(--horizontal-gutter); }
+.horizontal-scroll__heading .flow-section__header { margin: 0 0 var(--fluxo-space-6); }
+.horizontal-scroll__viewport { overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--fluxo-teal) transparent; }
+.horizontal-scroll__track { position: relative; width: max-content; padding: var(--horizontal-track-padding) var(--horizontal-gutter); }
+.horizontal-scroll__list { position: relative; display: flex; gap: var(--horizontal-gap); list-style: none; padding: 0; margin: 0; }
+.horizontal-scroll__item { flex: 0 0 var(--horizontal-card-width); width: var(--horizontal-card-width); scroll-snap-align: center; scroll-margin-inline: var(--horizontal-gutter); min-width: 0; }
+.horizontal-scroll__item:focus-visible { outline: 2px solid var(--fluxo-mint); outline-offset: var(--fluxo-space-2); border-radius: var(--fluxo-radius-surface); }
+.horizontal-scroll[data-sticky=true] { height: calc(100svh + var(--horizontal-distance)); }
+.horizontal-scroll[data-sticky=true] .horizontal-scroll__stage { position: sticky; top: 0; min-height: 100svh; padding-top: max(var(--horizontal-stage-padding), 84px); display: flex; flex-direction: column; justify-content: center; }
+.horizontal-scroll[data-sticky=true] .horizontal-scroll__viewport { overflow-x: hidden; scroll-snap-type: none; }
+@media (max-width: 899px), (hover: none), (pointer: coarse) {
+  .horizontal-scroll { --horizontal-card-width: min(78vw, 480px); --horizontal-gap: var(--fluxo-space-8); }
+}
+@media (max-width: 600px) {
+  .horizontal-scroll { --horizontal-card-width: 84vw; --horizontal-gap: var(--fluxo-space-6); --horizontal-gutter: var(--fluxo-space-6); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .horizontal-scroll[data-sticky=true] { height: auto; }
+  .horizontal-scroll[data-sticky=true] .horizontal-scroll__stage { position: static; min-height: 0; }
+  .horizontal-scroll[data-sticky=true] .horizontal-scroll__viewport { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .horizontal-scroll__track { transform: none !important; }
+}

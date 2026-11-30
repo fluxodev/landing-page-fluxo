@@ -1,0 +1,12 @@
+{
+  "tests": {
+    "passed": 107,
+    "failed": 0,
+    "note": "Integrated suite includes 9 tests added by concurrent Hero task, plus 3 new HOME-03 tests. Contact uses mocks."
+  },
+  "lint": "passed",
+  "typescript": "passed (repeated after concurrent Hero test import correction)",
+  "build": "passed",
+  "diff_check": "passed",
+  "browser": "See measurements.json, keyboard.json, no-js.json; external reduced-motion tested and temporary override restored. OS reduced, physical touch, Safari/Firefox, CWV/long tasks unmeasured. Hero-origin development warning documented."
+}

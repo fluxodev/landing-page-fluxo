@@ -1,0 +1,34 @@
+{
+  "changedExisting": [
+    "components/sections/CompanyCloud.tsx",
+    "components/motion/mineral-motion.ts",
+    "components/brand/BrandLogo.tsx",
+    "components/home/HomeSections.tsx",
+    "content/home-sections.ts"
+  ],
+  "new": [
+    "components/sections/ImpactMetrics.tsx",
+    "components/motion/tool-wheel-painter.ts",
+    "components/motion/tool-wheel-geometry.ts",
+    "components/motion/orbit-controller.ts",
+    "components/motion/useMotionActivity.ts",
+    "components/ui/AnimatedCounter.tsx",
+    "components/ui/OrbitHub.tsx",
+    "components/ui/MineralOrbit.tsx",
+    "content/company-experiences.ts",
+    "styles/mineral-orbit.css",
+    "tests/home/company-experiences.test.ts",
+    "tests/home/orbit-controller.test.ts",
+    "public/companies/README.md",
+    "public/companies/alfa-tabelas/logo.png",
+    "public/companies/une/Logo.jpg",
+    "public/companies/korus/logo.svg",
+    "public/companies/zions-vision/logo.webp"
+  ],
+  "userSuppliedDuringWork": [
+    "public/companies/une/Logo.jpg"
+  ],
+  "protectedHashesUnchanged": true,
+  "protectedFileCount": 44,
+  "noEnvironmentFilesRead": true
+}

@@ -1,0 +1,92 @@
+/* Reusable photo mask + hairline contour of the FLUXO symbol (first consumer: ConversationCtaSection). */
+.logo-fragment { position: relative; width: 100%; transition: translate 450ms var(--fluxo-ease-interface); }
+.logo-fragment__defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.logo-fragment__photo { position: absolute; inset: 0; overflow: hidden; background: var(--fluxo-deep); }
+.logo-fragment__photo img { object-fit: cover; filter: saturate(.84) contrast(1.03) brightness(.94); transition: scale 700ms var(--fluxo-ease-interface), filter 450ms var(--fluxo-ease-interface); }
+/* Mineral wash keeps four unrelated event photos inside the palette. */
+.logo-fragment__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(145deg, color-mix(in srgb, var(--fluxo-deep) 26%, transparent), color-mix(in srgb, var(--fluxo-obsidian) 38%, transparent)); transition: opacity 450ms var(--fluxo-ease-interface); }
+.logo-fragment__edge { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.logo-fragment__edge path { stroke: color-mix(in srgb, var(--fluxo-mint) 72%, transparent); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.logo-outline { overflow: visible; }
+.logo-outline path { stroke: color-mix(in srgb, var(--fluxo-mint) 58%, transparent); stroke-width: var(--logo-outline-width, 1.1); }
+@media (hover: hover) {
+  .logo-fragment:hover { translate: 0 -5px; }
+  .logo-fragment:hover img { scale: 1.06; filter: saturate(1) contrast(1.03) brightness(1); }
+  .logo-fragment:hover .logo-fragment__photo::after { opacity: .4; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-fragment, .logo-fragment__photo img, .logo-fragment__photo::after { transition: none; }
+}
+
+/* Full-symbol photographic mask (`BrandImageMask`) sharing the official Systema geometry. */
+.brand-image-mask {
+  position: relative;
+  width: 100%;
+  isolation: isolate;
+}
+.brand-image-mask__defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.brand-image-mask__perimeter,
+.brand-image-mask__facets {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.brand-image-mask__perimeter {
+  z-index: 0;
+}
+.brand-image-mask__perimeter path {
+  stroke: color-mix(in srgb, var(--fluxo-mint) 42%, rgb(163 179 185 / 0.34));
+  stroke-width: 2.6px;
+  vector-effect: non-scaling-stroke;
+}
+.brand-image-mask[data-outline="accent"] .brand-image-mask__perimeter path {
+  stroke: color-mix(in srgb, var(--fluxo-mint) 74%, transparent);
+  stroke-width: 2.8px;
+}
+.brand-image-mask__surface {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(145deg, var(--fluxo-deep), var(--fluxo-obsidian));
+}
+.brand-image-mask__surface img {
+  object-fit: cover;
+  filter: saturate(0.92) contrast(1.03);
+}
+.brand-image-mask__surface::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    155deg,
+    color-mix(in srgb, var(--fluxo-deep) 14%, transparent) 0%,
+    color-mix(in srgb, var(--fluxo-obsidian) 26%, transparent) 100%
+  );
+}
+.brand-image-mask__fallback {
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 64% 38%, color-mix(in srgb, var(--fluxo-teal) 28%, transparent), transparent 62%),
+    linear-gradient(140deg, var(--fluxo-deep) 0%, var(--fluxo-obsidian) 100%);
+}
+.brand-image-mask__facets {
+  z-index: 2;
+}
+.brand-image-mask__facets path {
+  stroke: color-mix(in srgb, var(--fluxo-mint) 30%, rgb(241 245 242 / 0.18));
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+}

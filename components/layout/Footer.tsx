@@ -1,92 +1,160 @@
-/* eslint-disable @next/next/no-img-element */
-import React from 'react';
-import { Mail, Instagram, MessageCircle } from 'lucide-react';
+import Link from "next/link";
+import { Mail } from "lucide-react";
+import clsx from "clsx";
+import BrandLogo from "@/components/brand/BrandLogo";
+import Button from "@/components/ui/Button";
+import GlassIconLink from "@/components/ui/GlassIconLink";
+import InstagramIcon from "@/components/ui/InstagramIcon";
+import SystemaDivider from "@/components/ui/SystemaDivider";
+import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
+import { isVisible, signature, type PublicationStage } from "@/content";
+import {
+  conversationWhatsApp,
+  getFooterLegalLinks,
+  getFooterNavigation,
+  getFooterSocialChannels,
+  homeFooter,
+  homeSectionCopy,
+  whatsappUrl,
+  type FooterSocialChannelId,
+} from "@/content/home-sections";
+import FooterBackdropStage from "./FooterBackdropStage";
+import MineralGlassFloor from "./MineralGlassFloor";
+import "@/styles/mineral-footer.css";
 
-const Footer: React.FC = () => {
+export interface FooterProps {
+  variant?: "default" | "home";
+  /** Surface tone of the section immediately above the footer (`obsidian` on `/`, `light` on legacy inner pages). */
+  surfaceAbove?: "obsidian" | "light";
+  stage?: PublicationStage;
+}
+
+function renderSocialIcon(id: FooterSocialChannelId) {
+  switch (id) {
+    case "instagram":
+      return <InstagramIcon size={20} />;
+    case "whatsapp":
+      return <WhatsAppIcon size={20} />;
+    case "email":
+      return <Mail size={19} strokeWidth={1.8} />;
+  }
+}
+
+/**
+ * Shared institutional Mineral Glass Footer (Server Component).
+ * Integrates five layers into one cohesive Systema composition:
+ * 1. SystemaDivider (authorial folded-glass upper transition)
+ * 2. GlassFold WebGL background + SSR static folded-glass fallback
+ * 3. Official dark-surface BrandLogo + coherent horizontal navigation
+ * 4. Centered institutional signature, subtitle, glass social links & primary WhatsApp glass CTA
+ * 5. Discreet legal/copyright information
+ */
+export default function Footer({
+  variant = "default",
+  surfaceAbove,
+  stage,
+}: FooterProps) {
+  const effectiveStage: PublicationStage =
+    stage ?? (process.env.NODE_ENV === "development" ? "preview" : "published");
+  const resolvedSurfaceAbove = surfaceAbove ?? (variant === "home" ? "obsidian" : "light");
+
+  const navigationLinks = getFooterNavigation({ stage: effectiveStage, variant });
+  const socialChannels = getFooterSocialChannels(effectiveStage);
+  const legalLinks = getFooterLegalLinks();
+  const primaryWhatsAppHref = whatsappUrl(conversationWhatsApp);
+  const homeHref = variant === "home" ? "/#inicio" : "/";
+  const currentYear = new Date().getFullYear();
+
   return (
-    <footer className="w-full bg-[#2c2c2c] text-slate-300 py-16 px-4 md:px-8 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto flex flex-col justify-between h-full">
-        
-        <div className="flex flex-col md:flex-row items-center justify-between gap-8 border-b border-white/5 pb-12">
-          
-          <div className="text-sm font-medium text-slate-400">
-            Tecnologia que move seu negócio.
+    <footer
+      className={clsx("mineral-footer", variant === "home" && "mineral-footer--home")}
+      data-header-surface="dark"
+    >
+      {/* Layer 2: Animated GlassFold shader + SSR static fallback + contrast veil */}
+      <FooterBackdropStage />
+
+      {/* Layer 1: Authorial Systema geometric transition from preceding section */}
+      <SystemaDivider surfaceAbove={resolvedSurfaceAbove} />
+
+      <div className="mineral-footer__shell">
+        <div className="mineral-footer__inner">
+          {/* Layer 3: Official horizontal signature (dark surface) + navigation */}
+          <div className="mineral-footer__top">
+            <Link
+              href={homeHref}
+              aria-label={homeFooter.homeLabel}
+              className="mineral-footer__brand"
+            >
+              <BrandLogo surface="dark" />
+            </Link>
+
+            <nav aria-label={homeFooter.navigationLabel} className="mineral-footer__nav">
+              {navigationLinks.map((link) => (
+                <Link key={link.href} href={link.href} className="mineral-footer__nav-link">
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
           </div>
 
-          <div className="flex justify-center">
+          {/* Layer 4: Expressive centered institutional statement, glass channels & primary CTA */}
+          <div className="mineral-footer__center">
+            {isVisible(signature.status, effectiveStage) && (
+              <h2 className="mineral-footer__headline">
+                <span className="mineral-footer__headline-line">{homeFooter.headlineLead}</span>
+                {homeFooter.headlineAccent && (
+                  <span className="mineral-footer__headline-line mineral-footer__headline-accent">
+                    {homeFooter.headlineAccent}
+                  </span>
+                )}
+              </h2>
+            )}
 
-            <img 
-              src="/Fluxo-5.png" 
-              alt="Logo Sua Empresa" 
-              className="w-20 h-12 rounded-lg object-cover"
-            />
+            <p className="mineral-footer__subtitle">{homeFooter.subtitle}</p>
+
+            {socialChannels.length > 0 && (
+              <ul className="mineral-footer__socials" aria-label={homeFooter.socialLabel}>
+                {socialChannels.map((channel) => (
+                  <li key={channel.id} className="mineral-footer__social-item">
+                    <GlassIconLink
+                      href={channel.href}
+                      label={channel.accessibleLabel}
+                      external={channel.external}
+                      icon={renderSocialIcon(channel.id)}
+                    />
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            <div className="mineral-footer__cta-wrap">
+              <Button
+                href={primaryWhatsAppHref}
+                external
+                tone="mineral"
+                variant="glass"
+                trailingArrow
+                className="mineral-footer__cta"
+              >
+                {homeSectionCopy.contact.cta}
+                <span className="mineral-footer__sr-only">
+                  {" "}
+                  ({homeSectionCopy.contact.ctaHint})
+                </span>
+              </Button>
+            </div>
           </div>
 
-
-          <nav>
-            <ul className="flex items-center gap-6 text-sm font-medium">
-              <li><a href="#" className="hover:text-[#38b6ff] transition-colors">Home</a></li>
-              <li><a href="#about" className="hover:text-[#38b6ff] transition-colors">Sobre</a></li>
-              <li><a href="#services" className="hover:text-[#38b6ff] transition-colors">Serviços</a></li>
-             {/* <li><a href="#" className="hover:text-[#38b6ff] transition-colors">Cases</a></li>*/}
-            </ul>
-          </nav>
-        </div>
-
-
-        <div className="flex flex-col items-center justify-center py-20 text-center space-y-10">
-          
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-medium text-white max-w-4xl leading-tight">
-            Seu software,
-            <span className="text-[#38b6ff]">{` Fluindo`}</span>
-          </h2>
-
-
-          <div className="flex items-center gap-4">
-            <SocialButton icon={<Mail size={20} />} href="/quote" />
-            <SocialButton icon={<Instagram size={20} />} href="https://www.instagram.com/sejafluxo"  />
-          </div>
-
-        </div>
-
-   
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pt-12 border-t border-white/5 text-sm text-slate-500">
-          
-
-          <div className="text-center md:text-left">
-            <p>&copy; {new Date().getFullYear()} Fluxo.</p>
-            <p className="mt-1">Todos os direitos reservados.</p>
-          </div>
-
-
-          <div className="flex flex-col items-center md:items-end gap-1">
-            <a href="tel:+5519982349298" className="hover:text-[#38b6ff] transition-colors">
-              +55 (19) 98234-9298
-            </a>
-            <a href="mailto:contatoagenciafluxo@sejafluxo.com" className="hover:text-[#38b6ff] transition-colors">
-              contatoagenciafluxo@sejafluxo.com
-            </a>
-          </div>
-
+          {/* Layer 5: Final institutional information */}
+          <MineralGlassFloor
+            year={currentYear}
+            brandName={homeFooter.copyrightBrand}
+            rightsText={homeFooter.copyrightRights}
+            legalNavigationLabel={homeFooter.legalNavigationLabel}
+            links={legalLinks}
+          />
         </div>
       </div>
-
- 
-
     </footer>
   );
-};
-
-const SocialButton: React.FC<{ icon: React.ReactNode; href: string }> = ({ icon, href }) => {
-  return (
-    <a 
-      href={href} 
-      target='_blank'
-      className="p-3 bg-white/5 rounded-full text-slate-300 hover:bg-white/10 hover:text-white hover:scale-110 transition-all duration-300 border border-white/5"
-    >
-      {icon}
-    </a>
-  );
-};
-
-export default Footer;
+}

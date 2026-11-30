@@ -1,0 +1,108 @@
+{
+  "method": "HTTP response bodies, gzip requested, including nomodule polyfill, fallback image src, favicon; not a cold waterfall or CWV audit",
+  "assets": [
+    {
+      "kind": "fonts",
+      "path": "/_next/static/media/04fcf0bdec6bf144-s.p.woff2",
+      "bytes": 60604,
+      "encoding": "identity"
+    },
+    {
+      "kind": "CSS",
+      "path": "/_next/static/css/b59ee5c5c4af20dc.css",
+      "bytes": 12346,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "CSS",
+      "path": "/_next/static/css/f2c9ba652cd8cbf3.css",
+      "bytes": 4812,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/4bd1b696-096d35a2bd1da3af.js",
+      "bytes": 62449,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/794-39dc6c71d28718bc.js",
+      "bytes": 51136,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/main-app-f01e1c40bdbf2a89.js",
+      "bytes": 511,
+      "encoding": "identity"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/713-dc019a4ecc749c72.js",
+      "bytes": 8780,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/447-8b42699c2b70385d.js",
+      "bytes": 5668,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/490-6db74b5664255d8a.js",
+      "bytes": 3540,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/app/page-a1ada8e2aa980f78.js",
+      "bytes": 10047,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "favicon",
+      "path": "/favicon.ico?53bfbbe36efe7f6a",
+      "bytes": 64310,
+      "encoding": "identity"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 39627,
+      "encoding": "gzip"
+    },
+    {
+      "kind": "images",
+      "path": "/_next/image?url=%2Fbrand%2F09-Logo-horizontal-fundos-escuros.png&w=3840&q=75",
+      "bytes": 14606,
+      "encoding": "identity"
+    },
+    {
+      "kind": "images",
+      "path": "/_next/image?url=%2Fbrand%2F02-Logo-horizontal-colorida.png&w=3840&q=75",
+      "bytes": 14479,
+      "encoding": "identity"
+    },
+    {
+      "kind": "JS",
+      "path": "/_next/static/chunks/webpack-80fd5dab93ec9562.js",
+      "bytes": 1681,
+      "encoding": "gzip"
+    }
+  ],
+  "totals": {
+    "HTML": 5950,
+    "fonts": 60604,
+    "CSS": 17158,
+    "JS": 183439,
+    "favicon": 64310,
+    "images": 29085
+  },
+  "totalBytes": 360546,
+  "productionGates": {
+    "partnersAbsent": true,
+    "impactAbsent": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "cards": 6,
+  "focusedRect": {
+    "bottom": 600.640625,
+    "height": 50,
+    "left": 748.15625,
+    "right": 1033.484375,
+    "top": 550.640625,
+    "width": 285.328125,
+    "x": 748.15625,
+    "y": 550.640625
+  },
+  "focusedService": "5",
+  "overflow": -10,
+  "scrollLeft": 2031,
+  "stagePosition": "static",
+  "sticky": "false",
+  "width": 1280
+}

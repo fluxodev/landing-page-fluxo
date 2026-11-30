@@ -1,25 +1,19 @@
-import FaqSection from "@/components/layout/FaqSection";
-import Footer from "@/components/layout/Footer";
+import type { Metadata } from "next";
 import Header from "@/components/layout/Header";
-import HeroSection from "@/components/layout/HeroSection";
-import ServicesSection from "@/components/layout/ServicesSection";
-import Testimonials from "@/components/layout/Testimonials";
-// import { MessageCircle } from "lucide-react";
+import Footer from "@/components/layout/Footer";
+import HomeExperience from "@/components/home/HomeExperience";
+
+export const metadata: Metadata = {
+  title: { absolute: "Sistemas sob medida para empresas | Fluxo" },
+  description: "A Fluxo desenvolve sistemas sob medida para simplificar processos, conectar informações e apoiar a evolução da sua empresa.",
+  alternates: { canonical: "https://sejafluxo.com/" },
+  openGraph: {
+    title: "Sistemas sob medida para empresas | Fluxo",
+    description: "Software que acompanha o movimento do seu negócio.",
+    url: "https://sejafluxo.com/",
+  },
+};
 
 export default function Home() {
-  return (
-    <main className="min-h-screen bg-[#fff] font-sans dark:bg-[#fff]">
-      <Header />
-      <HeroSection />
-      <ServicesSection />
-      <Testimonials />
-      <FaqSection />
-      <Footer />
-      {/* <div className="fixed bottom-8 right-8 z-50">
-        <button className="bg-[#007cc4] hover:bg-[#006199] text-white p-4 rounded-full shadow-lg transition-all hover:scale-110">
-          <MessageCircle size={28} />
-        </button>
-      </div> */}
-    </main>
-  );
+  return <div className="mineral-home"><a className="mineral-skip" href="#conteudo">Pular para o conteúdo</a><Header placement="overlay" /><main id="conteudo" tabIndex={-1}><HomeExperience /></main><Footer variant="home" /></div>;
 }

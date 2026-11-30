@@ -1,0 +1,404 @@
+{
+  "phases": [
+    {
+      "ambient": "true",
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(185.9 800.8708076506935) rotate(-12) skewX(8) scale(1.1787476635514018) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(214.5 218.125) rotate(14) skewX(-10) scale(1.1411785707772295) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1201.2 228.9010859501928) rotate(-16) skewX(12) scale(1.0477757009345794) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1201.2 785.7462117566927) rotate(17) skewX(-9) scale(1.1460046728971962) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1029.6 504.00000000000006) rotate(-9) skewX(7) scale(1.2114906542056074) translate(-224 -151)"
+        }
+      ],
+      "float": [
+        {
+          "state": "running",
+          "transform": "matrix(0.999989, -0.00479305, 0.00479305, 0.999989, -1.17695, -1.96159)"
+        },
+        {
+          "state": "running",
+          "transform": "matrix(0.99999, -0.00443209, 0.00443209, 0.99999, -1.69294, -1.2697)"
+        },
+        {
+          "state": "running",
+          "transform": "matrix(1, 0.000960736, -0.000960736, 1, 0.206423, 0.275231)"
+        },
+        {
+          "state": "running",
+          "transform": "matrix(0.999989, -0.00462921, 0.00462921, 0.999989, -1.51563, -1.51563)"
+        },
+        {
+          "state": "running",
+          "transform": "matrix(1, -7.42321e-05, 7.42321e-05, 1, -0.0170127, -0.0425318)"
+        }
+      ],
+      "nextTop": 1980,
+      "p": 0,
+      "stageTop": 0,
+      "y": 0
+    },
+    {
+      "ambient": "false",
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(780.0145461347482 800.8708076506935) rotate(-9.055581466844425) skewX(6.429869459053343) scale(1.2687165104005753) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(723.1834669706897 218.125) rotate(11.070538356008093) skewX(-8.332063201747701) scale(1.223903392604502) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1092.3474979837733 280.22894208646267) rotate(-12.07745393532768) skewX(9.646858258960073) scale(1.1633490479869166) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1140.509922327195 785.7462117566927) rotate(14.955403167074612) skewX(-8.144800777453838) scale(1.1926743064827177) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1032.1690482301146 502.7612498064991) rotate(-8.53179070325397) skewX(6.714557874163425) scale(1.2288479363715483) translate(-224 -151)"
+        }
+      ],
+      "float": [
+        {
+          "state": "paused",
+          "transform": "matrix(1, -0.000728461, 0.000728461, 1, -0.178876, -0.298127)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, -0.000777717, 0.000777717, 1, -0.297066, -0.222799)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 5.15787e-05, -5.15787e-05, 1, 0.0110822, 0.0147762)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, -0.000692571, 0.000692571, 1, -0.226751, -0.226751)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, -7.47527e-05, 7.47527e-05, 1, -0.0171321, -0.0428301)"
+        }
+      ],
+      "nextTop": 1737,
+      "p": 0.25,
+      "stageTop": 0,
+      "y": 243
+    },
+    {
+      "ambient": "false",
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(1018.9859195847695 777.6037397184353) rotate(-3.4522716036168095) skewX(3.1868895567242665) scale(1.454540016509616) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(1020.73847940253 250.27364256664566) rotate(4.033778933395709) skewX(-3.9877427597795414) scale(1.4393690714593386) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1061.9948150023667 315.4451926885524) rotate(-4.005224659080843) skewX(4.352385307117817) scale(1.4233843655585896) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1045.11959627969 782.8353110630067) rotate(7.111881733127017) skewX(-4.660683916423713) scale(1.3828083161808336) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1043.901817205658 497.0987409417351) rotate(-4.201668834621644) skewX(3.924742858270981) scale(1.3984921550715874) translate(-224 -151)"
+        }
+      ],
+      "float": [
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "nextTop": 1494,
+      "p": 0.5,
+      "stageTop": 0,
+      "y": 486
+    },
+    {
+      "ambient": "false",
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(871.2616555785546 639.6451866195112) rotate(-0.034989014675828045) skewX(0.47217787377911247) scale(1.610093630220804) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(873.0725800908339 455.2367923855989) rotate(0.0006463848328479571) skewX(-0.41961384236443955) scale(1.616337904606489) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1143.1476750820693 370.929824053318) rotate(0) skewX(0.3280439409078326) scale(1.6210378231733094) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1102.7917843738803 645.1848318631128) rotate(0.5436406705539376) skewX(-1.0626822157434397) scale(1.579157209612817) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1045.3347835564432 492.3289477473759) rotate(-0.22353110126674203) skewX(0.7462539237557495) scale(1.5917710172437682) translate(-224 -151)"
+        }
+      ],
+      "float": [
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "nextTop": 1251,
+      "p": 0.75,
+      "stageTop": 0,
+      "y": 729
+    },
+    {
+      "ambient": "false",
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(833.9606308411217 604.810046728972) rotate(0) skewX(0) scale(1.6371495327102803) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(847.876401869159 490.20957943925237) rotate(0) skewX(0) scale(1.6371495327102803) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1152.386214953271 377.246261682243) rotate(0) skewX(0) scale(1.6371495327102803) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1132.7404205607477 573.7042056074766) rotate(0) skewX(0) scale(1.6371495327102803) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1045.971495327103 490.20957943925237) rotate(0) skewX(0) scale(1.6371495327102803) translate(-224 -151)"
+        }
+      ],
+      "float": [
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "state": "paused",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "nextTop": 1008,
+      "p": 1,
+      "stageTop": 0,
+      "y": 972
+    }
+  ],
+  "hold": {
+    "nextTop": 936,
+    "p": "1",
+    "stageTop": 0,
+    "y": 1044
+  },
+  "release": {
+    "nextTop": 846,
+    "p": "1",
+    "stageTop": -54,
+    "y": 1134
+  },
+  "reverse": [
+    {
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(833.9606308411217 604.810046728972) rotate(0) skewX(0) scale(1.6371495327102803) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(847.876401869159 490.20957943925237) rotate(0) skewX(0) scale(1.6371495327102803) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1152.386214953271 377.246261682243) rotate(0) skewX(0) scale(1.6371495327102803) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1132.7404205607477 573.7042056074766) rotate(0) skewX(0) scale(1.6371495327102803) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1045.971495327103 490.20957943925237) rotate(0) skewX(0) scale(1.6371495327102803) translate(-224 -151)"
+        }
+      ],
+      "p": 1,
+      "y": 972
+    },
+    {
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(871.2616555785546 639.6451866195112) rotate(-0.034989014675828045) skewX(0.47217787377911247) scale(1.610093630220804) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(873.0725800908339 455.2367923855989) rotate(0.0006463848328479571) skewX(-0.41961384236443955) scale(1.616337904606489) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1143.1476750820693 370.929824053318) rotate(0) skewX(0.3280439409078326) scale(1.6210378231733094) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1102.7917843738803 645.1848318631128) rotate(0.5436406705539376) skewX(-1.0626822157434397) scale(1.579157209612817) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1045.3347835564432 492.3289477473759) rotate(-0.22353110126674203) skewX(0.7462539237557495) scale(1.5917710172437682) translate(-224 -151)"
+        }
+      ],
+      "p": 0.75,
+      "y": 729
+    },
+    {
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(1018.9859195847695 777.6037397184353) rotate(-3.4522716036168095) skewX(3.1868895567242665) scale(1.454540016509616) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(1020.73847940253 250.27364256664566) rotate(4.033778933395709) skewX(-3.9877427597795414) scale(1.4393690714593386) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1061.9948150023667 315.4451926885524) rotate(-4.005224659080843) skewX(4.352385307117817) scale(1.4233843655585896) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1045.11959627969 782.8353110630067) rotate(7.111881733127017) skewX(-4.660683916423713) scale(1.3828083161808336) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1043.901817205658 497.0987409417351) rotate(-4.201668834621644) skewX(3.924742858270981) scale(1.3984921550715874) translate(-224 -151)"
+        }
+      ],
+      "p": 0.5,
+      "y": 486
+    },
+    {
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(780.0145461347482 800.8708076506935) rotate(-9.055581466844425) skewX(6.429869459053343) scale(1.2687165104005753) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(723.1834669706897 218.125) rotate(11.070538356008093) skewX(-8.332063201747701) scale(1.223903392604502) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1092.3474979837733 280.22894208646267) rotate(-12.07745393532768) skewX(9.646858258960073) scale(1.1633490479869166) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1140.509922327195 785.7462117566927) rotate(14.955403167074612) skewX(-8.144800777453838) scale(1.1926743064827177) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1032.1690482301146 502.7612498064991) rotate(-8.53179070325397) skewX(6.714557874163425) scale(1.2288479363715483) translate(-224 -151)"
+        }
+      ],
+      "p": 0.25,
+      "y": 243
+    },
+    {
+      "faces": [
+        {
+          "id": "spine",
+          "transform": "translate(185.9 800.8708076506935) rotate(-12) skewX(8) scale(1.1787476635514018) translate(-94.5 -221)"
+        },
+        {
+          "id": "ramp",
+          "transform": "translate(214.5 218.125) rotate(14) skewX(-10) scale(1.1411785707772295) translate(-103 -151)"
+        },
+        {
+          "id": "upper-arm",
+          "transform": "translate(1201.2 228.9010859501928) rotate(-16) skewX(12) scale(1.0477757009345794) translate(-289 -82)"
+        },
+        {
+          "id": "crossbar",
+          "transform": "translate(1201.2 785.7462117566927) rotate(17) skewX(-9) scale(1.1460046728971962) translate(-277 -202)"
+        },
+        {
+          "id": "fold",
+          "transform": "translate(1029.6 504.00000000000006) rotate(-9) skewX(7) scale(1.2114906542056074) translate(-224 -151)"
+        }
+      ],
+      "p": 0,
+      "y": 0
+    }
+  ],
+  "reversesExactly": true
+}

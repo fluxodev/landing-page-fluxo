@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "branch": "feat/fluxo-2.0-homepage",
+  "head": "bc1b4032059f44ebfd5f8b69940dff956b564a7e",
+  "modifiedByThisTask": [
+    "components/layout/HeroSection.tsx",
+    "components/motion/MineralScene.tsx"
+  ],
+  "createdByThisTask": [
+    "components/motion/HeroScrollScene.tsx",
+    "components/motion/systema-assembly.ts",
+    "styles/systema-assembly.css",
+    "tests/home/systema-assembly.test.ts",
+    "docs/handoffs/codex-hero-systema-assembly.md"
+  ],
+  "evidenceDirectory": "docs/evidence/hero-systema-assembly",
+  "sourceHashes": {
+    "components/layout/HeroSection.tsx": "c5c08ded7161c3f0ebfa4db9e6369eb61b502f092634aed939e7720280d7a61f",
+    "components/motion/MineralScene.tsx": "739668d6799803730e287097af124698b4c97d27933218c98f1d3b6f189b72e9",
+    "components/motion/HeroScrollScene.tsx": "3406c02bafc3d3cc3986f2e9bfa622009b14b23911d80e963153a91506ff6b14",
+    "components/motion/systema-assembly.ts": "bada51a40c333034d38d916b35fdbb6c3e1b44d7c1fa6e70947eefe24eafbc03",
+    "styles/systema-assembly.css": "2e885645b930330233f6fd02c772746e2f8b3df29dcde606211a192ce5d2248d",
+    "tests/home/systema-assembly.test.ts": "f372e15de1b38f526b96971076a3ee16fb5b0539e3202cadbecc94159eedab43",
+    "docs/handoffs/codex-hero-systema-assembly.md": "2fc80f1e7d0c6a2de29463fe18c0cf0878a3a15d1ec35b05a100f02febc62c00"
+  },
+  "concurrentChangesObservedNotEdited": [
+    "docs/evidence/home03/desktop-mid.jpg",
+    "docs/evidence/home03/desktop-end.jpg",
+    "docs/THIRD-PARTY-NOTICES.md",
+    "docs/HOME-IMPLEMENTATION.md",
+    "styles/skew-glass-card.css",
+    "docs/evidence/home03/no-js.json",
+    "styles/services-section.css",
+    "styles/design-tokens.css",
+    "docs/evidence/home03/mobile-320.jpg",
+    "docs/evidence/home03/no-js.jpg",
+    "docs/evidence/home03/mobile-end.jpg",
+    "components/ui/HorizontalScrollSection.tsx",
+    "docs/AGENT-HANDOFF.md",
+    "docs/evidence/home03/desktop-final.jpg"
+  ],
+  "protectedExistingCount": 66,
+  "protectedExistingDifferences": [],
+  "environmentFilesExcluded": true
+}
