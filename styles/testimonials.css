@@ -1,0 +1,360 @@
+/* FLX-HOME-06 — Testimonials ("QUEM CAMINHA COM A GENTE").
+   - Desktop/Tablet (> 760px): WebGL2 wide-lens 3D ring stage (WarpCarousel / Louis Studios) with
+     curved chromatic side wings, 15s autoplay, top-right FLUXO Systema negative-space corner bite,
+     and 1000x1500 portrait standing directly inside the main container.
+   - Mobile (<= 760px): Responsive stacked Mineral Glass card with identical FLUXO corner bite
+     and direct bottom-anchored 1000x1500 portrait. */
+
+.flow-testimonials {
+  position: relative;
+  overflow: clip;
+  border-top-color: color-mix(in srgb, var(--fluxo-silver) 14%, transparent);
+  background: var(--fluxo-obsidian);
+}
+
+.flow-testimonials .flow-section__header {
+  position: relative;
+  z-index: 3;
+  max-width: 760px;
+  margin-inline: auto;
+  margin-bottom: var(--fluxo-space-2);
+  text-align: center;
+}
+
+.flow-testimonials .flow-eyebrow {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.flow-testimonials .flow-section__intro {
+  max-width: 580px;
+  margin-inline: auto;
+}
+
+/* Full-bleed carousel stage spanning 100vw so warped side wings flow continuously to screen edges */
+.testimonial-carousel {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  isolation: isolate;
+}
+
+.testimonial-carousel__viewport {
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.testimonial-carousel__desktop-stage {
+  width: 100%;
+  margin-block: clamp(-36px, -2.6vw, -18px);
+}
+
+.testimonial-warp-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 720 / 410;
+  min-height: 400px;
+  overflow: hidden;
+  background: var(--fluxo-obsidian);
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+}
+
+.testimonial-warp-stage:active {
+  cursor: grabbing;
+}
+
+.testimonial-warp-stage__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.testimonial-carousel__mobile-stage {
+  display: none;
+  padding-inline: var(--fluxo-gutter);
+  touch-action: pan-y;
+}
+
+/* Side arrow buttons straddling the exact 412 / 720 (57.222%) center card edges */
+.testimonial-carousel__arrows {
+  position: absolute;
+  inset: 0;
+  width: calc(57.222% + 48px);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.testimonial-carousel__arrow {
+  pointer-events: auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--fluxo-mint) 40%, rgb(163 179 185 / 0.25));
+  background: rgb(11 20 27 / 0.86);
+  color: var(--fluxo-white);
+  box-shadow:
+    0 12px 28px rgb(0 0 0 / 0.56),
+    inset 0 1px 0 rgb(241 245 242 / 0.16);
+  cursor: pointer;
+  transition:
+    background-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    transform var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    box-shadow var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .testimonial-carousel__arrow {
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+}
+
+.testimonial-carousel__arrow:hover {
+  background: var(--fluxo-mint);
+  border-color: var(--fluxo-mint);
+  color: var(--fluxo-obsidian);
+  transform: scale(1.06);
+  box-shadow:
+    0 0 0 5px color-mix(in srgb, var(--fluxo-mint) 18%, transparent),
+    0 14px 30px rgb(0 0 0 / 0.5);
+}
+
+/* Numbered pagination pills below the featured container (01, 02, 03...) */
+.testimonial-carousel__pagination {
+  position: relative;
+  z-index: 2;
+  margin-top: clamp(16px, 2vw, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--fluxo-space-3);
+}
+
+.testimonial-carousel__dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--fluxo-silver) 24%, transparent);
+  background: rgb(23 79 88 / 0.22);
+  color: var(--fluxo-silver);
+  font-family: var(--fluxo-font-body);
+  font-size: 12px;
+  font-weight: var(--fluxo-weight-interface);
+  font-variant-numeric: tabular-nums;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition:
+    background-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    box-shadow var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.testimonial-carousel__dot:hover {
+  color: var(--fluxo-white);
+  border-color: color-mix(in srgb, var(--fluxo-mint) 48%, transparent);
+}
+
+.testimonial-carousel__dot[aria-current="true"] {
+  background: var(--fluxo-mint);
+  border-color: var(--fluxo-mint);
+  color: var(--fluxo-obsidian);
+  font-weight: var(--fluxo-weight-display);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--fluxo-mint) 18%, transparent);
+}
+
+/* Standalone & Mobile HTML TestimonialCard (with FLUXO corner bite + direct portrait, zero inner box) */
+.testimonial-card {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  margin: 0;
+  padding: clamp(28px, 4vw, 48px) clamp(28px, 4vw, 48px) 0;
+  border-radius: calc(var(--fluxo-radius-surface) + 6px);
+  border: 1px solid color-mix(in srgb, var(--fluxo-silver) 22%, transparent);
+  background:
+    radial-gradient(circle at 76% 52%, color-mix(in srgb, var(--fluxo-teal) 18%, transparent) 0%, transparent 52%),
+    linear-gradient(
+      140deg,
+      rgb(25 88 98 / 0.56) 0%,
+      rgb(13 31 39 / 0.92) 48%,
+      rgb(11 20 27 / 0.96) 100%
+    );
+  box-shadow:
+    0 28px 72px -20px rgb(0 0 0 / 0.68),
+    inset 0 1px 0 rgb(241 245 242 / 0.14);
+  overflow: hidden;
+  display: flex;
+}
+
+.testimonial-card__mask-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.testimonial-card__body {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(200px, 280px);
+  align-items: end;
+  gap: clamp(24px, 3.6vw, 48px);
+}
+
+.testimonial-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding-bottom: clamp(28px, 4vw, 48px);
+}
+
+.testimonial-card__quote-mark {
+  color: var(--fluxo-mint);
+  width: 36px;
+  height: auto;
+  margin-bottom: var(--fluxo-space-6);
+  filter: drop-shadow(0 6px 20px rgb(102 226 197 / 0.24));
+}
+
+.testimonial-card__quote {
+  margin: 0 0 var(--fluxo-space-6);
+}
+
+.testimonial-card__quote p {
+  margin: 0;
+  color: var(--fluxo-white);
+  font-size: clamp(17px, 1.65vw, 22px);
+  line-height: 1.56;
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+
+.testimonial-card__author {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: var(--fluxo-space-4);
+  border-top: 1px solid color-mix(in srgb, var(--fluxo-silver) 18%, transparent);
+  min-width: min(100%, 240px);
+}
+
+.testimonial-card__name {
+  color: var(--fluxo-white);
+  font-size: 18px;
+  font-weight: var(--fluxo-weight-display);
+  letter-spacing: -0.025em;
+}
+
+.testimonial-card__role {
+  color: var(--fluxo-silver);
+  font-size: var(--fluxo-text-small);
+}
+
+/* Direct person portrait on the card floor — NO box, NO border, NO sub-container */
+.testimonial-card__media {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.testimonial-card__person {
+  position: relative;
+  width: min(240px, 64vw);
+  aspect-ratio: 2 / 3;
+}
+
+.testimonial-card__person img {
+  object-fit: cover;
+}
+
+.testimonial-card__person-placeholder {
+  width: min(200px, 54vw);
+  aspect-ratio: 2 / 3;
+  display: grid;
+  place-items: center;
+}
+
+.testimonial-card__initials {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--fluxo-mint) 36%, transparent);
+  background: rgb(11 20 27 / 0.45);
+  color: var(--fluxo-mint);
+  font-size: 20px;
+  font-weight: var(--fluxo-weight-display);
+}
+
+/* Mobile <= 760px: switch to crisp native stacked card + controls below */
+@media (max-width: 760px) {
+  .testimonial-carousel__desktop-stage {
+    display: none;
+  }
+
+  .testimonial-carousel__mobile-stage {
+    display: block;
+  }
+
+  .testimonial-card {
+    padding: var(--fluxo-space-6) var(--fluxo-space-6) 0;
+    border-radius: var(--fluxo-radius-surface);
+  }
+
+  .testimonial-card__body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--fluxo-space-4);
+  }
+
+  .testimonial-card__content {
+    padding-right: var(--fluxo-space-6);
+    padding-bottom: var(--fluxo-space-2);
+  }
+
+  .testimonial-carousel__arrows {
+    position: static;
+    width: auto;
+    margin-top: var(--fluxo-space-6);
+    justify-content: center;
+    gap: var(--fluxo-space-4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-carousel__arrow,
+  .testimonial-carousel__dot {
+    transition: none !important;
+  }
+
+  .testimonial-carousel__arrow:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .testimonial-carousel__arrow {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
