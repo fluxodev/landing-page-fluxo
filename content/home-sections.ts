@@ -49,13 +49,19 @@ export const homeSectionCopy = {
   reviews: { eyebrow: "QUEM CAMINHA COM A GENTE", title: "Evolução também se constrói em parceria." },
   roadmap: { eyebrow: "UM CAMINHO COMPARTILHADO", title: "Código é só uma parte do trabalho.", intro: "Construímos com propósito para crescer com robustez." },
   faq: { eyebrow: "ANTES DO PRÓXIMO PASSO", title: "Perguntas que abrem caminhos." },
-  contact: { eyebrow: "O PRÓXIMO MOVIMENTO", title: "Uma conversa de 30 minutos pode destravar a operação do seu negócio.", text: "Vamos entender o que limita sua operação hoje e explorar o próximo passo, juntos." },
+  contact: { eyebrow: "O PRÓXIMO MOVIMENTO", title: "Uma conversa de 30 minutos pode destravar a operação do seu negócio.", text: "Vamos entender o que limita sua operação hoje e explorar o próximo passo, juntos.", cta: "Converse com um especialista", ctaHint: "abre o WhatsApp em nova aba" },
   carousel: { previous: "Item anterior", next: "Próximo item", position: "Posição no carrossel" },
   solutionCta: "Conversar sobre esta solução",
   caseFields: [["context", "Contexto"], ["challenge", "Desafio"], ["solution", "Solução construída"], ["value", "Valor percebido"]] as const,
   caseCta: "Conversar sobre um desafio parecido",
   preview: { label: "Prévia editorial — conteúdo em revisão", caseNote: "Empresas apresentadas de forma resumida. Detalhes serão trabalhados posteriormente.", reviewsNote: "O carrossel está preparado para receber depoimentos com autoria e autorização validadas.", partnersNote: "Empresas indicadas pelo responsável da FLUXO. Logotipos oficiais serão incorporados quando os arquivos forem fornecidos." },
 } as const;
+
+/** WhatsApp channel of the "Converse com um especialista" CTA: (19) 92003-6598. */
+export const conversationWhatsApp = { phone: "5519920036598", message: "Olá! Quero conversar com um especialista da FLUXO." } as const;
+export function whatsappUrl({ phone, message }: { phone: string; message?: string }) {
+  return `https://wa.me/${phone}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
+}
 
 export const homeFooter = {
   navigationLabel: "Navegação do rodapé",

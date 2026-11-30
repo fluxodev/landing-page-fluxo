@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import clsx from "clsx";
 import type { ReactNode } from "react";
@@ -12,15 +12,19 @@ interface ButtonProps {
   tone?: "default" | "mineral";
   type?: "button" | "submit";
   disabled?: boolean;
+  /** Decorative leading icon (the label remains the accessible name). */
+  icon?: ReactNode;
+  /** Opens http(s) destinations in a new tab without leaking the opener. */
+  external?: boolean;
 }
 
-export default function Button({ children, href, onClick, variant = "default", className, tone = "default", type = "button", disabled = false }: ButtonProps) {
+export default function Button({ children, href, onClick, variant = "default", className, tone = "default", type = "button", disabled = false, icon, external = false }: ButtonProps) {
   const classes = clsx(tone === "mineral" ? "mineral-button" : "flux-button",
     tone === "mineral" ? (variant === "secondary" && "mineral-button--secondary") : (variant === "secondary" ? "flux-button-secondary" : "flux-button-primary"), className);
-  const content = <><span>{children}</span>{variant === "arrow" && <ArrowUpRight aria-hidden="true" size={18} />}</>;
+  const content = <><span className={icon ? "button-label--icon" : undefined}>{icon}{children}</span>{variant === "arrow" && <ArrowUpRight aria-hidden="true" size={18} />}</>;
 
   if (href) {
-    if (/^(mailto:|tel:|https?:)/.test(href)) return <a href={href} className={classes}>{content}</a>;
+    if (/^(mailto:|tel:|https?:)/.test(href)) return <a href={href} className={classes} {...(external && { target: "_blank", rel: "noopener noreferrer" })}>{content}</a>;
     return <Link href={href} className={classes}>{content}</Link>;
   }
   return <button type={type} disabled={disabled} onClick={onClick} className={classes}>{content}</button>;

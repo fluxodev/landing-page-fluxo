@@ -1,0 +1,19 @@
+/* Reusable photo mask + hairline contour of the FLUXO symbol (first consumer: ConversationCtaSection). */
+.logo-fragment { position: relative; width: 100%; transition: translate 450ms var(--fluxo-ease-interface); }
+.logo-fragment__defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.logo-fragment__photo { position: absolute; inset: 0; overflow: hidden; background: var(--fluxo-deep); }
+.logo-fragment__photo img { object-fit: cover; filter: saturate(.84) contrast(1.03) brightness(.94); transition: scale 700ms var(--fluxo-ease-interface), filter 450ms var(--fluxo-ease-interface); }
+/* Mineral wash keeps four unrelated event photos inside the palette. */
+.logo-fragment__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(145deg, color-mix(in srgb, var(--fluxo-deep) 26%, transparent), color-mix(in srgb, var(--fluxo-obsidian) 38%, transparent)); transition: opacity 450ms var(--fluxo-ease-interface); }
+.logo-fragment__edge { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.logo-fragment__edge path { stroke: color-mix(in srgb, var(--fluxo-mint) 72%, transparent); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.logo-outline { overflow: visible; }
+.logo-outline path { stroke: color-mix(in srgb, var(--fluxo-mint) 58%, transparent); stroke-width: var(--logo-outline-width, 1.1); }
+@media (hover: hover) {
+  .logo-fragment:hover { translate: 0 -5px; }
+  .logo-fragment:hover img { scale: 1.06; filter: saturate(1) contrast(1.03) brightness(1); }
+  .logo-fragment:hover .logo-fragment__photo::after { opacity: .4; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-fragment, .logo-fragment__photo img, .logo-fragment__photo::after { transition: none; }
+}
