@@ -8,8 +8,10 @@ import "@/styles/spotlight-card.css";
 export interface SpotlightCardProps {
   children: ReactNode;
   className?: string;
-  variant?: "obsidian" | "deep" | "white";
+  variant?: "obsidian" | "deep" | "white" | "form" | "paper";
   size?: "default" | "compact";
+  /** Subtle ambient highlight when reached/selected by scroll or state. */
+  active?: boolean;
   /** Multiplier from 0 to 1. Defaults to the shared design token. */
   intensity?: number;
   /** Spotlight radius in CSS pixels. Layout controls the card's dimensions. */
@@ -18,7 +20,7 @@ export interface SpotlightCardProps {
 }
 
 /** Local coordinates drive surface, masked border and diffused outer light together. */
-export default function SpotlightCard({ children, className = "", variant = "obsidian", size = "default", intensity, spotlightSize, enabled = true }: SpotlightCardProps) {
+export default function SpotlightCard({ children, className = "", variant = "obsidian", size = "default", active, intensity, spotlightSize, enabled = true }: SpotlightCardProps) {
   function syncPointer(event: PointerEvent<HTMLDivElement>) {
     const host = event.currentTarget;
     if (!enabled || event.pointerType === "touch" || window.matchMedia("(prefers-reduced-motion: reduce), (hover: none)").matches) return;
@@ -34,7 +36,7 @@ export default function SpotlightCard({ children, className = "", variant = "obs
     ...(intensity !== undefined && Number.isFinite(intensity) ? { "--spotlight-intensity": Math.max(0, Math.min(1, intensity)) } : {}),
     ...(spotlightSize !== undefined && Number.isFinite(spotlightSize) ? { "--spotlight-size": `${Math.max(1, spotlightSize)}px` } : {}),
   } as CSSProperties;
-  return <div className={`mineral-spotlight mineral-spotlight--${variant}${size === "compact" ? " mineral-spotlight--compact" : ""}${className ? ` ${className}` : ""}`} style={style} data-spotlight-enabled={enabled}
+  return <div className={`mineral-spotlight mineral-spotlight--${variant}${size === "compact" ? " mineral-spotlight--compact" : ""}${className ? ` ${className}` : ""}`} style={style} data-spotlight-enabled={enabled} data-active={active !== undefined ? String(active) : undefined}
     onPointerEnter={syncPointer} onPointerMove={syncPointer} onPointerLeave={resetPointer} onPointerCancel={resetPointer}>
     <span className="mineral-spotlight__halo" aria-hidden="true" />
     <div className="mineral-spotlight__content">{children}</div>

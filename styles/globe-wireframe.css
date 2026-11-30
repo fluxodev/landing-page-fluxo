@@ -1,0 +1,26 @@
+/* Shared Mineral Glass orthographic wireframe globe.
+ * Independent from forms and institutional copy; consumes official Mineral Flow tokens. */
+
+.mineral-globe {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.mineral-globe__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  touch-action: pan-y;
+}
+
+.mineral-globe--interactive .mineral-globe__svg {
+  cursor: grab;
+}
+
+.mineral-globe--dragging .mineral-globe__svg {
+  cursor: grabbing;
+}

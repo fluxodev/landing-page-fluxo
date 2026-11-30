@@ -19,9 +19,33 @@
   color: var(--spotlight-ink);
   box-shadow: var(--fluxo-shadow-glass);
   backdrop-filter: blur(var(--fluxo-blur));
+  transition:
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    box-shadow var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    background var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+.mineral-spotlight[data-active="true"] {
+  border-color: color-mix(in srgb, var(--fluxo-mint) 36%, rgb(163 179 185 / .24));
+  background: var(--fluxo-spotlight-surface-deep);
+  background-color: var(--fluxo-obsidian);
+  box-shadow: var(--fluxo-shadow-glass), 0 0 28px color-mix(in srgb, var(--fluxo-teal) 10%, transparent);
 }
 .mineral-spotlight--deep { --spotlight-base: var(--fluxo-spotlight-surface-deep); }
 .mineral-spotlight--white { --spotlight-base: var(--fluxo-spotlight-surface-mist); }
+.mineral-spotlight--paper { --spotlight-base: var(--fluxo-white); --spotlight-ink: var(--fluxo-obsidian); --spotlight-muted: var(--fluxo-deep); background-color:var(--fluxo-surface-paper); border:var(--fluxo-border-glass-light); box-shadow:var(--fluxo-shadow-glass-light); }
+.mineral-spotlight--form {
+  --spotlight-base: linear-gradient(155deg, rgb(23 79 88 / .22) 0%, rgb(11 20 27 / .84) 54%, rgb(11 20 27 / .92) 100%);
+  --spotlight-intensity: .32;
+  --spotlight-radius: var(--spotlight-size, 320px);
+  box-shadow: var(--fluxo-shadow-glass), inset 0 1px 0 rgb(241 245 242 / .07);
+}
+.mineral-spotlight--form:focus-within {
+  --spotlight-opacity: 0;
+  border-color: color-mix(in srgb, var(--fluxo-silver) 30%, transparent);
+}
+.mineral-spotlight--form .mineral-spotlight__halo {
+  filter: blur(14px);
+}
 .mineral-spotlight--compact {
   --spotlight-radius: var(--spotlight-size, var(--fluxo-spotlight-compact-size));
   border-radius: var(--fluxo-spotlight-compact-radius);
@@ -69,5 +93,5 @@
 }
 @media (prefers-reduced-motion: reduce), (hover: none), (pointer: coarse) {
   .mineral-spotlight { --spotlight-opacity: 0; }
-  .mineral-spotlight::before, .mineral-spotlight::after, .mineral-spotlight__halo { transition: none; }
+  .mineral-spotlight, .mineral-spotlight::before, .mineral-spotlight::after, .mineral-spotlight__halo { transition: none; }
 }

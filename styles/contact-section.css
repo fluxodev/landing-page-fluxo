@@ -1,0 +1,532 @@
+/* FLX-HOME-09 — Contact With Globe section (#contato).
+ * Consumes official Mineral Flow tokens (--fluxo-*) and preserves dark Obsidian continuity. */
+
+.flow-contact-globe {
+  background: var(--fluxo-obsidian);
+  border-top-color: color-mix(in srgb, var(--fluxo-silver) 16%, transparent);
+  scroll-margin-top: 112px;
+}
+
+.flow-contact-globe__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--fluxo-space-4);
+  max-width: 820px;
+  margin: 0 auto clamp(44px, 5vw, 68px);
+}
+
+.flow-contact-globe__eyebrow {
+  padding-block: 7px;
+  padding-inline: 16px;
+  font-size: 11px;
+  font-weight: var(--fluxo-weight-display);
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--fluxo-mint);
+  border-color: color-mix(in srgb, var(--fluxo-mint) 32%, transparent);
+}
+
+.flow-contact-globe__title {
+  margin: var(--fluxo-space-1) 0 0;
+  font-size: clamp(34px, 4.3vw, 56px);
+  font-weight: var(--fluxo-weight-display);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  color: var(--fluxo-white);
+  max-width: 19ch;
+  text-wrap: balance;
+}
+
+.flow-contact-globe__title em {
+  font-style: normal;
+  color: var(--fluxo-mint);
+}
+
+.flow-contact-globe__intro {
+  margin: var(--fluxo-space-1) 0 0;
+  max-width: 54ch;
+  color: var(--fluxo-silver);
+  font-size: var(--fluxo-text-body);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+/* ~45% left column (0.82fr) / ~55% right column (1fr) */
+.flow-contact-globe__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "info form"
+    "globe form";
+  column-gap: clamp(32px, 4.8vw, 72px);
+  row-gap: var(--fluxo-space-6);
+  align-items: start;
+  max-width: 1220px;
+  margin-inline: auto;
+}
+
+.flow-contact-globe__info {
+  grid-area: info;
+  display: flex;
+  flex-direction: column;
+  gap: var(--fluxo-space-6);
+  min-width: 0;
+  padding-top: var(--fluxo-space-2);
+}
+
+.flow-contact-globe__lead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fluxo-space-3);
+}
+
+.flow-contact-globe__lead h3 {
+  margin: 0;
+  font-size: clamp(22px, 2vw, 26px);
+  font-weight: var(--fluxo-weight-display);
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  color: var(--fluxo-white);
+}
+
+.flow-contact-globe__lead p {
+  margin: 0;
+  max-width: 40ch;
+  color: var(--fluxo-silver);
+  font-size: 15px;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+/* Commercial Contact Channels */
+.flow-contact-channels {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--fluxo-space-3);
+}
+
+.flow-contact-channels__item {
+  min-width: 0;
+}
+
+.flow-contact-channels__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--fluxo-space-3);
+  padding: 6px 14px 6px 6px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  color: var(--fluxo-silver);
+  text-decoration: none;
+  transition:
+    color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    background-color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.flow-contact-channels__link:hover {
+  color: var(--fluxo-white);
+  background: color-mix(in srgb, var(--fluxo-deep) 20%, transparent);
+  border-color: color-mix(in srgb, var(--fluxo-mint) 26%, transparent);
+}
+
+.flow-contact-channels__icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--fluxo-deep) 28%, var(--fluxo-obsidian));
+  border: var(--fluxo-border-glass);
+  color: var(--fluxo-mint);
+  box-shadow: inset 0 1px 0 rgb(241 245 242 / 0.08);
+  transition:
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    background-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.flow-contact-channels__link:hover .flow-contact-channels__icon {
+  background: color-mix(in srgb, var(--fluxo-mint) 16%, var(--fluxo-obsidian));
+  border-color: color-mix(in srgb, var(--fluxo-mint) 48%, transparent);
+}
+
+.flow-contact-channels__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.flow-contact-channels__label {
+  font-size: 11px;
+  font-weight: var(--fluxo-weight-interface);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fluxo-silver);
+}
+
+.flow-contact-channels__value {
+  font-size: 15px;
+  font-weight: var(--fluxo-weight-interface);
+  color: var(--fluxo-white);
+  letter-spacing: -0.01em;
+}
+
+/* Globe Stage & Bottom Horizon Fade */
+.flow-contact-globe__stage {
+  grid-area: globe;
+  position: relative;
+  width: 100%;
+  max-width: 490px;
+  height: clamp(280px, 30vw, 376px);
+  overflow: hidden;
+  align-self: start;
+  margin-top: var(--fluxo-space-2);
+}
+
+.flow-contact-globe__globe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100%;
+  -webkit-mask-image: linear-gradient(to bottom, #000 42%, rgb(0 0 0 / 0.65) 72%, transparent 98%);
+  mask-image: linear-gradient(to bottom, #000 42%, rgb(0 0 0 / 0.65) 72%, transparent 98%);
+}
+
+.flow-contact-globe__fade {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 52%;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    var(--fluxo-obsidian) 4%,
+    rgb(11 20 27 / 0.82) 38%,
+    transparent 100%
+  );
+}
+
+/* Right Column — Mineral Glass Form Surface */
+.flow-contact-globe__form-col {
+  grid-area: form;
+  min-width: 0;
+  width: 100%;
+}
+
+.flow-contact-globe__surface {
+  width: 100%;
+}
+
+.mineral-form {
+  padding: clamp(24px, 3vw, 36px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--fluxo-space-6);
+  min-width: 0;
+}
+
+.mineral-form__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fluxo-space-1);
+}
+
+.mineral-form__title {
+  margin: 0;
+  font-size: clamp(20px, 1.8vw, 24px);
+  font-weight: var(--fluxo-weight-display);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--fluxo-white);
+}
+
+.mineral-form__subtitle {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--fluxo-silver);
+}
+
+.mineral-form__dots {
+  width: 100%;
+  height: 10px;
+  flex-shrink: 0;
+  color: rgb(163 179 185 / 0.34);
+  background-image: radial-gradient(circle, currentColor 0.9px, transparent 0.9px);
+  background-size: 7px 100%;
+  background-repeat: repeat-x;
+  background-position: center;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+
+.mineral-form__fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mineral-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.mineral-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mineral-field label {
+  font-size: 12px;
+  font-weight: var(--fluxo-weight-interface);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fluxo-silver);
+  line-height: 1.3;
+}
+
+.mineral-field__req {
+  color: var(--fluxo-mint);
+}
+
+.mineral-field input,
+.mineral-field select,
+.mineral-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--fluxo-silver) 22%, transparent);
+  background: rgb(11 20 27 / 0.72);
+  color: var(--fluxo-white);
+  font-family: var(--fluxo-font-body);
+  font-size: 15px;
+  line-height: 1.45;
+  color-scheme: dark;
+  transition:
+    border-color var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    box-shadow var(--fluxo-duration-interface) var(--fluxo-ease-interface),
+    background-color var(--fluxo-duration-interface) var(--fluxo-ease-interface);
+}
+
+.mineral-field input::placeholder,
+.mineral-field textarea::placeholder {
+  color: color-mix(in srgb, var(--fluxo-silver) 62%, transparent);
+}
+
+.mineral-field input:hover:not(:disabled),
+.mineral-field select:hover:not(:disabled),
+.mineral-field textarea:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--fluxo-silver) 38%, transparent);
+}
+
+.mineral-field input:focus,
+.mineral-field select:focus,
+.mineral-field textarea:focus {
+  outline: none;
+  border-color: var(--fluxo-mint);
+  background: rgb(11 20 27 / 0.88);
+  box-shadow: 0 0 0 3px rgb(102 226 197 / 0.14);
+}
+
+.mineral-field [aria-invalid="true"] {
+  border-color: color-mix(in srgb, var(--fluxo-mint) 46%, var(--fluxo-white));
+}
+
+.mineral-field select {
+  cursor: pointer;
+}
+
+.mineral-field select option {
+  background-color: var(--fluxo-obsidian);
+  color: var(--fluxo-white);
+}
+
+.mineral-field textarea {
+  min-height: 118px;
+  resize: vertical;
+}
+
+.mineral-field__error {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--fluxo-white);
+  padding-left: 10px;
+  border-left: 2px solid var(--fluxo-mint);
+}
+
+.mineral-form__footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 2px;
+}
+
+.mineral-form__privacy {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--fluxo-silver);
+}
+
+.mineral-form__submit {
+  min-height: 50px;
+}
+
+/* Status & Feedback Banner */
+.mineral-form__status {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fluxo-space-3);
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--fluxo-white);
+}
+
+.mineral-form__status:empty {
+  display: none;
+}
+
+.mineral-form__status:focus {
+  outline: none;
+}
+
+.mineral-form__status--sending {
+  padding: 12px 14px;
+  border: var(--fluxo-border-glass);
+  background: rgb(23 79 88 / 0.18);
+  color: var(--fluxo-silver);
+}
+
+.mineral-form__status--success {
+  padding: 14px 16px;
+  border: 1px solid color-mix(in srgb, var(--fluxo-mint) 44%, transparent);
+  background: color-mix(in srgb, var(--fluxo-mint) 10%, var(--fluxo-obsidian));
+  color: var(--fluxo-white);
+}
+
+.mineral-form__status--success .mineral-form__status-icon {
+  color: var(--fluxo-mint);
+}
+
+.mineral-form__status--error {
+  padding: 14px 16px;
+  border: 1px solid color-mix(in srgb, var(--fluxo-silver) 38%, transparent);
+  background: color-mix(in srgb, var(--fluxo-deep) 24%, var(--fluxo-obsidian));
+  color: var(--fluxo-white);
+}
+
+.mineral-form__status--error .mineral-form__status-icon {
+  color: var(--fluxo-mint);
+}
+
+.mineral-form__status-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.mineral-form__status-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.mineral-form__whatsapp-fallback {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-left: 28px;
+  font-size: var(--fluxo-text-small);
+  font-weight: var(--fluxo-weight-interface);
+  color: var(--fluxo-mint);
+  text-decoration: none;
+}
+
+.mineral-form__whatsapp-fallback:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Tablet: preserve two columns when space allows, scale globe & spacing */
+@media (max-width: 1100px) {
+  .flow-contact-globe__grid {
+    grid-template-columns: minmax(250px, 0.78fr) minmax(0, 1fr);
+    column-gap: clamp(24px, 3vw, 36px);
+  }
+
+  .flow-contact-globe__stage {
+    height: clamp(210px, 27vw, 270px);
+  }
+
+  .mineral-form__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
+/* Mobile: Headline -> Channels -> Form -> Globe below form so conversion is never delayed */
+@media (max-width: 759px) {
+  .flow-contact-globe__header {
+    margin-bottom: var(--fluxo-space-8);
+  }
+
+  .flow-contact-globe__grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "info"
+      "form"
+      "globe";
+    row-gap: var(--fluxo-space-8);
+  }
+
+  .flow-contact-globe__info {
+    padding-top: 0;
+  }
+
+  .mineral-form {
+    padding: 22px 20px;
+  }
+
+  .mineral-form__submit {
+    width: 100%;
+  }
+
+  .flow-contact-globe__stage {
+    justify-self: center;
+    max-width: 360px;
+    height: clamp(190px, 52vw, 236px);
+    margin-top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-contact-channels__link,
+  .flow-contact-channels__icon,
+  .mineral-field input,
+  .mineral-field select,
+  .mineral-field textarea {
+    transition: none !important;
+  }
+}
