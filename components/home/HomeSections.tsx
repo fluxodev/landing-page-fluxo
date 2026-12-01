@@ -20,16 +20,17 @@ export interface HomeSectionsProps { stage?: PublicationStage }
 /** Server composition. Preview placeholders describe editorial slots, never case facts. */
 export default function HomeSections({ stage = "published" }: HomeSectionsProps) {
   const solutions = visibleSection(acceleration, stage);
+  const companies = getCompanyExperiences(stage);
   const process = visibleSection(methodology, stage);
   const faq = getHomeFaq(stage);
   const primaryCta = ctas.find((item) => item.id === finalCta.primaryCtaId && isVisible(item.status, stage));
   return <div className="flow-sections">
     {isVisible(copy.partners.status, stage) && <SectionShell id="parceiros" tone="light" className="flow-partners">
       <SectionHeader id="parceiros" {...copy.partners} />
-      <div className="flow-partners__composition">
-        <div className="flow-companies-wheel">
-          <CompanyCloud items={getCompanyExperiences(stage)} stage={stage} />
-        </div>
+      <div className={`flow-partners__composition${companies.length ? "" : " flow-partners__composition--metrics-only"}`}>
+        {companies.length > 0 && <div className="flow-companies-wheel">
+          <CompanyCloud items={companies} stage={stage} />
+        </div>}
         <ImpactMetrics items={getImpactMetrics(stage)} />
       </div>
     </SectionShell>}

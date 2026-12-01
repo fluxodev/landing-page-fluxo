@@ -29,6 +29,18 @@ export const signature = {
   text: "Ideias em movimento. Negócios em evolução.",
 } as const satisfies Reviewable & { text: string };
 
+/** Abertura cinematográfica institucional Systema Genesis (FLX-HOME-00). */
+export const systemaGenesis = {
+  status: "approved",
+  message: "Tudo começa com uma ideia.",
+  skipLabel: "Acessar o site",
+  skipAriaLabel: "Pular abertura e ir diretamente para o conteúdo",
+} as const satisfies Reviewable & {
+  message: string;
+  skipLabel: string;
+  skipAriaLabel: string;
+};
+
 export const ctas: Cta[] = [
   {
     id: "talk-to-fluxo",
@@ -146,42 +158,42 @@ export const appliedExperience: ContentSection = {
 /** Metodologia (docs/CONTENT-STRATEGY.md §3.7). A ordem do array é a ordem das etapas. */
 export const methodology: ContentSection<MethodologyStep> = {
   id: "methodology",
-  status: "proposed",
+  status: "approved",
   title: "Processo claro, do diagnóstico à evolução em uso.",
   intro:
     "Você acompanha as decisões técnicas e valida entregas concretas ao longo do projeto, sem caixas-pretas.",
   items: [
     {
       id: "immersion-discovery",
-      status: "proposed",
+      status: "approved",
       icon: "Search",
       title: "Imersão e descoberta",
       text: "Antes de escrever a primeira linha de código, buscamos compreender seu negócio, seus processos e os desafios que precisam ser resolvidos. A tecnologia começa pelo entendimento do problema.",
     },
     {
       id: "strategy-design",
-      status: "proposed",
+      status: "approved",
       icon: "PenTool",
       title: "Estratégia e design",
       text: "Transformamos necessidades em um plano de execução, definindo prioridades, arquitetura, funcionalidades e experiências alinhadas aos objetivos do negócio.",
     },
     {
       id: "development",
-      status: "proposed",
+      status: "approved",
       icon: "Code2",
       title: "Desenvolvimento",
       text: "Construímos soluções com propósito, qualidade de engenharia e transparência, permitindo que você acompanhe a evolução do seu projeto ao longo do desenvolvimento.",
     },
     {
       id: "validation-deployment",
-      status: "proposed",
+      status: "approved",
       icon: "Rocket",
       title: "Validação e implantação",
       text: "Validamos funcionalidades, segurança, desempenho e experiência de uso, preparando a solução para sua implantação e operação.",
     },
     {
       id: "continuous-evolution",
-      status: "proposed",
+      status: "approved",
       icon: "TrendingUp",
       title: "Evolução contínua",
       text: "O lançamento não precisa ser o fim da jornada. Planejamos a evolução da tecnologia para acompanhar novas necessidades, oportunidades e o crescimento do negócio.",
@@ -224,7 +236,7 @@ export const differentiators: ContentSection = {
 
 /** CTA final da homepage (docs/CONTENT-STRATEGY.md §3.10). */
 export const finalCta = {
-  status: "proposed",
+  status: "approved",
   title: "Tem um processo para destravar ou um produto para construir?",
   text: "Conte o cenário atual da sua empresa. A primeira conversa serve para entender o desafio técnico e avaliar o caminho mais adequado.",
   primaryCtaId: "talk-to-fluxo",

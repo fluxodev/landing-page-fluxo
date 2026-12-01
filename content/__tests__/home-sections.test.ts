@@ -5,8 +5,8 @@ import { projects } from "../projects";
 import { visibleSection } from "../selectors";
 import type { Project } from "../types";
 
-test("a nova proposta mantém as seis soluções fora de published", () => {
-  assert.equal(visibleSection(acceleration), null);
+test("as seis soluções aprovadas aparecem em published", () => {
+  assert.equal(visibleSection(acceleration)?.items.length, 6);
   assert.equal(visibleSection(acceleration, "preview")?.items.length, 6);
   assert.deepEqual(homePartners.map((item) => item.name), ["Korus", "UNE", "Zions Vision", "Alfa Tabelas"]);
 });

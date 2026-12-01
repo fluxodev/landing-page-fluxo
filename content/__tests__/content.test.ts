@@ -132,15 +132,14 @@ test("published expõe apenas aprovado; preview adiciona propostas; pendentes nu
   assert.ok(dp && !dp.applications.some((a) => /móveis/i.test(a.text)));
   assert.ok(!JSON.stringify(preview).match(/automação assistida por IA/i));
 
-  assert.deepEqual(getFaq("published"), []);
+  assert.equal(getFaq("published").length, 9);
   const previewFaq = getFaq("preview");
   assert.ok(previewFaq.length > 0);
   assert.ok(!previewFaq.some((f) => f.id === "faq-intellectual-property"));
   assert.equal(faqItems.find((f) => f.id === "faq-intellectual-property")?.status, "pending");
   for (const id of ["faq-ai-agents", "faq-custom-erp", "faq-apps-platforms", "faq-budget", "faq-maintenance"]) {
     const item = faqItems.find((f) => f.id === id);
-    assert.equal(item?.status, "proposed", `${id} deve ficar restrito à prévia até aprovação`);
-    assert.ok(item?.pendingDecision && item.pendingDecision.length > 10, `${id} deve registrar pendingDecision`);
+    assert.equal(item?.status, "approved", `${id} foi aprovado para publicação`);
   }
   for (const item of faqItems) {
     assert.doesNotMatch(item.answer, /[—–]/, `${item.id} não deve conter travessões na resposta`);
@@ -185,11 +184,11 @@ test("seções da home: apresentação, problemas, metodologia, diferenciais e q
     methodology.items.map((item) => item.icon),
     ["Search", "PenTool", "Code2", "Rocket", "TrendingUp"],
   );
-  assert.ok(methodology.items.every((item) => item.status === "proposed"));
+  assert.ok(methodology.items.every((item) => item.status === "approved"));
   assert.equal(differentiators.items.length, 4);
   assert.equal(visibleSection(businessProblems, "published"), null);
   assert.equal(visibleSection(businessProblems, "preview")?.items.length, 4);
-  assert.equal(visibleSection(methodology, "published"), null);
+  assert.equal(visibleSection(methodology, "published")?.items.length, 5);
   assert.equal(visibleSection(methodology, "preview")?.items.length, 5);
   assert.equal(visibleSection(appliedExperience, "preview"), null);
 });
@@ -231,7 +230,7 @@ test("projeto só é público com autorização registrada e status visível", a
 test("auditoria lista pendências com decisão e inclui Alfa Tabelas", () => {
   const pending = getPendingReview();
   assert.ok(pending.some((p) => p.kind === "project" && p.id === "alfa-tabelas"));
-  assert.ok(pending.some((p) => p.id === "faq-budget" && p.decision));
+  assert.ok(!pending.some((p) => p.id === "faq-budget"));
 });
 
 test("sobre: liderança e localização são condicionais e sem conteúdo inventado", () => {

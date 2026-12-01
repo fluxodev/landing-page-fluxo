@@ -306,17 +306,20 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: var(--fluxo-space-4) var(--fluxo-space-8);
   padding-top: 18px;
 }
 
 .mineral-floor__copyright {
   margin: 0;
+  text-align: center;
   font-size: 13px;
   line-height: 1.5;
   color: var(--fluxo-silver);
 }
+
+.mineral-floor__cnpj { display: block; }
 
 .mineral-floor__copyright strong {
   font-weight: var(--fluxo-weight-interface);

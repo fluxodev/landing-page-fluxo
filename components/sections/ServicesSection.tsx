@@ -12,7 +12,7 @@ export interface ServicesSectionProps { content: ContentSection<ContentBlock & {
 export default function ServicesSection({ content }: ServicesSectionProps) {
   return <HorizontalScrollSection id="solucoes" label={content.title} className="services-section"
     heading={<SectionHeader id="solucoes" title={content.title} intro={content.intro} />}>
-    {content.items.map((item, index) => <ServiceCard key={item.id} id={item.id} category={item.category} title={item.title} description={item.text}
+    {content.items.map((item, index) => <ServiceCard key={item.id} id={item.id} title={item.title} description={item.text}
       variant={index % 3 === 0 ? "mineral" : index % 3 === 1 ? "mint" : "mist"} cta={{ href: CONTACT_ROUTE, label: homeSectionCopy.solutionCta }} />)}
   </HorizontalScrollSection>;
 }

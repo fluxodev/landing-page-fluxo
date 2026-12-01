@@ -22,6 +22,7 @@ export default function MineralGlassFloor({
       <div className="mineral-floor__bar">
         <p className="mineral-floor__copyright">
           © {year} <strong>{brandName}</strong>. {rightsText}
+          <span className="mineral-floor__cnpj">CNPJ 66.086.348/0001-51</span>
         </p>
 
         {links.length > 0 && (
