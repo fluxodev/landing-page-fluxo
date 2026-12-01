@@ -50,6 +50,14 @@
   opacity: 0;
 }
 
+/* Architectural variation: planes share the Systema fragment geometry and mineral palette. */
+.systema-divider--mineral { background:var(--fluxo-surface-paper); }
+.systema-divider__mineral-art { display:block; width:100%; height:clamp(150px,20vw,300px); }
+.systema-divider__mineral-traces { pointer-events:none; }
+@media (max-width:640px) {
+  .systema-divider__mineral-art { width:150%; max-width:none; margin-left:-25%; height:160px; }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .systema-divider--animated .systema-divider__facet {

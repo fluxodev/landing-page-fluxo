@@ -262,7 +262,7 @@ export function getFooterNavigation({
   variant?: "default" | "home";
 } = {}): FooterNavLink[] {
   const links: FooterNavLink[] = primaryNavigation.map((item) => ({
-    href: variant === "home" ? item.href : "/",
+    href: variant === "home" || item.href !== "/#inicio" ? item.href : "/",
     label: item.label,
   }));
 
