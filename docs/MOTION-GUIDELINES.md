@@ -67,3 +67,9 @@ Os limites **não devem ser ampliados** para acomodar efeitos visuais. Qualquer 
 
 - Referência estudada: `https://github.com/zanwei/glass-icon-reveal/tree/ac9e6fac240686ebd84861634bc4f8ec30556a3c` — Copyright (c) 2026 Zanwei Guo, licença MIT preservada integralmente em [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 - Os arquivos React mencionados originalmente no briefing (`liquid-glass-logo-reveal.tsx`) estavam indisponíveis conforme confirmação humana; a revisão técnica ([LIQUID-GLASS-REVIEW.md](LIQUID-GLASS-REVIEW.md)) avalia estritamente a referência vanilla auditada.
+
+## Abertura Systema Genesis (`FLX-HOME-00`, Canvas 2D → SVG)
+
+- **Execução finita e cleanup**: `SystemaGenesis` utiliza exclusivamente Canvas 2D (`createGenesisParticleEngine`), sem `setState` por frame, sem `getBoundingClientRect` ou `getImageData` no loop de animação e sem manter `<canvas>` ou `requestAnimationFrame` ativos após `complete`.
+- **Gate de prontidão sem disputa de CPU**: a pré-decodificação das imagens da página (`createSystemReadinessMonitor`) inicia apenas após a convergência inicial na fase `message` (`"Tudo começa com uma ideia."`), preservando fluidez máxima nos primeiros `2,4 s`.
+- **Handoff e `prefers-reduced-motion`**: a transição final aplica conservação exata de alpha sobre os 5 planos separados de `<MineralScene>` (`progress = 0`), preservando a montagem reversível por scroll nativo. Com `prefers-reduced-motion: reduce`, o motor de partículas não é inicializado e a página exibe imediatamente o fallback estático. Detalhes em [handoffs/gemini-systema-genesis.md](handoffs/gemini-systema-genesis.md).
