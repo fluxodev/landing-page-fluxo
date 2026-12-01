@@ -3,7 +3,7 @@
 import { Children, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { useMotionValue, useMotionValueEvent, useScroll, useTransform } from "framer-motion";
 import { useMotionActivity } from "@/components/motion/useMotionActivity";
-import { connectionPath } from "@/components/motion/scroll-connection";
+import { connectionPath, processConnectionGeometry } from "@/components/motion/scroll-connection";
 import ScrollConnectionLine from "./ScrollConnectionLine";
 import "@/styles/horizontal-scroll-section.css";
 
@@ -24,16 +24,19 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
   const viewport = useRef<HTMLDivElement>(null);
   const track = useRef<HTMLDivElement>(null);
   const { reduced, active } = useMotionActivity(section, reduceMotion);
-  const [geometry, setGeometry] = useState({ distance: 0, sticky: false });
+  const [geometry, setGeometry] = useState({ distance: 0, sticky: false, vertical: false });
   const [line, setLine] = useState({ path: "", width: 1, height: 1 });
   const distance = useMotionValue(0);
   const sectionStart = useMotionValue(0);
   const nativeProgress = useMotionValue(0);
+  const verticalStart = useMotionValue(0);
+  const verticalDistance = useMotionValue(1);
   // Window scroll is shared with the existing motion layer; measure the target
   // origin locally rather than changing document positioning for Motion's offsets.
   const { scrollY } = useScroll();
   const scrollYProgress = useTransform(() => distance.get() ? Math.min(1, Math.max(0, (scrollY.get() - sectionStart.get()) / distance.get())) : 0);
-  const progress = useTransform(() => geometry.sticky ? scrollYProgress.get() : nativeProgress.get());
+  const verticalProgress = useTransform(() => Math.min(1, Math.max(0, (scrollY.get() - verticalStart.get()) / verticalDistance.get())));
+  const progress = useTransform(() => geometry.vertical ? reduced ? 1 : verticalProgress.get() : geometry.sticky ? scrollYProgress.get() : nativeProgress.get());
   const x = useTransform(() => geometry.sticky ? -progress.get() * distance.get() : 0);
   useMotionValueEvent(x, "change", value => { if (track.current) track.current.style.transform = `translateX(${value}px)`; });
   useEffect(() => { if (track.current) track.current.style.transform = `translateX(${x.get()}px)`; }, [x, geometry.sticky]);
@@ -54,6 +57,7 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
     const host = section.current, windowNode = viewport.current, rail = track.current, stageNode = stage.current;
     if (!host || !windowNode || !rail || !stageNode) return;
     const media = window.matchMedia("(min-width: 900px) and (hover: hover) and (pointer: fine)");
+    const verticalMedia = window.matchMedia("(max-width: 899px)");
     let frame = 0;
     let disposed = false;
     function measure() {
@@ -61,10 +65,11 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
       // offsetWidth measures layout only. A previous SVG size must not inflate
       // scrollWidth during a desktop → mobile resize (or retain stale travel).
       const nextDistance = Math.max(0, rail.offsetWidth - windowNode.clientWidth);
-      const sticky = media.matches && !reduced && nextDistance > 0 && stageNode.scrollHeight <= window.innerHeight + 1;
+      const vertical = verticalMedia.matches;
+      const sticky = !vertical && media.matches && !reduced && nextDistance > 0 && stageNode.scrollHeight <= window.innerHeight + 1;
       sectionStart.set(host.getBoundingClientRect().top + window.scrollY);
       distance.set(nextDistance);
-      setGeometry(current => current.distance === nextDistance && current.sticky === sticky ? current : { distance: nextDistance, sticky });
+      setGeometry(current => current.distance === nextDistance && current.sticky === sticky && current.vertical === vertical ? current : { distance: nextDistance, sticky, vertical });
       if (sticky) {
         windowNode.scrollLeft = 0;
       } else nativeProgress.set(nextDistance ? Math.min(1, windowNode.scrollLeft / nextDistance) : 0);
@@ -76,7 +81,17 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
       const styles = getComputedStyle(host);
       const clearance = parseFloat(styles.getPropertyValue("--horizontal-line-clearance")) || 24;
       const radius = parseFloat(styles.getPropertyValue("--horizontal-line-radius")) || 12;
-      const nextLine = { path: connectionPath(cards, clearance, radius), width: rail.offsetWidth, height: rail.offsetHeight };
+      if (vertical && cards.length) {
+        const top = origin.top + window.scrollY;
+        const start = top + cards[0].y - window.innerHeight * .7;
+        const end = top + cards[cards.length - 1].y + cards[cards.length - 1].height - window.innerHeight * .35;
+        verticalStart.set(start);
+        verticalDistance.set(Math.max(1, end - start));
+      }
+      const path = vertical
+        ? processConnectionGeometry(cards.map((card, index) => ({ ...card, side: index % 2 === 0 ? "left" as const : "right" as const })), { clearance, radius, leadIn: 20, tailOut: 22 }).path
+        : connectionPath(cards, clearance, radius);
+      const nextLine = { path, width: rail.offsetWidth, height: rail.offsetHeight };
       setLine(current => current.path === nextLine.path && current.width === nextLine.width && current.height === nextLine.height ? current : nextLine);
     }
     const schedule = () => { if (!disposed) { cancelAnimationFrame(frame); frame = requestAnimationFrame(measure); } };
@@ -84,16 +99,18 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
     observer.observe(windowNode); observer.observe(rail); observer.observe(stageNode);
     observer.observe(document.body);
     media.addEventListener("change", schedule);
+    verticalMedia.addEventListener("change", schedule);
     window.addEventListener("resize", schedule);
     document.fonts.ready.then(schedule);
     measure();
-    return () => { disposed = true; observer.disconnect(); media.removeEventListener("change", schedule); window.removeEventListener("resize", schedule); cancelAnimationFrame(frame); };
-  }, [reduced, distance, nativeProgress, sectionStart, items.length]);
+    return () => { disposed = true; observer.disconnect(); media.removeEventListener("change", schedule); verticalMedia.removeEventListener("change", schedule); window.removeEventListener("resize", schedule); cancelAnimationFrame(frame); };
+  }, [reduced, distance, nativeProgress, sectionStart, verticalStart, verticalDistance, items.length]);
 
   function reveal(index: number) {
     const rail = track.current, host = section.current, windowNode = viewport.current;
     const item = rail?.querySelectorAll<HTMLElement>(".horizontal-scroll__item")[index];
     if (!rail || !host || !windowNode || !item) return;
+    if (geometry.vertical) { item.scrollIntoView({ block: "center", behavior: "instant" }); return; }
     const target = geometry.distance * index / Math.max(1, items.length - 1);
     if (geometry.sticky) {
       windowNode.scrollLeft = 0;
@@ -103,7 +120,7 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
     } else windowNode.scrollTo({ left: target, behavior: "instant" });
   }
 
-  return <section ref={section} id={id} aria-labelledby={`${id}-title`} className={`horizontal-scroll ${className}`} data-sticky={geometry.sticky} data-motion-active={active} data-reduced={reduced}
+  return <section ref={section} id={id} aria-labelledby={`${id}-title`} className={`horizontal-scroll ${className}`} data-sticky={geometry.sticky} data-vertical={geometry.vertical} data-line={Boolean(line.path)} data-motion-active={active} data-reduced={reduced}
     style={{ "--horizontal-distance": `${geometry.distance}px` } as CSSProperties}>
     <div ref={stage} className="horizontal-scroll__stage">
       <div className="horizontal-scroll__heading">{heading}</div>
@@ -114,10 +131,10 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
           if (item) reveal(Number(item.dataset.index));
         }}
         onKeyDown={event => {
-          if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+          if (!(geometry.vertical ? ["ArrowUp", "ArrowDown", "Home", "End"] : ["ArrowLeft", "ArrowRight", "Home", "End"]).includes(event.key)) return;
           const focused = (event.target as HTMLElement).closest<HTMLElement>(".horizontal-scroll__item");
           const current = focused ? Number(focused.dataset.index) : Math.round(progress.get() * Math.max(0, items.length - 1));
-          const index = event.key === "Home" ? 0 : event.key === "End" ? items.length - 1 : Math.max(0, Math.min(items.length - 1, current + (event.key === "ArrowRight" ? 1 : -1)));
+          const index = event.key === "Home" ? 0 : event.key === "End" ? items.length - 1 : Math.max(0, Math.min(items.length - 1, current + (["ArrowRight", "ArrowDown"].includes(event.key) ? 1 : -1)));
           event.preventDefault();
           const target = track.current?.querySelectorAll<HTMLElement>(".horizontal-scroll__item")[index];
           target?.focus({ preventScroll: true }); reveal(index);

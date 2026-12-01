@@ -29,6 +29,43 @@
 @media (max-width: 600px) {
   .horizontal-scroll { --horizontal-card-width: 84vw; --horizontal-gap: var(--fluxo-space-6); --horizontal-gutter: var(--fluxo-space-6); }
 }
+@media (max-width: 899px) {
+  .services-section { --horizontal-gap: clamp(36px, 5vw, 56px); --horizontal-line-clearance: 11px; --horizontal-line-radius: 18px; }
+  .services-section .horizontal-scroll__viewport {
+    overflow: visible;
+    overscroll-behavior: auto;
+    scroll-snap-type: none;
+  }
+  .services-section .horizontal-scroll__track {
+    width: auto;
+    padding: var(--fluxo-space-8) var(--horizontal-gutter);
+  }
+  .services-section .horizontal-scroll__track::before {
+    content: "";
+    position: absolute;
+    top: var(--fluxo-space-8);
+    bottom: 0;
+    left: calc(var(--horizontal-gutter) / 2);
+    width: 1px;
+    background: color-mix(in srgb, var(--fluxo-mint) 34%, var(--fluxo-silver));
+  }
+  .services-section[data-line="true"] .horizontal-scroll__track::before { display: none; }
+  .services-section .horizontal-scroll__list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--fluxo-space-6);
+  }
+  .services-section .horizontal-scroll__item {
+    width: 100%;
+    min-width: 0;
+    scroll-margin: 0;
+  }
+  .services-section .skew-glass { min-height: 0; height: auto; --skew-front-x: 0px !important; }
+  .services-section .flow-service-card {
+    min-height: 250px;
+  }
+  .services-section .scroll-connection { z-index: 2; }
+}
 @media (prefers-reduced-motion: reduce) {
   .horizontal-scroll[data-sticky=true] { height: auto; }
   .horizontal-scroll[data-sticky=true] .horizontal-scroll__stage { position: static; min-height: 0; }
