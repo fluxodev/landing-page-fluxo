@@ -33,12 +33,8 @@ export const signature = {
 export const systemaGenesis = {
   status: "approved",
   message: "Tudo começa com uma ideia.",
-  skipLabel: "Acessar o site",
-  skipAriaLabel: "Pular abertura e ir diretamente para o conteúdo",
 } as const satisfies Reviewable & {
   message: string;
-  skipLabel: string;
-  skipAriaLabel: string;
 };
 
 export const ctas: Cta[] = [
