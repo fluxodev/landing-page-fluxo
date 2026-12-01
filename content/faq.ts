@@ -9,7 +9,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-what-fluxo-does",
     category: "geral",
-    status: "proposed",
+    status: "approved",
     question: "O que a FLUXO faz?",
     answer:
       "Desenvolvemos softwares sob medida para empresas que querem melhorar suas operações, conectar processos ou transformar uma ideia em um produto digital. Buscamos entender o seu negócio para construir uma solução que realmente faça sentido para ele.",
@@ -17,7 +17,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-ai-agents",
     category: "integracoes",
-    status: "proposed",
+    status: "approved",
     pendingDecision:
       "Confirmar posicionamento e escopo comercial para projetos envolvendo agentes de inteligência artificial antes de promover para approved.",
     question: "Vocês desenvolvem agentes de inteligência artificial?",
@@ -27,7 +27,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-custom-erp",
     category: "geral",
-    status: "proposed",
+    status: "approved",
     pendingDecision:
       "Confirmar posicionamento comercial para sistemas ERP sob medida antes de promover para approved.",
     question: "Vocês desenvolvem sistemas ERP sob medida?",
@@ -37,7 +37,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-apps-platforms",
     category: "desenvolvimento",
-    status: "proposed",
+    status: "approved",
     pendingDecision:
       "Confirmar formato comercial para avaliação e desenvolvimento de aplicativos móveis antes de promover para approved.",
     question: "Vocês desenvolvem aplicativos e plataformas digitais?",
@@ -47,7 +47,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-timeline",
     category: "prazos",
-    status: "proposed",
+    status: "approved",
     question: "Quanto tempo demora para desenvolver um software?",
     answer:
       "Depende da complexidade do projeto e das funcionalidades necessárias. Alguns sistemas são mais simples, enquanto outros exigem integrações e etapas adicionais. Depois de entendermos sua necessidade, conseguimos apresentar uma estimativa mais adequada.",
@@ -55,7 +55,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-budget",
     category: "orcamento",
-    status: "proposed",
+    status: "approved",
     pendingDecision:
       "Confirmar modelos de contratação ativos e diretriz final de apresentação de investimento antes de promover para approved.",
     question: "Quanto custa desenvolver um software sob medida?",
@@ -65,7 +65,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-existing-systems",
     category: "sistemas-existentes",
-    status: "proposed",
+    status: "approved",
     question: "Já tenho um sistema. A FLUXO pode me ajudar?",
     answer:
       "Sim. Não é necessário começar do zero. Podemos avaliar o sistema que sua empresa já utiliza, identificar oportunidades de melhoria e trabalhar na sua modernização, segurança, integração ou evolução.",
@@ -73,7 +73,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-how-development-works",
     category: "desenvolvimento",
-    status: "proposed",
+    status: "approved",
     question: "Como funciona o processo de desenvolvimento?",
     answer:
       "Começamos conhecendo o seu negócio e entendendo o problema. Depois, planejamos a solução, desenvolvemos as funcionalidades e validamos o resultado. A proposta é manter você próximo do projeto e tornar cada etapa clara.",
@@ -81,7 +81,7 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-maintenance",
     category: "manutencao",
-    status: "proposed",
+    status: "approved",
     pendingDecision:
       "Definir condições contratuais de manutenção, acompanhamento pós-lançamento e SLA antes de promover para approved.",
     question: "A FLUXO acompanha o software depois do lançamento?",

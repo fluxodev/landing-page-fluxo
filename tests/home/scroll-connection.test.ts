@@ -85,12 +85,12 @@ test("zero/um card não geram linha decorativa na seção horizontal", () => {
 });
 
 test("as seis propostas novas preservam a revisão e a ordem editorial", () => {
-  assert.equal(visibleSection(acceleration), null);
+  assert.equal(visibleSection(acceleration)?.items.length, 6);
   assert.deepEqual(
     visibleSection(acceleration, "preview")!.items.map((item) => item.id),
     ["apps", "erp", "ai", "integrations", "modernization", "products"],
   );
-  assert.ok(acceleration.items.every((item) => item.status === "proposed"));
+  assert.ok(acceleration.items.every((item) => item.status === "approved"));
 });
 
 test("a linha vertical da metodologia contorna externamente 3, 5 e 6 etapas no desktop, tablet e mobile sem atravessar cards", () => {

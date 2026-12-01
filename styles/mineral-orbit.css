@@ -21,6 +21,7 @@
   background: var(--fluxo-surface-paper);
 }
 .flow-partners__composition { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: var(--fluxo-space-12); }
+.flow-partners__composition--metrics-only { grid-template-columns: minmax(0, 1fr); }
 .flow-companies-wheel { min-width: 0; position: relative; container-type: inline-size; }
 .flow-partners > .flow-section__inner > .flow-section__header { max-width: 860px; margin-bottom: var(--fluxo-space-8); }
 .mineral-orbit { position: relative; outline-offset: var(--fluxo-space-1); }

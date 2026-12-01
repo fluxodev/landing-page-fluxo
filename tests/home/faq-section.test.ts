@@ -9,8 +9,8 @@ import { buildFaqPageSchema } from "../../lib/seo/json-ld";
 import { logoFragments, logoSymbolBounds, logoViewBox } from "../../components/brand/logo-fragments";
 import { FAQ_FALLBACK_PORTRAIT_PATH, FAQ_PORTRAIT_PATH, resolveFaqPortrait } from "../../components/sections/faq-media";
 
-test("homepage FAQ keeps all 9 items preview-only, ordered, dash-free and ready for lib/seo", () => {
-  assert.deepEqual(getHomeFaq("published"), []);
+test("homepage FAQ publishes all 9 approved items, ordered, dash-free and ready for lib/seo", () => {
+  assert.equal(getHomeFaq("published").length, 9);
   const preview = getHomeFaq("preview");
   assert.equal(preview.length, 9);
   assert.deepEqual(preview.map((item) => item.id), [...homeFaqIds]);

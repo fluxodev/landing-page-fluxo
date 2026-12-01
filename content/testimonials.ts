@@ -51,7 +51,7 @@ export interface TestimonialItem extends Reviewable {
 
 export const testimonialSectionCopy = {
   id: "reviews",
-  status: "proposed" as const,
+  status: "approved" as const,
   eyebrow: "QUEM CAMINHA COM A GENTE",
   title: "Evolução também se constrói em parceria.",
   intro: "Mais do que entregar software, caminhamos ao lado de quem constrói, opera e evolui negócios reais.",

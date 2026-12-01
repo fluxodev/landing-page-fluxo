@@ -31,15 +31,15 @@ export function getHomeFaq(stage: PublicationStage = "published"): FaqItem[] {
 }
 
 export const acceleration: ContentSection<ContentBlock & { category: string }> = {
-  id: "acceleration", status: "proposed", title: "Como aceleramos o seu negócio.",
+  id: "acceleration", status: "approved", title: "Como aceleramos o seu negócio.",
   intro: "Tecnologia que acompanha a evolução da sua operação.",
   items: [
-    { id: "apps", status: "proposed", category: "01 / EXPERIÊNCIA", title: "Aplicativos e plataformas", text: "Transformar ideias em experiências digitais e produtos preparados para evoluir." },
-    { id: "erp", status: "proposed", category: "02 / OPERAÇÃO", title: "ERP sob medida", text: "Centralizar informações, processos e operações em uma solução adaptada ao negócio." },
-    { id: "ai", status: "proposed", category: "03 / INTELIGÊNCIA", title: "Soluções com inteligência artificial", text: "Aplicar inteligência artificial a necessidades reais da operação empresarial." },
-    { id: "integrations", status: "proposed", category: "04 / CONEXÃO", title: "Integrações e automação", text: "Conectar ferramentas, reduzir tarefas manuais e organizar fluxos de informação." },
-    { id: "modernization", status: "proposed", category: "05 / EVOLUÇÃO", title: "Modernização de sistemas", text: "Evoluir softwares existentes considerando arquitetura, segurança e manutenção." },
-    { id: "products", status: "proposed", category: "06 / PRODUTO", title: "Produtos digitais", text: "Desenvolver plataformas, MVPs e soluções digitais alinhadas aos objetivos do negócio." },
+    { id: "apps", status: "approved", category: "01 / EXPERIÊNCIA", title: "Aplicativos e plataformas", text: "Transformar ideias em experiências digitais e produtos preparados para evoluir." },
+    { id: "erp", status: "approved", category: "02 / OPERAÇÃO", title: "ERP sob medida", text: "Centralizar informações, processos e operações em uma solução adaptada ao negócio." },
+    { id: "ai", status: "approved", category: "03 / INTELIGÊNCIA", title: "Soluções com inteligência artificial", text: "Aplicar inteligência artificial a necessidades reais da operação empresarial." },
+    { id: "integrations", status: "approved", category: "04 / CONEXÃO", title: "Integrações e automação", text: "Conectar ferramentas, reduzir tarefas manuais e organizar fluxos de informação." },
+    { id: "modernization", status: "approved", category: "05 / EVOLUÇÃO", title: "Modernização de sistemas", text: "Evoluir softwares existentes considerando arquitetura, segurança e manutenção." },
+    { id: "products", status: "approved", category: "06 / PRODUTO", title: "Produtos digitais", text: "Desenvolver plataformas, MVPs e soluções digitais alinhadas aos objetivos do negócio." },
   ],
 };
 
@@ -64,7 +64,7 @@ export function getHomeCases(items: readonly Project[], stage: PublicationStage 
 
 /** Interface copy and proposed section headings; not SEO configuration. */
 export const homeSectionCopy = {
-  partners: { status: "proposed", eyebrow: "EMPRESAS E EXPERIÊNCIAS", title: "Conexões que geram evolução.", intro: "Tecnologia aplicada a diferentes negócios e desafios." },
+  partners: { status: "approved", eyebrow: "EMPRESAS E EXPERIÊNCIAS", title: "Conexões que geram evolução.", intro: "Tecnologia aplicada a diferentes negócios e desafios." },
   cases: { eyebrow: "DA POSSIBILIDADE À PRÁTICA", title: "Soluções que mudaram de patamar.", intro: "Contextos diferentes. Tecnologia construída em torno de cada negócio." },
   reviews: { eyebrow: "QUEM CAMINHA COM A GENTE", title: "Evolução também se constrói em parceria." },
   roadmap: { eyebrow: "UM CAMINHO COMPARTILHADO", title: "Código é só uma parte do trabalho.", intro: "Construímos com propósito para crescer com robustez." },
@@ -305,8 +305,6 @@ export function getFooterLegalLinks(): FooterNavLink[] {
   if (isRoutePublished("/privacidade")) {
     links.push({ href: "/privacidade", label: "Política de privacidade" });
   }
-  const contactHref = isRoutePublished("/contato") ? "/contato" : CONTACT_ROUTE;
-  links.push({ href: contactHref, label: "Contato" });
   return links;
 }
 

@@ -6,7 +6,6 @@
 .services-section .skew-glass { height: 100%; min-height: var(--services-card-height); }
 .flow-service-card { display: flex; flex-direction: column; align-items: flex-start; min-height: calc(var(--services-card-height) - var(--fluxo-skew-content-inset) - var(--fluxo-skew-content-reserve)); min-width: 0; }
 .services-section h3 { font-size: clamp(25px, 2.3vw, 34px); font-weight: var(--fluxo-weight-interface); line-height: var(--flow-heading-leading); letter-spacing: var(--flow-heading-tracking); margin: 0; text-wrap: balance; }
-.flow-service-card .flow-eyebrow { color: var(--fluxo-mint); margin-bottom: var(--fluxo-space-6); }
 .flow-service-card__description { color: var(--fluxo-white); line-height: var(--flow-leading); margin: var(--fluxo-space-4) 0 var(--fluxo-space-6); font-size: var(--fluxo-text-body); }
 .flow-service-card .mineral-button { margin-top: auto; background: var(--fluxo-white); color: var(--fluxo-obsidian); padding: var(--fluxo-space-3) var(--fluxo-space-4); font-size: var(--fluxo-text-small); }
 .flow-service-card__illustration { margin-bottom: var(--fluxo-space-4); }
