@@ -27,10 +27,17 @@ const reviewLogos: Record<string, ExperienceAsset> = {
   "zions-vision": {src: "/companies/zions-vision/logo.webp", alt: "Zions Vision", width: 554, height: 250, reviewOnly: true, surface: "dark", authorization: {state: "pending"}},
 };
 const companyDescriptions: Record<string, string> = {
-  "zions-vision": "Empresa de inteligência artificial para cidades inteligentes e grandes operações de segurança. Transforma câmeras em recursos ativos de proteção.",
-  korus: "ERP para lojas de celulares, acessórios e assistência técnica. Organiza produtos, custos, preços e movimentações para dar clareza ao capital investido em mercadorias.",
-  une: "Empresa de eventos que oferece aos produtores dados mais eficazes e inteligentes para apoiar a tomada de decisão.",
-  "alfa-tabelas": "Catálogo centralizado de imóveis de alto padrão da Baixada Santista, conectando investidores e imobiliárias da região.",
+  "zions-vision":
+    "Empresa especializada em inteligência artificial para cidades inteligentes e grandes operações de segurança, transformando câmeras em ferramentas de monitoramento inteligente e proteção ativa.",
+
+  korus:
+    "Sistema de gestão empresarial (ERP) voltado a lojas de celulares, acessórios e assistências técnicas, centralizando a gestão de produtos, estoques, custos e preços para proporcionar maior controle operacional e financeiro.",
+
+  une:
+    "Plataforma de tecnologia para o setor de eventos, que transforma dados em informações estratégicas para auxiliar produtoras e casas de shows na tomada de decisões.",
+
+  "alfa-tabelas":
+    "Plataforma imobiliária que centraliza informações sobre imóveis de alto padrão na Baixada Santista, conectando investidores e imobiliárias da região.",
 };
 /** Owner's local assets used for review only; association and publication remain unapproved. */
 export const companyExperiences: readonly CompanyExperience[] = ["alfa-tabelas", "une", "korus", "zions-vision"].map((id) => {
