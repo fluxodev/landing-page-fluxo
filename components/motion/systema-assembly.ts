@@ -12,14 +12,86 @@ export const assembly = {
 export const joints = { B: [169, 89], C: [303, 146], D: [169, 211] } as const;
 export interface Point { x: number; y: number }
 export interface Pose extends Point { scale: number; rotate: number; tilt: number }
+export type SystemaRGB = readonly [number, number, number];
+export type SystemaMaterialId = "upper" | "ramp" | "spine" | "fold" | "crossbar" | "edge";
+export interface SystemaGradientStop {
+  readonly offset: 0 | 1;
+  readonly token: string;
+  readonly rgb: SystemaRGB;
+  readonly opacity: number;
+}
+export interface SystemaMaterialSpec {
+  readonly id: SystemaMaterialId;
+  readonly x1: number;
+  readonly y1: number;
+  readonly x2: number;
+  readonly y2: number;
+  readonly stops: readonly [SystemaGradientStop, SystemaGradientStop];
+}
+export interface AffineMatrix2D {
+  readonly m11: number;
+  readonly m12: number;
+  readonly m21: number;
+  readonly m22: number;
+  readonly dx: number;
+  readonly dy: number;
+}
 export interface Fragment {
-  id: string; path: string; material: string;
+  id: string; path: string; material: Exclude<SystemaMaterialId, "edge">;
   pivot: Point; bounds: { width: number; height: number };
   initial: { x: number; y: number; scale: number; rotate: number; tilt: number };
   corridor: "above" | "below" | "right";
   interval: readonly [number, number];
   float: { x: number; y: number; rotate: number; duration: number; delay: number };
 }
+
+/** Shared official Mineral Flow gradients in the 428 × 300 Systema art-space.
+ * Consumed by both MineralScene (SVG) and SystemaGenesis (Canvas 2D handoff).
+ */
+export const systemaMaterials: Readonly<Record<SystemaMaterialId, SystemaMaterialSpec>> = {
+  upper: {
+    id: "upper", x1: 205, y1: 45, x2: 365, y2: 135,
+    stops: [
+      { offset: 0, token: "var(--fluxo-white)", rgb: [241, 245, 242], opacity: 0.82 },
+      { offset: 1, token: "var(--fluxo-silver)", rgb: [163, 179, 185], opacity: 0.58 },
+    ],
+  },
+  ramp: {
+    id: "ramp", x1: 65, y1: 145, x2: 165, y2: 176,
+    stops: [
+      { offset: 0, token: "var(--fluxo-deep)", rgb: [23, 79, 88], opacity: 1 },
+      { offset: 1, token: "var(--fluxo-teal)", rgb: [43, 184, 166], opacity: 0.85 },
+    ],
+  },
+  spine: {
+    id: "spine", x1: 60, y1: 177, x2: 106, y2: 277,
+    stops: [
+      { offset: 0, token: "var(--fluxo-obsidian)", rgb: [11, 20, 27], opacity: 1 },
+      { offset: 1, token: "var(--fluxo-deep)", rgb: [23, 79, 88], opacity: 1 },
+    ],
+  },
+  fold: {
+    id: "fold", x1: 174, y1: 100, x2: 222, y2: 202,
+    stops: [
+      { offset: 0, token: "var(--fluxo-teal)", rgb: [43, 184, 166], opacity: 0.93 },
+      { offset: 1, token: "var(--fluxo-mint)", rgb: [102, 226, 197], opacity: 0.98 },
+    ],
+  },
+  crossbar: {
+    id: "crossbar", x1: 184, y1: 199, x2: 349, y2: 218,
+    stops: [
+      { offset: 0, token: "var(--fluxo-teal)", rgb: [43, 184, 166], opacity: 0.75 },
+      { offset: 1, token: "var(--fluxo-white)", rgb: [241, 245, 242], opacity: 0.78 },
+    ],
+  },
+  edge: {
+    id: "edge", x1: 170, y1: 60, x2: 270, y2: 264,
+    stops: [
+      { offset: 0, token: "var(--fluxo-white)", rgb: [241, 245, 242], opacity: 0.38 },
+      { offset: 1, token: "var(--fluxo-mint)", rgb: [102, 226, 197], opacity: 0.1 },
+    ],
+  },
+};
 export const fragments: readonly Fragment[] = [
   { id: "spine", material: "spine", path: "M37 163Q20 169 20 184V263Q20 285 43 278L169 211Z", pivot: {x:94.5,y:221}, bounds:{width:149,height:116}, initial:{x:.13,y:.84,scale:.72,rotate:-12,tilt:8}, corridor:"below", interval:[0,.88], float:{x:3,y:5,rotate:.7,duration:9,delay:-2} },
   { id: "ramp", material: "ramp", path: "M37 163 159 94Q169 87 181 89L169 100V203Q169 211 176 214L169 211Z", pivot:{x:103,y:151}, bounds:{width:144,height:125}, initial:{x:.15,y:.23,scale:.76,rotate:14,tilt:-10}, corridor:"above", interval:[.04,.85], float:{x:4,y:3,rotate:.6,duration:10,delay:-5} },
@@ -83,6 +155,34 @@ export function fragmentPose(fragment:Fragment, progress:number, layout:Assembly
 }
 export function poseTransform(pose:Pose,pivot:Point) {
   return `translate(${pose.x} ${pose.y}) rotate(${pose.rotate}) skewX(${pose.tilt}) scale(${pose.scale}) translate(${-pivot.x} ${-pivot.y})`;
+}
+
+/** Exact 2D affine matrix equivalent to `poseTransform(pose, pivot)` for Canvas 2D `transform(m11, m12, m21, m22, dx, dy)`. */
+export function poseMatrix(pose: Pose, pivot: Point): AffineMatrix2D {
+  const rad = (pose.rotate * Math.PI) / 180;
+  const cos = Math.cos(rad);
+  const sin = Math.sin(rad);
+  const tanTilt = Math.tan((pose.tilt * Math.PI) / 180);
+  const m11 = cos * pose.scale;
+  const m12 = sin * pose.scale;
+  const m21 = pose.scale * (cos * tanTilt - sin);
+  const m22 = pose.scale * (sin * tanTilt + cos);
+  return {
+    m11,
+    m12,
+    m21,
+    m22,
+    dx: pose.x - m11 * pivot.x - m21 * pivot.y,
+    dy: pose.y - m12 * pivot.x - m22 * pivot.y,
+  };
+}
+
+export function applyPoseToPoint(ax: number, ay: number, pose: Pose, pivot: Point): Point {
+  const m = poseMatrix(pose, pivot);
+  return {
+    x: m.m11 * ax + m.m21 * ay + m.dx,
+    y: m.m12 * ax + m.m22 * ay + m.dy,
+  };
 }
 
 /** Native travel before the following section becomes visible. */
