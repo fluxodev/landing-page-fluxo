@@ -10,10 +10,7 @@
   user-select: none;
   line-height: 0;
   overflow: hidden;
-}
-
-.systema-divider--light {
-  --systema-cap: var(--background, var(--fluxo-white));
+  background: var(--systema-below, transparent);
 }
 
 .systema-divider--flip {
@@ -51,7 +48,7 @@
 }
 
 /* Architectural variation: planes share the Systema fragment geometry and mineral palette. */
-.systema-divider--mineral { background:var(--fluxo-surface-paper); }
+.systema-divider--mineral { background:var(--systema-above, var(--fluxo-surface-paper)); }
 .systema-divider__mineral-art { display:block; width:100%; height:clamp(150px,20vw,300px); }
 .systema-divider__mineral-traces { pointer-events:none; }
 @media (max-width:640px) {

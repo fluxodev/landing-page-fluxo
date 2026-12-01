@@ -64,10 +64,10 @@ export function getHomeCases(items: readonly Project[], stage: PublicationStage 
 
 /** Interface copy and proposed section headings; not SEO configuration. */
 export const homeSectionCopy = {
-  partners: { status: "approved", eyebrow: "EMPRESAS E EXPERIÊNCIAS", title: "Conexões que geram evolução.", intro: "Tecnologia aplicada a diferentes negócios e desafios." },
-  cases: { eyebrow: "DA POSSIBILIDADE À PRÁTICA", title: "Soluções que mudaram de patamar.", intro: "Contextos diferentes. Tecnologia construída em torno de cada negócio." },
-  reviews: { eyebrow: "QUEM CAMINHA COM A GENTE", title: "Evolução também se constrói em parceria." },
-  roadmap: { eyebrow: "UM CAMINHO COMPARTILHADO", title: "Código é só uma parte do trabalho.", intro: "Construímos com propósito para crescer com robustez." },
+  partners: { status: "approved", title: "Conexões que geram evolução.", intro: "Tecnologia aplicada a diferentes negócios e desafios." },
+  cases: { title: "Soluções que mudaram de patamar.", intro: "Contextos diferentes. Tecnologia construída em torno de cada negócio." },
+  reviews: { title: "Evolução também se constrói em parceria." },
+  roadmap: { title: "Código é só uma parte do trabalho.", intro: "Construímos com propósito para crescer com robustez." },
   faq: {
     title: "Perguntas frequentes.",
     titleLead: "Perguntas",
@@ -332,7 +332,6 @@ export const homeFooter = {
 } as const;
 
 export const contactCopy = {
-  eyebrow: "VAMOS CONVERSAR",
   title: "Onde quer que você esteja, estamos prontos para ajudar.",
   titleLead: "Onde quer que você esteja,",
   titleAccent: "estamos prontos para ajudar.",

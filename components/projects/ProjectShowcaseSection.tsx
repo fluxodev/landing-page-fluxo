@@ -10,7 +10,7 @@ import "@/styles/project-showcase.css";
 export default function ProjectShowcaseSection({ stage = "published" }: { stage?: PublicationStage }) {
   const projects = getShowcaseProjects(stage);
   if (!projects.length) return null;
-  return <ScrollProjectShowcase id="cases" heading={<SectionHeader id="cases" eyebrow="DA POSSIBILIDADE À PRÁTICA" title="Soluções que mudaram de patamar." intro="Conheça a tecnologia por trás de diferentes experiências de negócio." />}
+  return <ScrollProjectShowcase id="cases" heading={<SectionHeader id="cases" title="Soluções que mudaram de patamar." intro="Conheça a tecnologia por trás de diferentes experiências de negócio." />}
     items={projects.map(project => ({ id: project.id, name: project.clientName, logo: project.showcase.logo }))}
     panels={projects.map(project => <article className="project-presentation" key={project.id}><ProjectDescription project={project} /><ProjectPreview presentation={project.showcase} name={project.clientName} /></article>)} />;
 }

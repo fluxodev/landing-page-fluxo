@@ -1,10 +1,11 @@
-import { useId } from "react";
+import { useId, type CSSProperties } from "react";
 import clsx from "clsx";
 import { logoFragments } from "@/components/brand/logo-fragments";
 import "@/styles/systema-divider.css";
 
 export interface SystemaDividerProps {
-  surfaceAbove?: "obsidian" | "light";
+  surfaceAbove?: "obsidian" | "light" | "paper" | "mineral";
+  surfaceBelow?: "obsidian" | "light" | "paper" | "mineral";
   flip?: boolean;
   animated?: boolean;
   className?: string;
@@ -17,6 +18,7 @@ const MOBILE_EDGE = "M0 66C65 30 107 27 153 58C191 84 210 95 242 80C282 61 312 2
 /** Broad, asymmetric glass folds echo the rising and falling Systema mark. */
 export default function SystemaDivider({
   surfaceAbove = "obsidian",
+  surfaceBelow,
   flip = false,
   animated = true,
   className,
@@ -26,8 +28,19 @@ export default function SystemaDivider({
   const edgeId = `systema-edge-${uid}`;
   const leftId = `systema-left-${uid}`;
   const rightId = `systema-right-${uid}`;
+  const surfaceColor = {
+    obsidian: "var(--fluxo-obsidian)",
+    light: "var(--background, var(--fluxo-white))",
+    paper: "var(--fluxo-surface-paper)",
+    mineral: "var(--fluxo-white)",
+  };
+  const surfaceStyle = {
+    "--systema-cap": surfaceColor[surfaceAbove],
+    "--systema-above": surfaceColor[surfaceAbove],
+    "--systema-below": surfaceBelow ? surfaceColor[surfaceBelow] : undefined,
+  } as CSSProperties;
 
-  if (variant === "mineral") return <div aria-hidden="true" className={clsx("systema-divider", "systema-divider--mineral", surfaceAbove === "light" && "systema-divider--light", animated && "systema-divider--animated", flip && "systema-divider--flip", className)}>
+  if (variant === "mineral") return <div aria-hidden="true" style={surfaceStyle} className={clsx("systema-divider", "systema-divider--mineral", animated && "systema-divider--animated", flip && "systema-divider--flip", className)}>
     <svg className="systema-divider__mineral-art" viewBox="0 0 1600 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id={leftId} x1="320" y1="25" x2="730" y2="330" gradientUnits="userSpaceOnUse"><stop stopColor="var(--fluxo-mint)" stopOpacity=".52" /><stop offset=".45" stopColor="var(--fluxo-teal)" stopOpacity=".28" /><stop offset="1" stopColor="var(--fluxo-deep)" stopOpacity=".06" /></linearGradient>
@@ -49,9 +62,9 @@ export default function SystemaDivider({
   return (
     <div
       aria-hidden="true"
+      style={surfaceStyle}
       className={clsx(
         "systema-divider",
-        surfaceAbove === "light" && "systema-divider--light",
         flip && "systema-divider--flip",
         animated && "systema-divider--animated",
         className,

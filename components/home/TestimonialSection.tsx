@@ -29,7 +29,6 @@ export default function TestimonialSection({
     <SectionShell id={id} tone="dark" className="flow-testimonials">
       <SectionHeader
         id={id}
-        eyebrow={testimonialSectionCopy.eyebrow}
         title={testimonialSectionCopy.title}
         intro={testimonialSectionCopy.intro}
       />
