@@ -7,7 +7,7 @@ import { ProjectLogo } from "./ProjectPreviews";
 
 export default function ProjectDescription({ project }: { project: ShowcaseProject }) {
   const data = project.showcase;
-  const skewVariant = project.id === "korus" ? "mint" : "mineral";
+  const skewVariant = project.id === "korus" ? "mint" : project.id === "alfa-tabelas" ? "mist" : "mineral";
   return (
     <SkewGlassCard variant={skewVariant} size="compact" active className="project-description-shell">
       <div className="project-description">

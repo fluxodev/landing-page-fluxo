@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { ArrowUpRight, Box, CalendarDays, Compass, Layers3, MapPin, Search, ShoppingBag } from "lucide-react";
+import { ArrowUpRight, Box, Building2, CalendarDays, Compass, FileSpreadsheet, Layers3, MapPin, Search, ShoppingBag, Sparkles, Users } from "lucide-react";
 import GlassPill, { type GlassPillVariant } from "@/components/ui/GlassPill";
 import type { ProjectShowcase } from "@/content/types";
+import "@/styles/project-showcase.css";
 
 /** Local conceptual interfaces: no remote systems, metrics, customer data or live APIs. */
 export function UnePreview() {
@@ -40,9 +41,26 @@ export function KorusPreview() {
   </div>;
 }
 
+export function AlfaTabelasPreview() {
+  return <div className="alfa-demo demo-window">
+    <header className="demo-window__bar"><strong><span className="alfa-demo__brand-chip"><Image src="/companies/alfa-tabelas/logo.png" width={17} height={17} alt="" /></span>Alfa Tabelas<span> / plataforma</span></strong><span className="alfa-demo__connected"><i /> IA &amp; AUTOMAÇÃO</span></header>
+    <div className="alfa-demo__layout"><aside aria-label="Módulos ilustrativos"><span className="alfa-demo__sidebar-mark"><Image src="/companies/alfa-tabelas/logo.png" width={20} height={20} alt="" /></span><span className="alfa-demo__nav-active"><Building2 size={11} /> Imóveis</span><span><FileSpreadsheet size={11} /> Tabelas IA</span><span><Layers3 size={11} /> Imobiliárias</span><span><Users size={11} /> Corretores</span><span>Documentos</span><span>Permissões</span></aside>
+      <div className="alfa-demo__main"><small>MERCADO IMOBILIÁRIO / AUTOMAÇÃO DOCUMENTAL</small><h4>Central de tabelas e imóveis.</h4>
+        <div className="alfa-demo__modules"><div><span>DOCUMENTOS</span><strong><i /> PDFs com IA</strong></div><div><span>EXTRAÇÃO</span><strong><i /> Tabelas</strong></div><div><span>ACERVO</span><strong><i /> Imóveis</strong></div></div>
+        <div className="alfa-demo__flows"><strong>Processamento e acervo centralizado</strong>{[["Tabela Residencial · PDF", "IA / UNIDADES E VALORES ESTRUTURADOS", "PROCESSADO"], ["Catálogo de imóveis e mídias", "CONSULTA CENTRALIZADA / IMAGENS E DADOS", "ATUALIZADO"], ["Imobiliárias e corretores", "PERMISSÕES / SEGURANÇA E CONTINUIDADE", "ATIVO"]].map(([name, context, status], index) => <div key={name}><span className="alfa-demo__row-index">{String(index + 1).padStart(2, "0")}</span><div><b>{name}</b><small>{context}</small></div><span className={`alfa-demo__status alfa-demo__status--${index}`}>{status}</span></div>)}</div>
+      </div>
+    </div>
+  </div>;
+}
+
 /** Register a new React demonstration here; content never imports React. */
-const previews: Record<string, () => React.ReactNode> = { une: UnePreview, korus: KorusPreview };
-const previewPillVariants: Record<string, GlassPillVariant> = { une: "dark", korus: "light" };
+const previews: Record<string, () => React.ReactNode> = { "alfa-tabelas": AlfaTabelasPreview, une: UnePreview, korus: KorusPreview };
+const previewPillVariants: Record<string, GlassPillVariant> = { "alfa-tabelas": "light", une: "dark", korus: "light" };
+
+function featureIcon(demo: string, index: number) {
+  if (demo === "alfa-tabelas") return index === 0 ? <Sparkles size={14} /> : index === 1 ? <Building2 size={14} /> : <FileSpreadsheet size={14} />;
+  return index === 0 ? <MapPin size={14} /> : index === 1 ? <Layers3 size={14} /> : <Box size={14} />;
+}
 
 export function ProjectPreview({ presentation, name }: { presentation: ProjectShowcase; name: string }) {
   const Preview = previews[presentation.demo];
@@ -57,7 +75,7 @@ export function ProjectPreview({ presentation, name }: { presentation: ProjectSh
         key={feature}
         variant={pillVariant}
         className={`project-float project-float--${index + 1}`}
-        icon={index === 0 ? <MapPin size={14} /> : index === 1 ? <Layers3 size={14} /> : <Box size={14} />}
+        icon={featureIcon(presentation.demo, index)}
       >
         {feature}
       </GlassPill>

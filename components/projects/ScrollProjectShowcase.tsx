@@ -14,11 +14,12 @@ export interface ScrollProjectShowcaseProps {
   heading: ReactNode;
   items: { id: string; name: string; logo?: { src: string; alt: string } }[];
   panels: ReactNode[];
+  action?: ReactNode;
   reduceMotion?: boolean;
 }
 
 /** The mechanism knows collection positions, never a project's identity or demo. */
-export default function ScrollProjectShowcase({ id, heading, items, panels, reduceMotion = false }: ScrollProjectShowcaseProps) {
+export default function ScrollProjectShowcase({ id, heading, items, panels, action, reduceMotion = false }: ScrollProjectShowcaseProps) {
   const host = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
   const tabs = useRef<HTMLDivElement>(null);
@@ -124,7 +125,10 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, redu
           </IphoneFrame>
         </MacbookPro>
       </div>
-      {items.length > 1 && <nav className="project-progress" aria-label="Projetos disponíveis">{items.map((item, index) => <a key={item.id} href={`#${panelId(index)}`} aria-label={`Ver ${item.name}`} aria-current={geometry.enhanced && selected === index ? "step" : undefined} onClick={event => { if (geometry.enhanced) { event.preventDefault(); select(index); } }}><span aria-hidden="true" />{String(index + 1).padStart(2, "0")}</a>)}</nav>}
+      {(items.length > 1 || action) && <div className="project-showcase__footer">
+        {items.length > 1 && <nav className="project-progress" aria-label="Projetos disponíveis">{items.map((item, index) => <a key={item.id} href={`#${panelId(index)}`} aria-label={`Ver ${item.name}`} aria-current={geometry.enhanced && selected === index ? "step" : undefined} onClick={event => { if (geometry.enhanced) { event.preventDefault(); select(index); } }}><span aria-hidden="true" />{String(index + 1).padStart(2, "0")}</a>)}</nav>}
+        {action && <div className="project-showcase__action">{action}</div>}
+      </div>}
     </div>
   </section>;
 }
