@@ -3,6 +3,7 @@
 import { useRef, useState, type FormEvent } from "react";
 import { AlertCircle, CheckCircle2 } from "lucide-react";
 import Button from "@/components/ui/Button";
+import Dropdown from "@/components/ui/Dropdown";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 import {
   CONTACT_LIMITS as limits,
@@ -65,7 +66,7 @@ export default function ContactForm({
       if (errors) {
         for (const name of FIELD_ORDER) {
           if (errors[name]) {
-            const el = formRef.current?.elements.namedItem(name);
+            const el = name === "service" ? formRef.current?.querySelector("#contact-service") : formRef.current?.elements.namedItem(name);
             if (el instanceof HTMLElement) {
               el.focus();
               return;
@@ -246,21 +247,16 @@ export default function ContactForm({
 
         <div className="mineral-field">
           <label htmlFor="contact-service">{copy.fields.service}</label>
-          <select
+          <Dropdown
             id="contact-service"
             name="service"
             defaultValue=""
             aria-invalid={Boolean(fieldErrors.service)}
             aria-describedby={fieldErrors.service ? "contact-service-error" : undefined}
-            onChange={() => clearFieldError("service")}
-          >
-            <option value="">{copy.placeholders.service}</option>
-            {solutions.map((option) => (
-              <option key={option.value} value={option.value}>
-                {option.label}
-              </option>
-            ))}
-          </select>
+            onValueChange={() => clearFieldError("service")}
+            placeholder={copy.placeholders.service}
+            options={solutions}
+          />
           {fieldErrors.service && (
             <p id="contact-service-error" className="mineral-field__error">
               {fieldErrors.service}

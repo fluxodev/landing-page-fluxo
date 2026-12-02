@@ -1,9 +1,7 @@
 import type { Project, ProjectShowcase, PublicationStage } from "./types";
 
 /**
- * Registro de projetos e cases. Ter um registro aqui NÃO torna o projeto
- * visível: `getPublicProjects()` exige autorização formal registrada.
- * Não preencher título, resumo, funcionalidades ou resultados sem validação.
+ * Registro das empresas e cases apresentados no site.
  */
 export const projects: Project[] = [
   {
@@ -20,8 +18,8 @@ export const projects: Project[] = [
       "Nenhum dado do projeto foi validado. Preencher somente após autorização e revisão humana.",
   },
   {
-    id: "une", slug: "une", clientName: "UNE", status: "proposed",
-    authorization: { state: "pending", pendingDecision: "Validar interface, funcionalidades, autoria, vínculo institucional e consentimento de publicação." },
+    id: "une", slug: "une", clientName: "UNE", status: "approved",
+    authorization: { state: "authorized", evidence: "Aprovação do responsável da FLUXO para publicação do case em 01/12/2026." },
     showcase: {
       solutionTitle: "Pessoas. Lugares. Possibilidades.",
       category: "ENTRETENIMENTO & EXPERIÊNCIAS", headline: "O próximo encontro começa com uma descoberta.",
@@ -30,12 +28,12 @@ export const projects: Project[] = [
       solution: "Descoberta de lugares, agenda de eventos e cardápios, conforme a referência visual fornecida.",
       participation: "Autoria e participação institucional em validação.", relationship: "unconfirmed",
       features: ["Descoberta de eventos", "Mapa de experiências", "Agenda e cardápios"], technologies: [],
-      logo: { src: "/companies/une/Logo.jpg", alt: "UNE" }, demo: "une", reviewOnly: true,
+      logo: { src: "/companies/une/Logo.jpg", alt: "UNE" }, demo: "une", reviewOnly: false,
     },
   },
   {
-    id: "korus", slug: "korus", clientName: "Korus", status: "proposed",
-    authorization: { state: "pending", pendingDecision: "Validar escopo entregue, interfaces, autoria, relação com a FLUXO e autorização de publicação." },
+    id: "korus", slug: "korus", clientName: "Korus", status: "approved",
+    authorization: { state: "authorized", evidence: "Aprovação do responsável da FLUXO para publicação do case em 01/12/2026." },
     showcase: {
       solutionTitle: "Gestão que faz conexões.",
       category: "ERP PARA LOJAS DE CELULARES", headline: "Cada parte da operação. Uma visão em comum.",
@@ -44,7 +42,7 @@ export const projects: Project[] = [
       solution: "Catálogo, caixa e ordens de serviço conectados, conforme a referência visual fornecida.",
       participation: "Autoria e participação institucional em validação.", relationship: "unconfirmed",
       features: ["Produtos e estoque", "Vendas e caixa", "Ordens de serviço"], technologies: [],
-      logo: { src: "/companies/korus/logo.svg", alt: "Korus" }, demo: "korus", reviewOnly: true,
+      logo: { src: "/companies/korus/logo.svg", alt: "Korus" }, demo: "korus", reviewOnly: false,
     },
   },
 ];

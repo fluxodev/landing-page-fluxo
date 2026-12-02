@@ -1,0 +1,13 @@
+✔ Cases preview stays closed in production, test and unspecified environments (2.8051ms)
+✔ approved benefits carry no unverified numeric impact (1.4257ms)
+✔ counter supports reverse progress, decimal precision and bounded endpoints (21.154ms)
+✔ case composition shares ordered data with unique content and metric identifiers (0.2496ms)
+✔ UNE percentages retain the supplied hypothetical scenario rather than measured impact (0.2173ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 192.0891

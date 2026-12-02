@@ -137,19 +137,19 @@ test("footer navigation and legal links avoid broken anchors in both preview and
   const previewHome = getFooterNavigation({ stage: "preview", variant: "home" });
   assert.deepEqual(
     previewHome.map((l) => l.href),
-    ["/#inicio", "/#solucoes", "/#cases", "/#processo", "/#faq", "/#contato"],
+    ["/#inicio", "/cases", "/#solucoes", "/#cases", "/#processo", "/#faq", "/#contato"],
   );
 
   const publishedHome = getFooterNavigation({ stage: "published", variant: "home" });
   assert.deepEqual(
     publishedHome.map((l) => l.href),
-    ["/#inicio", "/#solucoes", "/#processo", "/#faq", "/#contato"],
+    ["/#inicio", "/cases", "/#solucoes", "/#processo", "/#faq", "/#contato"],
   );
 
   const defaultRoute = getFooterNavigation({ stage: "published", variant: "default" });
   assert.deepEqual(
     defaultRoute.map((l) => l.href),
-    ["/", "/#contato"],
+    ["/", "/cases", "/#contato"],
   );
 
   for (const link of [...previewHome, ...publishedHome, ...defaultRoute, ...getFooterLegalLinks()]) {

@@ -3,7 +3,6 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import {
   testimonials,
-  testimonialSectionCopy,
   getTestimonials,
   isPublishedTestimonial,
   type TestimonialItem,
@@ -19,7 +18,6 @@ import {
 test("initial preview has 3 structured testimonials starting with Matheus on 1000x1500 portrait", () => {
   const previewItems = getTestimonials("preview");
   assert.equal(previewItems.length, 3);
-  assert.equal(testimonialSectionCopy.eyebrow, "QUEM CAMINHA COM A GENTE");
 
   const matheus = previewItems[0];
   assert.equal(matheus.author, "Matheus Pereira da Silva");

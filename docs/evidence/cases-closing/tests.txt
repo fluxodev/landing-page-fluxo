@@ -1,0 +1,22 @@
+✔ Cases preview stays closed in production, test and unspecified environments (3.4137ms)
+✔ approved benefits carry no unverified numeric impact (0.3514ms)
+✔ counter supports reverse progress, decimal precision and bounded endpoints (20.734ms)
+✔ case composition shares ordered data with unique content and metric identifiers (0.2931ms)
+✔ UNE percentages retain the supplied hypothetical scenario rather than measured impact (0.2809ms)
+✔ GlassFold defaults match official FLUXO Mineral Flow palette and parse colours safely (0.6606ms)
+✔ computeGlassFoldBufferSize enforces adaptive DPR and pixel caps across tiers (0.2949ms)
+✔ stepShaderTime resumes without temporal jumps after offscreen or hidden-tab pauses (0.191ms)
+✔ homeFooter derives headline from institutional signature and contains no em-dashes (0.3035ms)
+✔ footer navigation and legal links avoid broken anchors in both preview and published (1.1444ms)
+✔ footer social channels show the confirmed Instagram profile in preview and published (0.2654ms)
+✔ initial preview has 3 structured testimonials starting with Matheus on 1000x1500 portrait (0.6854ms)
+✔ mock and placeholder testimonials never leak into published stage (0.2154ms)
+✔ carousel pose resolver scales cleanly from 1 to N testimonials (0.2983ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 285.3326

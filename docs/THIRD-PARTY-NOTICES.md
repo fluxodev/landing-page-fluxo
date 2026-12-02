@@ -210,3 +210,36 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
 OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
+
+
+---
+
+## FLX-HOME-00 — ParticleTitle — saki (21st.dev)
+
+- **Autor creditado**: **saki** (distribuído via [21st.dev](https://21st.dev) — componente `ParticleTitle`).
+- **Licença identificada**: **MIT License** (verificada no registro público do componente `particle-title` no 21st.dev).
+- **Arquivos derivados e adaptados**: `components/ui/particle-title.tsx`, `components/motion/particle-engine.ts` e `components/motion/genesis-config.ts`.
+- **Elementos preservados da referência**: gerador pseudoaleatório determinístico (`createRng`), funções de interpolação e curvatura (`smooth`, `ease`, `bowAt`), modos de dispersão (`smoke`, `vortex`, `sand`, `burst`, `sweep`, `absorb`), amostragem atmosférica ponderada (`glowAt`, `sampleFieldPoint`) e consolidação progressiva de células rasterizadas de texto (`drawImage` por célula).
+- **Alterações realizadas para a arquitetura FLUXO (*Systema Genesis*)**: substituição integral das paletas originais pela paleta institucional *Mineral Flow* e tipografia `Inter` local; recorte restrito de `getImageData` à caixa delimitadora do texto (eliminando leitura da viewport inteira); quebra balanceada responsiva em múltiplas linhas para mobile; conversão do loop perpétuo (`5200 ms / 4200 ms / 1400 ms`) em máquina de estados finita (`~2,12 s`, teto de segurança `< 2,5 s`) sem tela vazia intermediária; e extensão híbrida para transformar a mesma população de partículas em microfragmentos orientados das 5 faces oficiais *Systema* com handoff conservador de alpha para `<MineralScene>`.
+
+### MIT License
+
+Copyright (c) saki
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

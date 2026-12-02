@@ -8,7 +8,6 @@ import {
 } from "@/content/home-sections";
 import ContactChannels from "@/components/contact/ContactChannels";
 import ContactForm from "@/components/contact/ContactForm";
-import GlassPill from "@/components/ui/GlassPill";
 import GlobeWireframe from "@/components/ui/GlobeWireframe";
 import SpotlightCard from "@/components/ui/SpotlightCard";
 import SectionShell from "./SectionShell";
@@ -36,9 +35,6 @@ export default function ContactSection({
   return (
     <SectionShell id={id} tone="dark" className="flow-contact-globe">
       <header className="flow-contact-globe__header">
-        <GlassPill variant="dark" className="flow-contact-globe__eyebrow">
-          {copy.eyebrow}
-        </GlassPill>
         <h2 id={`${id}-title`} className="flow-contact-globe__title">
           {copy.titleLead} <em>{copy.titleAccent}</em>
         </h2>

@@ -1,0 +1,242 @@
+[
+  {
+    "documentWidth": 310,
+    "footers": 1,
+    "forms": 1,
+    "height": 568,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 310
+      },
+      {
+        "id": "korus",
+        "width": 310
+      },
+      {
+        "id": "une",
+        "width": 310
+      },
+      {
+        "id": "reviews",
+        "width": 310
+      },
+      {
+        "id": "contato",
+        "width": 310
+      }
+    ],
+    "width": 320
+  },
+  {
+    "documentWidth": 350,
+    "footers": 1,
+    "forms": 1,
+    "height": 640,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 350
+      },
+      {
+        "id": "korus",
+        "width": 350
+      },
+      {
+        "id": "une",
+        "width": 350
+      },
+      {
+        "id": "reviews",
+        "width": 350
+      },
+      {
+        "id": "contato",
+        "width": 350
+      }
+    ],
+    "width": 360
+  },
+  {
+    "documentWidth": 380,
+    "footers": 1,
+    "forms": 1,
+    "height": 844,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 380
+      },
+      {
+        "id": "korus",
+        "width": 380
+      },
+      {
+        "id": "une",
+        "width": 380
+      },
+      {
+        "id": "reviews",
+        "width": 380
+      },
+      {
+        "id": "contato",
+        "width": 380
+      }
+    ],
+    "width": 390
+  },
+  {
+    "documentWidth": 758,
+    "footers": 1,
+    "forms": 1,
+    "height": 1024,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 758
+      },
+      {
+        "id": "korus",
+        "width": 758
+      },
+      {
+        "id": "une",
+        "width": 758
+      },
+      {
+        "id": "reviews",
+        "width": 758
+      },
+      {
+        "id": "contato",
+        "width": 758
+      }
+    ],
+    "width": 768
+  },
+  {
+    "documentWidth": 1014,
+    "footers": 1,
+    "forms": 1,
+    "height": 768,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 1014
+      },
+      {
+        "id": "korus",
+        "width": 1014
+      },
+      {
+        "id": "une",
+        "width": 1014
+      },
+      {
+        "id": "reviews",
+        "width": 1014
+      },
+      {
+        "id": "contato",
+        "width": 1014
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "documentWidth": 1270,
+    "footers": 1,
+    "forms": 1,
+    "height": 720,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 1270
+      },
+      {
+        "id": "korus",
+        "width": 1270
+      },
+      {
+        "id": "une",
+        "width": 1270
+      },
+      {
+        "id": "reviews",
+        "width": 1270
+      },
+      {
+        "id": "contato",
+        "width": 1270
+      }
+    ],
+    "width": 1280
+  },
+  {
+    "documentWidth": 1430,
+    "footers": 1,
+    "forms": 1,
+    "height": 900,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 1430
+      },
+      {
+        "id": "korus",
+        "width": 1430
+      },
+      {
+        "id": "une",
+        "width": 1430
+      },
+      {
+        "id": "reviews",
+        "width": 1430
+      },
+      {
+        "id": "contato",
+        "width": 1430
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "documentWidth": 1910,
+    "footers": 1,
+    "forms": 1,
+    "height": 1080,
+    "overflow": false,
+    "sections": [
+      {
+        "id": "",
+        "width": 1440
+      },
+      {
+        "id": "korus",
+        "width": 1440
+      },
+      {
+        "id": "une",
+        "width": 1440
+      },
+      {
+        "id": "reviews",
+        "width": 1910
+      },
+      {
+        "id": "contato",
+        "width": 1910
+      }
+    ],
+    "width": 1920
+  }
+]

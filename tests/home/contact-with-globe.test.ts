@@ -82,7 +82,6 @@ test("globe rotation is frame-rate independent and static fallback is geographic
 test("contact institutional copy contains no em-dashes and matches approved texts", () => {
   const serialized = JSON.stringify(contactCopy);
   assert.doesNotMatch(serialized, /[—–]/, "contactCopy must not contain dashes/travessões");
-  assert.equal(contactCopy.eyebrow, "VAMOS CONVERSAR");
   assert.equal(contactCopy.title, "Onde quer que você esteja, estamos prontos para ajudar.");
   assert.equal(contactCopy.titleAccent, "estamos prontos para ajudar.");
   assert.equal(contactCopy.leftTitle, "Vamos conectar ideias?");

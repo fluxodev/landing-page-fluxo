@@ -1,0 +1,139 @@
+/* FLX-HOME-00 | Systema Genesis — Opening loading screen & Mineral Glass transition.
+ * Consumes shared `--fluxo-*` tokens exclusively.
+ * From byte 0 of CSS (before `<Header>` or `<main>` paints), `.systema-genesis` covers the
+ * viewport in Mineral White and `.mineral-header` remains hidden until `revealingHero`,
+ * preventing any flash of the Header before "Tudo começa com uma ideia.".
+ */
+
+.systema-genesis-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.systema-genesis {
+  position: fixed;
+  inset: 0;
+  /* Above Header (--fluxo-z-header: 30), below keyboard skip link (--fluxo-z-skip: 100). */
+  z-index: 35;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout style paint;
+  transition: opacity 180ms var(--fluxo-ease-interface);
+}
+
+/* Pure CSS pre-paint state when scripting is enabled and reduced-motion is off:
+ * guarantees Mineral White opening is visible from frame 0 and Header NEVER paints early. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  html:not([data-genesis-done="true"]) .systema-genesis {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  html:not([data-genesis-done="true"]):not([data-genesis-header="visible"]) .mineral-home > .mineral-header {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: translateX(-50%) translateY(-10px) !important;
+  }
+
+  html[data-genesis-header="visible"]:not([data-genesis-done="true"]) .mineral-home > .mineral-header {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(-50%) translateY(0);
+    transition:
+      opacity 420ms var(--fluxo-ease-interface),
+      transform 420ms var(--fluxo-ease-interface);
+  }
+
+  html:not([data-genesis-done="true"]):not([data-genesis-stage="handoff"]) .mineral-home .systema-art {
+    opacity: 0;
+    --assembly-float-weight: 0 !important;
+  }
+
+  html[data-genesis-stage="handoff"]:not([data-genesis-done="true"]) .mineral-home .systema-art {
+    opacity: var(--genesis-svg-opacity, 1);
+    --assembly-float-weight: 0 !important;
+  }
+}
+
+.systema-genesis[data-dismissing="true"] {
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+.systema-genesis__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: var(--fluxo-white);
+  pointer-events: none;
+}
+
+.systema-genesis__glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(closest-side, #000 54%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 54%, transparent 100%);
+}
+
+.systema-genesis__blob {
+  position: absolute;
+  border-radius: 9999px;
+}
+
+.systema-genesis__blob--0 {
+  left: 6%;
+  top: 10%;
+  width: 60%;
+  height: 76%;
+  background: radial-gradient(closest-side, rgb(163 179 185 / 0.44), rgb(163 179 185 / 0) 100%);
+}
+
+.systema-genesis__blob--1 {
+  left: 40%;
+  top: 20%;
+  width: 54%;
+  height: 68%;
+  background: radial-gradient(closest-side, rgb(255 255 255 / 0.86), rgb(255 255 255 / 0) 100%);
+}
+
+.systema-genesis__blob--2 {
+  left: 34%;
+  top: 42%;
+  width: 46%;
+  height: 56%;
+  background: radial-gradient(closest-side, rgb(102 226 197 / 0.22), rgb(102 226 197 / 0) 100%);
+}
+
+.systema-genesis__blob--3 {
+  left: 18%;
+  top: 36%;
+  width: 48%;
+  height: 52%;
+  background: radial-gradient(closest-side, rgb(23 79 88 / 0.14), rgb(23 79 88 / 0) 100%);
+}
+
+.systema-genesis__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .systema-genesis {
+    display: none !important;
+  }
+}

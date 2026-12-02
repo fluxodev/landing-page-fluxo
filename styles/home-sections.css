@@ -13,6 +13,7 @@
   --flow-card-width: clamp(280px, 32vw, 440px);
 }
 .flow-section { --flow-ink: var(--fluxo-white); --flow-muted: var(--fluxo-silver); --flow-accent: var(--fluxo-mint); color: var(--flow-ink); background: var(--fluxo-obsidian); padding: var(--flow-section-space) var(--fluxo-gutter); border-top: var(--flow-muted-border); scroll-margin-top: 84px; }
+.flow-sections > .flow-section { border-top: 0; }
 .flow-section--light { --flow-ink: var(--fluxo-obsidian); --flow-muted: var(--fluxo-deep); --flow-accent: var(--fluxo-deep); background: var(--fluxo-white); border-top: var(--flow-light-border); }
 .flow-section--deep { background: var(--fluxo-deep); }
 .flow-section__inner { max-width: 1360px; margin-inline: auto; min-width: 0; }
