@@ -1,4 +1,4 @@
-import { MetadataRoute } from 'next'
+import type { MetadataRoute } from 'next'
  
 export default function sitemap(): MetadataRoute.Sitemap {
   // Substitua pela URL real do seu deploy se mudar
@@ -10,12 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1,
-    },
-    {
-    url: `${baseUrl}/quote`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.8,
     },
     {
       url: `${baseUrl}/cases`,
