@@ -19,9 +19,10 @@ export const metadata: Metadata = {
 };
 
 export default function CasesPage() {
-  const projects = getCases(process.env.NODE_ENV === "development" ? "preview" : "published");
-  if (!projects.some(project => project.id === "korus")) notFound();
-  const studies = caseStudies.filter(study => projects.some(project => project.id === study.id));
   const stage = process.env.NODE_ENV === "development" ? "preview" : "published";
+  const projects = getCases(stage);
+  if (!projects.length) notFound();
+  const studies = caseStudies.filter(study => projects.some(project => project.id === study.id));
+  if (!studies.length) notFound();
   return <div className="cases-page"><a className="mineral-skip" href="#conteudo">Pular para o conteúdo</a><Header activePath="/cases" /><main id="conteudo" tabIndex={-1}><CasesHero />{studies.map(study => <ProductCase key={study.id} study={study} />)}<div className="flow-sections"><SystemaDivider variant="mineral" surfaceAbove="light" /><TestimonialSection stage={stage} /><ContactSection id="contato" stage={stage} /></div></main><Footer surfaceAbove="obsidian" stage={stage} /></div>;
 }
