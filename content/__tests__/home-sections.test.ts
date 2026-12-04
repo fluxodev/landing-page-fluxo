@@ -11,7 +11,7 @@ test("as seis soluções aprovadas aparecem em published", () => {
   assert.deepEqual(homePartners.map((item) => item.name), ["Korus", "UNE", "Zions Vision", "Alfa Tabelas"]);
 });
 test("case requer consentimento com evidência e título/resumo validados", () => {
-  assert.deepEqual(getHomeCases(projects, "preview"), []);
+  assert.deepEqual(getHomeCases(projects, "published").map((item) => item.id), ["alfa-tabelas"]);
   const base: Project = { id: "une", slug: "une", clientName: "UNE", status: "approved", authorization: { state: "authorized", evidence: "consentimento de teste" }, title: "Título de teste", summary: "Resumo de teste" };
   assert.deepEqual(getHomeCases([base]).map((item) => item.id), ["une"]);
   for (const invalid of [

@@ -6,5 +6,5 @@ import { useMotionActivity } from "@/components/motion/useMotionActivity";
 export default function BrandMotion({children}: {children: ReactNode}) {
   const ref = useRef<HTMLDivElement>(null);
   const { active } = useMotionActivity(ref);
-  return <div ref={ref} className="cases-ecosystem" aria-label="Produtos digitais Korus e UNE" data-motion-active={active}>{children}</div>;
+  return <div ref={ref} className="cases-ecosystem" aria-label="Empresas e plataformas Korus, Alfa Tabelas e UNE" data-motion-active={active}>{children}</div>;
 }

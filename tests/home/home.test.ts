@@ -26,7 +26,10 @@ test("422 preserves field descriptions", async () => {
 test("network failure is not success", async () => assert.equal((await submitContact(input,(async()=>{throw new Error("offline")}) as typeof fetch)).state,"error"));
 test("invalid JSON is not success", async () => assert.equal((await submitContact(input,(async()=>new Response("not json")) as typeof fetch)).state,"error"));
 test("approved solutions appear in production",()=>{assert.equal(visibleSection(acceleration)?.items.length,6);assert.equal(visibleSection(acceleration,"preview")?.items.length,6);});
-test("pending case authorization is never weakened by the homepage",()=>{assert.deepEqual(getHomeCases(projects,"preview"),[]);});
+test("pending case authorization is never weakened by the homepage",()=>{
+  assert.deepEqual(getHomeCases(projects,"published").map(p=>p.id),["alfa-tabelas"]);
+  assert.deepEqual(getHomeCases([{...projects[0],authorization:{state:"pending",pendingDecision:"aguarda"}}],"preview"),[]);
+});
 test("reviews require explicit evidence, even in preview",()=>{
  const review={id:"test",status:"approved" as const,quote:"Fixture",author:"Fixture",role:"Fixture",company:"Fixture"};
  assert.deepEqual(getHomeReviews("preview",[review]),[]);

@@ -20,33 +20,46 @@ export interface CompanyExperience extends Reviewable {
   authorization: ExperienceAuthorization;
 }
 
-const reviewLogos: Record<string, ExperienceAsset> = {
-  une: {src: "/companies/une/Logo.jpg", alt: "UNE", width: 257, height: 257, reviewOnly: true, surface: "black", authorization: {state: "pending"}},
-  "alfa-tabelas": {src: "/companies/alfa-tabelas/logo.png", alt: "Alfa Tabelas", width: 500, height: 500, reviewOnly: true, surface: "blue", authorization: {state: "pending"}},
-  korus: {src: "/companies/korus/logo.svg", alt: "Korus", width: 1500, height: 1500, reviewOnly: true, surface: "dark", authorization: {state: "pending"}},
-  "zions-vision": {src: "/companies/zions-vision/logo.webp", alt: "Zions Vision", width: 554, height: 250, reviewOnly: true, surface: "dark", authorization: {state: "pending"}},
+const approvedCompanyAuthorization: ExperienceAuthorization = {
+  state: "authorized",
+  evidence: "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026.",
+};
+const companyLogos: Record<string, ExperienceAsset> = {
+  une: {src: "/companies/une/Logo.jpg", alt: "UNE", width: 257, height: 257, reviewOnly: false, surface: "black", authorization: approvedCompanyAuthorization},
+  "alfa-tabelas": {src: "/companies/alfa-tabelas/logo.png", alt: "Alfa Tabelas", width: 500, height: 500, reviewOnly: false, surface: "blue", authorization: approvedCompanyAuthorization},
+  korus: {src: "/companies/korus/logo.svg", alt: "Korus", width: 1500, height: 1500, reviewOnly: false, surface: "dark", authorization: approvedCompanyAuthorization},
+  "zions-vision": {src: "/companies/zions-vision/logo.webp", alt: "Zions Vision", width: 554, height: 250, reviewOnly: false, surface: "dark", authorization: approvedCompanyAuthorization},
 };
 const companyDescriptions: Record<string, string> = {
-  "zions-vision": "Empresa de inteligência artificial para cidades inteligentes e grandes operações de segurança. Transforma câmeras em recursos ativos de proteção.",
-  korus: "ERP para lojas de celulares, acessórios e assistência técnica. Organiza produtos, custos, preços e movimentações para dar clareza ao capital investido em mercadorias.",
-  une: "Empresa de eventos que oferece aos produtores dados mais eficazes e inteligentes para apoiar a tomada de decisão.",
-  "alfa-tabelas": "Catálogo centralizado de imóveis de alto padrão da Baixada Santista, conectando investidores e imobiliárias da região.",
+  "zions-vision":
+    "Empresa especializada em inteligência artificial para cidades inteligentes e grandes operações de segurança, transformando câmeras em ferramentas de monitoramento inteligente e proteção ativa.",
+
+  korus:
+    "Sistema de gestão empresarial (ERP) voltado a lojas de celulares, acessórios e assistências técnicas, centralizando a gestão de produtos, estoques, custos e preços para proporcionar maior controle operacional e financeiro.",
+
+  une:
+    "Plataforma de tecnologia para o setor de eventos, que transforma dados em informações estratégicas para auxiliar produtoras e casas de shows na tomada de decisões.",
+
+  "alfa-tabelas":
+    "Plataforma imobiliária que centraliza informações sobre imóveis de alto padrão na Baixada Santista, conectando investidores e imobiliárias da região.",
 };
-/** Owner's local assets used for review only; association and publication remain unapproved. */
+/** Owner-approved company showcase for the homepage orbit and anchored panels. */
 export const companyExperiences: readonly CompanyExperience[] = ["alfa-tabelas", "une", "korus", "zions-vision"].map((id) => {
   const { name } = homePartners.find((item) => item.id === id)!;
-  return { id, name, alt: name, description: companyDescriptions[id], logo: reviewLogos[id], status: "proposed", authorization: { state: "pending" } };
+  return { id, name, alt: name, description: companyDescriptions[id], logo: companyLogos[id], status: "approved", authorization: approvedCompanyAuthorization };
 });
 export function canShowExperienceAsset(asset: ExperienceAsset, stage: PublicationStage) {
-  return isAuthorized(asset.authorization) || (stage === "preview" && asset.reviewOnly === true && asset.authorization.state === "pending");
+  return (isAuthorized(asset.authorization) && !asset.reviewOnly) || (stage === "preview" && (isAuthorized(asset.authorization) || (asset.reviewOnly === true && asset.authorization.state === "pending")));
 }
 export function isAuthorized(authorization: ExperienceAuthorization) {
   return authorization.state === "authorized" && Boolean(authorization.evidence?.trim());
 }
 export function getCompanyExperiences(stage: PublicationStage = "published", items = companyExperiences) {
   return items.filter((item) => isVisible(item.status, stage) && item.authorization.state !== "denied" &&
-    (stage === "preview" || (isAuthorized(item.authorization) && item.relationship?.status === "approved" &&
-      Boolean(item.segment?.trim() && item.description?.trim()) && item.logo && isAuthorized(item.logo.authorization) &&
+    (stage === "preview" || (isAuthorized(item.authorization) &&
+      (!item.relationship || item.relationship.status === "approved") &&
+      (item.segment === undefined || Boolean(item.segment.trim())) &&
+      Boolean(item.description?.trim()) && item.logo && !item.logo.reviewOnly && isAuthorized(item.logo.authorization) &&
       Boolean(item.logo.src.trim() && item.logo.alt.trim()) && item.logo.width > 0 && item.logo.height > 0)));
 }
 

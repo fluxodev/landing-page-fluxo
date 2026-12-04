@@ -5,11 +5,12 @@ import { projectAtProgress, progressForProject, showcaseDistance, showcaseMotion
 import type { Project } from "../../content/types";
 
 test("review demonstrations never become public without consent and editorial approval", () => {
-  assert.deepEqual(getShowcaseProjects(), []);
-  assert.deepEqual(getShowcaseProjects("preview").map(p => p.id), ["une", "korus"]);
+  assert.deepEqual(getShowcaseProjects("published").map(p => p.id), ["alfa-tabelas", "une", "korus"]);
+  assert.deepEqual(getShowcaseProjects("preview").map(p => p.id), ["alfa-tabelas", "une", "korus"]);
   const source = projects.find(p=>p.id === "une")!;
   const approved: Project = { ...source, status:"approved", authorization:{state:"authorized",evidence:"test consent"}, showcase:{...source.showcase!,reviewOnly:false} };
   assert.equal(getShowcaseProjects("published",[approved]).length,1);
+  assert.equal(getShowcaseProjects("published",[{...approved,showcase:{...approved.showcase!,reviewOnly:true}}]).length,0);
   assert.equal(getShowcaseProjects("published",[{...approved,status:"proposed"}]).length,0);
   assert.equal(getShowcaseProjects("published",[{...approved,authorization:{state:"authorized",evidence:" "}}]).length,0);
   assert.equal(getShowcaseProjects("preview",[{...source,authorization:{state:"denied"}}]).length,0);

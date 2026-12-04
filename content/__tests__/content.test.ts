@@ -193,22 +193,24 @@ test("seções da home: apresentação, problemas, metodologia, diferenciais e q
   assert.equal(visibleSection(appliedExperience, "preview"), null);
 });
 
-test("projetos: Alfa Tabelas registrado, não autorizado e nunca público", () => {
+test("projetos aprovados (Alfa Tabelas, UNE e Korus) são públicos com autorização documentada", () => {
   const alfa = projects.find((p) => p.id === "alfa-tabelas");
   assert.ok(alfa);
-  assert.equal(alfa.authorization.state, "pending");
-  assert.equal(alfa.title, undefined);
-  assert.equal(alfa.summary, undefined);
-  assert.equal(alfa.results, undefined);
+  assert.equal(alfa.status, "approved");
+  assert.equal(alfa.authorization.state, "authorized");
+  assert.equal(alfa.title, "Tecnologia que simplifica o mercado imobiliário.");
+  assert.ok(alfa.summary && alfa.summary.length > 20);
   for (const stage of ["published", "preview"] as const) {
-    assert.deepEqual(getPublicProjects(stage), []);
-    assert.equal(getPublicProject("alfa-tabelas", stage), undefined);
+    assert.deepEqual(
+      getPublicProjects(stage).map((p) => p.id),
+      ["alfa-tabelas", "une", "korus"],
+    );
+    assert.equal(getPublicProject("alfa-tabelas", stage)?.clientName, "Alfa Tabelas");
   }
   assert.doesNotMatch(
     JSON.stringify([getServices("preview"), getFaq("preview"), visibleSection(appliedExperience, "preview")]),
     /Alfa Tabelas/,
   );
-  assert.deepEqual(getPublicProjects("preview").map((p) => p.id), []);
 });
 
 test("projeto só é público com autorização registrada e status visível", async () => {
@@ -227,9 +229,10 @@ test("projeto só é público com autorização registrada e status visível", a
   }
 });
 
-test("auditoria lista pendências com decisão e inclui Alfa Tabelas", () => {
+test("auditoria lista pendências com decisão e omite itens já aprovados", () => {
   const pending = getPendingReview();
-  assert.ok(pending.some((p) => p.kind === "project" && p.id === "alfa-tabelas"));
+  assert.ok(pending.some((p) => p.kind === "faq" && p.id === "faq-intellectual-property"));
+  assert.ok(!pending.some((p) => p.id === "alfa-tabelas"));
   assert.ok(!pending.some((p) => p.id === "faq-budget"));
 });
 
