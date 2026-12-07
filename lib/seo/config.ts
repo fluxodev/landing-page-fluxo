@@ -55,14 +55,14 @@ export const siteConfig: SiteConfig = {
   locale: "pt_BR",
   language: "pt-BR",
   description:
-    "Software house brasileira especializada em desenvolvimento de software sob medida, integrações e produtos digitais.",
+    "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
   defaultTitle: "FLUXO | Desenvolvimento de Software Sob Medida e Sistemas",
   defaultDescription:
     "Desenvolvimento de software sob medida para transformar processos e acompanhar a evolução do seu negócio.",
   slogan: "Ideias em movimento. Negócios em evolução.",
   areaServed: "BR",
-  defaultOgImage: undefined,
-  logo: undefined,
-  sameAs: [],
+  defaultOgImage: {url: "/og", width: 1200, height: 630, alt: "FLUXO — Systema"},
+  logo: "/brand/02-Logo-horizontal-colorida.png",
+  sameAs: ["https://www.instagram.com/sejafluxo/"],
   contactPoint: undefined,
 };

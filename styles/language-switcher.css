@@ -1,0 +1,8 @@
+.mineral-language { display: flex; align-items: center; gap: var(--fluxo-space-2); font-size: var(--fluxo-text-small); }
+.mineral-language a { display: grid; place-items: center; min-width: 2rem; min-height: 2.75rem; color: inherit; border-bottom: var(--fluxo-border-glass); }
+.mineral-language a[aria-current="page"] { color: var(--fluxo-mint); border-bottom-color: currentColor; }
+.mineral-header[data-surface="light"] .mineral-language a[aria-current="page"] { color: var(--fluxo-deep); }
+@media (max-width: 899px) {
+  .mineral-header-links { gap: var(--fluxo-space-2); }
+  .mineral-header-links > .mineral-button { display: none; }
+}

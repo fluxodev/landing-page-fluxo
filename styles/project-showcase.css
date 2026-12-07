@@ -316,7 +316,7 @@
 .alfa-demo__layout { display: grid; grid-template-columns: 86px minmax(0, 1fr); }
 .alfa-demo__layout aside { display: flex; flex-direction: column; align-items: start; gap: 13px; padding: 14px 8px; background: #e8eef7; border-right: 1px solid var(--alfa-line); }
 .alfa-demo__layout aside > span:not(.alfa-demo__sidebar-mark) { display: flex; align-items: center; gap: 4px; font-family: monospace; font-size: 7px; color: #4d607d; }
-.alfa-demo__layout aside .alfa-demo__nav-active { width: 100%; color: #f6f8fc; background: var(--alfa-navy); padding: 5px 4px; border-radius: 4px; }
+.alfa-demo__layout aside > span.alfa-demo__nav-active { width: 100%; color: #f6f8fc; background: var(--alfa-navy); padding: 5px 4px; border-radius: 4px; }
 .alfa-demo__main { padding: 15px 12px; }
 .alfa-demo__main > small { font-family: monospace; font-size: 6px; color: #546887; letter-spacing: .02em; }
 .alfa-demo__main h4 { margin: 6px 0 12px; font-size: 20px; line-height: 1.15; letter-spacing: -.05em; font-weight: 600; color: #09152b; }
@@ -515,3 +515,6 @@
   .project-float, .project-preview__interface { transform: none; }
   .project-description-shell, .project-preview { animation: none !important; }
 }
+
+/* Local product illustration: readable labels preserve the existing Alfa palette. */
+.alfa-demo .demo-window__bar strong > span:last-child { color:var(--alfa-paper); background:var(--alfa-navy); opacity:1; }

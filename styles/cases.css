@@ -145,3 +145,6 @@ html:has(.cases-page) { position:relative; }
 @media (max-width:360px) { .cases-page .mineral-header .mineral-button { padding-inline:4px; } }
 @media (prefers-reduced-motion:reduce) { .scroll-highlight { background-size:100% 100% !important; } .cases-hero h1 span { animation:none; background-size:100% 100%; } .cases-brand { animation:none; translate:none; } }
 @media (scripting:none) { .scroll-highlight { background-size:100% 100% !important; } }
+
+/* Keep conceptual Alfa UI header contrast when Cases supplies generic header styles. */
+.case-dashboard--demo .alfa-demo .demo-window__bar { background:var(--alfa-navy); }

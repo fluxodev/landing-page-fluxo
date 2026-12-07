@@ -22,10 +22,10 @@ describe("buildDefaultMetadata", () => {
     assert.equal(meta.keywords, undefined);
   });
 
-  it("não referencia a imagem OG legada enquanto não houver ativo aprovado", () => {
+  it("usa imagem social Mineral Flow e não referencia a imagem legada", () => {
     const meta = plain(buildDefaultMetadata());
-    assert.equal(meta.openGraph.images, undefined);
-    assert.equal(meta.twitter.card, "summary");
+    assert.equal(meta.openGraph.images[0].url, "https://sejafluxo.com/og");
+    assert.equal(meta.twitter.card, "summary_large_image");
   });
 });
 
@@ -70,14 +70,14 @@ describe("buildPageMetadata", () => {
 
 describe("buildRouteMetadata", () => {
   it("usa title/description do registro e canonical da rota", () => {
-    const meta = plain(buildRouteMetadata("/servicos/software-sob-medida"));
-    assert.equal(meta.title.absolute, "Desenvolvimento de Software Sob Medida para Empresas | FLUXO");
-    assert.equal(meta.alternates.canonical, "https://sejafluxo.com/servicos/software-sob-medida");
+    const meta = plain(buildRouteMetadata("/servicos"));
+    assert.equal(meta.title.absolute, "Software sob medida e criação de sites | FLUXO");
+    assert.equal(meta.alternates.canonical, "https://sejafluxo.com/servicos");
   });
 
-  it("aplica noindex a toda rota não publicada (estado atual: todas)", () => {
+  it("preserva indexabilidade de home/cases e aplica noindex às versões incompletas", () => {
     for (const route of routeRegistry) {
-      assert.deepEqual(buildRouteMetadata(route.path).robots, NOINDEX_ROBOTS, route.path);
+      assert.deepEqual(buildRouteMetadata(route.path).robots, route.status === "published" ? {index: true, follow: true} : NOINDEX_ROBOTS, route.path);
     }
   });
 
@@ -87,21 +87,21 @@ describe("buildRouteMetadata", () => {
 });
 
 describe("buildSitemapEntries", () => {
-  it("não inclui nenhuma rota enquanto nenhuma estiver publicada", () => {
-    assert.deepEqual(buildSitemapEntries(), []);
+  it("inclui as seis versões aprovadas, sem páginas futuras ou redirects", () => {
+    assert.deepEqual(buildSitemapEntries().map(entry => entry.url), routeRegistry.map(route => "https://sejafluxo.com" + (route.path === "/" ? "/" : route.path)));
   });
 
   it("inclui apenas rotas publicadas, com lastModified editorial quando informado", () => {
     const fixture: RouteDefinition[] = [
       { ...routeRegistry[0], status: "published", lastModified: "2026-12-01" },
       { ...routeRegistry[1], status: "planned" },
-      { ...routeRegistry[7], status: "conditional" },
-      { ...routeRegistry[10], status: "existing" },
-      { ...routeRegistry[11], status: "published" },
+      { ...routeRegistry[3], status: "conditional" },
+      { ...routeRegistry[4], status: "existing" },
+      { ...routeRegistry[2], status: "published" },
     ];
-    assert.deepEqual(buildSitemapEntries(fixture), [
+    assert.deepEqual(buildSitemapEntries(fixture).map(entry => ({url: entry.url, ...(entry.lastModified ? {lastModified: entry.lastModified} : {})})), [
       { url: "https://sejafluxo.com/", lastModified: "2026-12-01" },
-      { url: "https://sejafluxo.com/privacidade" },
+      { url: "https://sejafluxo.com/cases" },
     ]);
   });
 });

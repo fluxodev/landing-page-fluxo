@@ -1,3 +1,5 @@
+import { DEFAULT_LOCALE, type Locale } from "../../i18n/locales";
+import { isPreviewEnvironment } from "./environment";
 import type { Metadata, MetadataRoute } from "next";
 import { siteConfig, type OpenGraphImage } from "./config";
 import { getAllRoutes, getPublishedRoutes, getRoute, type RouteDefinition, type RoutePath } from "./routes";
@@ -13,31 +15,33 @@ export const NOINDEX_ROBOTS = { index: false, follow: false } as const satisfies
  * Metadata padrão para o layout raiz (`app/layout.tsx`).
  * Não inclui `keywords` (ignorada pelo Google Search) nem imagem OG legada.
  */
-export function buildDefaultMetadata(): Metadata {
+export function buildDefaultMetadata(locale: Locale = DEFAULT_LOCALE): Metadata {
   const image = siteConfig.defaultOgImage;
+  const route = getAllRoutes().find(route => route.id === "home" && route.locale === locale)!;
   return {
     metadataBase: new URL(siteConfig.url),
     title: {
-      default: siteConfig.defaultTitle,
+      default: route.title,
       template: `%s | ${siteConfig.name}`,
     },
-    description: siteConfig.defaultDescription,
+    description: route.description,
     applicationName: siteConfig.name,
     authors: [{ name: siteConfig.name, url: absoluteUrl("/") }],
     creator: siteConfig.name,
     publisher: siteConfig.name,
     openGraph: buildOpenGraph({
-      title: siteConfig.defaultTitle,
-      description: siteConfig.defaultDescription,
-      url: absoluteUrl("/"),
+      title: route.title,
+      description: route.description,
+      url: absoluteUrl(route.path),
       image,
+      locale,
     }),
     twitter: buildTwitter({
-      title: siteConfig.defaultTitle,
-      description: siteConfig.defaultDescription,
+      title: route.title,
+      description: route.description,
       image,
     }),
-    robots: INDEXABLE_ROBOTS,
+    robots: isPreviewEnvironment() ? NOINDEX_ROBOTS : INDEXABLE_ROBOTS,
   };
 }
 
@@ -52,6 +56,8 @@ export type PageMetadataInput = {
   /** Imagem OG específica. Padrão: `siteConfig.defaultOgImage` (se houver). */
   image?: OpenGraphImage;
   openGraphType?: "website" | "article";
+  locale?: Locale;
+  languages?: Record<string, string>;
 };
 
 /**
@@ -65,16 +71,17 @@ export function buildPageMetadata(input: PageMetadataInput): Metadata {
   return {
     title: { absolute: input.title },
     description: input.description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, ...(input.languages ? {languages: input.languages} : {}) },
     openGraph: buildOpenGraph({
       title: input.title,
       description: input.description,
       url,
       image,
       type: input.openGraphType,
+      locale: input.locale,
     }),
     twitter: buildTwitter({ title: input.title, description: input.description, image }),
-    robots: input.index === false ? NOINDEX_ROBOTS : INDEXABLE_ROBOTS,
+    robots: input.index === false || isPreviewEnvironment() ? NOINDEX_ROBOTS : INDEXABLE_ROBOTS,
   };
 }
 
@@ -93,19 +100,34 @@ export function buildRouteMetadata(
     ...overrides,
     path: route.path,
     index: route.status === "published",
+    locale: route.locale,
+    languages: getRouteLanguages(route),
   });
+}
+
+/** The same published equivalents feed HTML alternates and sitemap. */
+export function getRouteLanguages(route: RouteDefinition, routes: readonly RouteDefinition[] = getAllRoutes()) {
+  if (route.status !== "published") return undefined;
+  const versions = getPublishedRoutes(routes).filter(version => version.id === route.id);
+  const languages: Record<string, string> = Object.fromEntries(versions.map(version => [version.locale, absoluteUrl(version.path)]));
+  const defaultVersion = versions.find(version => version.locale === DEFAULT_LOCALE);
+  if (defaultVersion) languages["x-default"] = absoluteUrl(defaultVersion.path);
+  return languages;
 }
 
 /** Entradas para `app/sitemap.ts`: exclusivamente rotas publicadas. */
 export function buildSitemapEntries(routes: readonly RouteDefinition[] = getAllRoutes()): MetadataRoute.Sitemap {
+  if (isPreviewEnvironment()) return [];
   return getPublishedRoutes(routes).map((route) => ({
     url: absoluteUrl(route.path),
+    alternates: {languages: getRouteLanguages(route, routes)},
     ...(route.lastModified ? { lastModified: route.lastModified } : {}),
   }));
 }
 
 /** Configuração para `app/robots.ts`. */
 export function buildRobots(options: { disallow?: readonly string[] } = {}): MetadataRoute.Robots {
+  if (isPreviewEnvironment()) return {rules: {userAgent: "*", allow: "/", disallow: ["/api/", "/prototype/"]}};
   const disallow = (options.disallow ?? ["/api/", "/prototype/"]).map((p) => {
     const normalized = normalizePath(p);
     return p.endsWith("/") && normalized !== "/" ? `${normalized}/` : normalized;
@@ -126,11 +148,12 @@ function buildOpenGraph(input: {
   url: string;
   image?: OpenGraphImage;
   type?: "website" | "article";
+  locale?: Locale;
 }): NonNullable<Metadata["openGraph"]> {
   const image = resolveImage(input.image);
   return {
     type: input.type ?? "website",
-    locale: siteConfig.locale,
+    locale: input.locale === "en" ? "en_US" : siteConfig.locale,
     siteName: siteConfig.name,
     title: input.title,
     description: input.description,

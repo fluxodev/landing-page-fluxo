@@ -1,3 +1,8 @@
+import PrivacyButton from "@/components/privacy/PrivacyButton";
+import {privacyCopy} from "@/content/privacy";
+import { getFooterCopy, getHomeCopy } from "@/content/localized";
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/locales";
+import { getPageHref } from "@/lib/navigation";
 import Link from "next/link";
 import { Mail } from "lucide-react";
 import clsx from "clsx";
@@ -13,8 +18,6 @@ import {
   getFooterLegalLinks,
   getFooterNavigation,
   getFooterSocialChannels,
-  homeFooter,
-  homeSectionCopy,
   whatsappUrl,
   type FooterSocialChannelId,
 } from "@/content/home-sections";
@@ -23,6 +26,7 @@ import MineralGlassFloor from "./MineralGlassFloor";
 import "@/styles/mineral-footer.css";
 
 export interface FooterProps {
+  locale?: Locale;
   variant?: "default" | "home";
   /** Surface tone of the section immediately above the footer (`obsidian` on `/`, `light` on legacy inner pages). */
   surfaceAbove?: "obsidian" | "light";
@@ -50,19 +54,23 @@ function renderSocialIcon(id: FooterSocialChannelId) {
  * 5. Discreet legal/copyright information
  */
 export default function Footer({
+  locale = DEFAULT_LOCALE,
   variant = "default",
   surfaceAbove,
   stage,
 }: FooterProps) {
+  const homeFooter = getFooterCopy(locale);
+  const homeSectionCopy = getHomeCopy(locale);
   const effectiveStage: PublicationStage =
     stage ?? (process.env.NODE_ENV === "development" ? "preview" : "published");
   const resolvedSurfaceAbove = surfaceAbove ?? (variant === "home" ? "obsidian" : "light");
 
-  const navigationLinks = getFooterNavigation({ stage: effectiveStage, variant });
+  const navigationLinks = getFooterNavigation({ stage: effectiveStage, variant, locale });
   const socialChannels = getFooterSocialChannels(effectiveStage);
   const legalLinks = getFooterLegalLinks();
-  const primaryWhatsAppHref = whatsappUrl(conversationWhatsApp);
-  const homeHref = variant === "home" ? "/#inicio" : "/";
+  const primaryWhatsAppHref = whatsappUrl({phone: conversationWhatsApp.phone});
+  const homePath = getPageHref("home", locale);
+  const homeHref = variant === "home" ? `${homePath}#${locale === DEFAULT_LOCALE ? "inicio" : "home"}` : homePath;
   const currentYear = new Date().getFullYear();
 
   return (
@@ -90,7 +98,7 @@ export default function Footer({
 
             <nav aria-label={homeFooter.navigationLabel} className="mineral-footer__nav">
               {navigationLinks.map((link) => (
-                <Link key={link.href} href={link.href} className="mineral-footer__nav-link">
+                <Link prefetch={false} key={link.href} href={link.href} className="mineral-footer__nav-link">
                   {link.label}
                 </Link>
               ))}
@@ -118,7 +126,7 @@ export default function Footer({
                   <li key={channel.id} className="mineral-footer__social-item">
                     <GlassIconLink
                       href={channel.href}
-                      label={channel.accessibleLabel}
+                      label={locale === "en" && channel.id === "instagram" ? "FLUXO on Instagram, @sejafluxo" : channel.accessibleLabel}
                       external={channel.external}
                       icon={renderSocialIcon(channel.id)}
                     />
@@ -146,6 +154,7 @@ export default function Footer({
           </div>
 
           {/* Layer 5: Final institutional information */}
+          <PrivacyButton label={privacyCopy[locale].trigger} />
           <MineralGlassFloor
             year={currentYear}
             brandName={homeFooter.copyrightBrand}

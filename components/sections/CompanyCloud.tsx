@@ -1,13 +1,16 @@
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/locales";
+import { getExperienceCopy } from "@/content/localized";
 import Image from "next/image";
 import BrandLogo from "@/components/brand/BrandLogo";
 import MineralOrbit from "@/components/ui/MineralOrbit";
-import { canShowExperienceAsset, experienceCopy as copy, isAuthorized, type CompanyExperience } from "@/content/company-experiences";
+import { canShowExperienceAsset, isAuthorized, type CompanyExperience } from "@/content/company-experiences";
 import type { PublicationStage } from "@/content/types";
 import type { ReactNode } from "react";
 
 /** Server presenter: the same approved identity serves both the wheel and the banner fallback. */
-export default function CompanyCloud({ items, stage = "published", heading }: { items: readonly CompanyExperience[]; stage?: PublicationStage; heading?: ReactNode }) {
-  return <MineralOrbit id="empresas-orbita" label={copy.label} labels={copy} heading={heading} hub={<BrandLogo key="hub" variant="symbol" />}
+export default function CompanyCloud({ items, stage = "published", heading, locale = DEFAULT_LOCALE }: { items: readonly CompanyExperience[]; stage?: PublicationStage; heading?: ReactNode; locale?: Locale }) {
+  const copy = getExperienceCopy(locale);
+  return <MineralOrbit id="empresas-orbita" label={copy.label} labels={copy} heading={heading} hub={<BrandLogo key="hub" variant="symbol" locale={locale} />}
     items={items.map((item) => {
       const logo = item.logo && canShowExperienceAsset(item.logo, stage) ? item.logo : undefined;
       const photo = item.image && canShowExperienceAsset(item.image, stage) ? item.image : undefined;

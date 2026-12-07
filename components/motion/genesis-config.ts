@@ -264,6 +264,7 @@ export function resolveParticleBudget(
 
 export interface GenesisEligibilityInput {
   readonly pathname: string;
+  readonly homePath?: string;
   readonly search?: string;
   readonly hash?: string;
   readonly scrollY: number;
@@ -307,7 +308,7 @@ export function isDevGenesisReplayQuery(search = "", isDevelopment = false): boo
  *    BFCache back/forward returns, `prefers-reduced-motion: reduce`, or missing Canvas 2D.
  */
 export function evaluateGenesisEligibility(input: GenesisEligibilityInput): GenesisEligibilityResult {
-  if (input.pathname !== "/") {
+  if (input.pathname !== (input.homePath ?? "/")) {
     return { shouldRun: false, initialPhase: "skipped", reason: "non-home", isReplay: false };
   }
   if (input.reducedMotion) {
@@ -331,7 +332,7 @@ export function evaluateGenesisEligibility(input: GenesisEligibilityInput): Gene
   if (input.navigationType === "back_forward") {
     return { shouldRun: false, initialPhase: "skipped", reason: "bfcache", isReplay: false };
   }
-  if (input.initialEntryPathname && input.initialEntryPathname !== "/") {
+  if (input.initialEntryPathname && input.initialEntryPathname !== (input.homePath ?? "/")) {
     return { shouldRun: false, initialPhase: "skipped", reason: "internal-navigation", isReplay: false };
   }
   if (input.spaCompleted) {
@@ -356,7 +357,7 @@ export function clearGenesisSpaCompleted(): void {
 }
 
 /** Preloads and decodes all homepage `<img>` elements, awaits `window` `load` and institutional
- *  `Inter` fonts, and settles layout frames.
+ *  `Inter` fonts and first-viewport images, and settles layout frames.
  *  `startPreload()` is invoked ONLY once the initial particle convergence has finished (`message` phase)
  *  so image decoding and network bursts NEVER compete with 60/120fps particle fluidity during `0..2200ms`!
  */
@@ -369,6 +370,8 @@ export function createSystemReadinessMonitor(maxWaitMs = GENESIS_TIMING.maxAsset
   let started = false;
   let cancelled = false;
   let ceilingTimer = 0;
+  const cleanups = new Set<() => void>();
+  const cleanup = () => {for (const dispose of cleanups) dispose();cleanups.clear();};
 
   if (typeof window === "undefined" || typeof document === "undefined") {
     ready = true;
@@ -379,14 +382,11 @@ export function createSystemReadinessMonitor(maxWaitMs = GENESIS_TIMING.maxAsset
     if (cancelled || ready) return;
     ready = true;
     window.clearTimeout(ceilingTimer);
+    cleanup();
   };
 
   const waitSingleImage = (img: HTMLImageElement): Promise<void> =>
     new Promise<void>((resolve) => {
-      if (img.loading === "lazy") {
-        img.loading = "eager";
-      }
-
       const decodeAndFinish = () => {
         if (typeof img.decode === "function") {
           img.decode().then(() => resolve()).catch(() => resolve());
@@ -409,6 +409,7 @@ export function createSystemReadinessMonitor(maxWaitMs = GENESIS_TIMING.maxAsset
         decodeAndFinish();
       };
 
+      cleanups.add(() => {img.removeEventListener("load",done);img.removeEventListener("error",done);resolve();});
       img.addEventListener("load", done, { once: true });
       img.addEventListener("error", done, { once: true });
     });
@@ -422,7 +423,9 @@ export function createSystemReadinessMonitor(maxWaitMs = GENESIS_TIMING.maxAsset
       document.readyState === "complete"
         ? Promise.resolve()
         : new Promise<void>((resolve) => {
-            window.addEventListener("load", () => resolve(), { once: true });
+            const done = () => resolve();
+            window.addEventListener("load", done, { once: true });
+            cleanups.add(() => {window.removeEventListener("load",done);resolve();});
           });
 
     const waitFonts = document.fonts
@@ -432,13 +435,17 @@ export function createSystemReadinessMonitor(maxWaitMs = GENESIS_TIMING.maxAsset
     void Promise.all([waitDocumentComplete, waitFonts])
       .then(async () => {
         if (cancelled) return;
-        const images = Array.from(document.querySelectorAll<HTMLImageElement>("img"));
+        const images = Array.from(document.querySelectorAll<HTMLImageElement>("img")).filter(image => {
+          const rect = image.getBoundingClientRect();
+          return rect.width > 0 && rect.height > 0 && rect.top < window.innerHeight && rect.bottom > 0;
+        });
         if (images.length > 0) {
           await Promise.allSettled(images.map(waitSingleImage));
         }
         if (cancelled) return;
         await new Promise<void>((resolve) => {
-          requestAnimationFrame(() => resolve());
+          const frame = requestAnimationFrame(() => resolve());
+          cleanups.add(() => {cancelAnimationFrame(frame);resolve();});
         });
         markReady();
       })
@@ -453,6 +460,7 @@ export function createSystemReadinessMonitor(maxWaitMs = GENESIS_TIMING.maxAsset
     cancel: () => {
       cancelled = true;
       window.clearTimeout(ceilingTimer);
+      cleanup();
     },
   };
 }
@@ -463,11 +471,11 @@ export function createSystemReadinessMonitor(maxWaitMs = GENESIS_TIMING.maxAsset
  *    1) Immediately reveal Header + Hero when entry is an `#anchor`, restored scroll, or BFCache, and
  *    2) Register a 11.5s fail-safe timer so Header + Hero are guaranteed to unlock even if JS fails later.
  */
-export function buildGenesisBootScript(isDevelopment: boolean): string {
+export function buildGenesisBootScript(isDevelopment: boolean, homePath = "/"): string {
   const devFlag = isDevelopment ? "true" : "false";
   const revealCss =
     ".systema-genesis{display:none!important;opacity:0!important;visibility:hidden!important}" +
     ".mineral-home>.mineral-header{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translateX(-50%)!important}" +
     ".mineral-home .systema-art{opacity:1!important}";
-  return `(function(){try{var d=document,w=window,l=w.location;var reveal=function(){if(typeof CSSStyleSheet!=="undefined"&&d.adoptedStyleSheets){var s=new CSSStyleSheet();s.replaceSync(${JSON.stringify(revealCss)});d.adoptedStyleSheets=d.adoptedStyleSheets.concat(s);w.__fluxoGenesisBypassSheet=s}else{d.documentElement.dataset.genesisDone="true"}};var q=${devFlag}&&/[?&](genesis=1|intro=replay)(&|$)/.test(l.search);if(!q){var c=d.createElement("canvas");if(!c||!c.getContext||!c.getContext("2d")||(l.hash&&l.hash.length>1)||w.scrollY>6){reveal();return}var n=w.performance&&w.performance.getEntriesByType?w.performance.getEntriesByType("navigation")[0]:null;if(n&&(n.type==="back_forward"||(n.name&&new URL(n.name,l.origin).pathname!=="/"))){reveal();return}}w.setTimeout(function(){if(d.documentElement.dataset.genesisDone!=="true")d.documentElement.dataset.genesisDone="true"},11500)}catch(e){}})();`;
+  return `(function(){try{var d=document,w=window,l=w.location;var reveal=function(){if(typeof CSSStyleSheet!=="undefined"&&d.adoptedStyleSheets){var s=new CSSStyleSheet();s.replaceSync(${JSON.stringify(revealCss)});d.adoptedStyleSheets=d.adoptedStyleSheets.concat(s);w.__fluxoGenesisBypassSheet=s}else{d.documentElement.dataset.genesisDone="true"}};var q=${devFlag}&&/[?&](genesis=1|intro=replay)(&|$)/.test(l.search);if(!q){var c=d.createElement("canvas");if(!c||!c.getContext||!c.getContext("2d")||(l.hash&&l.hash.length>1)||w.scrollY>6){reveal();return}var n=w.performance&&w.performance.getEntriesByType?w.performance.getEntriesByType("navigation")[0]:null;if(n&&(n.type==="back_forward"||(n.name&&new URL(n.name,l.origin).pathname!==${JSON.stringify(homePath)}))){reveal();return}}w.setTimeout(function(){if(d.documentElement.dataset.genesisDone!=="true")d.documentElement.dataset.genesisDone="true"},11500)}catch(e){}})();`;
 }

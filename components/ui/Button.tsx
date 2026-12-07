@@ -18,9 +18,11 @@ interface ButtonProps {
   trailingArrow?: boolean;
   /** Opens http(s) destinations in a new tab without leaking the opener. */
   external?: boolean;
+  /** Use native navigation when the destination must initialize from its own URL. */
+  reloadDocument?: boolean;
 }
 
-export default function Button({ children, href, onClick, variant = "default", className, tone = "default", type = "button", disabled = false, icon, trailingArrow = false, external = false }: ButtonProps) {
+export default function Button({ children, href, onClick, variant = "default", className, tone = "default", type = "button", disabled = false, icon, trailingArrow = false, external = false, reloadDocument = false }: ButtonProps) {
   const classes = clsx(
     tone === "mineral" ? "mineral-button" : "flux-button",
     tone === "mineral"
@@ -34,8 +36,8 @@ export default function Button({ children, href, onClick, variant = "default", c
   const content = <><span className={icon ? "button-label--icon" : undefined}>{icon}{children}</span>{showArrow && <ArrowUpRight aria-hidden="true" size={18} />}</>;
 
   if (href) {
-    if (/^(mailto:|tel:|https?:)/.test(href)) return <a href={href} className={classes} {...(external && { target: "_blank", rel: "noopener noreferrer" })}>{content}</a>;
-    return <Link href={href} className={classes}>{content}</Link>;
+    if (reloadDocument || /^(mailto:|tel:|https?:)/.test(href)) return <a href={href} className={classes} {...(external && { target: "_blank", rel: "noopener noreferrer" })}>{content}</a>;
+    return <Link prefetch={false} href={href} className={classes}>{content}</Link>;
   }
   return <button type={type} disabled={disabled} onClick={onClick} className={classes}>{content}</button>;
 }

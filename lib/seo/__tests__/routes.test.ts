@@ -1,126 +1,68 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import {
-  findRoute,
-  getActiveRedirects,
-  getBreadcrumbTrail,
-  getPublishedRoutes,
-  getRoute,
-  isRoutePublished,
-  legacyRedirects,
-  routeRegistry,
-  validateRouteRegistry,
-  type RouteDefinition,
+  findRoute, getActiveRedirects, getBreadcrumbTrail, getPublishedRoutes, getRoute,
+  isRoutePublished, legacyRedirects, routeRegistry, validateRouteRegistry, getPageRoute,
+  getLocalizedPathnames, type RouteDefinition,
 } from "../routes";
 
-const PLANNED_PATHS = [
-  "/",
-  "/sobre",
-  "/servicos",
-  "/servicos/software-sob-medida",
-  "/servicos/integracoes-e-automacao",
-  "/servicos/produtos-digitais",
-  "/servicos/modernizacao-de-sistemas",
-  "/projetos",
-  "/projetos/alfa-tabelas",
-  "/como-trabalhamos",
-  "/contato",
-  "/privacidade",
-];
-
+const PATHS = ["/", "/servicos", "/cases", "/en", "/en/services", "/en/cases"];
 describe("routeRegistry", () => {
-  it("cadastra exatamente as 12 rotas planejadas", () => {
-    assert.deepEqual(
-      routeRegistry.map((r) => r.path),
-      PLANNED_PATHS,
-    );
-  });
-
-  it("é íntegro (sem duplicatas, parents válidos, títulos com a marca)", () => {
+  it("contains exactly three logical pages in two locales, with no commercial child routes", () => {
+    assert.deepEqual(routeRegistry.map(route => route.path), PATHS);
+    assert.equal(new Set(routeRegistry.map(route => route.id)).size, 3);
     assert.deepEqual(validateRouteRegistry(), []);
   });
-
-  it("nenhuma rota é considerada publicada apenas por estar cadastrada", () => {
-    assert.equal(getPublishedRoutes().length, 0);
-    for (const path of PLANNED_PATHS) assert.equal(isRoutePublished(path), false, path);
+  it("all six explicitly approved local pages are published", () => {
+    assert.deepEqual(getPublishedRoutes().map(route => route.path), PATHS);
+    for (const path of ["/servicos", "/en", "/en/services", "/en/cases"]) assert.equal(isRoutePublished(path), true);
+    assert.equal(getPageRoute("home", "en").status, "published");
+    assert.equal(getRoute("/servicos").status, "published");
   });
-
-  it("mantém /projetos e /projetos/alfa-tabelas bloqueadas (conditional)", () => {
-    assert.equal(getRoute("/projetos").status, "conditional");
-    assert.equal(getRoute("/projetos/alfa-tabelas").status, "conditional");
+  it("normalizes lookups without inventing routes", () => {
+    assert.equal(findRoute("/servicos/?utm=1")?.path, "/servicos");
+    for (const path of ["/about-us", "/quote", "/sobre", "/conteudos", "/services", "/servicos/software-sob-medida"]) assert.equal(findRoute(path), undefined);
   });
-
-  it("findRoute normaliza o caminho e ignora rotas não cadastradas", () => {
-    assert.equal(findRoute("/servicos/")?.path, "/servicos");
-    assert.equal(findRoute("/contato?utm=1")?.path, "/contato");
-    assert.equal(findRoute("/about-us"), undefined);
+  it("derives localized pathnames from the existing route registry", () => {
+    assert.deepEqual(getLocalizedPathnames(), {
+      "/": {"pt-BR": "/", en: "/"},
+      "/servicos": {"pt-BR": "/servicos", en: "/services"},
+      "/cases": {"pt-BR": "/cases", en: "/cases"},
+    });
   });
 });
-
-describe("getBreadcrumbTrail", () => {
-  it("gera a trilha a partir da raiz", () => {
-    assert.deepEqual(getBreadcrumbTrail("/servicos/produtos-digitais"), [
-      { name: "Início", path: "/" },
-      { name: "Serviços", path: "/servicos" },
-      { name: "Produtos digitais", path: "/servicos/produtos-digitais" },
-    ]);
-    assert.deepEqual(getBreadcrumbTrail("/"), [{ name: "Início", path: "/" }]);
+describe("breadcrumbs and migration", () => {
+  it("uses the home for the same language, without PT ancestors for EN", () => {
+    assert.deepEqual(getBreadcrumbTrail("/en/services"), [{name: "Home", path: "/en"}, {name: "Services", path: "/en/services"}]);
+    assert.deepEqual(getBreadcrumbTrail("/en"), [{name: "Home", path: "/en"}]);
     assert.deepEqual(getBreadcrumbTrail("/inexistente"), []);
   });
-});
-
-describe("legacyRedirects", () => {
-  it("planeja os três redirects permanentes, todos desativados", () => {
-    assert.deepEqual(
-      legacyRedirects.map(({ source, destination, permanent, enabled }) => ({ source, destination, permanent, enabled })),
-      [
-        { source: "/about-us", destination: "/sobre", permanent: true, enabled: false },
-        { source: "/services", destination: "/servicos", permanent: true, enabled: false },
-        { source: "/quote", destination: "/contato", permanent: true, enabled: false },
-      ],
-    );
-    assert.deepEqual(getActiveRedirects(), []);
+  it("enables approved migrations and preserves the contact fragment separately", () => {
+    assert.deepEqual(legacyRedirects, [
+      {source: "/services", destination: "/servicos", permanent: true, enabled: true},
+      {source: "/quote", destination: "/", fragment: "contato", permanent: true, enabled: true},
+    ]);
+    assert.deepEqual(getActiveRedirects(), [{source: "/services", destination: "/servicos", permanent: true}, {source: "/quote", destination: "/#contato", permanent: true}]);
   });
 });
-
-describe("validateRouteRegistry (cenários inválidos)", () => {
-  const base: RouteDefinition = {
-    path: "/",
-    status: "published",
-    label: "Início",
-    title: "FLUXO",
-    description: "Descrição",
-    schemaType: "WebPage",
-    publicationCriteria: [],
-  };
-
-  it("detecta caminho não normalizado, parent ausente e marca ausente", () => {
-    const errors = validateRouteRegistry(
-      [base, { ...base, path: "/sobre/", parent: "/x", title: "Sobre" }],
-      [],
-    );
-    assert.ok(errors.some((e) => e.includes("não normalizado")));
-    assert.ok(errors.some((e) => e.includes("Parent inexistente")));
-    assert.ok(errors.some((e) => e.includes("marca oficial")));
+describe("route registry safety", () => {
+  const base: RouteDefinition = {...routeRegistry[0]};
+  it("detects non-normalized paths, missing parents, brand and descriptions", () => {
+    const errors = validateRouteRegistry([base, {...base, id: "services", path: "/broken/", parent: "/missing", title: "Sem marca", description: ""}], []);
+    for (const text of ["não normalizado", "Parent inexistente", "marca oficial", "Description vazia"]) assert.ok(errors.some(error => error.includes(text)));
   });
-
-  it("impede rota publicada sob parent não publicado e lastModified em rota não publicada", () => {
-    const errors = validateRouteRegistry(
-      [
-        { ...base, status: "planned", lastModified: "2026-11-28" },
-        { ...base, path: "/sobre", parent: "/" },
-      ],
-      [],
-    );
-    assert.ok(errors.some((e) => e.includes("lastModified definido em rota não publicada")));
-    assert.ok(errors.some((e) => e.includes("parent não publicado")));
+  it("prevents publication under an unpublished parent and artificial dates in drafts", () => {
+    const errors = validateRouteRegistry([{...base, status: "planned", lastModified: "2026-12-02"}, {...routeRegistry[2]}], []);
+    assert.ok(errors.some(error => error.includes("lastModified definido em rota não publicada")));
+    assert.ok(errors.some(error => error.includes("parent não publicado")));
   });
-
-  it("impede redirect habilitado para destino não publicado", () => {
-    const errors = validateRouteRegistry(
-      [base, { ...base, path: "/sobre", parent: "/", status: "planned" }],
-      [{ source: "/about-us", destination: "/sobre", permanent: true, enabled: true }],
-    );
-    assert.ok(errors.some((e) => e.includes("destino não publicado")));
+  it("detects duplicate logical versions, paths, invalid redirects and fragments", () => {
+    const errors = validateRouteRegistry([base, base], [{source: "/quote", destination: "/missing", fragment: "#bad?", permanent: true, enabled: true}]);
+    for (const text of ["Versão duplicada", "Rota duplicada", "rota inexistente", "destino não publicado", "Fragmento inválido"]) assert.ok(errors.some(error => error.includes(text)));
+  });
+  it("prevents enabled redirects to incomplete destinations", () => {
+    const incomplete = routeRegistry.map(route => route.id === "services" ? {...route, status: "existing" as const} : route);
+    const errors = validateRouteRegistry(incomplete, [{source: "/services", destination: "/servicos", permanent: true, enabled: true}]);
+    assert.ok(errors.some(error => error.includes("destino não publicado")));
   });
 });
