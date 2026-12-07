@@ -1,0 +1,810 @@
+[
+  {
+    "path": "/",
+    "id": "home",
+    "locale": "pt-BR",
+    "status": 200,
+    "title": "Software house em Campinas | FLUXO",
+    "canonical": "https://sejafluxo.com",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Software sob medida, integrações, aplicativos, sites profissionais e landing pages. FLUXO: software house em Campinas com atendimento a empresas de todo o Brasil.",
+      "application-name": "FLUXO",
+      "author": "FLUXO",
+      "creator": "FLUXO",
+      "publisher": "FLUXO",
+      "robots": "index, follow",
+      "og:title": "Software house em Campinas | FLUXO",
+      "og:description": "Software sob medida, integrações, aplicativos, sites profissionais e landing pages. FLUXO: software house em Campinas com atendimento a empresas de todo o Brasil.",
+      "og:url": "https://sejafluxo.com",
+      "og:site_name": "FLUXO",
+      "og:locale": "pt_BR",
+      "og:image": "https://sejafluxo.com/og",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "FLUXO — Systema",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Software house em Campinas | FLUXO",
+      "twitter:description": "Software sob medida, integrações, aplicativos, sites profissionais e landing pages. FLUXO: software house em Campinas com atendimento a empresas de todo o Brasil.",
+      "twitter:image": "https://sejafluxo.com/og",
+      "twitter:image:alt": "FLUXO — Systema"
+    },
+    "alternates": [
+      {
+        "locale": "pt-BR",
+        "url": "https://sejafluxo.com"
+      },
+      {
+        "locale": "en",
+        "url": "https://sejafluxo.com/en"
+      },
+      {
+        "locale": "x-default",
+        "url": "https://sejafluxo.com"
+      }
+    ],
+    "graph": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sejafluxo.com/#organization",
+          "name": "FLUXO",
+          "url": "https://sejafluxo.com/",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "slogan": "Ideias em movimento. Negócios em evolução.",
+          "areaServed": "BR",
+          "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+          "sameAs": [
+            "https://www.instagram.com/sejafluxo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sejafluxo.com/#website",
+          "url": "https://sejafluxo.com/",
+          "name": "FLUXO",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "inLanguage": [
+            "pt-BR",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://sejafluxo.com/#webpage",
+          "url": "https://sejafluxo.com/",
+          "name": "Software house em Campinas | FLUXO",
+          "description": "Software sob medida, integrações, aplicativos, sites profissionais e landing pages. FLUXO: software house em Campinas com atendimento a empresas de todo o Brasil.",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://sejafluxo.com/#website"
+          },
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "path": "/servicos",
+    "id": "services",
+    "locale": "pt-BR",
+    "status": 200,
+    "title": "Software sob medida e criação de sites | FLUXO",
+    "canonical": "https://sejafluxo.com/servicos",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.",
+      "application-name": "FLUXO",
+      "author": "FLUXO",
+      "creator": "FLUXO",
+      "publisher": "FLUXO",
+      "robots": "index, follow",
+      "og:title": "Software sob medida e criação de sites | FLUXO",
+      "og:description": "Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.",
+      "og:url": "https://sejafluxo.com/servicos",
+      "og:site_name": "FLUXO",
+      "og:locale": "pt_BR",
+      "og:image": "https://sejafluxo.com/og",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "FLUXO — Systema",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Software sob medida e criação de sites | FLUXO",
+      "twitter:description": "Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.",
+      "twitter:image": "https://sejafluxo.com/og",
+      "twitter:image:alt": "FLUXO — Systema"
+    },
+    "alternates": [
+      {
+        "locale": "pt-BR",
+        "url": "https://sejafluxo.com/servicos"
+      },
+      {
+        "locale": "en",
+        "url": "https://sejafluxo.com/en/services"
+      },
+      {
+        "locale": "x-default",
+        "url": "https://sejafluxo.com/servicos"
+      }
+    ],
+    "graph": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sejafluxo.com/#organization",
+          "name": "FLUXO",
+          "url": "https://sejafluxo.com/",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "slogan": "Ideias em movimento. Negócios em evolução.",
+          "areaServed": "BR",
+          "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+          "sameAs": [
+            "https://www.instagram.com/sejafluxo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sejafluxo.com/#website",
+          "url": "https://sejafluxo.com/",
+          "name": "FLUXO",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "inLanguage": [
+            "pt-BR",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://sejafluxo.com/servicos#webpage",
+          "url": "https://sejafluxo.com/servicos",
+          "name": "Software sob medida e criação de sites | FLUXO",
+          "description": "Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://sejafluxo.com/#website"
+          },
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "mainEntity": {
+            "@id": "https://sejafluxo.com/servicos#catalog"
+          }
+        },
+        {
+          "@type": "OfferCatalog",
+          "@id": "https://sejafluxo.com/servicos#catalog",
+          "name": "Serviços",
+          "inLanguage": "pt-BR",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/servicos#software-sob-medida"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/servicos#integracoes-e-automacao"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/servicos#produtos-digitais"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/servicos#modernizacao-de-sistemas"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/servicos#sites-institucionais"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/servicos#landing-pages"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/servicos#software-sob-medida",
+          "name": "Desenvolvimento de software sob medida",
+          "serviceType": "Software sob medida",
+          "inLanguage": "pt-BR",
+          "description": "Sistemas personalizados para organizar processos, conectar informações e acompanhar as regras do seu negócio.",
+          "url": "https://sejafluxo.com/servicos#software-sob-medida",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/servicos#integracoes-e-automacao",
+          "name": "Integração de sistemas e automação de processos empresariais",
+          "serviceType": "Integrações e automações",
+          "inLanguage": "pt-BR",
+          "description": "Conectamos ferramentas e automatizamos etapas repetitivas para dar continuidade aos fluxos de informação.",
+          "url": "https://sejafluxo.com/servicos#integracoes-e-automacao",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/servicos#produtos-digitais",
+          "name": "Desenvolvimento de aplicativos e plataformas digitais",
+          "serviceType": "Produtos digitais",
+          "inLanguage": "pt-BR",
+          "description": "Aplicativos mobile, plataformas SaaS e MVPs construídos a partir das prioridades do produto.",
+          "url": "https://sejafluxo.com/servicos#produtos-digitais",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/servicos#modernizacao-de-sistemas",
+          "name": "Manutenção e evolução de software",
+          "serviceType": "Manutenção e evolução",
+          "inLanguage": "pt-BR",
+          "description": "Avaliação técnica, melhorias e continuidade de sistemas existentes, de acordo com o contexto da operação.",
+          "url": "https://sejafluxo.com/servicos#modernizacao-de-sistemas",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/servicos#sites-institucionais",
+          "name": "Criação de sites institucionais",
+          "serviceType": "Sites institucionais",
+          "inLanguage": "pt-BR",
+          "description": "Sites profissionais para apresentar a empresa, seus serviços e os caminhos de contato com clareza.",
+          "url": "https://sejafluxo.com/servicos#sites-institucionais",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/servicos#landing-pages",
+          "name": "Criação de landing pages",
+          "serviceType": "Landing pages",
+          "inLanguage": "pt-BR",
+          "description": "Páginas orientadas a um objetivo de comunicação e a uma próxima ação, como iniciar uma conversa.",
+          "url": "https://sejafluxo.com/servicos#landing-pages",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/cases",
+    "id": "cases",
+    "locale": "pt-BR",
+    "status": 200,
+    "title": "Cases e Projetos de Software | FLUXO",
+    "canonical": "https://sejafluxo.com/cases",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Conheça projetos e experiências digitais apresentados pela FLUXO, com contexto, desafios e soluções descritos para cada trabalho.",
+      "application-name": "FLUXO",
+      "author": "FLUXO",
+      "creator": "FLUXO",
+      "publisher": "FLUXO",
+      "robots": "index, follow",
+      "og:title": "Cases e Projetos de Software | FLUXO",
+      "og:description": "Conheça projetos e experiências digitais apresentados pela FLUXO, com contexto, desafios e soluções descritos para cada trabalho.",
+      "og:url": "https://sejafluxo.com/cases",
+      "og:site_name": "FLUXO",
+      "og:locale": "pt_BR",
+      "og:image": "https://sejafluxo.com/og",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "FLUXO — Systema",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Cases e Projetos de Software | FLUXO",
+      "twitter:description": "Conheça projetos e experiências digitais apresentados pela FLUXO, com contexto, desafios e soluções descritos para cada trabalho.",
+      "twitter:image": "https://sejafluxo.com/og",
+      "twitter:image:alt": "FLUXO — Systema"
+    },
+    "alternates": [
+      {
+        "locale": "pt-BR",
+        "url": "https://sejafluxo.com/cases"
+      },
+      {
+        "locale": "en",
+        "url": "https://sejafluxo.com/en/cases"
+      },
+      {
+        "locale": "x-default",
+        "url": "https://sejafluxo.com/cases"
+      }
+    ],
+    "graph": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sejafluxo.com/#organization",
+          "name": "FLUXO",
+          "url": "https://sejafluxo.com/",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "slogan": "Ideias em movimento. Negócios em evolução.",
+          "areaServed": "BR",
+          "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+          "sameAs": [
+            "https://www.instagram.com/sejafluxo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sejafluxo.com/#website",
+          "url": "https://sejafluxo.com/",
+          "name": "FLUXO",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "inLanguage": [
+            "pt-BR",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://sejafluxo.com/cases#webpage",
+          "url": "https://sejafluxo.com/cases",
+          "name": "Cases e Projetos de Software | FLUXO",
+          "description": "Conheça projetos e experiências digitais apresentados pela FLUXO, com contexto, desafios e soluções descritos para cada trabalho.",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://sejafluxo.com/#website"
+          },
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "path": "/en",
+    "id": "home",
+    "locale": "en",
+    "status": 200,
+    "title": "Software Development Company in Brazil | FLUXO",
+    "canonical": "https://sejafluxo.com/en",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "FLUXO develops custom software, integrations, mobile apps, professional websites and landing pages. Based in Campinas, working with businesses operating in Brazil.",
+      "application-name": "FLUXO",
+      "author": "FLUXO",
+      "creator": "FLUXO",
+      "publisher": "FLUXO",
+      "robots": "index, follow",
+      "og:title": "Software Development Company in Brazil | FLUXO",
+      "og:description": "FLUXO develops custom software, integrations, mobile apps, professional websites and landing pages. Based in Campinas, working with businesses operating in Brazil.",
+      "og:url": "https://sejafluxo.com/en",
+      "og:site_name": "FLUXO",
+      "og:locale": "en_US",
+      "og:image": "https://sejafluxo.com/og",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "FLUXO — Systema",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Software Development Company in Brazil | FLUXO",
+      "twitter:description": "FLUXO develops custom software, integrations, mobile apps, professional websites and landing pages. Based in Campinas, working with businesses operating in Brazil.",
+      "twitter:image": "https://sejafluxo.com/og",
+      "twitter:image:alt": "FLUXO — Systema"
+    },
+    "alternates": [
+      {
+        "locale": "pt-BR",
+        "url": "https://sejafluxo.com"
+      },
+      {
+        "locale": "en",
+        "url": "https://sejafluxo.com/en"
+      },
+      {
+        "locale": "x-default",
+        "url": "https://sejafluxo.com"
+      }
+    ],
+    "graph": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sejafluxo.com/#organization",
+          "name": "FLUXO",
+          "url": "https://sejafluxo.com/",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "slogan": "Ideias em movimento. Negócios em evolução.",
+          "areaServed": "BR",
+          "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+          "sameAs": [
+            "https://www.instagram.com/sejafluxo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sejafluxo.com/#website",
+          "url": "https://sejafluxo.com/",
+          "name": "FLUXO",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "inLanguage": [
+            "pt-BR",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://sejafluxo.com/en#webpage",
+          "url": "https://sejafluxo.com/en",
+          "name": "Software Development Company in Brazil | FLUXO",
+          "description": "FLUXO develops custom software, integrations, mobile apps, professional websites and landing pages. Based in Campinas, working with businesses operating in Brazil.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://sejafluxo.com/#website"
+          },
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "path": "/en/services",
+    "id": "services",
+    "locale": "en",
+    "status": 200,
+    "title": "Custom Software and Website Development | FLUXO",
+    "canonical": "https://sejafluxo.com/en/services",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.",
+      "application-name": "FLUXO",
+      "author": "FLUXO",
+      "creator": "FLUXO",
+      "publisher": "FLUXO",
+      "robots": "index, follow",
+      "og:title": "Custom Software and Website Development | FLUXO",
+      "og:description": "Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.",
+      "og:url": "https://sejafluxo.com/en/services",
+      "og:site_name": "FLUXO",
+      "og:locale": "en_US",
+      "og:image": "https://sejafluxo.com/og",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "FLUXO — Systema",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Custom Software and Website Development | FLUXO",
+      "twitter:description": "Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.",
+      "twitter:image": "https://sejafluxo.com/og",
+      "twitter:image:alt": "FLUXO — Systema"
+    },
+    "alternates": [
+      {
+        "locale": "pt-BR",
+        "url": "https://sejafluxo.com/servicos"
+      },
+      {
+        "locale": "en",
+        "url": "https://sejafluxo.com/en/services"
+      },
+      {
+        "locale": "x-default",
+        "url": "https://sejafluxo.com/servicos"
+      }
+    ],
+    "graph": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sejafluxo.com/#organization",
+          "name": "FLUXO",
+          "url": "https://sejafluxo.com/",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "slogan": "Ideias em movimento. Negócios em evolução.",
+          "areaServed": "BR",
+          "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+          "sameAs": [
+            "https://www.instagram.com/sejafluxo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sejafluxo.com/#website",
+          "url": "https://sejafluxo.com/",
+          "name": "FLUXO",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "inLanguage": [
+            "pt-BR",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://sejafluxo.com/en/services#webpage",
+          "url": "https://sejafluxo.com/en/services",
+          "name": "Custom Software and Website Development | FLUXO",
+          "description": "Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://sejafluxo.com/#website"
+          },
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "mainEntity": {
+            "@id": "https://sejafluxo.com/en/services#catalog"
+          }
+        },
+        {
+          "@type": "OfferCatalog",
+          "@id": "https://sejafluxo.com/en/services#catalog",
+          "name": "Services",
+          "inLanguage": "en",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/en/services#software-sob-medida"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/en/services#integracoes-e-automacao"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/en/services#produtos-digitais"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/en/services#modernizacao-de-sistemas"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/en/services#sites-institucionais"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://sejafluxo.com/en/services#landing-pages"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/en/services#software-sob-medida",
+          "name": "Custom software development",
+          "serviceType": "Custom software",
+          "inLanguage": "en",
+          "description": "Custom business systems that organize processes, connect information and reflect the way your company works.",
+          "url": "https://sejafluxo.com/en/services#software-sob-medida",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/en/services#integracoes-e-automacao",
+          "name": "System integration and business process automation",
+          "serviceType": "Integration and automation",
+          "inLanguage": "en",
+          "description": "We connect tools and automate repetitive steps to keep information flowing between systems.",
+          "url": "https://sejafluxo.com/en/services#integracoes-e-automacao",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/en/services#produtos-digitais",
+          "name": "Mobile app and digital platform development",
+          "serviceType": "Digital products",
+          "inLanguage": "en",
+          "description": "Mobile apps, SaaS platforms and MVPs built around product priorities.",
+          "url": "https://sejafluxo.com/en/services#produtos-digitais",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/en/services#modernizacao-de-sistemas",
+          "name": "Software maintenance and evolution",
+          "serviceType": "Maintenance and evolution",
+          "inLanguage": "en",
+          "description": "Technical assessment, improvements and ongoing development for existing systems, based on operational needs.",
+          "url": "https://sejafluxo.com/en/services#modernizacao-de-sistemas",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/en/services#sites-institucionais",
+          "name": "Professional website development",
+          "serviceType": "Business websites",
+          "inLanguage": "en",
+          "description": "Professional websites that clearly present your company, its services and ways to get in touch.",
+          "url": "https://sejafluxo.com/en/services#sites-institucionais",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://sejafluxo.com/en/services#landing-pages",
+          "name": "Landing page development",
+          "serviceType": "Landing pages",
+          "inLanguage": "en",
+          "description": "Pages focused on a communication goal and a next action, such as starting a conversation.",
+          "url": "https://sejafluxo.com/en/services#landing-pages",
+          "provider": {
+            "@id": "https://sejafluxo.com/#organization"
+          },
+          "areaServed": "BR"
+        }
+      ]
+    }
+  },
+  {
+    "path": "/en/cases",
+    "id": "cases",
+    "locale": "en",
+    "status": 200,
+    "title": "Software Projects and Case Studies | FLUXO",
+    "canonical": "https://sejafluxo.com/en/cases",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "description": "Explore digital projects and experience presented by FLUXO, with context, challenges and the solutions described for each initiative.",
+      "application-name": "FLUXO",
+      "author": "FLUXO",
+      "creator": "FLUXO",
+      "publisher": "FLUXO",
+      "robots": "index, follow",
+      "og:title": "Software Projects and Case Studies | FLUXO",
+      "og:description": "Explore digital projects and experience presented by FLUXO, with context, challenges and the solutions described for each initiative.",
+      "og:url": "https://sejafluxo.com/en/cases",
+      "og:site_name": "FLUXO",
+      "og:locale": "en_US",
+      "og:image": "https://sejafluxo.com/og",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "FLUXO — Systema",
+      "og:type": "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Software Projects and Case Studies | FLUXO",
+      "twitter:description": "Explore digital projects and experience presented by FLUXO, with context, challenges and the solutions described for each initiative.",
+      "twitter:image": "https://sejafluxo.com/og",
+      "twitter:image:alt": "FLUXO — Systema"
+    },
+    "alternates": [
+      {
+        "locale": "pt-BR",
+        "url": "https://sejafluxo.com/cases"
+      },
+      {
+        "locale": "en",
+        "url": "https://sejafluxo.com/en/cases"
+      },
+      {
+        "locale": "x-default",
+        "url": "https://sejafluxo.com/cases"
+      }
+    ],
+    "graph": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sejafluxo.com/#organization",
+          "name": "FLUXO",
+          "url": "https://sejafluxo.com/",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "slogan": "Ideias em movimento. Negócios em evolução.",
+          "areaServed": "BR",
+          "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+          "sameAs": [
+            "https://www.instagram.com/sejafluxo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sejafluxo.com/#website",
+          "url": "https://sejafluxo.com/",
+          "name": "FLUXO",
+          "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+          "inLanguage": [
+            "pt-BR",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://sejafluxo.com/en/cases#webpage",
+          "url": "https://sejafluxo.com/en/cases",
+          "name": "Software Projects and Case Studies | FLUXO",
+          "description": "Explore digital projects and experience presented by FLUXO, with context, challenges and the solutions described for each initiative.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://sejafluxo.com/#website"
+          },
+          "publisher": {
+            "@id": "https://sejafluxo.com/#organization"
+          }
+        }
+      ]
+    }
+  }
+]

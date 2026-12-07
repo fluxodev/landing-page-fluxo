@@ -1,0 +1,63 @@
+(node:8) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/augusto/landing-page-fluxo/tests/release/privacy.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/augusto/landing-page-fluxo/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ transport has no commands, requests or queue before consent and honors every configuration gate (2.622329ms)
+✔ real command sink receives ten allowlisted events, safe config, deduplicates pages/cases and never forwards arbitrary fields (1.527548ms)
+✔ revocation disables transport, clears pending commands and known cookies, preserves unrelated storage; regrant works before and after script load (1.84731ms)
+✔ cookie deletion is scoped to GA cookie names and known path/domain variants (0.396935ms)
+✔ 180-day cookie is the sole persistent source; legacy, expired, malformed and obsolete preferences cannot extend consent (2.668417ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17.296345
+(node:16) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/augusto/landing-page-fluxo/content/__tests__/content.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/augusto/landing-page-fluxo/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ hero aprovado preserva headline, descrição e CTA, sem eyebrow (3.680592ms)
+✔ seis grupos com ids estáveis, preservando os quatro serviços e as lacunas editoriais (2.796023ms)
+✔ sites e landing pages foram aprovados seletivamente no Lote 03 (2.349216ms)
+✔ identificadores são únicos por coleção e globalmente nas linhas de serviço (0.796344ms)
+✔ referências são íntegras (FAQ, CTA, tópicos) (0.681708ms)
+✔ status válidos e decisão humana obrigatória para pending/conditional (1.046231ms)
+✔ published expõe apenas aprovado; preview adiciona propostas; pendentes nunca (2.163931ms)
+✔ FAQ cobre os assuntos exigidos e serviços resolvem faq apenas visíveis (1.231457ms)
+✔ conteúdo não inventa preços, SLA, prazos fixos ou métricas (1.234421ms)
+✔ seções da home: apresentação, problemas, metodologia, diferenciais e quantidades (0.928734ms)
+✔ projetos aprovados (Alfa Tabelas, UNE e Korus) são públicos com autorização documentada (0.739455ms)
+✔ projeto só é público com autorização registrada e status visível (6.319346ms)
+✔ auditoria lista pendências com decisão e omite itens já aprovados (0.828063ms)
+✔ sobre: liderança e localização são condicionais e sem conteúdo inventado (0.2485ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38.020076
+(node:24) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/augusto/landing-page-fluxo/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ six canonical groups retain IDs, slugs and legacy mapping; approved cards derive from this catalog (2.431016ms)
+✔ approved PT and EN services publish together, while pending deliverables stay blocked (3.760556ms)
+✔ missing, empty and unapproved EN translations never fallback to PT (1.233617ms)
+✔ four home and fourteen service FAQs publish from one disjoint source in both languages (3.067518ms)
+✔ all four editorial states keep their gates after selective approval (1.834219ms)
+✔ canonical case narratives, permissions, images, all 12 case KPIs and 3 home metrics remain byte-equivalent as data (3.638792ms)
+✔ EN translations contain only metric labels and preserve case structure without permissions or inferred stack (0.692165ms)
+✔ nine contact choices keep API values across locales; messages are localized and no new guarantees appear (4.561414ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37.935502

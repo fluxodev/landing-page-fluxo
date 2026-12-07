@@ -1,0 +1,136 @@
+Data de fechamento: 03/12/2026 (America/Sao_Paulo)
+Branch: feat/fluxo-2.0-homepage
+HEAD: 76705d5435dbc4ef1996adefff26c4bde6cc0552
+Índice vazio: PASS
+git diff --check: PASS
+Caminhos no status inicial: 84
+Caminhos no status final: 128
+
+ D app/about-us/page.tsx
+ D app/cases/page.tsx
+ D app/layout.tsx
+ D app/not-found.tsx
+ D app/page.tsx
+ D app/services/page.tsx
+ M components/contact/ContactForm.tsx
+ M components/layout/Footer.tsx
+ M components/layout/Header.tsx
+ M components/layout/MobileNavigation.tsx
+ M components/sections/ContactSection.tsx
+ M components/sections/SectionShell.tsx
+ M content/__tests__/content.test.ts
+ M content/faq.ts
+ M content/home-sections.ts
+ M content/selectors.ts
+ M content/services.ts
+ M content/types.ts
+ M docs/AGENT-HANDOFF.md
+ M docs/CONTENT-VALIDATION.md
+ M docs/FLUXO-SEO-AEO-GEO-IMPLEMENTATION-PLAN.md
+ M eslint.config.mjs
+ M lib/navigation.ts
+ M lib/seo/__tests__/json-ld.test.ts
+ M lib/seo/__tests__/metadata.test.ts
+ M lib/seo/__tests__/routes.test.ts
+ M lib/seo/routes.ts
+ M marketing/instagram/src/pieces.jsx
+ M next.config.ts
+ M styles/home-sections.css
+ M tests/home/contact-with-globe.test.ts
+?? app/[locale]/cases/page.tsx
+?? app/[locale]/layout.tsx
+?? app/[locale]/not-found.tsx
+?? app/[locale]/page.tsx
+?? app/[locale]/servicos/page.tsx
+?? app/global-not-found.tsx
+?? components/layout/NotFoundPage.tsx
+?? content/__tests__/editorial.test.ts
+?? content/localization.ts
+?? content/messages/en.json
+?? content/messages/pt-BR.json
+?? content/page-editorial.ts
+?? content/services-page.ts
+?? docs/FLUXO-CONTENT-APPROVAL.md
+?? docs/SEO-ARCHITECTURE-CONTRACTS.md
+?? docs/evidence/seo-content/build.txt
+?? docs/evidence/seo-content/bundle-tests.txt
+?? docs/evidence/seo-content/contact-api.txt
+?? docs/evidence/seo-content/content-before.json
+?? docs/evidence/seo-content/final-git-status.txt
+?? docs/evidence/seo-content/initial-snapshot.json
+?? docs/evidence/seo-content/lint.txt
+?? docs/evidence/seo-content/preservation.json
+?? docs/evidence/seo-content/preview-browser.json
+?? docs/evidence/seo-content/preview-browser.txt
+?? docs/evidence/seo-content/preview-http.txt
+?? docs/evidence/seo-content/preview-server.txt
+?? docs/evidence/seo-content/preview-services-1440-fold.jpg
+?? docs/evidence/seo-content/preview-services-1440.jpg
+?? docs/evidence/seo-content/preview-services-320.jpg
+?? docs/evidence/seo-content/preview-services-390-fold.jpg
+?? docs/evidence/seo-content/preview-services-390.jpg
+?? docs/evidence/seo-content/preview-services-768.jpg
+?? docs/evidence/seo-content/production-browser.txt
+?? docs/evidence/seo-content/production-http.txt
+?? docs/evidence/seo-content/production-server.txt
+?? docs/evidence/seo-content/published-browser.json
+?? docs/evidence/seo-content/published-cases-1440.jpg
+?? docs/evidence/seo-content/published-cases-390.jpg
+?? docs/evidence/seo-content/published-home-1440.jpg
+?? docs/evidence/seo-content/published-home-390.jpg
+?? docs/evidence/seo-content/published-services-1440.jpg
+?? docs/evidence/seo-content/published-services-390.jpg
+?? docs/evidence/seo-content/typecheck.txt
+?? docs/evidence/seo-content/unit-tests.txt
+?? docs/evidence/seo-foundation/after-404-390.jpg
+?? docs/evidence/seo-foundation/after-cases-1440.jpg
+?? docs/evidence/seo-foundation/after-cases-320.jpg
+?? docs/evidence/seo-foundation/after-cases-390.jpg
+?? docs/evidence/seo-foundation/after-cases-768.jpg
+?? docs/evidence/seo-foundation/after-genesis-1440.jpg
+?? docs/evidence/seo-foundation/after-genesis-390.jpg
+?? docs/evidence/seo-foundation/after-home-1440.jpg
+?? docs/evidence/seo-foundation/after-home-320.jpg
+?? docs/evidence/seo-foundation/after-home-390.jpg
+?? docs/evidence/seo-foundation/after-home-768.jpg
+?? docs/evidence/seo-foundation/after-services-1440.jpg
+?? docs/evidence/seo-foundation/after-services-320.jpg
+?? docs/evidence/seo-foundation/after-services-390.jpg
+?? docs/evidence/seo-foundation/after-services-768.jpg
+?? docs/evidence/seo-foundation/baseline-lint.txt
+?? docs/evidence/seo-foundation/baseline-tests.txt
+?? docs/evidence/seo-foundation/before-cases-1440.png
+?? docs/evidence/seo-foundation/before-cases-390.png
+?? docs/evidence/seo-foundation/before-home-1440.png
+?? docs/evidence/seo-foundation/before-home-390.png
+?? docs/evidence/seo-foundation/browser-results.json
+?? docs/evidence/seo-foundation/browser-tests.txt
+?? docs/evidence/seo-foundation/final-404-browser.txt
+?? docs/evidence/seo-foundation/final-build.txt
+?? docs/evidence/seo-foundation/final-contact-api.txt
+?? docs/evidence/seo-foundation/final-git-status.txt
+?? docs/evidence/seo-foundation/final-http-tests.txt
+?? docs/evidence/seo-foundation/final-lint.txt
+?? docs/evidence/seo-foundation/final-server.txt
+?? docs/evidence/seo-foundation/final-typecheck.txt
+?? docs/evidence/seo-foundation/final-unit-tests.txt
+?? docs/evidence/seo-foundation/seo002-build-webpack.txt
+?? docs/evidence/seo-foundation/seo002-build.txt
+?? docs/evidence/seo-foundation/seo002-contact-api.txt
+?? docs/evidence/seo-foundation/seo002-lint.txt
+?? docs/evidence/seo-foundation/seo002-tests.txt
+?? docs/evidence/seo-foundation/seo002-typecheck.txt
+?? docs/handoffs/seo-content.md
+?? docs/handoffs/seo-foundation.md
+?? i18n/locales.ts
+?? i18n/request.ts
+?? i18n/routing.ts
+?? proxy.ts
+?? styles/fonts.ts
+?? styles/services-page.css
+?? tests/content/browser.mjs
+?? tests/content/bundle.test.mjs
+?? tests/i18n/browser.mjs
+?? tests/i18n/content-http.test.mjs
+?? tests/i18n/http.test.mjs
+?? tests/i18n/routing.test.ts

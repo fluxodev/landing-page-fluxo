@@ -1,0 +1,42 @@
+{
+  "stage": "preview",
+  "results": [
+    {
+      "route": "/servicos",
+      "width": 320,
+      "h1": [
+        "Software sob medida e presença digital para o seu negócio."
+      ],
+      "forms": 0,
+      "overflow": false
+    },
+    {
+      "route": "/servicos",
+      "width": 390,
+      "h1": [
+        "Software sob medida e presença digital para o seu negócio."
+      ],
+      "forms": 0,
+      "overflow": false
+    },
+    {
+      "route": "/servicos",
+      "width": 768,
+      "h1": [
+        "Software sob medida e presença digital para o seu negócio."
+      ],
+      "forms": 0,
+      "overflow": false
+    },
+    {
+      "route": "/servicos",
+      "width": 1440,
+      "h1": [
+        "Software sob medida e presença digital para o seu negócio."
+      ],
+      "forms": 0,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,49 @@
+
+> landing-page-fluxo@0.1.0 dev
+> next dev --hostname localhost --port 3001
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+▲ Next.js 16.1.5 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://localhost:3001
+- Environments: .env.local
+- Experiments (use with caution):
+  ✓ globalNotFound
+
+✓ Starting...
+✓ Ready in 2.2s
+ GET / 200 in 4.4s (compile: 1650ms, proxy.ts: 131ms, generate-params: 333ms, render: 2.6s)
+ GET /en/services 200 in 1290ms (compile: 843ms, proxy.ts: 3ms, generate-params: 469ms, render: 444ms)
+ GET /about-us 404 in 651ms (compile: 400ms, proxy.ts: 5ms, generate-params: 50ms, render: 246ms)
+ GET /about-us 404 in 652ms (compile: 400ms, proxy.ts: 5ms, generate-params: 50ms, render: 247ms)
+ GET /robots.txt 200 in 376ms (compile: 354ms, render: 21ms)
+ GET /sitemap.xml 200 in 111ms (compile: 100ms, render: 10ms)
+ GET /en 200 in 1033ms (compile: 118ms, proxy.ts: 7ms, generate-params: 50ms, render: 908ms)
+ GET /en?service=landing-pages 200 in 358ms (compile: 91ms, proxy.ts: 6ms, generate-params: 81ms, render: 260ms)
+✓ Compiled in 67ms
+ GET /en 200 in 1893ms (compile: 109ms, proxy.ts: 5ms, generate-params: 48ms, render: 1780ms)
+ GET /en?service=landing-pages 200 in 629ms (compile: 91ms, proxy.ts: 13ms, generate-params: 67ms, render: 525ms)
+ GET /en/services 200 in 376ms (compile: 86ms, proxy.ts: 3ms, generate-params: 48ms, render: 287ms)
+ GET /en/cases 200 in 1193ms (compile: 1072ms, proxy.ts: 3ms, generate-params: 395ms, render: 118ms)
+ GET /cases 200 in 521ms (compile: 55ms, proxy.ts: 2ms, generate-params: 49ms, render: 463ms)
+ GET /en/services 200 in 570ms (compile: 124ms, proxy.ts: 3ms, generate-params: 118ms, render: 444ms)
+ GET /en/services 200 in 278ms (compile: 112ms, proxy.ts: 8ms, generate-params: 103ms, render: 158ms)
+ GET /en?service=institutional-sites 200 in 992ms (compile: 121ms, proxy.ts: 4ms, generate-params: 109ms, render: 866ms)
+ GET / 200 in 700ms (compile: 73ms, proxy.ts: 4ms, generate-params: 64ms, render: 622ms)
+ GET /en 200 in 786ms (compile: 103ms, proxy.ts: 5ms, generate-params: 92ms, render: 678ms)
+ GET /en 200 in 740ms (compile: 128ms, proxy.ts: 4ms, generate-params: 81ms, render: 609ms)
+ GET /en 200 in 806ms (compile: 76ms, proxy.ts: 6ms, generate-params: 66ms, render: 724ms)
+ GET /en 200 in 786ms (compile: 93ms, proxy.ts: 7ms, generate-params: 83ms, render: 686ms)
+ GET /en?service=landing-pages 200 in 540ms (compile: 62ms, proxy.ts: 4ms, generate-params: 56ms, render: 475ms)
+ GET /en/services 200 in 239ms (compile: 51ms, proxy.ts: 6ms, generate-params: 44ms, render: 182ms)
+ GET /en/cases 200 in 203ms (compile: 46ms, proxy.ts: 2ms, generate-params: 43ms, render: 155ms)
+ GET /cases 200 in 427ms (compile: 62ms, proxy.ts: 4ms, generate-params: 49ms, render: 361ms)
+ GET /en/services 200 in 549ms (compile: 130ms, proxy.ts: 8ms, generate-params: 123ms, render: 411ms)
+ GET /en/services 200 in 230ms (compile: 82ms, proxy.ts: 7ms, generate-params: 76ms, render: 142ms)
+ GET /en?service=institutional-sites 200 in 871ms (compile: 129ms, proxy.ts: 15ms, generate-params: 120ms, render: 727ms)
+ GET / 200 in 715ms (compile: 106ms, proxy.ts: 6ms, generate-params: 97ms, render: 603ms)
+ GET /en 200 in 537ms (compile: 67ms, proxy.ts: 3ms, generate-params: 60ms, render: 467ms)
+ GET /en 200 in 523ms (compile: 91ms, proxy.ts: 3ms, generate-params: 52ms, render: 429ms)
+ GET /en 200 in 775ms (compile: 67ms, proxy.ts: 8ms, generate-params: 62ms, render: 701ms)
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[?25h

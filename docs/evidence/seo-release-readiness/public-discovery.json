@@ -1,0 +1,17 @@
+{
+  "https://sejafluxo.com/robots.txt": {
+    "exitCode": 0,
+    "body": "User-Agent: *\nAllow: /\n\nSitemap: https://sejafluxo.com/sitemap.xml\n",
+    "error": ""
+  },
+  "https://sejafluxo.com/sitemap.xml": {
+    "exitCode": 0,
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://sejafluxo.com</loc>\n<lastmod>2026-12-04T10:16:44.048Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>1</priority>\n</url>\n<url>\n<loc>https://sejafluxo.com/cases</loc>\n<lastmod>2026-12-04T10:16:44.048Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n</urlset>\n",
+    "error": ""
+  },
+  "tlsCertificate": {
+    "exitCode": 0,
+    "fields": [],
+    "error": "curl: unknown --write-out variable: 'certs'\n"
+  }
+}

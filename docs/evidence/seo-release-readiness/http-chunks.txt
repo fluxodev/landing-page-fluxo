@@ -1,0 +1,19 @@
+✔ production browser chunks exclude unapproved commercial clauses and unused candidate translations (10.701371ms)
+✔ six complete pages expose localized titles, descriptions, lang, own canonical and reciprocal alternates (117.831411ms)
+✔ approved FAQ questions and complete answers are actual SSR HTML; drafts and dummy testimonials stay absent (64.737885ms)
+✔ one valid graph per page with stable organization, matching language and six anchored services only on Services (51.60154ms)
+✔ approved legacy migrations are single-hop 308s, including the exact contact fragment (16.986286ms)
+✔ unavailable pages are real localized noindex 404s, without redirects or fake equivalents (212.759104ms)
+✔ locale is URL-driven; redundant PT prefix has one normalization and canonical never carries queries (29.217372ms)
+✔ sitemap contains exactly six canonical routes with reciprocal languages and no artificial dates (10.585953ms)
+✔ technical endpoints and official assets work without sending contact requests (16.033012ms)
+✔ public pages include safe headers, keep analytics disabled and exclude proposed legal text (61.289867ms)
+✔ no new legal/commercial route or unsafe service redirect is created (50.335469ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 791.336502

@@ -1,0 +1,33 @@
+{
+  "checkedOn": "2026-12-04",
+  "scope": "Read-only public host/DNS and verification evidence; no external settings changed",
+  "hosts": [
+    {
+      "url": "http://sejafluxo.com",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://sejafluxo.com",
+      "error": "TypeError"
+    },
+    {
+      "url": "http://www.sejafluxo.com",
+      "error": "TypeError"
+    },
+    {
+      "url": "https://www.sejafluxo.com",
+      "error": "TypeError"
+    }
+  ],
+  "searchConsole": {
+    "repositoryVerificationArtifacts": 0,
+    "accountAccess": false,
+    "propertyValidated": false,
+    "publicGoogleVerificationTxtPresent": true
+  },
+  "httpFallback": {
+    "method": "curl HEAD https://sejafluxo.com",
+    "result": "connection timeout",
+    "interpretation": "External HTTP normalization not verifiable from this environment; no site fault inferred."
+  }
+}

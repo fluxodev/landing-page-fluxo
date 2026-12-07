@@ -1,0 +1,1 @@
+PASS 10 events, canonical payload, no referrer, no pre-consent queue/cookies, SPA, deduplication, revoke/cookie removal, regrant

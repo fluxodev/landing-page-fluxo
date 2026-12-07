@@ -1,0 +1,15 @@
+(node:10) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/augusto/landing-page-fluxo/tests/release/privacy-content.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/augusto/landing-page-fluxo/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ both public policies contain the confirmed controller, contact channel and matching complete sections without placeholders (2.521446ms)
+✔ contact retention and cookie validity remain separate, with no promise of implemented automatic message deletion (0.407529ms)
+✔ material policy completion invalidates the earlier preference version without changing its duration (0.128053ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10.182729

@@ -1,0 +1,510 @@
+{
+  "results": [
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/",
+      "width": 320,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 308,
+        "bottom": 888,
+        "width": 296,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/servicos",
+      "width": 320,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 308,
+        "bottom": 888,
+        "width": 296,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/cases",
+      "width": 320,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 308,
+        "bottom": 888,
+        "width": 296,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en",
+      "width": 320,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 308,
+        "bottom": 888,
+        "width": 296,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/services",
+      "width": 320,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 308,
+        "bottom": 888,
+        "width": 296,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/cases",
+      "width": 320,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 308,
+        "bottom": 888,
+        "width": 296,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 378,
+        "bottom": 888,
+        "width": 366,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/servicos",
+      "width": 390,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 378,
+        "bottom": 888,
+        "width": 366,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/cases",
+      "width": 390,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 378,
+        "bottom": 888,
+        "width": 366,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en",
+      "width": 390,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 378,
+        "bottom": 888,
+        "width": 366,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/services",
+      "width": 390,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 378,
+        "bottom": 888,
+        "width": 366,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/cases",
+      "width": 390,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 12,
+        "right": 378,
+        "bottom": 888,
+        "width": 366,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/",
+      "width": 768,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 344,
+        "right": 744,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/servicos",
+      "width": 768,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 344,
+        "right": 744,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/cases",
+      "width": 768,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 344,
+        "right": 744,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en",
+      "width": 768,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 344,
+        "right": 744,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/services",
+      "width": 768,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 344,
+        "right": 744,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/cases",
+      "width": 768,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 344,
+        "right": 744,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/",
+      "width": 1440,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 1016,
+        "right": 1416,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/servicos",
+      "width": 1440,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 1016,
+        "right": 1416,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/cases",
+      "width": 1440,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 1016,
+        "right": 1416,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en",
+      "width": 1440,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 1016,
+        "right": 1416,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/services",
+      "width": 1440,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 1016,
+        "right": 1416,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      },
+      "top": 0
+    },
+    {
+      "check": "responsive/direct routes/persistence",
+      "route": "/en/cases",
+      "width": 1440,
+      "overflow": false,
+      "focused": "BODY",
+      "notice": {
+        "x": 1016,
+        "right": 1416,
+        "bottom": 876,
+        "width": 400,
+        "buttons": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "check": "six URLs / PT-EN navigation / accept then revoke / analytics cookie scope",
+      "status": "PASS"
+    },
+    {
+      "check": "legacy",
+      "status": "PASS"
+    },
+    {
+      "check": "expired",
+      "status": "PASS"
+    },
+    {
+      "check": "version",
+      "status": "PASS"
+    },
+    {
+      "check": "malformed",
+      "status": "PASS"
+    },
+    {
+      "check": "expiry while page is open, refreshed on interaction/focus",
+      "status": "PASS"
+    },
+    {
+      "check": "Genesis natural-pt",
+      "firstNotice": {
+        "at": 8993.400000000373,
+        "notice": true,
+        "overlay": false,
+        "done": "true"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "Genesis natural-en",
+      "firstNotice": {
+        "at": 9546.699999999255,
+        "notice": true,
+        "overlay": false,
+        "done": "true"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "Genesis reduced",
+      "firstNotice": {
+        "at": 1962.7999999988824,
+        "notice": true,
+        "overlay": false,
+        "done": "true"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "Genesis escape",
+      "firstNotice": {
+        "at": 2350.60000000149,
+        "notice": true,
+        "overlay": false,
+        "done": "true"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "Genesis anchor",
+      "firstNotice": {
+        "at": 2370.0999999996275,
+        "notice": true,
+        "overlay": false,
+        "done": "true"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "Genesis unsupported",
+      "firstNotice": {
+        "at": 1992.5,
+        "notice": true,
+        "overlay": false,
+        "done": "true"
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "SSR content without JavaScript",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "analytics": []
+}

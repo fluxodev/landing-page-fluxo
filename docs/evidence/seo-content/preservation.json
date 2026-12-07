@@ -1,0 +1,137 @@
+{
+  "completed_on": "2026-12-03",
+  "timezone": "America/Sao_Paulo",
+  "branch": "feat/fluxo-2.0-homepage",
+  "head": "76705d5435dbc4ef1996adefff26c4bde6cc0552",
+  "baseline_file_count": 523,
+  "unchanged_baseline_file_count": 508,
+  "modified_baseline_files": [
+    {
+      "path": "app/[locale]/servicos/page.tsx",
+      "before_sha256": "89faadde905e51d09d60927124d6351e6b636797ddf85c49669a57952eb21617",
+      "after_sha256": "db3d2fb605e00396f9a7e19f89f979c9553165f20fe3aee5e2a0dcc5f37efc2b"
+    },
+    {
+      "path": "components/contact/ContactForm.tsx",
+      "before_sha256": "9a56726dddddf8b516484f26496c65d95e9b99da34bee7789ce5381167f3773b",
+      "after_sha256": "5d37cc2a2aeb7cb3f460cd4987aee51a0a824ec3c8acba6c1d639e6033cb7a52"
+    },
+    {
+      "path": "components/sections/ContactSection.tsx",
+      "before_sha256": "8bb0afdcc7c18d1ef7e74ab502006c88f8e1eaf71ade36c497a32faf370c93fb",
+      "after_sha256": "86d989fd5636d4965dffbabebe63721fe41abf2509e9dd6afc9d92e0d53d68c1"
+    },
+    {
+      "path": "components/sections/SectionShell.tsx",
+      "before_sha256": "600a0cbcda6e1a48bb5605679b5291b2d09887903f24aa1be82010f6f733bf93",
+      "after_sha256": "da56a03febec8f3e9d7060ff59f8dc001cd8a815c13496c4ddfc8f7d7a3c362f"
+    },
+    {
+      "path": "content/__tests__/content.test.ts",
+      "before_sha256": "c8cfc70bec84bd3b5d293dff47be02c9604f8966c7bd93fc62e5623e84d880a1",
+      "after_sha256": "8b6887d0d533595feb8650c379d7d283fdfe0d26f76916db9b9c00a6de1c0e54"
+    },
+    {
+      "path": "content/faq.ts",
+      "before_sha256": "8ad9d5a99a1435907eed47199213356bd8706d2195fb6fd1e3dfc3863f0699e3",
+      "after_sha256": "23dca6185107ba284480d7e39995213bf3849437714c8acccaba001fa33965b6"
+    },
+    {
+      "path": "content/localization.ts",
+      "before_sha256": "9685934922e3d23db0a9158aba837f95631232ac2286292b0590b69fcd862c25",
+      "after_sha256": "467483f234802a3373610d772a8b3083ee3d52c7a950f14061d18d088e6b08f9"
+    },
+    {
+      "path": "content/messages/en.json",
+      "before_sha256": "4d1ec8bce94efe318f115fc0e2a9b466e0521ed994c5d8fe0dbe0f1d1758297f",
+      "after_sha256": "0dfd2c8ee6c546e9769ede52b6d09e36545fd7f8680b1c4549774ca87bfefb73"
+    },
+    {
+      "path": "content/selectors.ts",
+      "before_sha256": "fda9d863e921b42c260f9ab80f92d3997224b6c140d3cf275e83dcd3ae49379f",
+      "after_sha256": "528633363bbc08441394535f589883cc926936bc04ed5c367bc966fbc344d7f8"
+    },
+    {
+      "path": "content/services.ts",
+      "before_sha256": "545bbabef26f013ed4b816f52b005d46465a0ca1291ab66748232f555ac8ffa8",
+      "after_sha256": "e313200e2abc902b926a9b5a40297a9431417521082df20a036fa7c15995675c"
+    },
+    {
+      "path": "content/types.ts",
+      "before_sha256": "f91ee9dda5cb5f34995e9a9e872811676ebe939c4026db8ae9f581c2597ad6ee",
+      "after_sha256": "e0681501704935465fec530a87e97dd19e60d131a14c1c5504f4f3f7d6612385"
+    },
+    {
+      "path": "docs/AGENT-HANDOFF.md",
+      "before_sha256": "14c3771bdfeadb80390023252ea5ea47b44ffa6d76d494ed880f7f318aaae186",
+      "after_sha256": "9f560c535add9bef2504d3df2f12b550acca5a22986518841273aa8cbc791b34"
+    },
+    {
+      "path": "docs/CONTENT-VALIDATION.md",
+      "before_sha256": "18b46dded82476af85b79abc1f8bad99c94a159c1bc704f6c4850808a89cf861",
+      "after_sha256": "5b563d130f81cfc1168b088785a549549a36a3c59fb50bc569e22a8810c98e43"
+    },
+    {
+      "path": "docs/FLUXO-SEO-AEO-GEO-IMPLEMENTATION-PLAN.md",
+      "before_sha256": "071f5ee82f60ee32780ea09732674e5f41bb00cb1b5b2e016b1a17b278041384",
+      "after_sha256": "bbdf771f600cdf50a4049f8b7ff244d321db949629c20b2537f60db451fc7043"
+    },
+    {
+      "path": "docs/SEO-ARCHITECTURE-CONTRACTS.md",
+      "before_sha256": "afcef19dea9a8ce5f239ba7fcc0f115776d6d8022e6a148c8f9d66336096d21e",
+      "after_sha256": "66c0f8bd20112bc7ebe159bc1fb0f47cc9e9026ac38aeaf309c9467befc45ad1"
+    }
+  ],
+  "removed_baseline_files": [],
+  "new_files": [
+    "content/__tests__/editorial.test.ts",
+    "content/page-editorial.ts",
+    "content/services-page.ts",
+    "docs/FLUXO-CONTENT-APPROVAL.md",
+    "docs/evidence/seo-content/build.txt",
+    "docs/evidence/seo-content/bundle-tests.txt",
+    "docs/evidence/seo-content/contact-api.txt",
+    "docs/evidence/seo-content/content-before.json",
+    "docs/evidence/seo-content/final-git-status.txt",
+    "docs/evidence/seo-content/initial-snapshot.json",
+    "docs/evidence/seo-content/lint.txt",
+    "docs/evidence/seo-content/preservation.json",
+    "docs/evidence/seo-content/preview-browser.json",
+    "docs/evidence/seo-content/preview-browser.txt",
+    "docs/evidence/seo-content/preview-http.txt",
+    "docs/evidence/seo-content/preview-server.txt",
+    "docs/evidence/seo-content/preview-services-1440-fold.jpg",
+    "docs/evidence/seo-content/preview-services-1440.jpg",
+    "docs/evidence/seo-content/preview-services-320.jpg",
+    "docs/evidence/seo-content/preview-services-390-fold.jpg",
+    "docs/evidence/seo-content/preview-services-390.jpg",
+    "docs/evidence/seo-content/preview-services-768.jpg",
+    "docs/evidence/seo-content/production-browser.txt",
+    "docs/evidence/seo-content/production-http.txt",
+    "docs/evidence/seo-content/production-server.txt",
+    "docs/evidence/seo-content/published-browser.json",
+    "docs/evidence/seo-content/published-cases-1440.jpg",
+    "docs/evidence/seo-content/published-cases-390.jpg",
+    "docs/evidence/seo-content/published-home-1440.jpg",
+    "docs/evidence/seo-content/published-home-390.jpg",
+    "docs/evidence/seo-content/published-services-1440.jpg",
+    "docs/evidence/seo-content/published-services-390.jpg",
+    "docs/evidence/seo-content/typecheck.txt",
+    "docs/evidence/seo-content/unit-tests.txt",
+    "docs/handoffs/seo-content.md",
+    "styles/services-page.css",
+    "tests/content/browser.mjs",
+    "tests/content/bundle.test.mjs",
+    "tests/i18n/content-http.test.mjs"
+  ],
+  "unexpected_modified_files": [],
+  "index_empty": true,
+  "diff_check": "PASS",
+  "initial_status_path_count": 84,
+  "final_status_path_count": 128,
+  "notes": [
+    "Comparação com snapshot do início do Lote 02, incluindo untracked herdados do Lote 01.",
+    "Arquivos novos são listados sem auto-hash; este manifesto e o status final estão incluídos no inventário.",
+    "Seis exclusões anteriores ao lote permanecem preservadas."
+  ]
+}

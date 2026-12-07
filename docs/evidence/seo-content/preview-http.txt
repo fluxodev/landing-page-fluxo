@@ -1,0 +1,11 @@
+✔ service copy is visible only in development preview and remains noindex (2428.900859ms)
+✔ approved homepage copy stays unchanged, with no preview bypass through query parameters (1998.80337ms)
+✔ English and additional commercial routes stay blocked in preview and production (770.213385ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5249.665078

@@ -1,0 +1,16 @@
+✔ six complete pages expose localized titles, descriptions, lang, own canonical and reciprocal alternates (323.891747ms)
+✔ approved FAQ questions and complete answers are actual SSR HTML; drafts and dummy testimonials stay absent (164.09159ms)
+✔ one valid graph per page with stable organization, matching language and six anchored services only on Services (100.313717ms)
+✔ approved legacy migrations are single-hop 308s, including the exact contact fragment (32.070887ms)
+✔ unavailable pages are real localized noindex 404s, without redirects or fake equivalents (380.196905ms)
+✔ locale is URL-driven; redundant PT prefix has one normalization and canonical never carries queries (83.02937ms)
+✔ sitemap contains exactly six canonical routes with reciprocal languages and no artificial dates (15.722466ms)
+✔ technical endpoints and official assets work without sending contact requests (34.643228ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1388.084788

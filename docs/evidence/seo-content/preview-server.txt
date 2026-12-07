@@ -1,0 +1,59 @@
+
+> landing-page-fluxo@0.1.0 dev
+> next dev --hostname localhost --port 3000
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+▲ Next.js 16.1.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://localhost:3000
+- Environments: .env.local
+- Experiments (use with caution):
+  ✓ globalNotFound
+
+✓ Starting...
+✓ Ready in 1634ms
+ GET /servicos 200 in 2.4s (compile: 1199ms, proxy.ts: 124ms, generate-params: 342ms, render: 1053ms)
+ GET /?editorial=proposed&locale=en 200 in 1993ms (compile: 479ms, proxy.ts: 6ms, generate-params: 326ms, render: 1508ms)
+ GET /en?preview=true 404 in 373ms (compile: 118ms, proxy.ts: 3ms, generate-params: 24ms, render: 252ms)
+ GET /en?preview=true 404 in 373ms (compile: 118ms, proxy.ts: 3ms, generate-params: 24ms, render: 252ms)
+ GET /en/services?preview=true 404 in 220ms (compile: 68ms, proxy.ts: 8ms, generate-params: 211µs, render: 144ms)
+ GET /en/services?preview=true 404 in 220ms (compile: 68ms, proxy.ts: 8ms, generate-params: 211µs, render: 144ms)
+ GET /en/cases?preview=true 404 in 157ms (compile: 51ms, proxy.ts: 3ms, generate-params: 32ms, render: 103ms)
+ GET /en/cases?preview=true 404 in 157ms (compile: 51ms, proxy.ts: 3ms, generate-params: 32ms, render: 103ms)
+ GET /conteudos?preview=true 404 in 125ms (compile: 19ms, proxy.ts: 2ms, generate-params: 91µs, render: 103ms)
+ GET /conteudos?preview=true 404 in 125ms (compile: 19ms, proxy.ts: 2ms, generate-params: 91µs, render: 103ms)
+ GET /servicos/sites-institucionais?preview=true 404 in 79ms (compile: 19ms, proxy.ts: 3ms, generate-params: 29µs, render: 57ms)
+ GET /servicos/sites-institucionais?preview=true 404 in 79ms (compile: 19ms, proxy.ts: 3ms, generate-params: 29µs, render: 57ms)
+ GET /cases/korus?preview=true 404 in 100ms (compile: 39ms, proxy.ts: 5ms, generate-params: 31µs, render: 57ms)
+ GET /cases/korus?preview=true 404 in 100ms (compile: 39ms, proxy.ts: 5ms, generate-params: 31µs, render: 57ms)
+ GET /sitemap.xml 200 in 77ms (compile: 63ms, render: 14ms)
+ GET /servicos 200 in 459ms (compile: 17ms, proxy.ts: 3ms, generate-params: 14ms, render: 439ms)
+ GET /servicos 200 in 138ms (compile: 37ms, proxy.ts: 4ms, generate-params: 32ms, render: 97ms)
+ GET /cases 200 in 1743ms (compile: 1524ms, proxy.ts: 5ms, generate-params: 367ms, render: 214ms)
+ GET /servicos 200 in 342ms (compile: 48ms, proxy.ts: 4ms, generate-params: 44ms, render: 290ms)
+ GET / 200 in 539ms (compile: 49ms, proxy.ts: 6ms, generate-params: 42ms, render: 483ms)
+ GET /en/services 404 in 134ms (compile: 62ms, proxy.ts: 3ms, generate-params: 40ms, render: 69ms)
+ GET /en/services 404 in 134ms (compile: 62ms, proxy.ts: 3ms, generate-params: 40ms, render: 69ms)
+ GET /servicos 200 in 553ms (compile: 69ms, proxy.ts: 16ms, generate-params: 58ms, render: 467ms)
+ GET /servicos 200 in 148ms (compile: 46ms, proxy.ts: 6ms, generate-params: 35ms, render: 97ms)
+ GET /cases 200 in 166ms (compile: 38ms, proxy.ts: 4ms, generate-params: 32ms, render: 124ms)
+ GET /servicos 200 in 295ms (compile: 39ms, proxy.ts: 3ms, generate-params: 35ms, render: 253ms)
+ GET / 200 in 310ms (compile: 46ms, proxy.ts: 5ms, generate-params: 38ms, render: 260ms)
+ GET /en/services 404 in 139ms (compile: 65ms, proxy.ts: 4ms, generate-params: 40ms, render: 69ms)
+ GET /en/services 404 in 139ms (compile: 65ms, proxy.ts: 4ms, generate-params: 40ms, render: 69ms)
+ GET /servicos 200 in 609ms (compile: 74ms, proxy.ts: 14ms, generate-params: 60ms, render: 522ms)
+ GET /servicos 200 in 157ms (compile: 46ms, proxy.ts: 4ms, generate-params: 41ms, render: 108ms)
+ GET /cases 200 in 162ms (compile: 35ms, proxy.ts: 3ms, generate-params: 30ms, render: 124ms)
+ GET /servicos 200 in 450ms (compile: 91ms, proxy.ts: 15ms, generate-params: 69ms, render: 344ms)
+ GET / 200 in 252ms (compile: 58ms, proxy.ts: 6ms, generate-params: 47ms, render: 188ms)
+ GET /en/services 404 in 170ms (compile: 79ms, proxy.ts: 3ms, generate-params: 46ms, render: 88ms)
+ GET /en/services 404 in 170ms (compile: 79ms, proxy.ts: 3ms, generate-params: 46ms, render: 88ms)
+ GET /servicos 200 in 706ms (compile: 84ms, proxy.ts: 8ms, generate-params: 72ms, render: 614ms)
+ GET /servicos 200 in 131ms (compile: 45ms, proxy.ts: 6ms, generate-params: 38ms, render: 80ms)
+ GET /cases 200 in 263ms (compile: 44ms, proxy.ts: 17ms, generate-params: 33ms, render: 203ms)
+ GET /servicos 200 in 299ms (compile: 42ms, proxy.ts: 3ms, generate-params: 37ms, render: 255ms)
+ GET / 200 in 285ms (compile: 53ms, proxy.ts: 4ms, generate-params: 48ms, render: 227ms)
+ GET /en/services 404 in 196ms (compile: 101ms, proxy.ts: 4ms, generate-params: 50ms, render: 91ms)
+ GET /en/services 404 in 196ms (compile: 101ms, proxy.ts: 4ms, generate-params: 50ms, render: 91ms)
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[?25h

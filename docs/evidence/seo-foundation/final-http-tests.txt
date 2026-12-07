@@ -1,0 +1,12 @@
+✔ PT home and cases stay 200/indexable; services draft is noindex and no forms outside home (155.614639ms)
+✔ unpublished English pages, removed placeholders and forbidden commercial routes return 404 without redirects (125.414722ms)
+✔ URL locale ignores browser language and locale cookies, redundant PT prefix normalizes without a chain (24.868985ms)
+✔ technical endpoints, assets and search discovery preserve existing contracts (42.589419ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 369.284921

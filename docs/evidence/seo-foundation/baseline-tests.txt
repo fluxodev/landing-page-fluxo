@@ -1,0 +1,34 @@
+✔ content/__tests__/content.test.ts (462.02308ms)
+✔ content/__tests__/home-sections.test.ts (341.892844ms)
+✔ lib/seo/__tests__/json-ld.test.ts (331.826193ms)
+✔ lib/seo/__tests__/metadata.test.ts (371.834748ms)
+✔ lib/seo/__tests__/routes.test.ts (322.00025ms)
+✔ lib/seo/__tests__/url.test.ts (294.627744ms)
+✔ tests/home/cases.test.ts (402.675075ms)
+✔ tests/home/company-experiences.test.ts (471.856786ms)
+✖ tests/home/contact-with-globe.test.ts (653.518871ms)
+✔ tests/home/faq-section.test.ts (449.933576ms)
+✔ tests/home/header-surface.test.ts (253.310681ms)
+✔ tests/home/home.test.ts (575.976616ms)
+✔ tests/home/logo-fragments.test.ts (583.405795ms)
+✔ tests/home/mineral-glass-footer.test.ts (482.9204ms)
+✔ tests/home/orbit-controller.test.ts (392.561867ms)
+✔ tests/home/project-showcase.test.ts (280.689011ms)
+✔ tests/home/scroll-connection.test.ts (435.720456ms)
+✔ tests/home/systema-assembly.test.ts (339.430257ms)
+✔ tests/home/systema-genesis.test.ts (351.309252ms)
+✔ tests/home/testimonials.test.ts (324.606919ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 19
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1322.615757
+
+✖ failing tests:
+
+test at tests/home/contact-with-globe.test.ts:1:1
+✖ tests/home/contact-with-globe.test.ts (653.518871ms)
+  'test failed'

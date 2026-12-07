@@ -1,0 +1,1467 @@
+✖ hero aprovado preserva headline, descrição e CTA, sem eyebrow (7.704868ms)
+✔ seis grupos com ids estáveis, preservando os quatro serviços e as lacunas editoriais (2.271071ms)
+✖ sites e landing pages têm propostas redigidas, nunca publicadas automaticamente (0.957839ms)
+✔ identificadores são únicos por coleção e globalmente nas linhas de serviço (1.104806ms)
+✔ referências são íntegras (FAQ, CTA, tópicos) (0.523158ms)
+✔ status válidos e decisão humana obrigatória para pending/conditional (0.678032ms)
+✖ published expõe apenas aprovado; preview adiciona propostas; pendentes nunca (1.072389ms)
+✔ FAQ cobre os assuntos exigidos e serviços resolvem faq apenas visíveis (1.38185ms)
+✔ conteúdo não inventa preços, SLA, prazos fixos ou métricas (1.827627ms)
+✔ seções da home: apresentação, problemas, metodologia, diferenciais e quantidades (0.8997ms)
+✔ projetos aprovados (Alfa Tabelas, UNE e Korus) são públicos com autorização documentada (1.056098ms)
+✔ projeto só é público com autorização registrada e status visível (2.905239ms)
+✖ auditoria lista pendências com decisão e omite itens já aprovados (13.762703ms)
+✔ sobre: liderança e localização são condicionais e sem conteúdo inventado (0.388763ms)
+✖ six service IDs, slugs, offer approvals and live-home mappings stay stable (0.667147ms)
+✖ PT and EN service drafts are complete, matched by stable IDs, and never public (11.927965ms)
+✖ missing and unreviewed commercial translations cannot fallback to PT (2.71402ms)
+✖ every FAQ translation matches its ID; proposed placements are deduplicated and pending clauses remain gated (2.956019ms)
+✖ all four editorial states retain the existing visibility contract across languages (0.765642ms)
+✖ approved homepage, contact options, public cases, companies and all metrics remain identical to the accepted baseline (0.977853ms)
+✖ case translation payload contains no replacement metrics, permissions or inferred technology stacks (0.662909ms)
+✔ new commercial drafts avoid universal timelines, prices and guarantees (1.027373ms)
+✔ as seis soluções aprovadas aparecem em published (0.299164ms)
+✔ case requer consentimento com evidência e título/resumo validados (0.641136ms)
+✔ review só entra com autoria autorizada e status visível (0.403658ms)
+▶ identificadores
+  ✔ são estáveis e baseados no domínio preferencial (0.284272ms)
+  ✔ todas as rotas referenciam a mesma Organization e o mesmo WebSite (3.872649ms)
+✔ identificadores (4.998389ms)
+▶ Organization / WebSite
+  ✖ contém apenas campos confirmados e URLs absolutas (0.89424ms)
+✖ Organization / WebSite (1.22837ms)
+▶ ausência de informações institucionais fictícias
+  ✔ nenhum grafo de rota contém campos ou tipos não confirmados (2.854052ms)
+  ✖ configuração institucional não traz dados pendentes de confirmação (0.741919ms)
+✖ ausência de informações institucionais fictícias (4.063252ms)
+▶ WebPage / Service / BreadcrumbList
+  ✔ AboutPage referencia a organização como assunto (0.471939ms)
+  ✔ Service aponta o provider para a Organization por @id (0.364055ms)
+  ✖ a página única de serviços não fabrica subpáginas nem Service principal genérico (0.965203ms)
+  ✔ CollectionPage não lista serviços não publicados (0.95558ms)
+  ✔ BreadcrumbList usa posições sequenciais e URLs absolutas; ausente na raiz (0.718729ms)
+✖ WebPage / Service / BreadcrumbList (4.329031ms)
+▶ FAQPage
+  ✔ gera Question/Answer a partir de itens visíveis (0.837815ms)
+  ✔ rejeita listas vazias ou itens vazios (0.654843ms)
+✔ FAQPage (2.002975ms)
+▶ serializeJsonLd
+  ✔ impede fechamento de </script> e injeção de HTML (0.410348ms)
+  ✖ omite campos indefinidos e produz JSON válido com @context schema.org (0.877146ms)
+✖ serializeJsonLd (1.621173ms)
+▶ buildDefaultMetadata
+  ✔ define metadataBase, template com a marca oficial e não usa keywords (1.014972ms)
+  ✖ não referencia a imagem OG legada enquanto não houver ativo aprovado (1.127406ms)
+✖ buildDefaultMetadata (5.078021ms)
+▶ buildPageMetadata
+  ✔ gera title absoluto, canonical absoluto normalizado e OG/Twitter coerentes (1.017389ms)
+  ✔ converte imagem relativa em absoluta e usa summary_large_image (0.556509ms)
+  ✔ aplica noindex quando index=false (0.420365ms)
+  ✔ rejeita canonical para outro domínio (0.548471ms)
+✔ buildPageMetadata (3.326202ms)
+▶ buildRouteMetadata
+  ✖ usa title/description do registro e canonical da rota (1.824374ms)
+  ✔ preserva indexabilidade de home/cases e aplica noindex às versões incompletas (1.071788ms)
+  ✔ raiz usa canonical com barra final (0.380928ms)
+✖ buildRouteMetadata (3.857829ms)
+▶ buildSitemapEntries
+  ✖ inclui somente PT home/cases, sem rascunhos ou traduções incompletas (0.962562ms)
+  ✖ inclui apenas rotas publicadas, com lastModified editorial quando informado (1.066844ms)
+✖ buildSitemapEntries (2.4307ms)
+▶ buildRobots
+  ✔ permite rastreamento, bloqueia rotas técnicas e declara o sitemap absoluto (0.435445ms)
+✔ buildRobots (0.625977ms)
+▶ routeRegistry
+  ✔ contains exactly three logical pages in two locales, with no commercial child routes (0.943224ms)
+  ✖ only approved existing PT home and cases are published (0.901614ms)
+  ✔ normalizes lookups without inventing routes (0.503589ms)
+  ✔ derives localized pathnames from the existing route registry (0.411273ms)
+✖ routeRegistry (3.447586ms)
+▶ breadcrumbs and migration
+  ✔ uses the home for the same language, without PT ancestors for EN (0.340507ms)
+  ✖ keeps migration proposals disabled and preserves the contact fragment separately (0.708417ms)
+✖ breadcrumbs and migration (1.441757ms)
+▶ route registry safety
+  ✔ detects non-normalized paths, missing parents, brand and descriptions (0.454072ms)
+  ✔ prevents publication under an unpublished parent and artificial dates in drafts (0.788985ms)
+  ✔ detects duplicate logical versions, paths, invalid redirects and fragments (0.680585ms)
+  ✖ prevents enabled redirects to incomplete destinations (0.9238ms)
+✖ route registry safety (3.622972ms)
+▶ normalizePath
+  ✔ normaliza raiz e entradas vazias (0.463998ms)
+  ✔ garante barra inicial, remove barra final e colapsa barras duplicadas (0.290223ms)
+  ✔ remove query string e fragmento (0.199724ms)
+  ✔ aceita URL absoluta do domínio preferencial (0.19204ms)
+  ✔ rejeita outros hosts, protocol-relative, esquemas inseguros e travessia (0.62834ms)
+✔ normalizePath (2.573035ms)
+▶ absoluteUrl / canonicalUrl
+  ✔ gera HTTPS no domínio preferencial, com barra apenas na raiz (0.323816ms)
+✔ absoluteUrl / canonicalUrl (0.780065ms)
+✖ tests/home/cases.test.ts (0.185294ms)
+✔ four unique names, in cross order, are approved for homepage publication (1.130589ms)
+✔ public association requires approved editorial copy and evidenced consent (0.691664ms)
+✔ no unconfirmed number is public; zero needs the same evidence as every value (1.148994ms)
+✔ local world-atlas geography decodes cleanly and highlights Americas and Brazil initially (30.489698ms)
+✔ globe rotation is frame-rate independent and static fallback is geographic (1.068359ms)
+✔ contact institutional copy contains no em-dashes and matches approved texts (0.549481ms)
+✔ contact channels reuse centralized WhatsApp and omit unconfirmed commercial email (0.943035ms)
+✖ solution options respect editorial stages and satisfy backend API validation (1.267945ms)
+✖ unapproved solution options stay out of production and conditional options stay out of preview (0.984944ms)
+✔ client validation and submission states handle validation, rate limit, provider, and success (83.138747ms)
+✖ homepage FAQ publishes all 9 approved items, ordered, dash-free and ready for lib/seo (1.067623ms)
+✔ FAQ section title preserves institutional copy without decorative braces (0.396938ms)
+✔ logoSymbolBounds encloses the complete Systema geometry without redrawing paths (0.375438ms)
+✔ resolveFaqPortrait reserves public/images/faq/faq-portrait.webp and falls back safely (2.731264ms)
+✔ Accordion, BrandImageMask and FaqSection preserve semantic SSR, ARIA and zero JSON-LD duplication (1.047176ms)
+✔ official FLUXO palette backgrounds classify accurately for adaptive header brand (2.503428ms)
+✔ transparent and low-alpha layers defer to underlying section surface (0.372298ms)
+✔ UI only accepts the full provider contract and sends the existing payload (1.692058ms)
+✔ bare 200 (2.671226ms)
+✔ unconfirmed 200 (0.715046ms)
+✔ HTTP error despite success payload (0.849749ms)
+✔ rate limit (1.126552ms)
+✔ provider failure (0.69846ms)
+✖ 422 preserves field descriptions (1.374997ms)
+✔ network failure is not success (0.395021ms)
+✔ invalid JSON is not success (1.326083ms)
+✔ approved solutions appear in production (0.249694ms)
+✔ pending case authorization is never weakened by the homepage (0.295508ms)
+✔ reviews require explicit evidence, even in preview (0.271547ms)
+✔ pathBounds handles lines, implicit lineto, H/V and quadratic curves (0.336019ms)
+✔ exactly four fragments cover every Systema face and stay inside the 428 × 300 art space (0.689861ms)
+✔ fragment paths are the Systema face paths, not redrawn copies (0.282267ms)
+✔ each fragment receives one distinct, existing and optimised photo (0.80892ms)
+✔ mandatory CTA copy is preserved verbatim (0.20946ms)
+✔ WhatsApp CTA targets (19) 92003-6598 with an encoded prefilled message (1.868537ms)
+✔ GlassFold defaults match official FLUXO Mineral Flow palette and parse colours safely (1.408698ms)
+✔ computeGlassFoldBufferSize enforces adaptive DPR and pixel caps across tiers (0.628986ms)
+✔ stepShaderTime resumes without temporal jumps after offscreen or hidden-tab pauses (0.344387ms)
+✖ homeFooter derives headline from institutional signature and contains no em-dashes (0.680314ms)
+✖ footer navigation and legal links avoid broken anchors in both preview and published (1.250416ms)
+✔ footer social channels show the confirmed Instagram profile in preview and published (0.628211ms)
+✔ four unique real items span a full circle and preserve the original bottom pull (1.431253ms)
+✔ each company holds the connected slot for five seconds, then moves smoothly to the next (1.467672ms)
+✔ pausing preserves the remaining hold; reduced motion selects a real item immediately (0.613269ms)
+✔ manual navigation keeps source interpolation and supports instantaneous reduced motion (0.40677ms)
+✔ source easing, signal path continuity and original glyph masks remain intact (0.528481ms)
+✔ review demonstrations never become public without consent and editorial approval (0.622969ms)
+✔ zero projects produces no selection or travel (0.322507ms)
+✔ timeline handles 1 projects, direct selection and reverse traversal (1.913331ms)
+✔ timeline handles 2 projects, direct selection and reverse traversal (1.367246ms)
+✔ timeline handles 5 projects, direct selection and reverse traversal (1.14148ms)
+✔ timeline handles 20 projects, direct selection and reverse traversal (0.654652ms)
+✔ out-of-range and invalid progress is bounded (0.566985ms)
+✔ static device timeline allocates equal scroll segments from initial frame without opening delay (0.293273ms)
+✔ a conexão percorre os vãos e alterna abaixo/acima, sem atravessar faces (3.842645ms)
+✔ zero/um card não geram linha decorativa na seção horizontal (0.579517ms)
+✖ as seis propostas novas preservam a revisão e a ordem editorial (0.826255ms)
+✔ a linha vertical da metodologia contorna externamente 3, 5 e 6 etapas no desktop, tablet e mobile sem atravessar cards (36.631842ms)
+✔ progresso da metodologia inicia em 0 antes da seção, avança monotônico e retrocede proporcionalmente até 1 (2.142963ms)
+✔ exactly five actual Systema faces share the official art-space (0.471258ms)
+✔ all faces converge exactly onto one common coordinate frame (1.24984ms)
+✔ initial composition occupies four quadrants instead of a right-side container (0.956355ms)
+✔ seeking backward returns identical geometry with no temporal dependency (1.417593ms)
+✔ poses remain finite through resize, progress bounds and invalid progress (3.292782ms)
+✔ compact final art fits below the commercial copy (0.432813ms)
+✔ short viewports have an explicit static fallback (0.250495ms)
+✔ completion includes a short native-scroll hold (0.236666ms)
+✔ SVG transform uses the face pivot in one shared space (0.317859ms)
+✔ resize recalibrates native distance without retaining previous progress (0.372375ms)
+✔ dynamic viewport still completes before the next section enters (0.245094ms)
+✔ top load maps to separated pose (progress 0) and restored scroll maps to exact intermediate/complete pose (0.849317ms)
+✔ institutional Genesis copy is centralized in content/site.ts without hardcoding (0.236218ms)
+✔ Genesis timeline holds message until system readiness unlocks and NEVER reveals Header before Hero phase (1.356006ms)
+✔ surface tonal transition migrates smoothly from Mineral White (#F1F5F2) to Obsidian (#0B141B) (0.826053ms)
+✔ alpha-conserving Canvas-to-SVG handoff preserves translucent and opaque plane luminance (0.589324ms)
+✔ opening loader eligibility runs on full home load/reload and skips internal SPA navigation, anchors, BFCache, and reduced-motion (1.135583ms)
+✔ SystemaParticleTargets shares single source of truth with Hero separated poses (progress = 0) (26.449281ms)
+✔ initial preview has 3 structured testimonials starting with Matheus on 1000x1500 portrait (0.81797ms)
+✔ mock and placeholder testimonials never leak into published stage (0.700103ms)
+✔ carousel pose resolver scales cleanly from 1 to N testimonials (0.878383ms)
+✔ locale resolution configuration uses URLs exclusively and never emits automatic alternates (0.345588ms)
+✖ page and contact destinations retain locale and stable logical IDs (0.781472ms)
+✖ unpublished language equivalents stay out of selector targets; unknown hashes are dropped (0.639115ms)
+✔ UI messages have matching keys; commercial translations never fallback to PT (0.420486ms)
+✔ commercial routes are shared and form composition exists only in the homepage (0.53931ms)
+ℹ tests 153
+ℹ suites 16
+ℹ pass 121
+ℹ fail 32
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1246.06548
+
+✖ failing tests:
+
+test at content/__tests__/content.test.ts:44:1
+✖ hero aprovado preserva headline, descrição e CTA, sem eyebrow (7.704868ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Desenvolvemos sistemas personalizados, automações e sites profissionais para transformar processos e acompanhar a evolução do seu negócio.'
+  - 'Desenvolvimento de software sob medida para transformar processos e acompanhar a evolução do seu negócio.'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/content.test.ts:47:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Desenvolvemos sistemas personalizados, automações e sites profissionais para transformar processos e acompanhar a evolução do seu negócio.',
+    expected: 'Desenvolvimento de software sob medida para transformar processos e acompanhar a evolução do seu negócio.',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/content.test.ts:77:1
+✖ sites e landing pages têm propostas redigidas, nunca publicadas automaticamente (0.957839ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'approved'
+  - 'proposed'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/content.test.ts:79:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'approved',
+    expected: 'proposed',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/content.test.ts:129:1
+✖ published expõe apenas aprovado; preview adiciona propostas; pendentes nunca (1.072389ms)
+  AssertionError [ERR_ASSERTION]: serviços são propostas e não devem ser publicados
+  
+  6 !== 0
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/content.test.ts:131:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 6,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/content.test.ts:245:1
+✖ auditoria lista pendências com decisão e omite itens já aprovados (13.762703ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(pending.some((p) => p.kind === "faq" && p.id === "faq-intellectual-property"))
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/content.test.ts:247:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at content/__tests__/editorial.test.ts:17:1
+✖ six service IDs, slugs, offer approvals and live-home mappings stay stable (0.667147ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'approved'
+  - 'proposed'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts:22:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'approved',
+    expected: 'proposed',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/editorial.test.ts:25:1
+✖ PT and EN service drafts are complete, matched by stable IDs, and never public (11.927965ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     applications: [
+  +       {
+  +         id: 'cs-app-b2b-portals',
+  +         status: 'approved',
+  +         text: 'Portais B2B e áreas de clientes.'
+  +       },
+  +       {
+  +         id: 'cs-app-internal',
+  +         status: 'approved',
+  +         text: 'Sistemas web de gestão e operação.'
+  +       },
+  +       {
+  +         id: 'cs-app-approvals',
+  +         status: 'approved',
+  +         text: 'Fluxos de aprovação e painéis de acompanhamento.'
+  +       },
+  +       {
+  +         id: 'cs-app-commercial',
+  +         status: 'approved',
+  +         text: 'Controles comerciais com regras específicas.'
+  +       }
+  +     ],
+  +     audience: 'Para empresas com fluxos próprios, informações dispersas ou limitações nas ferramentas atuais.',
+  +     axis: 'engineering',
+  +     cta: {
+  +       ctaId: 'talk-to-fluxo',
+  +       topic: 'custom-software'
+  +     },
+  +     deliverables: [
+  +       {
+  +         id: 'cs-del-discovery',
+  +         status: 'approved',
+  +         text: 'Mapeamento de processos e prioridades.'
+  +       },
+  +       {
+  +         id: 'cs-del-architecture',
+  +         status: 'approved',
+  +         text: 'Planejamento técnico e desenvolvimento conforme escopo.'
+  +       },
+  +       {
+  +         id: 'cs-del-ui',
+  +         status: 'approved',
+  +         text: 'Interface e validações com as pessoas responsáveis pelo uso.'
+  +       }
+  +     ],
+  +     description: [
+  +       'Desenvolvemos sistemas web a partir da rotina de quem vai utilizá-los. O trabalho começa pelo entendimento dos processos, dos acessos necessários e das ferramentas que já fazem parte da operação.',
+  +       'Transformar planilhas em um sistema é uma possibilidade quando o controle manual deixa de atender ao negócio. A avaliação também considera integrar ou adaptar ferramentas existentes antes de propor uma construção do zero.'
+  +     ],
+  +     faqIds: [
+  +       'faq-timeline',
+  +       'faq-budget'
+  +     ],
+  +     groupLabel: 'Software sob medida',
+  +     homeItemIds: [
+  +       'erp'
+  +     ],
+  +     homeSummary: 'Sistemas personalizados para organizar a operação e transformar controles manuais em fluxos de trabalho.',
+  +     homeTitle: 'Software sob medida',
+  +     id: 'custom-software',
+  +     name: 'Desenvolvimento de software sob medida',
+  +     offering: 'approved',
+  +     problems: [
+  +       {
+  +         id: 'cs-problem-spreadsheets',
+  +         status: 'approved',
+  +         text: 'Informações divididas entre planilhas, e-mails e conversas.'
+  +       },
+  +       {
+  +         id: 'cs-problem-rules',
+  +         status: 'approved',
+  +         text: 'Regras, cálculos ou permissões que uma ferramenta pronta não atende bem.'
+  +       }
+  +     ],
+  +     slug: 'software-sob-medida',
+  +     status: 'approved',
+  +     summary: 'Sistemas personalizados para organizar processos, conectar informações e acompanhar as regras do seu negócio.',
+  +     translations: undefined
+  +   },
+  +   {
+  +     applications: [
+  +       {
+  +         id: 'ia-app-sync',
+  +         status: 'approved',
+  +         text: 'Sincronização de cadastros, pedidos e notificações.'
+  +       },
+  +       {
+  +         id: 'ia-app-systems',
+  +         status: 'approved',
+  +         text: 'Integração de APIs, ERP, CRM e meios de pagamento.'
+  +       },
+  +       {
+  +         id: 'ia-app-ai',
+  +         status: 'approved',
+  +         text: 'Automação assistida por IA, quando adequada ao processo e aos dados disponíveis.'
+  +       }
+  +     ],
+  +     audience: 'Para equipes que repetem cadastros, conciliam informações entre sistemas ou dependem de tarefas manuais recorrentes.',
+  +     axis: 'engineering',
+  +     cta: {
+  +       ctaId: 'talk-to-fluxo',
+  +       topic: 'integration-automation'
+  +     },
+  +     deliverables: [
+  +       {
+  +         id: 'ia-del-apis',
+  +         status: 'approved',
+  +         text: 'Conectores e rotinas definidos após avaliação técnica.'
+  +       },
+  +       {
+  +         id: 'ia-del-traceability',
+  +         status: 'approved',
+  +         text: 'Tratamento de falhas e acompanhamento dos fluxos conforme o escopo.'
+  +       }
+  +     ],
+  +     description: [
+  +       'Avaliamos como os sistemas atuais podem trocar dados por APIs, webhooks ou rotinas de sincronização. A viabilidade depende dos acessos disponíveis, das permissões e das condições das plataformas envolvidas.',
+  +       'A automação é desenhada em torno do processo: o que inicia uma tarefa, quais regras precisam ser respeitadas e como acompanhar falhas. O uso de IA é avaliado quando fizer sentido para a necessidade identificada.'
+  +     ],
+  +     faqIds: [
+  +       'faq-integrations',
+  +       'faq-timeline',
+  +       'faq-budget'
+  +     ],
+  +     groupLabel: 'Integrações e automações',
+  +     homeItemIds: [
+  +       'integrations',
+  +       'ai'
+  +     ],
+  +     homeSummary: 'Conexão entre ferramentas e automação de processos empresariais, conforme a viabilidade de cada integração.',
+  +     homeTitle: 'Integrações e automação',
+  +     id: 'integration-automation',
+  +     name: 'Integração de sistemas e automação de processos empresariais',
+  +     offering: 'approved',
+  +     problems: [
+  +       {
+  +         id: 'ia-problem-retyping',
+  +         status: 'approved',
+  +         text: 'Digitação repetida da mesma informação em ferramentas diferentes.'
+  +       },
+  +       {
+  +         id: 'ia-problem-isolated',
+  +         status: 'approved',
+  +         text: 'Dados que precisam ser conferidos e sincronizados manualmente.'
+  +       }
+  +     ],
+  +     slug: 'integracoes-e-automacao',
+  +     status: 'approved',
+  +     summary: 'Conectamos ferramentas e automatizamos etapas repetitivas para dar continuidade aos fluxos de informação.',
+  +     translations: undefined
+  +   },
+  +   {
+  +     applications: [
+  +       {
+  +         id: 'dp-app-saas',
+  +         status: 'approved',
+  +         text: 'Plataformas SaaS e áreas de operação.'
+  +       },
+  +       {
+  +         id: 'dp-app-web',
+  +         status: 'approved',
+  +         text: 'Aplicações web e plataformas de serviços.'
+  +       },
+  +       {
+  +         id: 'dp-app-mobile',
+  +         status: 'approved',
+  +         text: 'Aplicativos mobile, com plataformas e distribuição definidas no projeto.'
+  +       },
+  +       {
+  +         id: 'dp-app-mvp',
+  +         status: 'approved',
+  +         text: 'MVPs para avaliar uma proposta de produto com usuários.'
+  +       }
+  +     ],
+  +     audience: 'Para empresas e empreendedores que precisam lançar um produto digital ou evoluir uma plataforma existente.',
+  +     axis: 'engineering',
+  +     cta: {
+  +       ctaId: 'talk-to-fluxo',
+  +       topic: 'digital-products'
+  +     },
+  +     deliverables: [
+  +       {
+  +         id: 'dp-del-scope',
+  +         status: 'approved',
+  +         text: 'Priorização do escopo e dos fluxos principais.'
+  +       },
+  +       {
+  +         id: 'dp-del-app',
+  +         status: 'approved',
+  +         text: 'Desenvolvimento e validação da versão contratada.'
+  +       }
+  +     ],
+  +     description: [
+  +       'Apoiamos a definição do escopo e o desenvolvimento de produtos digitais. Aplicativos mobile, plataformas web e serviços SaaS são avaliados conforme o público, os recursos necessários e o contexto de uso.',
+  +       'Um MVP organiza uma primeira versão em torno das hipóteses mais importantes do produto. Funcionalidades, integrações e etapas de validação são combinadas para o projeto, sem prazo universal de lançamento.'
+  +     ],
+  +     faqIds: [
+  +       'faq-timeline',
+  +       'faq-budget',
+  +       'faq-intellectual-property'
+  +     ],
+  +     groupLabel: 'Produtos digitais',
+  +     homeItemIds: [
+  +       'apps',
+  +       'products'
+  +     ],
+  +     homeSummary: 'Aplicativos mobile, plataformas SaaS e MVPs com prioridades definidas para o contexto do produto.',
+  +     homeTitle: 'Aplicativos e produtos digitais',
+  +     id: 'digital-products',
+  +     name: 'Desenvolvimento de aplicativos e plataformas digitais',
+  +     offering: 'approved',
+  +     problems: [
+  +       {
+  +         id: 'dp-problem-scope',
+  +         status: 'approved',
+  +         text: 'Ideia de produto que precisa ganhar escopo e prioridades.'
+  +       },
+  +       {
+  +         id: 'dp-problem-complexity',
+  +         status: 'approved',
+  +         text: 'Muitas funcionalidades antes de validar a necessidade principal.'
+  +       }
+  +     ],
+  +     slug: 'produtos-digitais',
+  +     status: 'approved',
+  +     summary: 'Aplicativos mobile, plataformas SaaS e MVPs construídos a partir das prioridades do produto.',
+  +     translations: undefined
+  +   },
+  +   {
+  +     applications: [
+  +       {
+  +         id: 'sm-app-legacy',
+  +         status: 'approved',
+  +         text: 'Modernização gradual de sistemas legados.'
+  +       },
+  +       {
+  +         id: 'sm-app-apis',
+  +         status: 'approved',
+  +         text: 'Criação ou revisão de APIs e integrações existentes.'
+  +       },
+  +       {
+  +         id: 'sm-app-ui',
+  +         status: 'approved',
+  +         text: 'Atualização de interfaces e análise de desempenho.'
+  +       },
+  +       {
+  +         id: 'sm-app-audit',
+  +         status: 'approved',
+  +         text: 'Auditoria técnica e análise de segurança no escopo acordado.'
+  +       },
+  +       {
+  +         id: 'sm-app-cloud',
+  +         status: 'approved',
+  +         text: 'Infraestrutura Cloud, ambientes e rotinas DevOps.'
+  +       }
+  +     ],
+  +     audience: 'Para empresas com um software em uso que precisa de manutenção, atualização ou um plano de evolução.',
+  +     axis: 'engineering',
+  +     cta: {
+  +       ctaId: 'talk-to-fluxo',
+  +       topic: 'systems-modernization'
+  +     },
+  +     deliverables: [
+  +       {
+  +         id: 'sm-del-diagnosis',
+  +         status: 'approved',
+  +         text: 'Diagnóstico e recomendações priorizadas.'
+  +       },
+  +       {
+  +         id: 'sm-del-architecture',
+  +         status: 'approved',
+  +         text: 'Plano de mudanças e migração, quando aplicável.'
+  +       },
+  +       {
+  +         id: 'sm-del-ux',
+  +         status: 'approved',
+  +         text: 'Correções e evoluções previstas na proposta.'
+  +       }
+  +     ],
+  +     description: [
+  +       'Analisamos o código, a arquitetura e as dependências para planejar correções, atualizações e novas funcionalidades. Auditoria técnica e segurança podem integrar a avaliação, com escopo e acessos definidos.',
+  +       'Infraestrutura Cloud e DevOps podem apoiar implantação, ambientes e rotinas de entrega. Migrações e intervenções são planejadas considerando riscos e dependências; suporte, disponibilidade e eventuais SLAs dependem de contratação específica.'
+  +     ],
+  +     faqIds: [
+  +       'faq-existing-systems',
+  +       'faq-timeline',
+  +       'faq-maintenance'
+  +     ],
+  +     groupLabel: 'Manutenção e evolução',
+  +     homeItemIds: [
+  +       'modernization'
+  +     ],
+  +     homeSummary: 'Melhorias em sistemas existentes, avaliação técnica e apoio em Cloud e DevOps conforme contratação.',
+  +     homeTitle: 'Manutenção e evolução',
+  +     id: 'systems-modernization',
+  +     name: 'Manutenção e evolução de software',
+  +     offering: 'approved',
+  +     problems: [
+  +       {
+  +         id: 'sm-problem-legacy',
+  +         status: 'approved',
+  +         text: 'Dificuldade para atualizar ou compreender um sistema existente.'
+  +       },
+  +       {
+  +         id: 'sm-problem-risk',
+  +         status: 'approved',
+  +         text: 'Mudanças técnicas sem clareza sobre riscos e dependências.'
+  +       }
+  +     ],
+  +     slug: 'modernizacao-de-sistemas',
+  +     status: 'approved',
+  +     summary: 'Avaliação técnica, melhorias e continuidade de sistemas existentes, de acordo com o contexto da operação.',
+  +     translations: undefined
+  +   },
+  +   {
+  +     applications: [
+  +       {
+  +         id: 'is-app-business',
+  +         status: 'approved',
+  +         text: 'Sites de apresentação institucional e de serviços.'
+  +       },
+  +       {
+  +         id: 'is-app-redesign',
+  +         status: 'approved',
+  +         text: 'Reformulação de sites e organização do conteúdo.'
+  +       },
+  +       {
+  +         id: 'is-app-contact',
+  +         status: 'approved',
+  +         text: 'Integração com WhatsApp, formulário ou outros canais, quando prevista.'
+  +       }
+  +     ],
+  +     audience: 'Para empresas e profissionais que precisam estruturar ou atualizar sua presença digital e apresentar sua atuação.',
+  +     axis: 'digital-presence',
+  +     cta: {
+  +       ctaId: 'talk-to-fluxo',
+  +       topic: 'institutional-sites'
+  +     },
+  +     deliverables: [
+  +       {
+  +         id: 'is-del-structure',
+  +         status: 'approved',
+  +         text: 'Estrutura de conteúdo e interface conforme o projeto.'
+  +       },
+  +       {
+  +         id: 'is-del-responsive',
+  +         status: 'approved',
+  +         text: 'Desenvolvimento e revisão em diferentes tamanhos de tela.'
+  +       },
+  +       {
+  +         id: 'is-del-launch',
+  +         status: 'approved',
+  +         text: 'Preparação para publicação e orientações acordadas.'
+  +       }
+  +     ],
+  +     description: [
+  +       'Planejamos a estrutura e desenvolvemos sites institucionais a partir do público, do conteúdo e das necessidades da empresa. Responsividade, acessibilidade e desempenho são considerados no trabalho, sem promessa de posição em buscadores.',
+  +       'A criação ou reformulação pode incluir organização do conteúdo, apresentação dos serviços e integrações conforme o escopo contratado.'
+  +     ],
+  +     faqIds: [
+  +       'faq-business-websites',
+  +       'faq-site-vs-landing',
+  +       'faq-website-budget',
+  +       'faq-site-whatsapp',
+  +       'faq-website-maintenance'
+  +     ],
+  +     groupLabel: 'Sites institucionais',
+  +     homeSummary: 'Criação de sites profissionais para apresentar sua empresa, seus serviços e suas formas de contato.',
+  +     homeTitle: 'Sites institucionais',
+  +     id: 'institutional-sites',
+  +     name: 'Criação de sites institucionais',
+  +     offering: 'approved',
+  +     problems: [
+  +       {
+  +         id: 'is-problem-presence',
+  +         status: 'approved',
+  +         text: 'Apresentação da empresa dispersa ou dependente apenas de redes sociais.'
+  +       },
+  +       {
+  +         id: 'is-problem-outdated',
+  +         status: 'approved',
+  +         text: 'Site desatualizado ou difícil de utilizar no celular.'
+  +       }
+  +     ],
+  +     slug: 'sites-institucionais',
+  +     status: 'approved',
+  +     summary: 'Sites profissionais para apresentar a empresa, seus serviços e os caminhos de contato com clareza.',
+  +     translations: undefined
+  +   },
+  +   {
+  +     applications: [
+  +       {
+  +         id: 'lp-app-campaign',
+  +         status: 'approved',
+  +         text: 'Páginas para campanhas e apresentação de serviços.'
+  +       },
+  +       {
+  +         id: 'lp-app-leads',
+  +         status: 'approved',
+  +         text: 'Formulários ou contato via WhatsApp conforme a estratégia acordada.'
+  +       },
+  +       {
+  +         id: 'lp-app-integrations',
+  +         status: 'approved',
+  +         text: 'Integrações de contato e mensuração, se contratadas.'
+  +       }
+  +     ],
+  +     audience: 'Para empresas e profissionais que precisam apresentar uma oferta específica ou apoiar uma campanha.',
+  +     axis: 'digital-presence',
+  +     cta: {
+  +       ctaId: 'talk-to-fluxo',
+  +       topic: 'landing-pages'
+  +     },
+  +     deliverables: [
+  +       {
+  +         id: 'lp-del-content',
+  +         status: 'approved',
+  +         text: 'Estrutura de leitura, interface e chamadas para ação.'
+  +       },
+  +       {
+  +         id: 'lp-del-page',
+  +         status: 'approved',
+  +         text: 'Desenvolvimento da página e revisão responsiva.'
+  +       },
+  +       {
+  +         id: 'lp-del-integration',
+  +         status: 'approved',
+  +         text: 'Configuração das integrações previstas no escopo.'
+  +       }
+  +     ],
+  +     description: [
+  +       'Estruturamos landing pages para apresentar uma oferta, serviço ou campanha com uma jornada de leitura focada. Conteúdo, formulário e integrações são definidos a partir do objetivo do projeto.',
+  +       'A página pode apoiar a captação de contatos, mas o resultado depende também da oferta, do tráfego e do acompanhamento comercial. Mensuração e ferramentas de campanha só são incluídas quando previstas e aprovadas.'
+  +     ],
+  +     faqIds: [
+  +       'faq-site-vs-landing',
+  +       'faq-website-budget',
+  +       'faq-site-whatsapp',
+  +       'faq-timeline'
+  +     ],
+  +     groupLabel: 'Landing pages',
+  +     homeSummary: 'Páginas focadas em uma oferta ou campanha, com conteúdo e caminhos de contato definidos para seu objetivo.',
+  +     homeTitle: 'Landing pages',
+  +     id: 'landing-pages',
+  +     name: 'Criação de landing pages',
+  +     offering: 'approved',
+  +     problems: [
+  +       {
+  +         id: 'lp-problem-focus',
+  +         status: 'approved',
+  +         text: 'Campanha que leva a uma página sem foco na oferta.'
+  +       },
+  +       {
+  +         id: 'lp-problem-contact',
+  +         status: 'approved',
+  +         text: 'Dificuldade para explicar o serviço e orientar o próximo passo.'
+  +       }
+  +     ],
+  +     slug: 'landing-pages',
+  +     status: 'approved',
+  +     summary: 'Páginas orientadas a um objetivo de comunicação e a uma próxima ação, como iniciar uma conversa.',
+  +     translations: undefined
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts:27:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/editorial.test.ts:41:1
+✖ missing and unreviewed commercial translations cannot fallback to PT (2.71402ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(!getServices("published","en").some(item=>item.id===service.id))
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts:46:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at content/__tests__/editorial.test.ts:61:1
+✖ every FAQ translation matches its ID; proposed placements are deduplicated and pending clauses remain gated (2.956019ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'approved'
+  - 'proposed'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts:66:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'approved',
+    expected: 'proposed',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/editorial.test.ts:79:1
+✖ all four editorial states retain the existing visibility contract across languages (0.765642ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts:85:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/editorial.test.ts:88:1
+✖ approved homepage, contact options, public cases, companies and all metrics remain identical to the accepted baseline (0.977853ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+      ctaId: 'talk-to-fluxo',
+  +   description: 'Desenvolvemos sistemas personalizados, automações e sites profissionais para transformar processos e acompanhar a evolução do seu negócio.',
+  -   description: 'Desenvolvimento de software sob medida para transformar processos e acompanhar a evolução do seu negócio.',
+      headline: 'Software sob medida. Negócios em evolução.',
+      status: 'approved'
+    }
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts:89:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Object],
+    expected: [Object],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at content/__tests__/editorial.test.ts:101:1
+✖ case translation payload contains no replacement metrics, permissions or inferred technology stacks (0.662909ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'approved'
+  - 'proposed'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/content/__tests__/editorial.test.ts:103:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'approved',
+    expected: 'proposed',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/json-ld.test.ts:42:3
+✖ contém apenas campos confirmados e URLs absolutas (0.89424ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      '@id',
+      '@type',
+      'areaServed',
+      'description',
+  +   'logo',
+      'name',
+  +   'sameAs',
+      'slogan',
+      'url'
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/json-ld.test.ts:44:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at node:internal/test_runner/test:1516:71
+      at node:internal/per_context/primordials:466:82
+      at new Promise (<anonymous>)
+      at new SafePromise (node:internal/per_context/primordials:435:3)
+      at node:internal/per_context/primordials:466:9
+      at Array.map (<anonymous>) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/json-ld.test.ts:85:3
+✖ configuração institucional não traz dados pendentes de confirmação (0.741919ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '/brand/02-Logo-horizontal-colorida.png'
+  - undefined
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/json-ld.test.ts:87:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1518:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '/brand/02-Logo-horizontal-colorida.png',
+    expected: undefined,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/json-ld.test.ts:111:3
+✖ a página única de serviços não fabrica subpáginas nem Service principal genérico (0.965203ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + {
+  +   '@id': 'https://sejafluxo.com/servicos#catalog'
+  + }
+  - undefined
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/json-ld.test.ts:114:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Object],
+    expected: undefined,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/json-ld.test.ts:171:3
+✖ omite campos indefinidos e produz JSON válido com @context schema.org (0.877146ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(!serializeJsonLd(buildOrganizationSchema()).includes("logo"))
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/json-ld.test.ts:174:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1518:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/metadata.test.ts:25:3
+✖ não referencia a imagem OG legada enquanto não houver ativo aprovado (1.127406ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     alt: 'FLUXO — Systema',
+  +     height: 630,
+  +     url: 'https://sejafluxo.com/og',
+  +     width: 1200
+  +   }
+  + ]
+  - undefined
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/metadata.test.ts:27:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1518:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: undefined,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/metadata.test.ts:72:3
+✖ usa title/description do registro e canonical da rota (1.824374ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Software sob medida e criação de sites | FLUXO'
+  - 'Serviços | FLUXO'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/metadata.test.ts:74:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at node:internal/test_runner/test:1516:71
+      at node:internal/per_context/primordials:466:82
+      at new Promise (<anonymous>)
+      at new SafePromise (node:internal/per_context/primordials:435:3)
+      at node:internal/per_context/primordials:466:9
+      at Array.map (<anonymous>) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Software sob medida e criação de sites | FLUXO',
+    expected: 'Serviços | FLUXO',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/metadata.test.ts:90:3
+✖ inclui somente PT home/cases, sem rascunhos ou traduções incompletas (0.962562ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'https://sejafluxo.com/',
+  +   'https://sejafluxo.com/servicos',
+      'https://sejafluxo.com/cases',
+  +   'https://sejafluxo.com/en',
+  +   'https://sejafluxo.com/en/services',
+  +   'https://sejafluxo.com/en/cases'
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/metadata.test.ts:91:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at node:internal/test_runner/test:1516:71
+      at node:internal/per_context/primordials:466:82
+      at new Promise (<anonymous>)
+      at new SafePromise (node:internal/per_context/primordials:435:3)
+      at node:internal/per_context/primordials:466:9
+      at Array.map (<anonymous>) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/metadata.test.ts:94:3
+✖ inclui apenas rotas publicadas, com lastModified editorial quando informado (1.066844ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  +     alternates: {
+  +       languages: {
+  +         'pt-BR': 'https://sejafluxo.com/',
+  +         'x-default': 'https://sejafluxo.com/'
+  +       }
+  +     },
+        lastModified: '2026-12-01',
+        url: 'https://sejafluxo.com/'
+      },
+      {
+  +     alternates: {
+  +       languages: {
+  +         'pt-BR': 'https://sejafluxo.com/cases',
+  +         'x-default': 'https://sejafluxo.com/cases'
+  +       }
+  +     },
+        url: 'https://sejafluxo.com/cases'
+      }
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/metadata.test.ts:102:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1518:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/routes.test.ts:16:3
+✖ only approved existing PT home and cases are published (0.901614ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      '/',
+  +   '/servicos',
+      '/cases',
+  +   '/en',
+  +   '/en/services',
+  +   '/en/cases'
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/routes.test.ts:17:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1518:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/routes.test.ts:40:3
+✖ keeps migration proposals disabled and preserves the contact fragment separately (0.708417ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+        destination: '/servicos',
+  +     enabled: true,
+  -     enabled: false,
+        permanent: true,
+        source: '/services'
+      },
+      {
+        destination: '/',
+  +     enabled: true,
+  -     enabled: false,
+        fragment: 'contato',
+        permanent: true,
+        source: '/quote'
+      }
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/routes.test.ts:41:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1518:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at lib/seo/__tests__/routes.test.ts:63:3
+✖ prevents enabled redirects to incomplete destinations (0.9238ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(errors.some(error => error.includes("destino não publicado")))
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/lib/seo/__tests__/routes.test.ts:65:12)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Suite.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+✖ tests/home/cases.test.ts (0.185294ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@/lib' imported from /home/augusto/landing-page-fluxo/app/sitemap.ts
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:316:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:858:18)
+      at defaultResolve (node:internal/modules/esm/resolve:990:11)
+      at nextResolve (node:internal/modules/esm/hooks:748:28)
+      at resolve (file:///home/augusto/landing-page-fluxo/content/__tests__/resolve-ts.mjs:5:18)
+      at nextResolve (node:internal/modules/esm/hooks:748:28)
+      at Hooks.resolve (node:internal/modules/esm/hooks:240:30)
+      at MessagePort.handleMessage (node:internal/modules/esm/worker:201:24)
+      at [nodejs.internal.kHybridDispatch] (node:internal/event_target:845:20) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/home/contact-with-globe.test.ts:114:1
+✖ solution options respect editorial stages and satisfy backend API validation (1.267945ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  9 !== 7
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/home/contact-with-globe.test.ts:123:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 9,
+    expected: 7,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/home/contact-with-globe.test.ts:140:1
+✖ unapproved solution options stay out of production and conditional options stay out of preview (0.984944ms)
+  TypeError: Cannot read properties of undefined (reading 'status')
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/home/contact-with-globe.test.ts:142:25)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7)
+
+test at tests/home/faq-section.test.ts:12:1
+✖ homepage FAQ publishes all 9 approved items, ordered, dash-free and ready for lib/seo (1.067623ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 9
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/home/faq-section.test.ts:13:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 9,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/home/home.test.ts:22:1
+✖ 422 preserves field descriptions (1.374997ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Verifique os campos destacados e tente novamente.'
+  - 'Confira o e-mail.'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/home/home.test.ts:24:73)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Verifique os campos destacados e tente novamente.',
+    expected: 'Confira o e-mail.',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/home/mineral-glass-footer.test.ts:125:1
+✖ homeFooter derives headline from institutional signature and contains no em-dashes (0.680314ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Software e presença digital com base em Campinas e atendimento a empresas de todo o Brasil.'
+  - 'Tecnologia com propósito para o próximo passo do seu negócio.'
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/home/mineral-glass-footer.test.ts:129:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Software e presença digital com base em Campinas e atendimento a empresas de todo o Brasil.',
+    expected: 'Tecnologia com propósito para o próximo passo do seu negócio.',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/home/mineral-glass-footer.test.ts:136:1
+✖ footer navigation and legal links avoid broken anchors in both preview and published (1.250416ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      '/#inicio',
+  +   '/servicos',
+      '/cases',
+      '/#solucoes',
+  -   '/#cases',
+      '/#processo',
+      '/#faq',
+      '/#contato'
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/home/mineral-glass-footer.test.ts:138:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/home/scroll-connection.test.ts:87:1
+✖ as seis propostas novas preservam a revisão e a ordem editorial (0.826255ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   'custom-software',
+  +   'integration-automation',
+  +   'digital-products',
+  +   'systems-modernization',
+  +   'institutional-sites',
+  +   'landing-pages'
+  -   'apps',
+  -   'erp',
+  -   'ai',
+  -   'integrations',
+  -   'modernization',
+  -   'products'
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/home/scroll-connection.test.ts:89:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/i18n/routing.test.ts:20:1
+✖ page and contact destinations retain locale and stable logical IDs (0.781472ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      '/#inicio',
+  +   '/servicos',
+      '/cases'
+    ]
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/i18n/routing.test.ts:25:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/i18n/routing.test.ts:29:1
+✖ unpublished language equivalents stay out of selector targets; unknown hashes are dropped (0.639115ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '/en/cases'
+  - undefined
+  
+      at TestContext.<anonymous> (file:///home/augusto/landing-page-fluxo/tests/i18n/routing.test.ts:30:10)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '/en/cases',
+    expected: undefined,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

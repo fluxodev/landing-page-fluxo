@@ -1,0 +1,13 @@
+✔ transport has no commands, requests or queue before consent and honors every configuration gate (2.556827ms)
+✔ real command sink receives ten allowlisted events, safe config, deduplicates pages/cases and never forwards arbitrary fields (1.980376ms)
+✔ revocation disables transport, clears pending commands and known cookies, preserves unrelated storage; regrant works before and after script load (1.52325ms)
+✔ cookie deletion is scoped to GA cookie names and known path/domain variants (0.587219ms)
+✔ privacy preference persists only a version and boolean, and safely falls back when storage is blocked (2.072439ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 250.299663

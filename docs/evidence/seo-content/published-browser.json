@@ -1,0 +1,60 @@
+{
+  "stage": "published",
+  "results": [
+    {
+      "route": "/",
+      "width": 390,
+      "h1": [
+        "Software sob medida.Negócios em evolução."
+      ],
+      "forms": 1,
+      "overflow": false
+    },
+    {
+      "route": "/cases",
+      "width": 390,
+      "h1": [
+        "Solucionamos dorese criamosoportunidades reais."
+      ],
+      "forms": 0,
+      "overflow": false
+    },
+    {
+      "route": "/servicos",
+      "width": 390,
+      "h1": [
+        "Serviços"
+      ],
+      "forms": 0,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "h1": [
+        "Software sob medida.Negócios em evolução."
+      ],
+      "forms": 1,
+      "overflow": false
+    },
+    {
+      "route": "/cases",
+      "width": 1440,
+      "h1": [
+        "Solucionamos dorese criamosoportunidades reais."
+      ],
+      "forms": 0,
+      "overflow": false
+    },
+    {
+      "route": "/servicos",
+      "width": 1440,
+      "h1": [
+        "Serviços"
+      ],
+      "forms": 0,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

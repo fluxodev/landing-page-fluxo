@@ -1,0 +1,217 @@
+{
+  "reason": "Final post-measurement change is server-only provider diagnostic allowlist/status validation; visual and browser source unchanged.",
+  "assets": [
+    {
+      "path": ".next/static/chunks/82abf2d65f5428ae.js",
+      "gzipBeforeFinalServerPatch": 7276,
+      "gzipFinal": 7276,
+      "sha256": "bbc0826384faf59b3d35a439a95f7787cd19280ee35469c84cd0b213bc306f11",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/ecef2a6275901125.js",
+      "gzipBeforeFinalServerPatch": 70108,
+      "gzipFinal": 70108,
+      "sha256": "f5475e308a2975d8fca598af338bb972db2fbb1b4ee60b2bb18c0a6e2e20fb34",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/7d6514a90169e63d.js",
+      "gzipBeforeFinalServerPatch": 30590,
+      "gzipFinal": 30590,
+      "sha256": "4a35cdeb35ee9081593347d98a78fc62699dd6aa8611cd7be24d112c5fc75f2b",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/turbopack-10275b6f988b5273.js",
+      "gzipBeforeFinalServerPatch": 4016,
+      "gzipFinal": 4016,
+      "sha256": "ae41f3c28f2ebdd156491160f90b2705fed1c80db872c02caafa157d09edb132",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/ff1a16fafef87110.js",
+      "gzipBeforeFinalServerPatch": 224,
+      "gzipFinal": 224,
+      "sha256": "e9786b1305894e4119bb9811a816dac9cf576755596dd989ee15b455749fc35e",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/d2be314c3ece3fbe.js",
+      "gzipBeforeFinalServerPatch": 7437,
+      "gzipFinal": 7437,
+      "sha256": "a6248517cd3ee53a8186b51c59e1e764e3dc0c512f4acbd50e818f9884663e21",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/26b71aeb481ae7fa.js",
+      "gzipBeforeFinalServerPatch": 1643,
+      "gzipFinal": 1643,
+      "sha256": "79c916ad969fc58d53da86a20209ad9b67dd03f3f203523e4feb6c92770bcb3b",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/017473cc8d33040a.js",
+      "gzipBeforeFinalServerPatch": 14224,
+      "gzipFinal": 14224,
+      "sha256": "ff0d309962b6f7c4909b09b634a6d458da311d91ad8cdd24412ccab9c87a995a",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/4bab9ea444b68ac3.js",
+      "gzipBeforeFinalServerPatch": 11811,
+      "gzipFinal": 11811,
+      "sha256": "7067969e2921ecf5a19152e5108033270be5bb4a87dbaa9f3a7a3398859892da",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/ed0c5354956e33a0.js",
+      "gzipBeforeFinalServerPatch": 16524,
+      "gzipFinal": 16524,
+      "sha256": "bb0b5bf2ebfb34efa67f1bb6036d6a609e7a2e2f2330cc873f17d5f219f17700",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/a7c395e9ef6b7dbe.js",
+      "gzipBeforeFinalServerPatch": 9359,
+      "gzipFinal": 9359,
+      "sha256": "2a039b08c86ed5a3146b76a59a851627a664677640d470485fb1971a296285c0",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/89a970a6ab976798.js",
+      "gzipBeforeFinalServerPatch": 32393,
+      "gzipFinal": 32393,
+      "sha256": "5487675beab1c82fdfd3496720c5d62d1546a6cd01bbcf5bedaabbcc84131b10",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/ee157098ae536fba.js",
+      "gzipBeforeFinalServerPatch": 8995,
+      "gzipFinal": 8995,
+      "sha256": "9f42252947d7a0ccff2441ec81e901783837440940b57a3ccac664f7ce943889",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/dca8292fc285f739.css",
+      "gzipBeforeFinalServerPatch": 13588,
+      "gzipFinal": 13588,
+      "sha256": "6e896460ce0d2046f4b2704cb296cb9337cf1c8be2d0423d0324647a309d21a5",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/897d79ff81ec105c.css",
+      "gzipBeforeFinalServerPatch": 3461,
+      "gzipFinal": 3461,
+      "sha256": "a850ded8c27474a04c74c2b5700dda04eae89678a0f6189ec332c39ffabc9a42",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/ab8b86c24ce519fa.css",
+      "gzipBeforeFinalServerPatch": 3507,
+      "gzipFinal": 3507,
+      "sha256": "a89e45d35d409fa98a9926cf1b047b3ee072e2f422bd8fe43e63fa4a253e8f75",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/c43b26016a504b58.css",
+      "gzipBeforeFinalServerPatch": 2280,
+      "gzipFinal": 2280,
+      "sha256": "dee5b519e160565ed21e681e14563e34c38856b317b3ef5d8bae4a1481f9f424",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/fd913ae00f4da2b6.css",
+      "gzipBeforeFinalServerPatch": 6438,
+      "gzipFinal": 6438,
+      "sha256": "8681afe6c0b8e546fe0fc45993e1c7b79890f754314538af97ab8c98a8f05fbf",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/b05747eb768328bb.css",
+      "gzipBeforeFinalServerPatch": 1926,
+      "gzipFinal": 1926,
+      "sha256": "365659a8c2470c72822e7f9889bd71b34548f8c31fe9258c68def8f896d94e48",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/0c005f5b3f41af60.css",
+      "gzipBeforeFinalServerPatch": 4073,
+      "gzipFinal": 4073,
+      "sha256": "0fcdd350904fd7828f25db716be94b61a0b2b7534fadf977bd173084d28c2bed",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/96bfdb6579a0fd17.css",
+      "gzipBeforeFinalServerPatch": 2625,
+      "gzipFinal": 2625,
+      "sha256": "198f309ab8c71c9bf44c235dafdd9edf1767f545e0fef8cae07b99b02bf7de9f",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/c3ea68baffe57cc4.css",
+      "gzipBeforeFinalServerPatch": 2195,
+      "gzipFinal": 2195,
+      "sha256": "83321d4bdb067b09755a9901562e793b8898672828c4c0f50c1a358fe703688c",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/4a91d7a986a9a286.css",
+      "gzipBeforeFinalServerPatch": 1801,
+      "gzipFinal": 1801,
+      "sha256": "c8ffe92bfbff28076593065b7a3c0a82f04103f0a18fceaf09c7b3a587235920",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/2fc7021d9a9fa234.js",
+      "gzipBeforeFinalServerPatch": 1050,
+      "gzipFinal": 1050,
+      "sha256": "5a09b7b78a433cc0421d56e749ce716524344d133f2f04c4b78c1cfd52c1377d",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/a7ab6cd9ec9d5421.css",
+      "gzipBeforeFinalServerPatch": 495,
+      "gzipFinal": 495,
+      "sha256": "547597f39bc08dd17027968fcd8efd4a81320683dfb4c180188301a2daadfc79",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/ef898384aa5f62f8.js",
+      "gzipBeforeFinalServerPatch": 15262,
+      "gzipFinal": 15262,
+      "sha256": "b1aeaf512ab0ff90f286e91aa69c79e748e0ec6d8add5a981103e7cee0aad40a",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/134f95cddf99fcbf.js",
+      "gzipBeforeFinalServerPatch": 11812,
+      "gzipFinal": 11812,
+      "sha256": "2dc36b1da7574c4c3f09abf23486c3b8eb6cd1c578f7f83a901aca745bed9a97",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/2f881a8b4bd62d6f.js",
+      "gzipBeforeFinalServerPatch": 9358,
+      "gzipFinal": 9358,
+      "sha256": "4b2b01662244abe4f7aab8d231485e1d0e277438dd5a44507dfec1bb6c40cc9b",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/9a9407f325201aa8.js",
+      "gzipBeforeFinalServerPatch": 33399,
+      "gzipFinal": 33399,
+      "sha256": "d988abd0fd358dfb4b4f85de392e2ad22e7b91f6b135acd72ba15b0ff1fb0589",
+      "sameContentAddress": true
+    },
+    {
+      "path": ".next/static/chunks/4df1111272945192.css",
+      "gzipBeforeFinalServerPatch": 3016,
+      "gzipFinal": 3016,
+      "sha256": "e9e81c057ae120d882604fe1759cac96595d2111d8864f9ba5fb0db3716a5688",
+      "sameContentAddress": true
+    }
+  ],
+  "pass": true,
+  "scope": "Intermediate build after server-only logging correction and before the on-demand StrictMode dialog fix. For final build see final-client-budget.json; do not interpret this snapshot as final source equivalence."
+}

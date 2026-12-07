@@ -1,0 +1,13 @@
+{
+  "configurationPresenceOnly": {
+    "NEXT_PUBLIC_GA4_MEASUREMENT_ID": false,
+    "NEXT_PUBLIC_ANALYTICS_PRIVACY_APPROVED": false,
+    "NEXT_PUBLIC_GA4_MANUAL_EVENTS_CONFIRMED": false
+  },
+  "realCollection": "disabled",
+  "runtimeConsentRequired": true,
+  "privacyAcceptanceRequired": true,
+  "externalGoogleSettingsChanged": false,
+  "measurementIdValueRecorded": false,
+  "browserNetworkEvidence": "browser.json"
+}

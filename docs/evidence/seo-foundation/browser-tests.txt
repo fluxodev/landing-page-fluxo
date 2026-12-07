@@ -1,0 +1,1 @@
+{"viewports":[320,390,768,1440],"pages":12,"errors":[],"navigation":"PASS","motion":"PASS"}

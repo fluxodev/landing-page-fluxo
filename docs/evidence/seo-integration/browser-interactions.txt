@@ -1,0 +1,15 @@
+Same-page CTA http://localhost:3000/en 
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForURL: Timeout 15000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================
+    at /home/augusto/landing-page-fluxo/tests/integration/browser.mjs:52:13 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v25.0.0

@@ -1,0 +1,35 @@
+{
+  "environment": "development (same preview gates)",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "result": "PASS"
+    },
+    {
+      "path": "/en/services",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "result": "PASS"
+    },
+    {
+      "path": "/about-us",
+      "status": 404,
+      "xRobots": "noindex, nofollow",
+      "result": "PASS"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "result": "PASS"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "xRobots": "noindex, nofollow",
+      "result": "PASS"
+    }
+  ]
+}

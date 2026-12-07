@@ -1,0 +1,5 @@
+fresh-pt PASS
+reload-pt PASS
+fresh-en PASS
+anchor-en PASS
+reduced-en PASS

@@ -1,0 +1,17 @@
+(node:10) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/augusto/landing-page-fluxo/tests/release/privacy.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/augusto/landing-page-fluxo/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ transport has no commands, requests or queue before consent and honors every configuration gate (1.512411ms)
+✔ real command sink receives ten allowlisted events, safe config, deduplicates pages/cases and never forwards arbitrary fields (1.309512ms)
+✔ revocation disables transport, clears pending commands and known cookies, preserves unrelated storage; regrant works before and after script load (0.999583ms)
+✔ cookie deletion is scoped to GA cookie names and known path/domain variants (0.357941ms)
+✔ 180-day cookie is the sole persistent source; legacy, expired, malformed and obsolete preferences cannot extend consent (2.480156ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13.562434

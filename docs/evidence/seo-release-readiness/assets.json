@@ -1,0 +1,482 @@
+[
+  {
+    "path": "public/Fluxo-5.png",
+    "bytes": 40946,
+    "sha256": "05a01cebf50cd0cfde2bd67cb6f1eca2270999fe8c0ee5d77a037fd405ed8c2d",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/Fluxo-logo-site.png",
+    "bytes": 7063,
+    "sha256": "e0e80a08d154300e0b6cb34c039173244731b8bcb972f89f3948b3cd59a6a467",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/brand/01-Simbolo-colorido.png",
+    "bytes": 74904,
+    "sha256": "aed85243907b0161e1fad1bea7e0d032e9196282978ac5423e7c2fbf221842b1",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "public/brand/02-Logo-horizontal-colorida.png",
+    "bytes": 61139,
+    "sha256": "e903249a590fcca34a11b610e00ecc9e8fbd15a4aa41b1853d992ddd7dc2a1f2",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "public/brand/09-Logo-horizontal-fundos-escuros.png",
+    "bytes": 52388,
+    "sha256": "0c9281b58e100c6c8ac79177ea52c362330beed5adfd15057f2d2b00a30024bf",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "public/cases/korus-dashboard.webp",
+    "bytes": 13458,
+    "sha256": "d69d0ae9bdafc8747d219f2b517fb692a58e2d20a40e3054380db53662cb1ae0",
+    "origin": "Founder-provided customer/product asset; docs/HOME-IMPLEMENTATION.md and case handoffs",
+    "license": "Third-party brand/screenshot; no general permissive license established",
+    "commercial": "Project display authorized in current content; obtain documentary logo/screenshot permission",
+    "attribution": "Original brand/client identification preserved",
+    "state": "BLOCKED documentary rights evidence"
+  },
+  {
+    "path": "public/cases/une-dashboard.webp",
+    "bytes": 56156,
+    "sha256": "850dc87fd21fa1f96d07160177e1168811355224dc13db42feafa845f31a0d5b",
+    "origin": "Founder-provided customer/product asset; docs/HOME-IMPLEMENTATION.md and case handoffs",
+    "license": "Third-party brand/screenshot; no general permissive license established",
+    "commercial": "Project display authorized in current content; obtain documentary logo/screenshot permission",
+    "attribution": "Original brand/client identification preserved",
+    "state": "BLOCKED documentary rights evidence"
+  },
+  {
+    "path": "public/claudio.jpg",
+    "bytes": 207071,
+    "sha256": "62e1d80dc4304cfcd66b9a289d4fa38c5761e65be622f0110e9f7eaa05fb0d36",
+    "origin": "Existing testimonial portrait, unpublished testimonials",
+    "license": "Image/personality rights unverified",
+    "commercial": "Not established; unused but publicly addressable",
+    "attribution": "Confirm consent/image rights before release packaging",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/companies/README.md",
+    "bytes": 3513,
+    "sha256": "da50dd77c5cb61f74b59a38a8b745bc472ccd6a89a62f2e11aeb193d54b0d4bd",
+    "origin": "Founder-provided customer/product asset; docs/HOME-IMPLEMENTATION.md and case handoffs",
+    "license": "Third-party brand/screenshot; no general permissive license established",
+    "commercial": "Project display authorized in current content; obtain documentary logo/screenshot permission",
+    "attribution": "Original brand/client identification preserved",
+    "state": "BLOCKED documentary rights evidence"
+  },
+  {
+    "path": "public/companies/alfa-tabelas/logo.png",
+    "bytes": 101379,
+    "sha256": "76005b369b072b642c9e142eb665fc44f8d4c41d9debb7eba4eab644437f4a5e",
+    "origin": "Founder-provided customer/product asset; docs/HOME-IMPLEMENTATION.md and case handoffs",
+    "license": "Third-party brand/screenshot; no general permissive license established",
+    "commercial": "Project display authorized in current content; obtain documentary logo/screenshot permission",
+    "attribution": "Original brand/client identification preserved",
+    "state": "BLOCKED documentary rights evidence"
+  },
+  {
+    "path": "public/companies/korus/logo.svg",
+    "bytes": 12853,
+    "sha256": "74dc5ed4bd920f569add3b87c8067c3429a19404f9ee171573fea67572b8e7d7",
+    "origin": "Founder-provided customer/product asset; docs/HOME-IMPLEMENTATION.md and case handoffs",
+    "license": "Third-party brand/screenshot; no general permissive license established",
+    "commercial": "Project display authorized in current content; obtain documentary logo/screenshot permission",
+    "attribution": "Original brand/client identification preserved",
+    "state": "BLOCKED documentary rights evidence"
+  },
+  {
+    "path": "public/companies/une/Logo.jpg",
+    "bytes": 5408,
+    "sha256": "acdb897afe022928e83bdb10451864aedb23f8ba8da09dba223cbcd098329754",
+    "origin": "Founder-provided customer/product asset; docs/HOME-IMPLEMENTATION.md and case handoffs",
+    "license": "Third-party brand/screenshot; no general permissive license established",
+    "commercial": "Project display authorized in current content; obtain documentary logo/screenshot permission",
+    "attribution": "Original brand/client identification preserved",
+    "state": "BLOCKED documentary rights evidence"
+  },
+  {
+    "path": "public/companies/zions-vision/logo.webp",
+    "bytes": 21792,
+    "sha256": "9c50c9ba717b129405a16900e1e67da43fa51cf6a8f1cab6b3a22dc205574cf4",
+    "origin": "Founder-provided customer/product asset; docs/HOME-IMPLEMENTATION.md and case handoffs",
+    "license": "Third-party brand/screenshot; no general permissive license established",
+    "commercial": "Project display authorized in current content; obtain documentary logo/screenshot permission",
+    "attribution": "Original brand/client identification preserved",
+    "state": "BLOCKED documentary rights evidence"
+  },
+  {
+    "path": "public/data/geography/README.md",
+    "bytes": 1199,
+    "sha256": "46eb4b0901290b8ea52bb6abfd4f7af91466db2a82c351fcb951d7902a4f9740",
+    "origin": "world-atlas 2 / Natural Earth, as documented in local README",
+    "license": "ISC packaging / public-domain geography",
+    "commercial": "Yes, preserve packaging ISC notice",
+    "attribution": "Michael Bostock; Natural Earth",
+    "state": "PASS"
+  },
+  {
+    "path": "public/data/geography/countries-110m.json",
+    "bytes": 107761,
+    "sha256": "2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8",
+    "origin": "world-atlas 2 / Natural Earth, as documented in local README",
+    "license": "ISC packaging / public-domain geography",
+    "commercial": "Yes, preserve packaging ISC notice",
+    "attribution": "Michael Bostock; Natural Earth",
+    "state": "PASS"
+  },
+  {
+    "path": "public/empresa.png",
+    "bytes": 287786,
+    "sha256": "50e449533aa4a79ef2e757dc2869ab6285dbaa39b4eba0d77ec91d339caf913f",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/file.svg",
+    "bytes": 391,
+    "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/fonts/OFL.txt",
+    "bytes": 4380,
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "origin": "Inter project; local WOFF2 and OFL.txt",
+    "license": "SIL OFL 1.1",
+    "commercial": "Yes, preserve OFL and reserved-name restrictions",
+    "attribution": "Copyright 2016 The Inter Project Authors",
+    "state": "PASS"
+  },
+  {
+    "path": "public/fonts/inter-latin.woff2",
+    "bytes": 60604,
+    "sha256": "c803a79d09036313f7bb247e2002142d6e0e462e9640e29b4f5588e7ab8971d9",
+    "origin": "Inter project; local WOFF2 and OFL.txt",
+    "license": "SIL OFL 1.1",
+    "commercial": "Yes, preserve OFL and reserved-name restrictions",
+    "attribution": "Copyright 2016 The Inter Project Authors",
+    "state": "PASS"
+  },
+  {
+    "path": "public/globe.svg",
+    "bytes": 1035,
+    "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-01.jpeg",
+    "bytes": 16483527,
+    "sha256": "7f98194ee7e7896ce16f24a01a9874d1b03cf3edc8ec12d0b630b505a69fb678",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-01.webp",
+    "bytes": 53526,
+    "sha256": "cbda1098882309e0250134ea0534e12a20442b122537f80ffbc07dbee811c4b8",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-02.png",
+    "bytes": 1740092,
+    "sha256": "583428abfd6493500ff2bfbfcf7d3f40d821da8bd17141fc96f7af790565f6ed",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-02.webp",
+    "bytes": 33856,
+    "sha256": "56bd701b71a76601cb455d1068c4a46fe9f95430c0855198ba254534d8295f54",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-03.jpeg",
+    "bytes": 93329,
+    "sha256": "352f06dac21b82826818045a119c1ee1f26c7cb13b82b2c9706719978efe4470",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-03.webp",
+    "bytes": 34658,
+    "sha256": "7a372249b8aef90bbc9ae632797c15ca53353f5d2c33da523022633571de0549",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-04.jpeg",
+    "bytes": 15076326,
+    "sha256": "9616bb1053107210b7bee85d3c4bfecdb5381c0cfeafbfdf23311349018f8c17",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/cta-converse-especialista/fragmento-04.webp",
+    "bytes": 63402,
+    "sha256": "6f3945acdd8ecac5687c842c1b0264c213067d4089c139c3c6d8950797168e0a",
+    "origin": "Existing local CTA photographic fragments and derived WebP; no author/license record located",
+    "license": "Unverified",
+    "commercial": "Not established by a file being present",
+    "attribution": "Confirm source/author and any generative-tool terms; do not infer AI provenance",
+    "state": "BLOCKED"
+  },
+  {
+    "path": "public/home/testimonial/matheus-silva.png",
+    "bytes": 783427,
+    "sha256": "5b315fcbc37e384ef4fde06caf2ac5ac6e2d8dbaa9e32e46959d1a9206a670ad",
+    "origin": "Existing testimonial portrait, unpublished testimonials",
+    "license": "Image/personality rights unverified",
+    "commercial": "Not established; unused but publicly addressable",
+    "attribution": "Confirm consent/image rights before release packaging",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/ideia.png",
+    "bytes": 230923,
+    "sha256": "302d6024e0d97b8e4c98ee07d060704c68a64ce75f76d2eb735d4c02ef61c012",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/letra-a.png",
+    "bytes": 16640,
+    "sha256": "c02aced8997d741ba911db6b1b2de669a6da5a9deafe119104f46ac51c814ef2",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/next.svg",
+    "bytes": 1375,
+    "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/og.png",
+    "bytes": 265314,
+    "sha256": "4dc078d58a0f8512850c8e0c8163fade2ab64757d595f873fa2538563b458515",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/vercel.svg",
+    "bytes": 128,
+    "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "public/window.svg",
+    "bytes": 385,
+    "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+    "origin": "Existing legacy public asset; docs/BRAND-ASSETS.md",
+    "license": "Unverified or legacy brand; do not infer Next/Vercel trademark license from SVG",
+    "commercial": "Review exact original license/rights; not needed by current six routes",
+    "attribution": "Confirm owner; retain original file pending explicit packaging decision",
+    "state": "BLOCKED public asset review"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/01-Simbolo-colorido.png",
+    "bytes": 74904,
+    "sha256": "aed85243907b0161e1fad1bea7e0d032e9196282978ac5423e7c2fbf221842b1",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/02-Logo-horizontal-colorida.png",
+    "bytes": 61139,
+    "sha256": "e903249a590fcca34a11b610e00ecc9e8fbd15a4aa41b1853d992ddd7dc2a1f2",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/03-Logo-vertical-colorida.png",
+    "bytes": 59941,
+    "sha256": "9f470e73cbc3abaff056adca4c53aa033c074a47fe32f6aca10de126393f5dcd",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/04-Simbolo-monocromatico-escuro.png",
+    "bytes": 17047,
+    "sha256": "43a07b5060f771dd3123c6ac13c10294ef4140d99e68dbdeb3d43c5e2e15218b",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/05-Simbolo-monocromatico-branco.png",
+    "bytes": 15732,
+    "sha256": "6db1a8d8ca55c64a1be819d0406986d695a6c642ac913aced61d7b3f0b082a68",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/06-Simbolo-contorno.png",
+    "bytes": 25010,
+    "sha256": "c7fd32ed61f05ebede7194c8d0450b4a493c6a48baf2f28f2b92a0d4b4424ec8",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/07-Icone-app.png",
+    "bytes": 41486,
+    "sha256": "596340c6b4f70f01b7b270c78d3e7ca279cc0d4922f1d7f6cf72a095f28e8462",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/08-Logotipia-escura.png",
+    "bytes": 18254,
+    "sha256": "960885ad98d110281314e614f59f8bd12d692691d7b73d6617314284b3eb2649",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/09-Logo-horizontal-fundos-escuros.png",
+    "bytes": 52388,
+    "sha256": "0c9281b58e100c6c8ac79177ea52c362330beed5adfd15057f2d2b00a30024bf",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/10-Logo-vertical-fundos-escuros.png",
+    "bytes": 53504,
+    "sha256": "48b9344168b35e218c2c6c4c3d37753b4a623398edd289d41ed6e6f4681de668",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/11-Logotipia-branca.png",
+    "bytes": 10841,
+    "sha256": "f96e78bb450b8e5b2e3441dc3b3a80c5dadabda6b326456b1f60fa95094d1a56",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "docs/FLUXO_Kit_Logos_PNG/12-Simbolo-contorno-branco.png",
+    "bytes": 16868,
+    "sha256": "da0fd7febb5482e5126ae1bbdb0562c335eb0d172a4fdbc3f092ddf51f734d37",
+    "origin": "Official FLUXO kit; originals preserved",
+    "license": "Founder-provided institutional asset; ownership/authorization documentary evidence remains operational",
+    "commercial": "Institutional use authorized by project; no third-party redistribution license inferred",
+    "attribution": "Brand manual; no invented author credit",
+    "state": "PASS technical provenance / BLOCKED independent rights file"
+  },
+  {
+    "path": "app/favicon.ico",
+    "bytes": 64310,
+    "sha256": "952887f961d67c085186ac23a0e187896aac6853874719713d5c8d54680fdd5a",
+    "origin": "Official asset 07 reexport documented in docs/HOME-IMPLEMENTATION.md; tab icon only",
+    "license": "Same institutional kit authorization",
+    "commercial": "Authorized institutional use",
+    "attribution": "Brand manual",
+    "state": "PASS technical provenance"
+  }
+]

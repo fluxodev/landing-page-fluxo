@@ -1,0 +1,478 @@
+{
+  "/servicos": {
+    "articles": [
+      {
+        "id": "custom-software",
+        "slug": "software-sob-medida",
+        "text": "Desenvolvimento de software sob medidaSistemas personalizados para organizar processos, conectar informações e acompanhar as regras do seu negócio.Para quem faz sentido: Para empresas com fluxos próprios, informações dispersas ou limitações nas ferramentas atuais.Desenvolvemos sistemas web a partir da rotina de quem vai utilizá-los. O trabalho começa pelo entendimento dos processos, dos acessos necessários e das ferramentas que já fazem parte da operação.Transformar planilhas em um sistema é uma possibilidade quando o controle manual deixa de atender ao negócio. A avaliação também considera integrar ou adaptar ferramentas existentes antes de propor uma construção do zero.Problemas que podemos trabalharInformações divididas entre planilhas, e-mails e conversas.Regras, cálculos ou permissões que uma ferramenta pronta não atende bem.Possibilidades de aplicaçãoPortais B2B e áreas de clientes.Sistemas web de gestão e operação.Fluxos de aprovação e painéis de acompanhamento.Controles comerciais com regras específicas.O que pode compor o trabalhoMapeamento de processos e prioridades.Planejamento técnico e desenvolvimento conforme escopo.Interface e validações com as pessoas responsáveis pelo uso.Conversar sobre esta solução"
+      },
+      {
+        "id": "integration-automation",
+        "slug": "integracoes-e-automacao",
+        "text": "Integração de sistemas e automação de processos empresariaisConectamos ferramentas e automatizamos etapas repetitivas para dar continuidade aos fluxos de informação.Para quem faz sentido: Para equipes que repetem cadastros, conciliam informações entre sistemas ou dependem de tarefas manuais recorrentes.Avaliamos como os sistemas atuais podem trocar dados por APIs, webhooks ou rotinas de sincronização. A viabilidade depende dos acessos disponíveis, das permissões e das condições das plataformas envolvidas.A automação é desenhada em torno do processo: o que inicia uma tarefa, quais regras precisam ser respeitadas e como acompanhar falhas. O uso de IA é avaliado quando fizer sentido para a necessidade identificada.Problemas que podemos trabalharDigitação repetida da mesma informação em ferramentas diferentes.Dados que precisam ser conferidos e sincronizados manualmente.Possibilidades de aplicaçãoSincronização de cadastros, pedidos e notificações.Integração de APIs, ERP, CRM e meios de pagamento.Automação assistida por IA, quando adequada ao processo e aos dados disponíveis.O que pode compor o trabalhoConectores e rotinas definidos após avaliação técnica.Tratamento de falhas e acompanhamento dos fluxos conforme o escopo.Conversar sobre esta solução"
+      },
+      {
+        "id": "digital-products",
+        "slug": "produtos-digitais",
+        "text": "Desenvolvimento de aplicativos e plataformas digitaisAplicativos mobile, plataformas SaaS e MVPs construídos a partir das prioridades do produto.Para quem faz sentido: Para empresas e empreendedores que precisam lançar um produto digital ou evoluir uma plataforma existente.Apoiamos a definição do escopo e o desenvolvimento de produtos digitais. Aplicativos mobile, plataformas web e serviços SaaS são avaliados conforme o público, os recursos necessários e o contexto de uso.Um MVP organiza uma primeira versão em torno das hipóteses mais importantes do produto. Funcionalidades, integrações e etapas de validação são combinadas para o projeto, sem prazo universal de lançamento.Problemas que podemos trabalharIdeia de produto que precisa ganhar escopo e prioridades.Muitas funcionalidades antes de validar a necessidade principal.Possibilidades de aplicaçãoPlataformas SaaS e áreas de operação.Aplicações web e plataformas de serviços.Aplicativos mobile, com plataformas e distribuição definidas no projeto.MVPs para avaliar uma proposta de produto com usuários.O que pode compor o trabalhoPriorização do escopo e dos fluxos principais.Desenvolvimento e validação da versão contratada.Conversar sobre esta solução"
+      },
+      {
+        "id": "systems-modernization",
+        "slug": "modernizacao-de-sistemas",
+        "text": "Manutenção e evolução de softwareAvaliação técnica, melhorias e continuidade de sistemas existentes, de acordo com o contexto da operação.Para quem faz sentido: Para empresas com um software em uso que precisa de manutenção, atualização ou um plano de evolução.Analisamos o código, a arquitetura e as dependências para planejar correções, atualizações e novas funcionalidades. Auditoria técnica e segurança podem integrar a avaliação, com escopo e acessos definidos.Infraestrutura Cloud e DevOps podem apoiar implantação, ambientes e rotinas de entrega. Migrações e intervenções são planejadas considerando riscos e dependências; suporte, disponibilidade e eventuais SLAs dependem de contratação específica.Problemas que podemos trabalharDificuldade para atualizar ou compreender um sistema existente.Mudanças técnicas sem clareza sobre riscos e dependências.Possibilidades de aplicaçãoModernização gradual de sistemas legados.Criação ou revisão de APIs e integrações existentes.Atualização de interfaces e análise de desempenho.Auditoria técnica e análise de segurança no escopo acordado.Infraestrutura Cloud, ambientes e rotinas DevOps.O que pode compor o trabalhoDiagnóstico e recomendações priorizadas.Plano de mudanças e migração, quando aplicável.Correções e evoluções previstas na proposta.Conversar sobre esta solução"
+      },
+      {
+        "id": "institutional-sites",
+        "slug": "sites-institucionais",
+        "text": "Criação de sites institucionaisSites profissionais para apresentar a empresa, seus serviços e os caminhos de contato com clareza.Para quem faz sentido: Para empresas e profissionais que precisam estruturar ou atualizar sua presença digital e apresentar sua atuação.Planejamos a estrutura e desenvolvemos sites institucionais a partir do público, do conteúdo e das necessidades da empresa. Responsividade, acessibilidade e desempenho são considerados no trabalho, sem promessa de posição em buscadores.A criação ou reformulação pode incluir organização do conteúdo, apresentação dos serviços e integrações conforme o escopo contratado.Problemas que podemos trabalharApresentação da empresa dispersa ou dependente apenas de redes sociais.Site desatualizado ou difícil de utilizar no celular.Possibilidades de aplicaçãoSites de apresentação institucional e de serviços.Reformulação de sites e organização do conteúdo.Integração com WhatsApp, formulário ou outros canais, quando prevista.O que pode compor o trabalhoEstrutura de conteúdo e interface conforme o projeto.Desenvolvimento e revisão em diferentes tamanhos de tela.Preparação para publicação e orientações acordadas.Conversar sobre esta solução"
+      },
+      {
+        "id": "landing-pages",
+        "slug": "landing-pages",
+        "text": "Criação de landing pagesPáginas orientadas a um objetivo de comunicação e a uma próxima ação, como iniciar uma conversa.Para quem faz sentido: Para empresas e profissionais que precisam apresentar uma oferta específica ou apoiar uma campanha.Estruturamos landing pages para apresentar uma oferta, serviço ou campanha com uma jornada de leitura focada. Conteúdo, formulário e integrações são definidos a partir do objetivo do projeto.A página pode apoiar a captação de contatos, mas o resultado depende também da oferta, do tráfego e do acompanhamento comercial. Mensuração e ferramentas de campanha só são incluídas quando previstas e aprovadas.Problemas que podemos trabalharCampanha que leva a uma página sem foco na oferta.Dificuldade para explicar o serviço e orientar o próximo passo.Possibilidades de aplicaçãoPáginas para campanhas e apresentação de serviços.Formulários ou contato via WhatsApp conforme a estratégia acordada.Integrações de contato e mensuração, se contratadas.O que pode compor o trabalhoEstrutura de leitura, interface e chamadas para ação.Desenvolvimento da página e revisão responsiva.Configuração das integrações previstas no escopo.Conversar sobre esta solução"
+      }
+    ],
+    "faqs": [],
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://sejafluxo.com/#organization",
+            "name": "FLUXO",
+            "url": "https://sejafluxo.com/",
+            "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+            "slogan": "Ideias em movimento. Negócios em evolução.",
+            "areaServed": "BR",
+            "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+            "sameAs": [
+              "https://www.instagram.com/sejafluxo/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://sejafluxo.com/#website",
+            "url": "https://sejafluxo.com/",
+            "name": "FLUXO",
+            "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+            "inLanguage": [
+              "pt-BR",
+              "en"
+            ],
+            "publisher": {
+              "@id": "https://sejafluxo.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://sejafluxo.com/servicos#webpage",
+            "url": "https://sejafluxo.com/servicos",
+            "name": "Software sob medida e criação de sites | FLUXO",
+            "description": "Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.",
+            "inLanguage": "pt-BR",
+            "isPartOf": {
+              "@id": "https://sejafluxo.com/#website"
+            },
+            "publisher": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "mainEntity": {
+              "@id": "https://sejafluxo.com/servicos#catalog"
+            }
+          },
+          {
+            "@type": "OfferCatalog",
+            "@id": "https://sejafluxo.com/servicos#catalog",
+            "name": "Serviços",
+            "inLanguage": "pt-BR",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/servicos#software-sob-medida"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/servicos#integracoes-e-automacao"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/servicos#produtos-digitais"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/servicos#modernizacao-de-sistemas"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/servicos#sites-institucionais"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/servicos#landing-pages"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/servicos#software-sob-medida",
+            "name": "Desenvolvimento de software sob medida",
+            "serviceType": "Software sob medida",
+            "inLanguage": "pt-BR",
+            "description": "Sistemas personalizados para organizar processos, conectar informações e acompanhar as regras do seu negócio.",
+            "url": "https://sejafluxo.com/servicos#software-sob-medida",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/servicos#integracoes-e-automacao",
+            "name": "Integração de sistemas e automação de processos empresariais",
+            "serviceType": "Integrações e automações",
+            "inLanguage": "pt-BR",
+            "description": "Conectamos ferramentas e automatizamos etapas repetitivas para dar continuidade aos fluxos de informação.",
+            "url": "https://sejafluxo.com/servicos#integracoes-e-automacao",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/servicos#produtos-digitais",
+            "name": "Desenvolvimento de aplicativos e plataformas digitais",
+            "serviceType": "Produtos digitais",
+            "inLanguage": "pt-BR",
+            "description": "Aplicativos mobile, plataformas SaaS e MVPs construídos a partir das prioridades do produto.",
+            "url": "https://sejafluxo.com/servicos#produtos-digitais",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/servicos#modernizacao-de-sistemas",
+            "name": "Manutenção e evolução de software",
+            "serviceType": "Manutenção e evolução",
+            "inLanguage": "pt-BR",
+            "description": "Avaliação técnica, melhorias e continuidade de sistemas existentes, de acordo com o contexto da operação.",
+            "url": "https://sejafluxo.com/servicos#modernizacao-de-sistemas",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/servicos#sites-institucionais",
+            "name": "Criação de sites institucionais",
+            "serviceType": "Sites institucionais",
+            "inLanguage": "pt-BR",
+            "description": "Sites profissionais para apresentar a empresa, seus serviços e os caminhos de contato com clareza.",
+            "url": "https://sejafluxo.com/servicos#sites-institucionais",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/servicos#landing-pages",
+            "name": "Criação de landing pages",
+            "serviceType": "Landing pages",
+            "inLanguage": "pt-BR",
+            "description": "Páginas orientadas a um objetivo de comunicação e a uma próxima ação, como iniciar uma conversa.",
+            "url": "https://sejafluxo.com/servicos#landing-pages",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          }
+        ]
+      }
+    ],
+    "meta": [
+      "<meta charset=\"utf-8\">",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "<meta name=\"next-size-adjust\" content=\"\">",
+      "<meta name=\"description\" content=\"Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.\">",
+      "<meta name=\"application-name\" content=\"FLUXO\">",
+      "<meta name=\"author\" content=\"FLUXO\">",
+      "<meta name=\"creator\" content=\"FLUXO\">",
+      "<meta name=\"publisher\" content=\"FLUXO\">",
+      "<meta name=\"robots\" content=\"noindex, nofollow\">",
+      "<link rel=\"canonical\" href=\"https://sejafluxo.com/servicos\">",
+      "<link rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://sejafluxo.com/servicos\">",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://sejafluxo.com/en/services\">",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://sejafluxo.com/servicos\">",
+      "<meta property=\"og:title\" content=\"Software sob medida e criação de sites | FLUXO\">",
+      "<meta property=\"og:description\" content=\"Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.\">",
+      "<meta property=\"og:url\" content=\"https://sejafluxo.com/servicos\">",
+      "<meta property=\"og:site_name\" content=\"FLUXO\">",
+      "<meta property=\"og:locale\" content=\"pt_BR\">",
+      "<meta property=\"og:image\" content=\"https://sejafluxo.com/og\">",
+      "<meta property=\"og:image:width\" content=\"1200\">",
+      "<meta property=\"og:image:height\" content=\"630\">",
+      "<meta property=\"og:image:alt\" content=\"FLUXO — Systema\">",
+      "<meta property=\"og:type\" content=\"website\">",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+      "<meta name=\"twitter:title\" content=\"Software sob medida e criação de sites | FLUXO\">",
+      "<meta name=\"twitter:description\" content=\"Conheça os serviços da FLUXO: sistemas personalizados, integrações, automação, aplicativos, manutenção, sites institucionais e landing pages. Orçamento conforme escopo.\">",
+      "<meta name=\"twitter:image\" content=\"https://sejafluxo.com/og\">",
+      "<meta name=\"twitter:image:alt\" content=\"FLUXO — Systema\">"
+    ]
+  },
+  "/en/services": {
+    "articles": [
+      {
+        "id": "custom-software",
+        "slug": "software-sob-medida",
+        "text": "Custom software developmentCustom business systems that organize processes, connect information and reflect the way your company works.Who it is for: For businesses with specific workflows, fragmented information or limitations in their current tools.We develop web-based systems around the daily work of their users. We begin by understanding processes, access requirements and the tools already in use.Replacing spreadsheets with a system can be appropriate when manual controls no longer meet business needs. We also assess whether integrating or adapting existing tools makes more sense than building from scratch.Problems we can work onInformation spread across spreadsheets, email and conversations.Business rules, calculations or permissions that off-the-shelf tools do not handle well.Possible applicationsB2B portals and customer areas.Web-based management and operational systems.Approval workflows and operational dashboards.Business management tools with specific rules.What the work may includeProcess mapping and prioritization.Technical planning and development within the agreed scope.Interface design and validation with the people who will use it.Discuss this solution"
+      },
+      {
+        "id": "integration-automation",
+        "slug": "integracoes-e-automacao",
+        "text": "System integration and business process automationWe connect tools and automate repetitive steps to keep information flowing between systems.Who it is for: For teams repeating data entry, reconciling information across systems or relying on recurring manual tasks.We assess how existing systems can exchange data through APIs, webhooks or synchronization routines. Feasibility depends on available access, permissions and the terms of the platforms involved.Automation follows the process: what starts a task, which rules apply and how failures are monitored. AI is considered when it fits the identified need.Problems we can work onRepeated data entry across different tools.Data that must be checked and synchronized manually.Possible applicationsSynchronization of records, orders and notifications.Integration of APIs, ERP, CRM and payment platforms.AI-assisted automation when appropriate for the process and the available data.What the work may includeConnectors and routines defined after technical assessment.Error handling and workflow monitoring within the agreed scope.Discuss this solution"
+      },
+      {
+        "id": "digital-products",
+        "slug": "produtos-digitais",
+        "text": "Mobile app and digital platform developmentMobile apps, SaaS platforms and MVPs built around product priorities.Who it is for: For businesses and founders launching a digital product or evolving an existing platform.We support product scoping and development. Mobile apps, web platforms and SaaS services are assessed according to their audience, required features and usage context.An MVP focuses an initial version on the product’s most important hypotheses. Features, integrations and validation steps are agreed for each project, with no universal launch timeline.Problems we can work onA product idea that needs a defined scope and priorities.Too many features before validating the core need.Possible applicationsSaaS platforms and operational tools.Web applications and service platforms.Mobile applications, with platforms and distribution agreed for the project.MVPs to evaluate a product proposition with users.What the work may includePrioritization of scope and key user flows.Development and validation of the agreed version.Discuss this solution"
+      },
+      {
+        "id": "systems-modernization",
+        "slug": "modernizacao-de-sistemas",
+        "text": "Software maintenance and evolutionTechnical assessment, improvements and ongoing development for existing systems, based on operational needs.Who it is for: For businesses with software in use that needs maintenance, updates or a plan for further development.We assess code, architecture and dependencies to plan fixes, updates and new features. Technical audits and security assessment may be included, with agreed scope and access.Cloud infrastructure and DevOps can support deployment, environments and delivery workflows. Migrations and interventions are planned around risks and dependencies; support, availability and any SLAs require specific contractual terms.Problems we can work onDifficulty updating or understanding an existing system.Technical changes with unclear risks and dependencies.Possible applicationsGradual modernization of legacy systems.Creation or review of APIs and existing integrations.Interface updates and performance assessment.Technical audits and security assessment within the agreed scope.Cloud infrastructure, environments and DevOps workflows.What the work may includeAssessment and prioritized recommendations.A change and migration plan where applicable.Fixes and improvements included in the proposal.Discuss this solution"
+      },
+      {
+        "id": "institutional-sites",
+        "slug": "sites-institucionais",
+        "text": "Professional website developmentProfessional websites that clearly present your company, its services and ways to get in touch.Who it is for: For businesses and professionals establishing or updating their digital presence and presenting their work.We plan and develop business websites around their audience, content and company needs. Responsiveness, accessibility and performance are considered throughout the work, with no promise of search rankings.A new website or redesign can include content organization, service presentation and integrations within the agreed scope.Problems we can work onA fragmented company presence or reliance on social media alone.An outdated website or one that is difficult to use on mobile.Possible applicationsCorporate and service presentation websites.Website redesign and content organization.WhatsApp, form or other channel integrations where included in the scope.What the work may includeContent structure and interface design for the project.Development and review across screen sizes.Launch preparation and agreed guidance.Discuss this solution"
+      },
+      {
+        "id": "landing-pages",
+        "slug": "landing-pages",
+        "text": "Landing page developmentPages focused on a communication goal and a next action, such as starting a conversation.Who it is for: For businesses and professionals presenting a specific offer or supporting a campaign.We structure landing pages around an offer, service or campaign with a focused reading journey. Content, forms and integrations follow the project’s objective.A landing page can support lead generation, but results also depend on the offer, traffic and sales follow-up. Measurement and campaign tools are included only when specified and approved.Problems we can work onCampaigns directing visitors to a page that does not focus on the offer.Difficulty explaining a service and guiding the next step.Possible applicationsCampaign and service presentation pages.Forms or WhatsApp contact according to the agreed approach.Contact and measurement integrations where contracted.What the work may includeReading structure, interface design and calls to action.Page development and responsive review.Configuration of integrations included in the scope.Discuss this solution"
+      }
+    ],
+    "faqs": [],
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://sejafluxo.com/#organization",
+            "name": "FLUXO",
+            "url": "https://sejafluxo.com/",
+            "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+            "slogan": "Ideias em movimento. Negócios em evolução.",
+            "areaServed": "BR",
+            "logo": "https://sejafluxo.com/brand/02-Logo-horizontal-colorida.png",
+            "sameAs": [
+              "https://www.instagram.com/sejafluxo/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://sejafluxo.com/#website",
+            "url": "https://sejafluxo.com/",
+            "name": "FLUXO",
+            "description": "Software house independente com base em Campinas, São Paulo, especializada em software sob medida, sistemas personalizados, integrações, automações, aplicativos e sites profissionais, com atendimento a empresas de todo o Brasil.",
+            "inLanguage": [
+              "pt-BR",
+              "en"
+            ],
+            "publisher": {
+              "@id": "https://sejafluxo.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://sejafluxo.com/en/services#webpage",
+            "url": "https://sejafluxo.com/en/services",
+            "name": "Custom Software and Website Development | FLUXO",
+            "description": "Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://sejafluxo.com/#website"
+            },
+            "publisher": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "mainEntity": {
+              "@id": "https://sejafluxo.com/en/services#catalog"
+            }
+          },
+          {
+            "@type": "OfferCatalog",
+            "@id": "https://sejafluxo.com/en/services#catalog",
+            "name": "Services",
+            "inLanguage": "en",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/en/services#software-sob-medida"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/en/services#integracoes-e-automacao"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/en/services#produtos-digitais"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/en/services#modernizacao-de-sistemas"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/en/services#sites-institucionais"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://sejafluxo.com/en/services#landing-pages"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/en/services#software-sob-medida",
+            "name": "Custom software development",
+            "serviceType": "Custom software",
+            "inLanguage": "en",
+            "description": "Custom business systems that organize processes, connect information and reflect the way your company works.",
+            "url": "https://sejafluxo.com/en/services#software-sob-medida",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/en/services#integracoes-e-automacao",
+            "name": "System integration and business process automation",
+            "serviceType": "Integration and automation",
+            "inLanguage": "en",
+            "description": "We connect tools and automate repetitive steps to keep information flowing between systems.",
+            "url": "https://sejafluxo.com/en/services#integracoes-e-automacao",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/en/services#produtos-digitais",
+            "name": "Mobile app and digital platform development",
+            "serviceType": "Digital products",
+            "inLanguage": "en",
+            "description": "Mobile apps, SaaS platforms and MVPs built around product priorities.",
+            "url": "https://sejafluxo.com/en/services#produtos-digitais",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/en/services#modernizacao-de-sistemas",
+            "name": "Software maintenance and evolution",
+            "serviceType": "Maintenance and evolution",
+            "inLanguage": "en",
+            "description": "Technical assessment, improvements and ongoing development for existing systems, based on operational needs.",
+            "url": "https://sejafluxo.com/en/services#modernizacao-de-sistemas",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/en/services#sites-institucionais",
+            "name": "Professional website development",
+            "serviceType": "Business websites",
+            "inLanguage": "en",
+            "description": "Professional websites that clearly present your company, its services and ways to get in touch.",
+            "url": "https://sejafluxo.com/en/services#sites-institucionais",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sejafluxo.com/en/services#landing-pages",
+            "name": "Landing page development",
+            "serviceType": "Landing pages",
+            "inLanguage": "en",
+            "description": "Pages focused on a communication goal and a next action, such as starting a conversation.",
+            "url": "https://sejafluxo.com/en/services#landing-pages",
+            "provider": {
+              "@id": "https://sejafluxo.com/#organization"
+            },
+            "areaServed": "BR"
+          }
+        ]
+      }
+    ],
+    "meta": [
+      "<meta charset=\"utf-8\">",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "<meta name=\"next-size-adjust\" content=\"\">",
+      "<meta name=\"description\" content=\"Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.\">",
+      "<meta name=\"application-name\" content=\"FLUXO\">",
+      "<meta name=\"author\" content=\"FLUXO\">",
+      "<meta name=\"creator\" content=\"FLUXO\">",
+      "<meta name=\"publisher\" content=\"FLUXO\">",
+      "<meta name=\"robots\" content=\"noindex, nofollow\">",
+      "<link rel=\"canonical\" href=\"https://sejafluxo.com/en/services\">",
+      "<link rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://sejafluxo.com/servicos\">",
+      "<link rel=\"alternate\" hreflang=\"en\" href=\"https://sejafluxo.com/en/services\">",
+      "<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://sejafluxo.com/servicos\">",
+      "<meta property=\"og:title\" content=\"Custom Software and Website Development | FLUXO\">",
+      "<meta property=\"og:description\" content=\"Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.\">",
+      "<meta property=\"og:url\" content=\"https://sejafluxo.com/en/services\">",
+      "<meta property=\"og:site_name\" content=\"FLUXO\">",
+      "<meta property=\"og:locale\" content=\"en_US\">",
+      "<meta property=\"og:image\" content=\"https://sejafluxo.com/og\">",
+      "<meta property=\"og:image:width\" content=\"1200\">",
+      "<meta property=\"og:image:height\" content=\"630\">",
+      "<meta property=\"og:image:alt\" content=\"FLUXO — Systema\">",
+      "<meta property=\"og:type\" content=\"website\">",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+      "<meta name=\"twitter:title\" content=\"Custom Software and Website Development | FLUXO\">",
+      "<meta name=\"twitter:description\" content=\"Explore custom business systems, API integration, automation, mobile apps, maintenance, websites and landing pages from FLUXO in Brazil. Proposals are scoped to your needs.\">",
+      "<meta name=\"twitter:image\" content=\"https://sejafluxo.com/og\">",
+      "<meta name=\"twitter:image:alt\" content=\"FLUXO — Systema\">"
+    ]
+  }
+}

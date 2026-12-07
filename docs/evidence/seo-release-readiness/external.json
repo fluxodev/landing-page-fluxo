@@ -1,0 +1,66 @@
+{
+  "sejafluxo.com": {
+    "dns": [
+      "216.198.79.65",
+      "64.29.17.65"
+    ],
+    "requests": [
+      {
+        "url": "http://sejafluxo.com",
+        "exitCode": 0,
+        "headers": "HTTP/1.0 308 Permanent Redirect\nContent-Type: text/plain\nLocation: https://sejafluxo.com/\nRefresh: 0;url=https://sejafluxo.com/\nserver: Vercel\n\nHTTP/2 307 \ncache-control: public, max-age=0, must-revalidate\ncontent-type: text/plain\ndate: Fri, 04 Dec 2026 19:36:26 GMT\nlocation: https://www.sejafluxo.com/\nserver: Vercel\nstrict-transport-security: max-age=63072000\nx-vercel-id: gru1::8xxx5-1796412986001-b9d50000a13e\n\nHTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 33556\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: text/html; charset=utf-8\ndate: Fri, 04 Dec 2026 19:36:26 GMT\netag: \"a8b914bcbf99f2a22a96f5d85ee639a4\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /\nx-nextjs-prerender: 1\nx-nextjs-stale-time: 300\nx-vercel-cache: HIT\nx-vercel-id: gru1::xgwdq-1796412986344-16859f4cacdd\ncontent-length: 301657\n\n\nfinal=https://www.sejafluxo.com/ status=200 tls_verify=0\n",
+        "error": ""
+      },
+      {
+        "url": "https://sejafluxo.com",
+        "exitCode": 0,
+        "headers": "HTTP/2 307 \ncache-control: public, max-age=0, must-revalidate\ncontent-type: text/plain\ndate: Fri, 04 Dec 2026 19:36:27 GMT\nlocation: https://www.sejafluxo.com/\nserver: Vercel\nstrict-transport-security: max-age=63072000\nx-vercel-id: gru1::vwlsl-1796412986867-120ac2810849\n\nHTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 33557\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: text/html; charset=utf-8\ndate: Fri, 04 Dec 2026 19:36:27 GMT\netag: \"a8b914bcbf99f2a22a96f5d85ee639a4\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /\nx-nextjs-prerender: 1\nx-nextjs-stale-time: 300\nx-vercel-cache: HIT\nx-vercel-id: gru1::v6qfq-1796412987194-f04b2e73a5b8\ncontent-length: 301657\n\n\nfinal=https://www.sejafluxo.com/ status=200 tls_verify=0\n",
+        "error": ""
+      },
+      {
+        "url": "https://sejafluxo.com/robots.txt",
+        "exitCode": 0,
+        "headers": "HTTP/2 307 \ncache-control: public, max-age=0, must-revalidate\ncontent-type: text/plain\ndate: Fri, 04 Dec 2026 19:36:27 GMT\nlocation: https://www.sejafluxo.com/robots.txt\nserver: Vercel\nstrict-transport-security: max-age=63072000\nx-vercel-id: gru1::2kvzv-1796412987644-dabbcedf80bd\n\nHTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 29849\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: text/plain\ndate: Fri, 04 Dec 2026 19:36:28 GMT\netag: \"cf9ed83044e01d82da5cd207301a7365\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /robots.txt\nx-vercel-cache: HIT\nx-vercel-id: gru1::gbt9z-1796412987791-17f1ed007b24\ncontent-length: 67\n\n\nfinal=https://www.sejafluxo.com/robots.txt status=200 tls_verify=0\n",
+        "error": ""
+      },
+      {
+        "url": "https://sejafluxo.com/sitemap.xml",
+        "exitCode": 0,
+        "headers": "HTTP/2 307 \ncache-control: public, max-age=0, must-revalidate\ncontent-type: text/plain\ndate: Fri, 04 Dec 2026 19:36:28 GMT\nlocation: https://www.sejafluxo.com/sitemap.xml\nserver: Vercel\nstrict-transport-security: max-age=63072000\nx-vercel-id: gru1::gt4nv-1796412988292-31c00eba5e86\n\nHTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 29849\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: application/xml\ndate: Fri, 04 Dec 2026 19:36:28 GMT\netag: \"3228dec8960ed97ce999cb91754751e7\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /sitemap.xml\nx-vercel-cache: HIT\nx-vercel-id: gru1::wgp2x-1796412988464-8387d9357de8\ncontent-length: 410\n\n\nfinal=https://www.sejafluxo.com/sitemap.xml status=200 tls_verify=0\n",
+        "error": ""
+      }
+    ]
+  },
+  "www.sejafluxo.com": {
+    "dns": [
+      "216.198.79.65",
+      "64.29.17.1"
+    ],
+    "requests": [
+      {
+        "url": "http://www.sejafluxo.com",
+        "exitCode": 0,
+        "headers": "HTTP/1.0 308 Permanent Redirect\nContent-Type: text/plain\nLocation: https://www.sejafluxo.com/\nRefresh: 0;url=https://www.sejafluxo.com/\nserver: Vercel\n\nHTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 33559\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: text/html; charset=utf-8\ndate: Fri, 04 Dec 2026 19:36:29 GMT\netag: \"a8b914bcbf99f2a22a96f5d85ee639a4\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /\nx-nextjs-prerender: 1\nx-nextjs-stale-time: 300\nx-vercel-cache: HIT\nx-vercel-id: gru1::hq5xr-1796412989184-a7856ee4e28b\ncontent-length: 301657\n\n\nfinal=https://www.sejafluxo.com/ status=200 tls_verify=0\n",
+        "error": ""
+      },
+      {
+        "url": "https://www.sejafluxo.com",
+        "exitCode": 0,
+        "headers": "HTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 33559\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: text/html; charset=utf-8\ndate: Fri, 04 Dec 2026 19:36:29 GMT\netag: \"a8b914bcbf99f2a22a96f5d85ee639a4\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /\nx-nextjs-prerender: 1\nx-nextjs-stale-time: 300\nx-vercel-cache: HIT\nx-vercel-id: gru1::dqnkj-1796412989426-f981bc62ace7\ncontent-length: 301657\n\n\nfinal=https://www.sejafluxo.com/ status=200 tls_verify=0\n",
+        "error": ""
+      },
+      {
+        "url": "https://www.sejafluxo.com/robots.txt",
+        "exitCode": 0,
+        "headers": "HTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 29851\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: text/plain\ndate: Fri, 04 Dec 2026 19:36:29 GMT\netag: \"cf9ed83044e01d82da5cd207301a7365\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /robots.txt\nx-vercel-cache: HIT\nx-vercel-id: gru1::mpn6w-1796412989626-8be8581b2580\ncontent-length: 67\n\n\nfinal=https://www.sejafluxo.com/robots.txt status=200 tls_verify=0\n",
+        "error": ""
+      },
+      {
+        "url": "https://www.sejafluxo.com/sitemap.xml",
+        "exitCode": 0,
+        "headers": "HTTP/2 200 \naccept-ranges: bytes\naccess-control-allow-origin: *\nage: 29850\ncache-control: public, max-age=0, must-revalidate\ncontent-disposition: inline\ncontent-type: application/xml\ndate: Fri, 04 Dec 2026 19:36:29 GMT\netag: \"3228dec8960ed97ce999cb91754751e7\"\nserver: Vercel\nstrict-transport-security: max-age=63072000\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\nx-matched-path: /sitemap.xml\nx-vercel-cache: HIT\nx-vercel-id: gru1::zzqhg-1796412989768-e91f5ccee29a\ncontent-length: 410\n\n\nfinal=https://www.sejafluxo.com/sitemap.xml status=200 tls_verify=0\n",
+        "error": ""
+      }
+    ]
+  }
+}
