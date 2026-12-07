@@ -7,6 +7,8 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 function Avatar({ light = false }) {
   return <article className={`square ${light ? "light" : "dark"}`}>
     {light
+      // Static print renderer: this asset is rasterized locally, outside Next's image server.
+      // eslint-disable-next-line @next/next/no-img-element
       ? <img className="highlight-symbol" src="/kit/04-Simbolo-monocromatico-escuro.png" alt="Símbolo Systema" />
       : <BrandLogo variant="symbol" />}
   </article>;
