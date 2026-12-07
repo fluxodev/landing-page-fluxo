@@ -12,6 +12,9 @@
   --fluxo-weight-display: 600;
   --fluxo-text-body: 16px;
   --fluxo-text-small: 13px;
+  /* Services editorial hierarchy; consumed only by the shared PT/EN Services view. */
+  --fluxo-services-title-size: clamp(36px, 4.5vw, 68px);
+  --fluxo-services-card-title-size: clamp(24px, 2.4vw, 34px);
   --fluxo-space-1: 4px;
   --fluxo-space-2: 8px;
   --fluxo-space-3: 12px;
