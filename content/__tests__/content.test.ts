@@ -3,7 +3,6 @@
  */
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import * as content from "../index";
 import {
   SERVICE_IDS,
   aboutSections,
@@ -47,28 +46,40 @@ test("hero aprovado preserva headline, descrição e CTA, sem eyebrow", () => {
   assert.equal(hero.headline, "Software sob medida. Negócios em evolução.");
   assert.equal(
     hero.description,
-    "Desenvolvimento de software sob medida para transformar processos e acompanhar a evolução do seu negócio.",
+    "Desenvolvemos sistemas personalizados, automações e sites profissionais para transformar processos e acompanhar a evolução do seu negócio.",
   );
   assert.equal(ctas.find((c) => c.id === hero.ctaId)?.label, "Converse com a FLUXO");
   assert.equal("eyebrow" in hero, false);
-  assert.doesNotMatch(JSON.stringify(content), /Software house independente/i);
+  assert.doesNotMatch(JSON.stringify(hero), /Software house independente/i);
+  assert.match(JSON.stringify(getFaq("published")), /software house independente/i);
 });
 
-test("quatro serviços com ids estáveis, slugs únicos e ofertas aprovadas", () => {
+test("seis grupos com ids estáveis, preservando os quatro serviços e as lacunas editoriais", () => {
   assert.deepEqual(services.map((s) => s.id), [...SERVICE_IDS]);
-  assert.equal(services.length, 4);
+  assert.equal(services.length, 6);
   assert.ok(unique(services.map((s) => s.slug)));
   assert.deepEqual(services.map((s) => s.slug), [
     "software-sob-medida",
     "integracoes-e-automacao",
     "produtos-digitais",
     "modernizacao-de-sistemas",
+    "sites-institucionais",
+    "landing-pages",
   ]);
-  for (const s of services) {
+  for (const s of services.slice(0, 4)) {
     assert.ok(s.name && s.summary && s.description.length > 0);
     assert.ok(s.problems.length && s.applications.length && s.deliverables.length && s.faqIds.length);
     assert.equal(s.cta.topic, s.id);
     assert.equal(s.offering, "approved");
+  }
+});
+
+test("sites e landing pages foram aprovados seletivamente no Lote 03", () => {
+  for (const service of services.slice(4)) {
+    assert.equal(service.status, "approved");
+    assert.ok(service.summary && service.description.length);
+    assert.ok(getServices("preview").some(item => item.id === service.id));
+    assert.ok(getServices("published").some(item => item.id === service.id));
   }
 });
 
@@ -117,10 +128,10 @@ test("status válidos e decisão humana obrigatória para pending/conditional", 
 
 test("published expõe apenas aprovado; preview adiciona propostas; pendentes nunca", () => {
   const published = getServices("published");
-  assert.equal(published.length, 0, "serviços são propostas e não devem ser publicados");
+  assert.equal(published.length, 6, "os seis grupos têm aprovação expressa no Lote 03");
 
   const preview = getServices("preview");
-  assert.equal(preview.length, 4);
+  assert.equal(preview.length, 6);
   for (const s of preview) {
     for (const l of [...s.problems, ...s.applications, ...s.deliverables]) {
       assert.ok(l.status === "approved" || l.status === "proposed");
@@ -129,14 +140,16 @@ test("published expõe apenas aprovado; preview adiciona propostas; pendentes nu
   const sc = getService("software-sob-medida", "preview");
   assert.ok(sc && !sc.deliverables.some((d) => d.id === "cs-del-docs-support"));
   const dp = getService("produtos-digitais", "preview");
-  assert.ok(dp && !dp.applications.some((a) => /móveis/i.test(a.text)));
-  assert.ok(!JSON.stringify(preview).match(/automação assistida por IA/i));
+  // Lote 02 explicitly confirms mobile and the already approved AI offering;
+  // their new descriptions remain proposals, with publication gates intact.
+  assert.ok(dp && dp.applications.some(item => item.id === "dp-app-mobile" && item.status === "approved"));
+  assert.ok(preview.some(service => service.applications.some(item => item.id === "ia-app-ai" && item.status === "approved")));
 
-  assert.equal(getFaq("published").length, 9);
+  assert.equal(getFaq("published").length, faqItems.filter(item => item.status === "approved").length);
   const previewFaq = getFaq("preview");
   assert.ok(previewFaq.length > 0);
-  assert.ok(!previewFaq.some((f) => f.id === "faq-intellectual-property"));
-  assert.equal(faqItems.find((f) => f.id === "faq-intellectual-property")?.status, "pending");
+  assert.ok(previewFaq.some((f) => f.id === "faq-intellectual-property"));
+  assert.equal(faqItems.find((f) => f.id === "faq-intellectual-property")?.status, "approved");
   for (const id of ["faq-ai-agents", "faq-custom-erp", "faq-apps-platforms", "faq-budget", "faq-maintenance"]) {
     const item = faqItems.find((f) => f.id === id);
     assert.equal(item?.status, "approved", `${id} foi aprovado para publicação`);
@@ -231,7 +244,8 @@ test("projeto só é público com autorização registrada e status visível", a
 
 test("auditoria lista pendências com decisão e omite itens já aprovados", () => {
   const pending = getPendingReview();
-  assert.ok(pending.some((p) => p.kind === "faq" && p.id === "faq-intellectual-property"));
+  assert.ok(!pending.some((p) => p.kind === "faq" && p.id === "faq-intellectual-property"));
+  assert.ok(pending.some((p) => p.id === "cs-del-docs-support"));
   assert.ok(!pending.some((p) => p.id === "alfa-tabelas"));
   assert.ok(!pending.some((p) => p.id === "faq-budget"));
 });

@@ -1,0 +1,11 @@
+import type { Locale } from "../i18n/locales";
+import { getContentTranslation } from "./localization";
+
+/** Text for existing conceptual React interfaces. Real product captures remain unchanged. */
+const pt = {
+  shared: {missing: "Demonstração em preparação.", interfaceAlt: "Interface de {name}", modules: "Módulos ilustrativos"},
+  une: {explore: "Explorar", mapAlt: "Mapa demonstrativo escuro com pontos de experiências, baseado na referência da UNE", mapLabel: "MAPA DE EXPERIÊNCIAS", you: "Você", venue: "Casa Aurora", venueDescription: "Explore este lugar", open: "Aberto agora", tags: ["Bar", "Casa de Show", "Rooftop"], agenda: "Agenda", discover: "Descobrir", events: ["Sexta Neon", "Jazz no Terraço"], footer: "Eventos, horários e cardápios · demonstração"},
+  korus: {connected: "TUDO CONECTADO", overview: "Visão geral", products: "Produtos", inventory: "Estoque", sales: "Vendas", register: "Caixa", service: "Serviços", context: "CONTEXTO OPERACIONAL / FILIAL SELECIONADA", title: "Visão da operação.", catalog: "CATÁLOGO", operation: "OPERAÇÃO", serviceLabel: "SERVIÇOS", workOrder: "OS", flows: "Fluxos em acompanhamento", row1: ["iPhone 13 · 128 GB", "CATÁLOGO / UNIDADE IDENTIFICADA", "EM ESTOQUE"], row2: ["Venda de acessórios", "VENDAS / CAIXA SELECIONADO", "CONCLUÍDA"], row3: ["OS: Troca de tela", "ASSISTÊNCIA / ORÇAMENTO", "AGUARDANDO"], footer: "ERP para lojas de celulares · dados ilustrativos"},
+  "alfa-tabelas": {connected: "IA & AUTOMAÇÃO", platform: "plataforma", properties: "Imóveis", aiTables: "Tabelas IA", agencies: "Imobiliárias", agents: "Corretores", documents: "Documentos", permissions: "Permissões", context: "MERCADO IMOBILIÁRIO / AUTOMAÇÃO DOCUMENTAL", title: "Central de tabelas e imóveis.", documentLabel: "DOCUMENTOS", extraction: "EXTRAÇÃO", collection: "ACERVO", pdfs: "PDFs com IA", tables: "Tabelas", flows: "Processamento e acervo centralizado", row1: ["Tabela Residencial · PDF", "IA / UNIDADES E VALORES ESTRUTURADOS", "PROCESSADO"], row2: ["Catálogo de imóveis e mídias", "CONSULTA CENTRALIZADA / IMAGENS E DADOS", "ATUALIZADO"], row3: ["Imobiliárias e corretores", "PERMISSÕES / SEGURANÇA E CONTINUIDADE", "ATIVO"]},
+};
+export function getProjectInterface(locale: Locale) { return getContentTranslation(locale)?.projectInterface ?? pt; }

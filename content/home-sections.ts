@@ -1,8 +1,11 @@
-import type { ContentBlock, ContentSection, FaqItem, Project, Reviewable, PublicationStage } from "./types";
-import { services } from "./services";
+import type { ContentBlock, ContentSection, FaqItem, Project, Reviewable, PublicationStage, ServiceId } from "./types";
+import { getHomeOfferProposal } from "./services-page";
+import { faqPlacements } from "./faq";
 import { methodology, signature } from "./site";
-import { getFaq, isVisible, visibleItems } from "./selectors";
-import { CONTACT_ROUTE, primaryNavigation } from "../lib/navigation";
+import { getFaq, getServices, isVisible, visibleItems } from "./selectors";
+import { getContactHref, getPrimaryNavigation, getPageHref } from "../lib/navigation";
+import { DEFAULT_LOCALE, type Locale } from "../i18n/locales";
+import { getUiMessages } from "./localization";
 import { isRoutePublished } from "../lib/seo/routes";
 
 /** Brief supplied by the owner, 28/11/2026. Names only; no case claims or logo rights. */
@@ -13,35 +16,15 @@ export const homePartners = [
   { id: "alfa-tabelas", name: "Alfa Tabelas" },
 ] as const;
 export const homeCaseIds: readonly string[] = ["alfa-tabelas", "une", "korus"];
-export const homeFaqIds = [
-  "faq-what-fluxo-does",
-  "faq-ai-agents",
-  "faq-custom-erp",
-  "faq-apps-platforms",
-  "faq-timeline",
-  "faq-budget",
-  "faq-existing-systems",
-  "faq-how-development-works",
-  "faq-maintenance",
-] as const;
+export const homeFaqIds = faqPlacements.home;
 
-export function getHomeFaq(stage: PublicationStage = "published"): FaqItem[] {
-  const visible = getFaq(stage, { ids: homeFaqIds });
-  return homeFaqIds.flatMap((id) => visible.filter((item) => item.id === id));
+export function getHomeFaq(stage: PublicationStage = "published", locale: Locale = DEFAULT_LOCALE): FaqItem[] {
+  const visible = getFaq(stage, { ids: homeFaqIds }, locale);
+  return homeFaqIds.flatMap(id => visible.filter(item => item.id === id));
 }
 
-export const acceleration: ContentSection<ContentBlock & { category: string }> = {
-  id: "acceleration", status: "approved", title: "Como aceleramos o seu negócio.",
-  intro: "Tecnologia que acompanha a evolução da sua operação.",
-  items: [
-    { id: "apps", status: "approved", category: "01 / EXPERIÊNCIA", title: "Aplicativos e plataformas", text: "Transformar ideias em experiências digitais e produtos preparados para evoluir." },
-    { id: "erp", status: "approved", category: "02 / OPERAÇÃO", title: "ERP sob medida", text: "Centralizar informações, processos e operações em uma solução adaptada ao negócio." },
-    { id: "ai", status: "approved", category: "03 / INTELIGÊNCIA", title: "Soluções com inteligência artificial", text: "Aplicar inteligência artificial a necessidades reais da operação empresarial." },
-    { id: "integrations", status: "approved", category: "04 / CONEXÃO", title: "Integrações e automação", text: "Conectar ferramentas, reduzir tarefas manuais e organizar fluxos de informação." },
-    { id: "modernization", status: "approved", category: "05 / EVOLUÇÃO", title: "Modernização de sistemas", text: "Evoluir softwares existentes considerando arquitetura, segurança e manutenção." },
-    { id: "products", status: "approved", category: "06 / PRODUTO", title: "Produtos digitais", text: "Desenvolver plataformas, MVPs e soluções digitais alinhadas aos objetivos do negócio." },
-  ],
-};
+/** Canonical service IDs and approved card copy; geometry stays in ServicesSection. */
+export const acceleration: ContentSection<ContentBlock & { category: string }> = getHomeOfferProposal("published")!;
 
 export interface HomeReview extends Reviewable {
   id: string;
@@ -131,6 +114,7 @@ export function getContactChannels(stage: PublicationStage = "published"): Conta
 export interface ContactSolutionOption {
   readonly value: string;
   readonly label: string;
+  readonly id?: string;
 }
 
 /**
@@ -138,68 +122,20 @@ export interface ContactSolutionOption {
  * mapped to values accepted by POST /api/contact without auto-publishing pending capabilities.
  */
 export function getContactSolutions(stage: PublicationStage = "published"): ContactSolutionOption[] {
-  const approvedBySlug = new Map(
-    services.filter((item) => item.offering === "approved").map((item) => [item.slug, item]),
-  );
-  const previewAcceleration = new Map(
-    visibleItems(acceleration.items, stage).map((item) => [item.id, item]),
-  );
-
-  const options: ContactSolutionOption[] = [];
-
-  if (approvedBySlug.has("software-sob-medida")) {
-    options.push({
-      value: "software-sob-medida",
-      label: "Desenvolvimento de software sob medida",
-    });
-  }
-
-  if (previewAcceleration.has("erp")) {
-    options.push({
-      value: "ERP sob medida",
-      label: "ERP sob medida",
-    });
-  }
-
-  if (previewAcceleration.has("apps")) {
-    options.push({
-      value: "Aplicativos e plataformas digitais",
-      label: "Aplicativos e plataformas digitais",
-    });
-  } else if (approvedBySlug.has("produtos-digitais")) {
-    options.push({
-      value: "produtos-digitais",
-      label: "Desenvolvimento de produtos digitais",
-    });
-  }
-
-  if (approvedBySlug.has("integracoes-e-automacao")) {
-    options.push({
-      value: "integracoes-e-automacao",
-      label: "Integrações e automação",
-    });
-  }
-
-  if (previewAcceleration.has("ai")) {
-    options.push({
-      value: "Inteligência artificial e agentes de IA",
-      label: "Inteligência artificial e agentes de IA",
-    });
-  }
-
-  if (approvedBySlug.has("modernizacao-de-sistemas")) {
-    options.push({
-      value: "modernizacao-de-sistemas",
-      label: "Modernização de sistemas",
-    });
-  }
-
-  options.push({
-    value: "outro",
-    label: "Ainda não sei qual solução preciso",
-  });
-
-  return options;
+  if (stage !== "published" && stage !== "preview") return [];
+  const available = new Set(getServices(stage).map(service => service.id));
+  const items = [
+    {id: "custom-software", group: "custom-software", value: "software-sob-medida", label: "Desenvolvimento de software sob medida"},
+    {id: "erp", group: "custom-software", value: "ERP sob medida", label: "ERP sob medida"},
+    {id: "integration-automation", group: "integration-automation", value: "integracoes-e-automacao", label: "Integrações e automação"},
+    {id: "ai", group: "integration-automation", value: "Inteligência artificial e agentes de IA", label: "Inteligência artificial e agentes de IA"},
+    {id: "apps", group: "digital-products", value: "Aplicativos e plataformas digitais", label: "Aplicativos e plataformas digitais"},
+    {id: "systems-modernization", group: "systems-modernization", value: "modernizacao-de-sistemas", label: "Manutenção e evolução de software"},
+    {id: "institutional-sites", group: "institutional-sites", value: "institutional-sites", label: "Criação de sites institucionais"},
+    {id: "landing-pages", group: "landing-pages", value: "landing-pages", label: "Criação de landing pages"},
+    {id: "other", group: undefined, value: "outro", label: "Ainda não sei qual solução preciso"},
+  ];
+  return items.filter(item => !item.group || available.has(item.group as ServiceId)).map(({id, value, label}) => ({id, value, label}));
 }
 
 export type FooterSocialChannelId = "instagram" | "whatsapp" | "email";
@@ -255,48 +191,18 @@ export interface FooterNavLink {
  * adding homepage section anchors or published routes only when they actually exist for the target stage.
  */
 export function getFooterNavigation({
-  stage = "published",
-  variant = "default",
-}: {
-  stage?: PublicationStage;
-  variant?: "default" | "home";
-} = {}): FooterNavLink[] {
-  const links: FooterNavLink[] = primaryNavigation.map((item) => ({
-    href: variant === "home" || item.href !== "/#inicio" ? item.href : "/",
-    label: item.label,
+  stage = "published", variant = "default", locale = DEFAULT_LOCALE,
+}: { stage?: PublicationStage; variant?: "default" | "home"; locale?: Locale } = {}): FooterNavLink[] {
+  const home = getPageHref("home", locale);
+  const links = getPrimaryNavigation(undefined, locale).map(item => ({
+    ...item, href: variant !== "home" && item.href.startsWith(`${home}#`) ? home : item.href,
   }));
-
-  if (isRoutePublished("/sobre")) {
-    links.push({ href: "/sobre", label: "Sobre" });
+  if (variant === "home") {
+    if (isVisible(acceleration.status, stage)) links.push({href: `${home}#solucoes`, label: locale === "en" ? "Solutions" : "Soluções"});
+    if (isVisible(methodology.status, stage)) links.push({href: `${home}#processo`, label: locale === "en" ? "How we work" : "Como trabalhamos"});
+    if (getHomeFaq(stage, locale).length) links.push({href: `${home}#faq`, label: "FAQ"});
   }
-
-  if (isRoutePublished("/servicos")) {
-    links.push({ href: "/servicos", label: "Soluções" });
-  } else if (variant === "home" && isVisible(acceleration.status, stage)) {
-    links.push({ href: "/#solucoes", label: "Soluções" });
-  }
-
-  if (isRoutePublished("/projetos")) {
-    links.push({ href: "/projetos", label: "Projetos" });
-  } else if (variant === "home" && stage === "preview") {
-    links.push({ href: "/#cases", label: "Projetos" });
-  }
-
-  if (isRoutePublished("/como-trabalhamos")) {
-    links.push({ href: "/como-trabalhamos", label: "Como trabalhamos" });
-  } else if (variant === "home" && isVisible(methodology.status, stage)) {
-    links.push({ href: "/#processo", label: "Como trabalhamos" });
-  }
-
-  if (variant === "home" && getHomeFaq(stage).length > 0) {
-    links.push({ href: "/#faq", label: "FAQ" });
-  }
-
-  const contactHref = isRoutePublished("/contato") ? "/contato" : CONTACT_ROUTE;
-  if (!links.some((link) => link.href === contactHref)) {
-    links.push({ href: contactHref, label: "Contato" });
-  }
-
+  if (links.length) links.push({ href: getContactHref(locale), label: getUiMessages(locale).navigation.contact });
   return links;
 }
 
@@ -317,7 +223,7 @@ export const homeFooter = {
   homeLabel: "FLUXO, voltar ao início",
   headlineLead: signatureAccent ? `${signatureLead}.` : signature.text,
   headlineAccent: signatureAccent,
-  subtitle: "Tecnologia com propósito para o próximo passo do seu negócio.",
+  subtitle: "Software e presença digital com base em Campinas e atendimento a empresas de todo o Brasil.",
   links: [
     { href: "/#inicio", label: "Início" },
     { href: "/#solucoes", label: "Soluções" },
@@ -359,6 +265,7 @@ export const contactCopy = {
     service: "Selecione uma solução",
     message: "Conte um pouco sobre seu negócio e o que deseja construir.",
   },
+  noScript: "Ative o JavaScript para enviar o formulário ou fale conosco pelo WhatsApp.",
   servicePrompt: "Selecione uma solução",
   dataUse: "Utilizaremos seus dados para entrar em contato sobre sua solicitação.",
   submit: "Enviar minha mensagem",

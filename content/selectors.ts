@@ -1,4 +1,5 @@
-import { faqItems } from "./faq";
+import { faqItems, faqPlacements } from "./faq";
+import { DEFAULT_LOCALE, type Locale } from "../i18n/locales";
 import { projects } from "./projects";
 import { services } from "./services";
 import type {
@@ -35,47 +36,84 @@ export function visibleSection<T extends Reviewable>(
   return { ...section, items: visibleItems(section.items, stage) };
 }
 
-export function getServices(stage: PublicationStage = "published"): Service[] {
+export function getServices(stage: PublicationStage = "published", locale: Locale = DEFAULT_LOCALE): Service[] {
   return services
     .filter((s) => s.offering === "approved" && isVisible(s.status, stage))
-    .map((s) => ({
-      ...s,
-      problems: visibleItems(s.problems, stage),
-      applications: visibleItems(s.applications, stage),
-      deliverables: visibleItems(s.deliverables, stage),
+    .flatMap((s): Service[] => {
+      const translation = locale === DEFAULT_LOCALE ? undefined : s.translations?.[locale];
+      if (locale !== DEFAULT_LOCALE && (!translation || !isVisible(translation.status, stage))) return [];
+      if (translation && (!translation.description.length ||
+        ![translation.name, translation.groupLabel, translation.summary, translation.audience,
+          translation.homeTitle, translation.homeSummary, ...translation.description].every(text => text.trim()))) return [];
+      const problems = visibleItems(s.problems, stage);
+      const applications = visibleItems(s.applications, stage);
+      const deliverables = visibleItems(s.deliverables, stage);
+      if (translation && (["problems", "applications", "deliverables"] as const).some(field =>
+        visibleItems(s[field], stage).some(line => !translation[field][line.id]?.trim()))) return [];
+      const translateLines = (lines: typeof problems, field: "problems" | "applications" | "deliverables") =>
+        lines.map(line => ({...line, text: translation ? translation[field][line.id] : line.text}));
+      return [{
+      ...s, translations: undefined,
+      ...(translation ? {
+        status: translation.status, name: translation.name, groupLabel: translation.groupLabel,
+        summary: translation.summary, description: translation.description, audience: translation.audience,
+        homeTitle: translation.homeTitle, homeSummary: translation.homeSummary,
+      } : {}),
+      problems: translateLines(problems, "problems"),
+      applications: translateLines(applications, "applications"),
+      deliverables: translateLines(deliverables, "deliverables"),
       faqIds: s.faqIds.filter((id) => {
         const faq = faqItems.find((f) => f.id === id);
         return faq !== undefined && isVisible(faq.status, stage);
       }),
-    }));
+      }];
+    });
 }
 
 export function getService(
   idOrSlug: ServiceId | string,
   stage: PublicationStage = "published",
+  locale: Locale = DEFAULT_LOCALE,
 ): Service | undefined {
-  return getServices(stage).find((s) => s.id === idOrSlug || s.slug === idOrSlug);
+  return getServices(stage, locale).find((s) => s.id === idOrSlug || s.slug === idOrSlug);
 }
 
 export function getFaq(
   stage: PublicationStage = "published",
-  filter: { category?: FaqCategory; ids?: readonly string[] } = {},
+  filter: { category?: FaqCategory; ids?: readonly string[]; edition?: "current" | "proposed" } = {},
+  locale: Locale = DEFAULT_LOCALE,
 ): FaqItem[] {
-  return visibleItems(faqItems, stage).filter(
+  return visibleItems(faqItems, stage).flatMap((item): FaqItem[] => {
+    const copy = stage === "preview" && filter.edition === "proposed" && item.proposedCopy && isVisible(item.proposedCopy.status, stage)
+      ? item.proposedCopy : item;
+    const translation = locale === DEFAULT_LOCALE ? undefined : copy.translations?.[locale];
+    if (locale !== DEFAULT_LOCALE && (!translation || !isVisible(translation.status, stage) || !translation.question.trim() || !translation.answer.trim())) return [];
+    return [{...item, status: translation?.status ?? copy.status,
+      question: translation ? translation.question : copy.question,
+      answer: translation ? translation.answer : copy.answer,
+      proposedCopy: undefined, translations: undefined}];
+  }).filter(
     (f) =>
       (!filter.category || f.category === filter.category) &&
       (!filter.ids || filter.ids.includes(f.id)),
   );
 }
 
+/** One founder-approved distribution per page; normal editorial and locale gates still apply. */
+export function getPageFaq(page: keyof typeof faqPlacements, stage: PublicationStage, locale: Locale = DEFAULT_LOCALE): FaqItem[] {
+  const items = getFaq(stage, {ids: faqPlacements[page], edition: "proposed"}, locale);
+  return faqPlacements[page].flatMap(id => items.filter(item => item.id === id));
+}
+
 /** FAQ de um serviço, na ordem declarada em `service.faqIds`, apenas itens visíveis. */
 export function getServiceFaq(
   idOrSlug: ServiceId | string,
   stage: PublicationStage = "published",
+  locale: Locale = DEFAULT_LOCALE,
 ): FaqItem[] {
-  const service = getService(idOrSlug, stage);
+  const service = getService(idOrSlug, stage, locale);
   if (!service) return [];
-  const visible = getFaq(stage, { ids: service.faqIds });
+  const visible = getFaq(stage, { ids: service.faqIds }, locale);
   return service.faqIds.flatMap((id) => visible.filter((f) => f.id === id));
 }
 

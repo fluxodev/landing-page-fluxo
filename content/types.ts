@@ -13,6 +13,8 @@
  * - pending:     depende de decisão comercial/contratual/factual; nunca é exibido.
  * - conditional: depende de autorização externa ou de confirmação de dado; nunca é exibido.
  */
+import type { Locale } from "../i18n/locales";
+
 export type ContentStatus = "approved" | "proposed" | "pending" | "conditional";
 
 /**
@@ -67,6 +69,8 @@ export const SERVICE_IDS = [
   "integration-automation",
   "digital-products",
   "systems-modernization",
+  "institutional-sites",
+  "landing-pages",
 ] as const;
 export type ServiceId = (typeof SERVICE_IDS)[number];
 
@@ -82,7 +86,15 @@ export interface Cta extends Reviewable {
 export interface Service extends Reviewable {
   /** Identificador estável (nunca muda). */
   id: ServiceId;
-  /** Segmento de URL planejado em `/servicos/{slug}` (docs/SEO-AEO-STRATEGY.md). */
+  /** Presentation mapping; stable IDs point to approved home content, never copy it. */
+  groupLabel?: string;
+  homeItemIds?: readonly string[];
+  axis?: "engineering" | "digital-presence";
+  audience?: string;
+  homeTitle?: string;
+  homeSummary?: string;
+  translations?: Partial<Record<Locale, ServiceTranslation>>;
+  /** Identificador legado de serviço; grupo/âncora em /servicos, nunca página-filha. */
   slug: string;
   name: string;
   /** Oferta comercial: `approved` = pilar confirmado. O texto tem status próprio. */
@@ -100,6 +112,20 @@ export interface Service extends Reviewable {
   cta: { ctaId: string; topic: ServiceId };
 }
 
+/** Text only; IDs, offers, slugs and contractual gates belong to the canonical service. */
+export interface ServiceTranslation extends Reviewable {
+  name: string;
+  groupLabel: string;
+  summary: string;
+  description: string[];
+  audience: string;
+  homeTitle: string;
+  homeSummary: string;
+  problems: Record<string, string>;
+  applications: Record<string, string>;
+  deliverables: Record<string, string>;
+}
+
 export type FaqCategory =
   | "geral"
   | "contratacao"
@@ -111,11 +137,17 @@ export type FaqCategory =
   | "integracoes"
   | "propriedade-intelectual";
 
-export interface FaqItem extends Reviewable {
-  id: string;
-  category: FaqCategory;
+export interface FaqCopy extends Reviewable {
   question: string;
   answer: string;
+  translations?: Partial<Record<Locale, Reviewable & {question: string; answer: string}>>;
+}
+
+export interface FaqItem extends FaqCopy {
+  id: string;
+  category: FaqCategory;
+  /** A proposed revision never overwrites the currently approved copy. */
+  proposedCopy?: FaqCopy;
 }
 
 /** Forma neutra de pergunta/resposta, sem acoplamento a componentes ou a schema.org. */
