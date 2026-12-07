@@ -1,6 +1,13 @@
 "use client";
 
-import { useRef, useState, type FormEvent } from "react";
+import type { getContactCopy } from "@/content/localized";
+import type { Locale } from "@/i18n/locales";
+import type { ContactFormMessages } from "@/lib/contact/messages";
+
+import PrivacyButton from "@/components/privacy/PrivacyButton";
+import type { PrivacyCopy } from "@/content/privacy";
+import { emitAnalyticsEvent } from "@/lib/analytics/events";
+import { useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { AlertCircle, CheckCircle2 } from "lucide-react";
 import Button from "@/components/ui/Button";
 import Dropdown from "@/components/ui/Dropdown";
@@ -11,13 +18,7 @@ import {
   type ContactFieldName,
   type ContactRequestInput,
 } from "@/lib/contact/types";
-import {
-  contactCopy as copy,
-  conversationWhatsApp,
-  getContactSolutions,
-  whatsappUrl,
-  type ContactSolutionOption,
-} from "@/content/home-sections";
+import type { ContactSolutionOption } from "@/content/home-sections";
 import {
   submitContact,
   validateContactFormClient,
@@ -25,12 +26,14 @@ import {
 } from "./submit-contact";
 
 export interface ContactFormProps {
-  solutions?: readonly ContactSolutionOption[];
-  whatsappHref?: string;
+  privacyLabel: PrivacyCopy["trigger"];
+  copy: ReturnType<typeof getContactCopy>;
+  messages: ContactFormMessages;
+  locale: Locale;
+  solutions: readonly ContactSolutionOption[];
+  whatsappHref: string;
 }
 
-const DEFAULT_SOLUTIONS = getContactSolutions("published");
-const DEFAULT_WHATSAPP_HREF = whatsappUrl({ phone: conversationWhatsApp.phone });
 const FIELD_ORDER: readonly ContactFieldName[] = [
   "name",
   "company",
@@ -40,13 +43,25 @@ const FIELD_ORDER: readonly ContactFieldName[] = [
   "message",
 ];
 
+function subscribeLocation(listener: () => void) {
+  window.addEventListener("popstate", listener);
+  return () => window.removeEventListener("popstate", listener);
+}
+function readServiceQuery() {return new URLSearchParams(window.location.search).get("service") ?? "";}
+
 export default function ContactForm({
-  solutions = DEFAULT_SOLUTIONS,
-  whatsappHref = DEFAULT_WHATSAPP_HREF,
+  copy, messages, locale, privacyLabel,
+  solutions,
+  whatsappHref,
 }: ContactFormProps) {
   const formRef = useRef<HTMLFormElement>(null);
   const statusRef = useRef<HTMLDivElement>(null);
   const pendingRef = useRef(false);
+  const startedRef = useRef(false);
+
+  const requestedService = useSyncExternalStore(subscribeLocation, readServiceQuery, () => "");
+  const [serviceOverride, setServiceValue] = useState<string | undefined>();
+  const serviceValue = serviceOverride ?? solutions.find(option => option.id === requestedService || requestedService === "digital-products" && option.id === "apps")?.value ?? "";
 
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<SubmissionResult | null>(null);
@@ -82,6 +97,9 @@ export default function ContactForm({
     event.preventDefault();
     if (pendingRef.current) return;
 
+    const selected = solutions.find(option => option.value === serviceValue)?.id;
+    const serviceId = selected === "erp" ? "custom-software" : selected === "ai" ? "integration-automation" : selected === "apps" ? "digital-products" : selected;
+    emitAnalyticsEvent("form_submit", {serviceId, position: "contact"});
     const data = new FormData(event.currentTarget);
     const input: ContactRequestInput = {
       name: String(data.get("name") ?? ""),
@@ -95,13 +113,13 @@ export default function ContactForm({
 
     // Only run client-side validation when honeypot is untouched so spam traps still hit API
     if (!input.website) {
-      const clientErrors = validateContactFormClient(input);
+      const clientErrors = validateContactFormClient(input, messages);
       if (Object.keys(clientErrors).length > 0) {
         setFieldErrors(clientErrors);
         setResult({
           state: "error",
           kind: "validation",
-          message: "Verifique os campos destacados e tente novamente.",
+          message: messages.validation,
           fieldErrors: clientErrors,
         });
         focusFirstErrorOrStatus(clientErrors);
@@ -114,15 +132,17 @@ export default function ContactForm({
     setFieldErrors({});
     setResult(null);
 
-    const outcome = await submitContact(input);
+    const outcome = await submitContact(input, fetch, messages);
 
     setBusy(false);
     pendingRef.current = false;
     setResult(outcome);
 
     if (outcome.state === "success") {
+      emitAnalyticsEvent("generate_lead", {serviceId, position: "contact"});
       setFieldErrors({});
       formRef.current?.reset();
+      setServiceValue("");
       focusFirstErrorOrStatus();
       return;
     }
@@ -138,11 +158,22 @@ export default function ContactForm({
   return (
     <form
       ref={formRef}
+      method="post"
+      action="/api/contact"
       className="mineral-form"
+      data-locale={locale}
       onSubmit={handleSubmit}
+      onChange={event => {
+        const target = event.target;
+        const field = target instanceof HTMLInputElement && target.name !== "website" || target instanceof HTMLTextAreaElement;
+        if (!startedRef.current && field && target.value.trim()) {
+          startedRef.current = true; emitAnalyticsEvent("form_start", {position: "contact"});
+        }
+      }}
       aria-busy={busy}
       noValidate
     >
+      <noscript><p>{copy.noScript} <a href={whatsappHref}>{copy.errorWhatsappLabel}</a></p></noscript>
       <div className="mineral-form__header">
         <h3 className="mineral-form__title">{copy.formTitle}</h3>
         <p className="mineral-form__subtitle">{copy.formDescription}</p>
@@ -250,10 +281,10 @@ export default function ContactForm({
           <Dropdown
             id="contact-service"
             name="service"
-            defaultValue=""
+            value={serviceValue}
             aria-invalid={Boolean(fieldErrors.service)}
             aria-describedby={fieldErrors.service ? "contact-service-error" : undefined}
-            onValueChange={() => clearFieldError("service")}
+            onValueChange={(value) => {setServiceValue(value); clearFieldError("service"); if (!startedRef.current && value) {startedRef.current = true; emitAnalyticsEvent("form_start", {position: "contact"});}}}
             placeholder={copy.placeholders.service}
             options={solutions}
           />
@@ -300,7 +331,7 @@ export default function ContactForm({
         </div>
 
         <div className="mineral-form__footer">
-          <p className="mineral-form__privacy">{copy.dataUse}</p>
+          <p className="mineral-form__privacy">{copy.dataUse} <PrivacyButton label={privacyLabel} /></p>
           <Button
             tone="mineral"
             variant="arrow"

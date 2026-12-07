@@ -1,9 +1,10 @@
+import {privacyCopy} from "@/content/privacy";
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/locales";
+import { getContactCopy, getLocalizedContactSolutions, getContactFormMessages } from "@/content/localized";
 import type { PublicationStage } from "@/content";
 import {
-  contactCopy as copy,
   conversationWhatsApp,
   getContactChannels,
-  getContactSolutions,
   whatsappUrl,
 } from "@/content/home-sections";
 import ContactChannels from "@/components/contact/ContactChannels";
@@ -16,6 +17,7 @@ import "@/styles/contact-section.css";
 export interface ContactSectionProps {
   id?: string;
   stage?: PublicationStage;
+  locale?: Locale;
 }
 
 /**
@@ -26,10 +28,12 @@ export interface ContactSectionProps {
  */
 export default function ContactSection({
   id = "contato",
+  locale = DEFAULT_LOCALE,
   stage = "published",
 }: ContactSectionProps) {
+  const copy = getContactCopy(locale);
   const channels = getContactChannels(stage);
-  const solutions = getContactSolutions(stage);
+  const solutions = getLocalizedContactSolutions(locale);
   const directWhatsApp = whatsappUrl({ phone: conversationWhatsApp.phone });
 
   return (
@@ -52,7 +56,7 @@ export default function ContactSection({
 
         <div className="flow-contact-globe__form-col">
           <SpotlightCard variant="form" className="flow-contact-globe__surface">
-            <ContactForm solutions={solutions} whatsappHref={directWhatsApp} />
+            <ContactForm privacyLabel={privacyCopy[locale].trigger} messages={getContactFormMessages(locale)} locale={locale} copy={copy} solutions={solutions} whatsappHref={directWhatsApp} />
           </SpotlightCard>
         </div>
 

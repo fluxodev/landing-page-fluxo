@@ -207,6 +207,15 @@ export interface DispatchContactDependencies {
   now?: () => Date;
 }
 
+// Fixed Resend 6.9.1 error codes; arbitrary upstream strings never enter logs.
+const SAFE_PROVIDER_ERROR_NAMES = new Set([
+  "invalid_idempotency_key", "validation_error", "missing_api_key", "restricted_api_key", "invalid_api_key",
+  "not_found", "method_not_allowed", "invalid_idempotent_request", "concurrent_idempotent_requests",
+  "invalid_attachment", "invalid_from_address", "invalid_access", "invalid_parameter", "invalid_region",
+  "missing_required_field", "monthly_quota_exceeded", "daily_quota_exceeded", "rate_limit_exceeded",
+  "security_error", "application_error", "internal_server_error",
+]);
+
 export async function dispatchContactEmail(
   submission: SanitizedContactSubmission,
   deps: DispatchContactDependencies = {},
@@ -242,8 +251,8 @@ export async function dispatchContactEmail(
       return {
         ok: false,
         code: "UPSTREAM_EMAIL_ERROR",
-        providerErrorName: result.error?.name ?? "unknown_provider_error",
-        providerStatusCode: result.error?.statusCode ?? null,
+        providerErrorName: SAFE_PROVIDER_ERROR_NAMES.has(result.error?.name ?? "") ? result.error!.name : "unknown_provider_error",
+        providerStatusCode: typeof result.error?.statusCode === "number" && Number.isInteger(result.error.statusCode) && result.error.statusCode >= 100 && result.error.statusCode <= 599 ? result.error.statusCode : null,
       };
     }
 

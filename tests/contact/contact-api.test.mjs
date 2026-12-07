@@ -609,3 +609,20 @@ describe("POST /api/contact — Falhas de configuração, falhas do Resend e pro
     assert.equal((await resRouteGet.json()).code, "METHOD_NOT_ALLOWED");
   });
 });
+
+
+test("upstream diagnostic names cannot leak provider text or personal data to application logs", async () => {
+  const {dispatchContactEmail} = await import("../../lib/contact/email-service.ts");
+  const result = await dispatchContactEmail({name:"Local fixture",email:"local@example.invalid",company:"",phone:"",service:"",message:"Local fixture description."}, {env:TEST_ENV,senderFactory:()=>({send:async()=>({data:null,error:{name:"private@example.invalid\nsecret=value",statusCode:502}})})});
+  assert.equal(result.ok,false);
+  assert.equal(result.providerErrorName,"unknown_provider_error");
+  assert.doesNotMatch(JSON.stringify(result),/private@example|secret=value/);
+});
+
+
+test("upstream arbitrary alphanumeric tokens are not accepted as diagnostic codes", async () => {
+  const {dispatchContactEmail} = await import("../../lib/contact/email-service.ts");
+  const result = await dispatchContactEmail({name:"Local fixture",email:"local@example.invalid",message:"Local fixture description."}, {env:TEST_ENV,senderFactory:()=>({send:async()=>({data:null,error:{name:"private_token_1234567890",statusCode:"private_status_token"}})})});
+  assert.equal(result.providerErrorName,"unknown_provider_error");
+  assert.equal(result.providerStatusCode,null);
+});

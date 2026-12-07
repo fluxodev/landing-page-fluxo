@@ -1,3 +1,4 @@
+import { ptContactMessages, type ContactFormMessages } from "../../lib/contact/messages";
 import {
   CONTACT_LIMITS,
   type ContactApiResponse,
@@ -21,11 +22,8 @@ export type SubmissionResult =
       fieldErrors?: ContactFieldErrors;
     };
 
-export const CONTACT_SUCCESS_MESSAGE =
-  "Recebemos sua mensagem! Em breve, entraremos em contato para conversar sobre seu projeto.";
-
-export const CONTACT_GENERIC_ERROR_MESSAGE =
-  "Não conseguimos enviar sua mensagem agora. Tente novamente ou fale conosco pelo WhatsApp.";
+export const CONTACT_SUCCESS_MESSAGE = ptContactMessages.success;
+export const CONTACT_GENERIC_ERROR_MESSAGE = ptContactMessages.generic;
 
 const SIMPLE_EMAIL_PATTERN = /^[^\s@<>",;:()\\]+@[^\s@<>",;:()\\.]+\.[^\s@<>",;:()\\]{2,}$/;
 const PHONE_CHARS_PATTERN = /^[0-9+\-().\s]+$/;
@@ -34,26 +32,26 @@ const PHONE_CHARS_PATTERN = /^[0-9+\-().\s]+$/;
  * Mirrors server-side field rules from lib/contact/validation.ts so visitors receive
  * immediate accessible feedback before network dispatch while keeping API parity.
  */
-export function validateContactFormClient(input: ContactRequestInput): ContactFieldErrors {
+export function validateContactFormClient(input: ContactRequestInput, messages: ContactFormMessages = ptContactMessages): ContactFieldErrors {
   const errors: ContactFieldErrors = {};
 
   const name = (input.name ?? "").trim().replace(/\s+/g, " ");
   if (!name || name.length < CONTACT_LIMITS.NAME_MIN) {
-    errors.name = `Informe seu nome (mínimo de ${CONTACT_LIMITS.NAME_MIN} caracteres).`;
+    errors.name = messages.fields.nameMin.replace("{min}", String(CONTACT_LIMITS.NAME_MIN));
   } else if (name.length > CONTACT_LIMITS.NAME_MAX) {
-    errors.name = `O nome deve ter no máximo ${CONTACT_LIMITS.NAME_MAX} caracteres.`;
+    errors.name = messages.fields.nameMax.replace("{max}", String(CONTACT_LIMITS.NAME_MAX));
   }
 
   const email = (input.email ?? "").trim().toLowerCase();
   if (!email) {
-    errors.email = "Informe seu e-mail.";
+    errors.email = messages.fields.emailRequired;
   } else if (email.length > CONTACT_LIMITS.EMAIL_MAX || !SIMPLE_EMAIL_PATTERN.test(email)) {
-    errors.email = "Informe um endereço de e-mail válido.";
+    errors.email = messages.fields.emailInvalid;
   }
 
   const company = (input.company ?? "").trim().replace(/\s+/g, " ");
   if (company.length > CONTACT_LIMITS.COMPANY_MAX) {
-    errors.company = `O nome da empresa deve ter no máximo ${CONTACT_LIMITS.COMPANY_MAX} caracteres.`;
+    errors.company = messages.fields.companyMax.replace("{max}", String(CONTACT_LIMITS.COMPANY_MAX));
   }
 
   const phone = (input.phone ?? "").trim().replace(/\s+/g, " ");
@@ -65,22 +63,22 @@ export function validateContactFormClient(input: ContactRequestInput): ContactFi
       digits < CONTACT_LIMITS.PHONE_MIN_DIGITS ||
       digits > CONTACT_LIMITS.PHONE_MAX_DIGITS
     ) {
-      errors.phone = "Informe um WhatsApp ou telefone válido com DDD.";
+      errors.phone = messages.fields.phoneInvalid;
     }
   }
 
   const service = (input.service ?? "").trim().replace(/\s+/g, " ");
   if (service.length > CONTACT_LIMITS.SERVICE_MAX) {
-    errors.service = `O serviço deve ter no máximo ${CONTACT_LIMITS.SERVICE_MAX} caracteres.`;
+    errors.service = messages.fields.serviceMax.replace("{max}", String(CONTACT_LIMITS.SERVICE_MAX));
   }
 
   const message = (input.message ?? "").replace(/\r\n?/g, "\n").trim();
   if (!message) {
-    errors.message = "Conte brevemente sobre o seu projeto ou necessidade.";
+    errors.message = messages.fields.messageRequired;
   } else if (message.length < CONTACT_LIMITS.MESSAGE_MIN) {
-    errors.message = `A mensagem deve ter pelo menos ${CONTACT_LIMITS.MESSAGE_MIN} caracteres.`;
+    errors.message = messages.fields.messageMin.replace("{min}", String(CONTACT_LIMITS.MESSAGE_MIN));
   } else if (message.length > CONTACT_LIMITS.MESSAGE_MAX) {
-    errors.message = `A mensagem deve ter no máximo ${CONTACT_LIMITS.MESSAGE_MAX} caracteres.`;
+    errors.message = messages.fields.messageMax.replace("{max}", String(CONTACT_LIMITS.MESSAGE_MAX));
   }
 
   return errors;
@@ -90,6 +88,7 @@ export function validateContactFormClient(input: ContactRequestInput): ContactFi
 export async function submitContact(
   input: ContactRequestInput,
   request: typeof fetch = fetch,
+  messages: ContactFormMessages = ptContactMessages,
 ): Promise<SubmissionResult> {
   try {
     const response = await request("/api/contact", {
@@ -107,66 +106,32 @@ export async function submitContact(
     ) {
       return {
         state: "success",
-        message: CONTACT_SUCCESS_MESSAGE,
+        message: messages.success,
       };
     }
 
     if (data.ok === false) {
-      if (data.code === "VALIDATION_ERROR") {
-        return {
-          state: "error",
-          kind: "validation",
-          message:
-            typeof data.message === "string" && data.message.trim()
-              ? data.message
-              : "Verifique os campos destacados e tente novamente.",
-          fieldErrors: data.fieldErrors,
-        };
+      const fieldErrors: ContactFieldErrors = {};
+      const local = validateContactFormClient(input, messages);
+      for (const field of ["name", "email", "company", "phone", "service", "message"] as const) {
+        if (data.fieldErrors?.[field]) fieldErrors[field] = local[field] ?? messages.validation;
       }
-
-      if (data.code === "RATE_LIMITED") {
-        return {
-          state: "error",
-          kind: "rate_limit",
-          message:
-            typeof data.message === "string" && data.message.trim()
-              ? data.message
-              : CONTACT_GENERIC_ERROR_MESSAGE,
-        };
-      }
-
-      if (
-        data.code === "UPSTREAM_EMAIL_ERROR" ||
-        data.code === "SERVICE_UNAVAILABLE" ||
-        data.code === "INTERNAL_ERROR"
-      ) {
-        return {
-          state: "error",
-          kind: "provider",
-          message: CONTACT_GENERIC_ERROR_MESSAGE,
-        };
-      }
-
-      if (typeof data.message === "string" && data.message.trim()) {
-        return {
-          state: "error",
-          kind: "generic",
-          message: data.message,
-          fieldErrors: data.fieldErrors,
-        };
-      }
+      if (data.code === "VALIDATION_ERROR") return {state: "error", kind: "validation", message: messages.validation, fieldErrors};
+      if (data.code === "RATE_LIMITED") return {state: "error", kind: "rate_limit", message: messages.rateLimit};
+      if (["UPSTREAM_EMAIL_ERROR", "SERVICE_UNAVAILABLE", "INTERNAL_ERROR"].includes(data.code)) return {state: "error", kind: "provider", message: messages.generic};
+      return {state: "error", kind: "generic", message: messages.generic};
     }
 
     return {
       state: "error",
       kind: "generic",
-      message: CONTACT_GENERIC_ERROR_MESSAGE,
+      message: messages.generic,
     };
   } catch {
     return {
       state: "error",
       kind: "network",
-      message: CONTACT_GENERIC_ERROR_MESSAGE,
+      message: messages.generic,
     };
   }
 }
