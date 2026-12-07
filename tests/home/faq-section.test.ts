@@ -9,20 +9,12 @@ import { buildFaqPageSchema } from "../../lib/seo/json-ld";
 import { logoFragments, logoSymbolBounds, logoViewBox } from "../../components/brand/logo-fragments";
 import { FAQ_FALLBACK_PORTRAIT_PATH, FAQ_PORTRAIT_PATH, resolveFaqPortrait } from "../../components/sections/faq-media";
 
-test("homepage FAQ publishes all 9 approved items, ordered, dash-free and ready for lib/seo", () => {
-  assert.equal(getHomeFaq("published").length, 9);
+test("homepage FAQ publishes the 4 approved items, ordered, dash-free and ready for lib/seo", () => {
+  assert.equal(getHomeFaq("published").length, 4);
   const preview = getHomeFaq("preview");
-  assert.equal(preview.length, 9);
+  assert.equal(preview.length, 4);
   assert.deepEqual(preview.map((item) => item.id), [...homeFaqIds]);
-  assert.equal(preview[0].question, "O que a FLUXO faz?");
-  assert.equal(preview[1].question, "Vocês desenvolvem agentes de inteligência artificial?");
-  assert.equal(preview[2].question, "Vocês desenvolvem sistemas ERP sob medida?");
-  assert.equal(preview[3].question, "Vocês desenvolvem aplicativos e plataformas digitais?");
-  assert.equal(preview[4].question, "Quanto tempo demora para desenvolver um software?");
-  assert.equal(preview[5].question, "Quanto custa desenvolver um software sob medida?");
-  assert.equal(preview[6].question, "Já tenho um sistema. A FLUXO pode me ajudar?");
-  assert.equal(preview[7].question, "Como funciona o processo de desenvolvimento?");
-  assert.equal(preview[8].question, "A FLUXO acompanha o software depois do lançamento?");
+  assert.deepEqual(preview.map(item=>item.question), ["O que é a FLUXO?", "Onde a FLUXO atende?", "Como começo uma conversa com a FLUXO?", "Como funciona o processo de desenvolvimento?"]);
   for (const item of preview) {
     assert.doesNotMatch(item.answer, /[—–]/);
   }

@@ -88,7 +88,7 @@ test("as seis propostas novas preservam a revisão e a ordem editorial", () => {
   assert.equal(visibleSection(acceleration)?.items.length, 6);
   assert.deepEqual(
     visibleSection(acceleration, "preview")!.items.map((item) => item.id),
-    ["apps", "erp", "ai", "integrations", "modernization", "products"],
+    ["custom-software", "integration-automation", "digital-products", "systems-modernization", "institutional-sites", "landing-pages"],
   );
   assert.ok(acceleration.items.every((item) => item.status === "approved"));
 });
