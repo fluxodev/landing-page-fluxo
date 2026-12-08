@@ -1,9 +1,10 @@
 import type { Locale } from "../../i18n/locales";
+import type { PageId } from "../seo/routes";
 import { SERVICE_IDS } from "../../content/types";
 
 export const ANALYTICS_EVENTS = ["page_view", "cta_click", "service_click", "case_view", "form_start", "form_submit", "generate_lead", "whatsapp_click", "email_click", "language_change"] as const;
 export type AnalyticsEvent = typeof ANALYTICS_EVENTS[number];
-export interface AnalyticsPage {id: "home" | "services" | "cases"; locale: Locale; path: string}
+export interface AnalyticsPage {id: PageId; locale: Locale; path: string}
 export interface AnalyticsConfig {
   measurementId?: string; enabled: boolean; privacyApproved: boolean; manualEventsConfirmed: boolean;
   pages: readonly AnalyticsPage[]; caseIds: readonly string[];

@@ -51,8 +51,8 @@ test("language switch targets preserve known equivalents and exclude form parame
   assert.equal(getLanguageTargets("home","en")?.["#contato"],"/en#contact");
   assert.equal(getLanguageTargets("home","pt-BR")?.["#contact"],"/#contato");
   assert.equal(getLanguageTargets("home","en")?.["#email=person@example.invalid"],undefined);
-  assert.equal(getContactHref("en","institutional-sites"),"/en?service=institutional-sites#contact");
-  assert.equal(getContactHref("en","person@example.invalid"),"/en#contact");
+  assert.equal(getContactHref("en","institutional-sites"),"/en/contact?service=institutional-sites");
+  assert.equal(getContactHref("en","person@example.invalid"),"/en/contact");
 });
 test("metadata, alternates, six anchored services and entity relationships agree in both locales",()=>{
   for(const route of getPublishedRoutes()){

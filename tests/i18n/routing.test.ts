@@ -20,8 +20,10 @@ test("locale resolution configuration uses URLs exclusively and never emits auto
 test("page and contact destinations retain locale and stable logical IDs", () => {
   assert.equal(getPageHref("services", "pt-BR"), "/servicos");
   assert.equal(getPageHref("services", "en"), "/en/services");
-  assert.equal(getContactHref("pt-BR"), "/#contato");
-  assert.equal(getContactHref("en"), "/en#contact");
+  assert.equal(getContactHref("pt-BR"), "/contato");
+  assert.equal(getContactHref("en"), "/en/contact");
+  assert.equal(getContactHref("pt-BR", "custom-software"), "/contato?service=custom-software");
+  assert.equal(getLanguageTarget("contact", "en"), "/en/contact");
   assert.deepEqual(getPrimaryNavigation("production").map(link => link.href), ["/#inicio", "/servicos", "/cases"]);
   assert.ok(getPrimaryNavigation("development").some(link => link.href === "/servicos"));
   assert.deepEqual(getPrimaryNavigation("production", "en").map(item=>item.href), ["/en#home", "/en/services", "/en/cases"]);
@@ -39,10 +41,13 @@ test("UI messages have matching keys; commercial translations never fallback to 
   assert.equal(getApprovedTranslation(content, "en"), undefined);
   assert.equal(getApprovedTranslation(content, "pt-BR")?.text, "Texto aprovado");
 });
-test("commercial routes are shared and form composition exists only in the homepage", () => {
+test("commercial routes are shared and contact reuses header, contact section and footer", () => {
   assert.equal(existsSync("app/quote/page.tsx"), false);
   assert.equal(existsSync("app/about-us/page.tsx"), false);
   assert.equal(existsSync("app/services/page.tsx"), false);
   assert.doesNotMatch(readFileSync("app/[locale]/cases/page.tsx", "utf8"), /ContactSection|ContactForm/);
   assert.doesNotMatch(readFileSync("app/[locale]/servicos/page.tsx", "utf8"), /ContactSection|ContactForm/);
+  const contactPage = readFileSync("app/[locale]/contato/page.tsx", "utf8");
+  assert.match(contactPage, /<Header[\s\S]*<ContactSection[\s\S]*<Footer/);
+  assert.doesNotMatch(contactPage, /<ContactForm/);
 });

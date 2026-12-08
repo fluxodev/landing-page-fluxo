@@ -8,14 +8,14 @@ export function getPageHref(id: PageId, locale: Locale = DEFAULT_LOCALE) {
 export function getContactHref(locale: Locale = DEFAULT_LOCALE, serviceId?: string) {
   const allowed = ["custom-software", "integration-automation", "digital-products", "systems-modernization", "institutional-sites", "landing-pages"];
   const query = serviceId && allowed.includes(serviceId) ? `?service=${serviceId}` : "";
-  return `${getPageHref("home", locale)}${query}#${locale === DEFAULT_LOCALE ? "contato" : "contact"}`;
+  return `${getPageHref("contact", locale)}${query}`;
 }
 export const CONTACT_ROUTE = getContactHref();
 
 /** Public links require publication; development can review the PT services draft. */
 export function getPrimaryNavigation(environment?: string, locale: Locale = DEFAULT_LOCALE) {
   const messages = getUiMessages(locale).navigation;
-  return routeRegistry.filter(route => route.locale === locale && (route.status === "published" || (environment === "development" && route.status === "existing")))
+  return routeRegistry.filter(route => route.id !== "contact" && route.locale === locale && (route.status === "published" || (environment === "development" && route.status === "existing")))
     .map(route => ({ label: messages[route.id], href: route.id === "home" ? `${route.path}#${locale === DEFAULT_LOCALE ? "inicio" : "home"}` : route.path }));
 }
 export const primaryNavigation = getPrimaryNavigation(process.env.NODE_ENV);
@@ -40,7 +40,7 @@ export function getLanguageTargets(id: PageId, targetLocale: Locale) {
   result[""] = base;
   const common = id === "home" ? ["solucoes", "parceiros", "cases", "processo", "faq", "conversa"]
     : id === "services" ? ["servicos", "engenharia-de-software", "presenca-digital", "software-sob-medida", "integracoes-e-automacao", "produtos-digitais", "modernizacao-de-sistemas", "sites-institucionais", "landing-pages", "consultoria", "faq-servicos", "conversa"]
-    : ["alfa-tabelas", "korus", "une", "conversa"];
+    : id === "cases" ? ["alfa-tabelas", "korus", "une", "conversa"] : [];
   for (const hash of common) result[`#${hash}`] = `${base}#${hash}`;
   for (const hash of ["contato", "contact", "inicio", "home"]) {
     const destination = getLanguageTarget(id, targetLocale, hash);

@@ -4,6 +4,10 @@ import { servicesPageCopy } from "./services-page";
 
 /** Approved editorial fields, integrated with the single route registry in Lote 03. */
 export const pageEditorialProposals: Record<PageId, Record<Locale, {status: "approved"; title: string; description: string; h1: string}>> = {
+  contact: {
+    "pt-BR": {status: "approved", title: "Contato | FLUXO", description: "Conte sobre seu projeto. Queremos conhecer o seu desafio.", h1: "Onde quer que você esteja, estamos prontos para ajudar."},
+    en: {status: "approved", title: "Contact | FLUXO", description: "Tell us about your project. We want to understand your challenge.", h1: "Wherever you are, we are ready to help."},
+  },
   home: {
     "pt-BR": {status: "approved", title: "Software house em Campinas | FLUXO", description: "Software sob medida, integrações, aplicativos, sites profissionais e landing pages. FLUXO: software house em Campinas com atendimento a empresas de todo o Brasil.", h1: "Software sob medida. Negócios em evolução."},
     en: {status: "approved", title: "Software Development Company in Brazil | FLUXO", description: "FLUXO develops custom software, integrations, mobile apps, professional websites and landing pages. Based in Campinas, working with businesses operating in Brazil.", h1: "Custom software. Evolving businesses."},

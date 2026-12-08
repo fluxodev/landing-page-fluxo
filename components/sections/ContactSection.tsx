@@ -18,6 +18,7 @@ export interface ContactSectionProps {
   id?: string;
   stage?: PublicationStage;
   locale?: Locale;
+  headingAs?: "h1" | "h2";
 }
 
 /**
@@ -30,6 +31,7 @@ export default function ContactSection({
   id = "contato",
   locale = DEFAULT_LOCALE,
   stage = "published",
+  headingAs: Heading = "h2",
 }: ContactSectionProps) {
   const copy = getContactCopy(locale);
   const channels = getContactChannels(stage);
@@ -39,9 +41,9 @@ export default function ContactSection({
   return (
     <SectionShell id={id} tone="dark" className="flow-contact-globe">
       <header className="flow-contact-globe__header">
-        <h2 id={`${id}-title`} className="flow-contact-globe__title">
+        <Heading id={`${id}-title`} className="flow-contact-globe__title">
           {copy.titleLead} <em>{copy.titleAccent}</em>
-        </h2>
+        </Heading>
         <p className="flow-contact-globe__intro">{copy.intro}</p>
       </header>
 

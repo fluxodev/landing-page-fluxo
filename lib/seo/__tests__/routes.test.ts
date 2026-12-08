@@ -6,14 +6,14 @@ import {
   getLocalizedPathnames, type RouteDefinition,
 } from "../routes";
 
-const PATHS = ["/", "/servicos", "/cases", "/en", "/en/services", "/en/cases"];
+const PATHS = ["/", "/servicos", "/cases", "/en", "/en/services", "/en/cases", "/contato", "/en/contact"];
 describe("routeRegistry", () => {
-  it("contains exactly three logical pages in two locales, with no commercial child routes", () => {
+  it("contains four logical pages in two locales, with no commercial child routes", () => {
     assert.deepEqual(routeRegistry.map(route => route.path), PATHS);
-    assert.equal(new Set(routeRegistry.map(route => route.id)).size, 3);
+    assert.equal(new Set(routeRegistry.map(route => route.id)).size, 4);
     assert.deepEqual(validateRouteRegistry(), []);
   });
-  it("all six explicitly approved local pages are published", () => {
+  it("all eight local pages are published", () => {
     assert.deepEqual(getPublishedRoutes().map(route => route.path), PATHS);
     for (const path of ["/servicos", "/en", "/en/services", "/en/cases"]) assert.equal(isRoutePublished(path), true);
     assert.equal(getPageRoute("home", "en").status, "published");
@@ -28,6 +28,7 @@ describe("routeRegistry", () => {
       "/": {"pt-BR": "/", en: "/"},
       "/servicos": {"pt-BR": "/servicos", en: "/services"},
       "/cases": {"pt-BR": "/cases", en: "/cases"},
+      "/contato": {"pt-BR": "/contato", en: "/contact"},
     });
   });
 });

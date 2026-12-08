@@ -3,7 +3,7 @@ import { normalizePath } from "./url";
 import { DEFAULT_LOCALE, type Locale } from "../../i18n/locales";
 
 /** The only commercial route registry. Draft versions never become public links automatically. */
-export type PageId = "home" | "services" | "cases";
+export type PageId = "home" | "services" | "cases" | "contact";
 
 export type RouteStatus = "planned" | "conditional" | "existing" | "published";
 
@@ -37,7 +37,7 @@ export type RouteDefinition = {
 };
 
 /** Content/layout/slugs approved in Lote 03. Published means locally available, not deployed. */
-export const routeRegistry: readonly RouteDefinition[] = (["pt-BR", "en"] as const).flatMap(locale =>
+export const routeRegistry: readonly RouteDefinition[] = [...(["pt-BR", "en"] as const).flatMap(locale =>
   (["home", "services", "cases"] as const).map(id => ({
     id, locale,
     internalPath: id === "home" ? "/" : id === "services" ? "/servicos" : "/cases",
@@ -50,7 +50,19 @@ export const routeRegistry: readonly RouteDefinition[] = (["pt-BR", "en"] as con
     ...(id !== "home" ? {parent: locale === "en" ? "/en" : "/"} : {}),
     publicationCriteria: [],
   })),
-);
+), ...(["pt-BR", "en"] as const).map(locale => ({
+  id: "contact" as const,
+  locale,
+  internalPath: "/contato",
+  path: locale === "en" ? "/en/contact" : "/contato",
+  status: "published" as const,
+  label: locale === "en" ? "Contact" : "Contato",
+  title: pageEditorialProposals.contact[locale].title,
+  description: pageEditorialProposals.contact[locale].description,
+  schemaType: "ContactPage" as const,
+  parent: locale === "en" ? "/en" : "/",
+  publicationCriteria: [],
+}))];
 
 export type RoutePath = (typeof routeRegistry)[number]["path"];
 export type LegacyRedirect = {
