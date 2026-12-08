@@ -7,6 +7,28 @@ import { homeEditorialProposal } from "./page-editorial";
 import { getCompanyExperiences, getImpactMetrics, experienceCopy } from "./company-experiences";
 import { caseStudies, casesHero, getCases, type CaseStudy } from "./cases-stage01";
 import { getShowcaseProjects } from "./projects";
+import { getTestimonials, testimonialSectionCopy } from "./testimonials";
+import type { PublicationStage } from "./types";
+
+export function getTestimonialCopy(locale: Locale) {
+  const translation = getContentTranslation(locale)?.testimonials;
+  return translation ? {...testimonialSectionCopy, title: translation.title, intro: translation.intro, controls: translation.controls} : testimonialSectionCopy;
+}
+
+export function getLocalizedTestimonials(locale: Locale, stage: PublicationStage = "published") {
+  const translations = getContentTranslation(locale)?.testimonials.items;
+  return getTestimonials(stage).map(item => {
+    if (!translations) return item;
+    const text = translations[item.id as keyof typeof translations];
+    if (!text) {
+      if (item.isPlaceholder) return item;
+      throw new Error(`Missing testimonial translation: ${item.id}`);
+    }
+    return {...item, quote: text.quote, role: text.role,
+      author: "author" in text ? text.author : item.author,
+      photo: item.photo && "photoAlt" in text ? {...item.photo, alt: text.photoAlt} : item.photo};
+  });
+}
 
 /** Text projection over canonical facts. No JSX, alternate catalog or EN→PT fallback. */
 export function getHeroCopy(locale: Locale) {

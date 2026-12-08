@@ -656,7 +656,22 @@
         "previous": "Previous testimonial",
         "next": "Next testimonial",
         "goTo": "View testimonial",
-        "photoPlaceholderLabel": "Portrait 1000 × 1500"
+        "photoPlaceholderLabel": "Portrait 1000 × 1500",
+        "carouselRole": "carousel",
+        "current": "Testimonial",
+        "of": "of"
+      },
+      "items": {
+        "matheus-silva": {
+          "quote": "FLUXO was born because technology only makes sense when it works alongside the people who live the day-to-day operation. Our commitment has never been just to deliver code, but to sit on the same side of the table, truly understand the business and build solutions that evolve through real partnership.",
+          "role": "Founder of FLUXO",
+          "photoAlt": "Matheus Pereira da Silva, founder of FLUXO"
+        },
+        "amigo-parceiro-placeholder": {
+          "quote": "Working with FLUXO has brought a sense of trust that goes far beyond technical delivery. There is genuine listening, a practical business perspective and close collaboration on every important project decision.",
+          "author": "Guest partner",
+          "role": "Real estate company"
+        }
       }
     },
     "contact": {

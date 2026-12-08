@@ -60,6 +60,9 @@ export const testimonialSectionCopy = {
     next: "Próximo depoimento",
     goTo: "Ver depoimento",
     photoPlaceholderLabel: "Retrato 1000 × 1500",
+    carouselRole: "carrossel",
+    current: "Depoimento",
+    of: "de",
   },
 } as const;
 
@@ -74,16 +77,15 @@ export const testimonialSectionCopy = {
 export const testimonials: readonly TestimonialItem[] = [
   {
     id: "matheus-silva",
-    status: "proposed",
-    // MOCK INICIAL — ajuste o texto final do depoimento do Matheus quando desejar
-    isPlaceholder: true,
+    status: "approved",
+    isPlaceholder: false,
     quote:
       "A FLUXO nasceu porque tecnologia só faz sentido quando caminha junto com quem vive a operação. Nosso compromisso nunca foi apenas entregar código, mas sentar do mesmo lado da mesa, entender o negócio de verdade e construir soluções que evoluem em parceria real.",
     author: "Matheus Pereira da Silva",
-    role: "Co-fundador UNE",
+    role: "Fundador da FLUXO",
     photo: {
       src: "/home/testimonial/matheus-silva.png",
-      alt: "Matheus Pereira da Silva, Co-fundador da UNE",
+      alt: "Matheus Pereira da Silva, fundador da FLUXO",
       width: 1000,
       height: 1500,
       objectPosition: "50% 14%",
@@ -92,31 +94,23 @@ export const testimonials: readonly TestimonialItem[] = [
     glowTone: "mint",
     authorization: {
       state: "authorized",
-      evidence: "Autorizado pelo Matheus",
+      evidence: "Publicação do texto e retrato existentes aprovada expressamente pelo fundador em 07/12/2026, com atribuição como fundador da FLUXO.",
     },
   },
   {
     id: "amigo-parceiro-placeholder",
-    status: "proposed",
-    // MOCK / PLACEHOLDER — substituir por nome, cargo, foto 1000x1500 e depoimento real do amigo/parceiro
-    isPlaceholder: true,
+    status: "approved",
+    // Publicação anônima do registro existente confirmada pelo fundador.
+    isPlaceholder: false,
     quote:
       "Trabalhar com a FLUXO trouxe uma confiança que vai muito além da entrega técnica. Existe escuta genuína, visão prática de negócio e uma execução próxima em cada decisão importante do projeto.",
     author: "Parceiro convidado",
     role: "Empresa no ramo imobiliário",
-    // Quando tiver a foto 1000x1500, descomente e aponte para public/home/testimonial/<arquivo>:
-    // photo: {
-    //   src: "/home/testimonial/nome-do-amigo.png",
-    //   alt: "Nome completo, Cargo na Empresa",
-    //   width: 1000,
-    //   height: 1500,
-    //   objectPosition: "50% 16%",
-    // },
     fragment: "fold",
     glowTone: "teal",
     authorization: {
-      state: "pending",
-      pendingDecision: "Substituir placeholder pelo depoimento, atribuição, foto 1000x1500 e consentimento real.",
+      state: "authorized",
+      evidence: "Publicação do texto existente aprovada expressamente pelo fundador em 07/12/2026; confirmado que este é o registro autorizado do ramo imobiliário, mantendo a atribuição anônima e a apresentação atual.",
     },
   },
   {
