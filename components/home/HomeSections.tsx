@@ -52,7 +52,7 @@ export default async function HomeSections({ stage = "published", locale = DEFAU
         {copy.contact.cta}<span className="flow-conversation__hint"> ({copy.contact.ctaHint})</span>
       </Button>
     </ConversationCtaSection>}
-    {TestimonialSection && <TestimonialSection stage={stage} />}
+    {TestimonialSection && <TestimonialSection stage={stage} locale={locale} />}
     {process && process.items.length > 0 && (
       <ProcessSection
         id="processo"
