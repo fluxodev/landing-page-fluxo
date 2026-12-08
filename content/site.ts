@@ -19,7 +19,7 @@ export const hero: Hero = {
   status: "approved",
   headline: "Software sob medida. Negócios em evolução.",
   description:
-    "Desenvolvimento de software sob medida para transformar processos e acompanhar a evolução do seu negócio.",
+    "Desenvolvemos sistemas personalizados, automações e sites profissionais para transformar processos e acompanhar a evolução do seu negócio.",
   ctaId: "talk-to-fluxo",
 };
 

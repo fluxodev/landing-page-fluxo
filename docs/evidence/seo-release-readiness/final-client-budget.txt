@@ -1,0 +1,47 @@
+{
+  "sameInitialGzipBudgets": false,
+  "rows": [
+    {
+      "route": "/",
+      "jsGzip": 214598,
+      "cssGzip": 41894,
+      "measuredJsGzip": 214600,
+      "measuredCssGzip": 41894
+    },
+    {
+      "route": "/servicos",
+      "jsGzip": 157372,
+      "cssGzip": 22449,
+      "measuredJsGzip": 157374,
+      "measuredCssGzip": 22449
+    },
+    {
+      "route": "/cases",
+      "jsGzip": 214342,
+      "cssGzip": 30929,
+      "measuredJsGzip": 214344,
+      "measuredCssGzip": 30929
+    },
+    {
+      "route": "/en",
+      "jsGzip": 214598,
+      "cssGzip": 41894,
+      "measuredJsGzip": 214600,
+      "measuredCssGzip": 41894
+    },
+    {
+      "route": "/en/services",
+      "jsGzip": 157372,
+      "cssGzip": 22449,
+      "measuredJsGzip": 157374,
+      "measuredCssGzip": 22449
+    },
+    {
+      "route": "/en/cases",
+      "jsGzip": 214342,
+      "cssGzip": 30929,
+      "measuredJsGzip": 214344,
+      "measuredCssGzip": 30929
+    }
+  ]
+}

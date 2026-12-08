@@ -1,0 +1,98 @@
+[
+  {
+    "route": "/",
+    "device": "mobile",
+    "lcp": 1352,
+    "transferKiB": 456,
+    "jsKiB": 210,
+    "cssKiB": 41
+  },
+  {
+    "route": "/servicos",
+    "device": "mobile",
+    "lcp": 928,
+    "transferKiB": 351,
+    "jsKiB": 154,
+    "cssKiB": 22
+  },
+  {
+    "route": "/cases",
+    "device": "mobile",
+    "lcp": 1152,
+    "transferKiB": 529,
+    "jsKiB": 209,
+    "cssKiB": 30
+  },
+  {
+    "route": "/en",
+    "device": "mobile",
+    "lcp": 1332,
+    "transferKiB": 456,
+    "jsKiB": 210,
+    "cssKiB": 41
+  },
+  {
+    "route": "/en/services",
+    "device": "mobile",
+    "lcp": 836,
+    "transferKiB": 350,
+    "jsKiB": 154,
+    "cssKiB": 22
+  },
+  {
+    "route": "/en/cases",
+    "device": "mobile",
+    "lcp": 1060,
+    "transferKiB": 528,
+    "jsKiB": 209,
+    "cssKiB": 30
+  },
+  {
+    "route": "/",
+    "device": "desktop",
+    "lcp": 420,
+    "transferKiB": 445,
+    "jsKiB": 210,
+    "cssKiB": 41
+  },
+  {
+    "route": "/servicos",
+    "device": "desktop",
+    "lcp": 332,
+    "transferKiB": 345,
+    "jsKiB": 154,
+    "cssKiB": 22
+  },
+  {
+    "route": "/cases",
+    "device": "desktop",
+    "lcp": 496,
+    "transferKiB": 531,
+    "jsKiB": 209,
+    "cssKiB": 30
+  },
+  {
+    "route": "/en",
+    "device": "desktop",
+    "lcp": 416,
+    "transferKiB": 445,
+    "jsKiB": 210,
+    "cssKiB": 41
+  },
+  {
+    "route": "/en/services",
+    "device": "desktop",
+    "lcp": 344,
+    "transferKiB": 344,
+    "jsKiB": 154,
+    "cssKiB": 22
+  },
+  {
+    "route": "/en/cases",
+    "device": "desktop",
+    "lcp": 396,
+    "transferKiB": 531,
+    "jsKiB": 209,
+    "cssKiB": 30
+  }
+]

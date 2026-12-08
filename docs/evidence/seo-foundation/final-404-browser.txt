@@ -1,0 +1,1 @@
+PASS — 404 390px, HTML/lang, retorno à home; 0 erros JS.

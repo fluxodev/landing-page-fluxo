@@ -18,6 +18,8 @@ export const KNOWN_CONTACT_SERVICES: Record<string, string> = {
   "integracoes-e-automacao": "Integrações e automação de processos",
   "produtos-digitais": "Desenvolvimento de produtos digitais",
   "modernizacao-de-sistemas": "Modernização e evolução de sistemas",
+  "institutional-sites": "Criação de sites institucionais",
+  "landing-pages": "Criação de landing pages",
   outro: "Outro desafio técnico",
 } as const;
 

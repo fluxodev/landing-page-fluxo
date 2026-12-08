@@ -71,7 +71,7 @@ SOFTWARE.
 - Código e demo fornecidos pelo responsável nos anexos da tarefa. Referência pública identificada: [Spotlight Card de Hossain Jahed](https://21st.dev/@jahed/components/spotlight-card), consultada em 29/11/2026.
 - Arquivos derivados: `components/ui/SpotlightCard.tsx` e `styles/spotlight-card.css`. Preservados os conceitos ópticos do gradiente radial, duas camadas de borda mascarada e halo difuso. Adaptação usa coordenadas locais, eventos React locais, CSS compartilhado e identidade Mineral Flow.
 - Removidos listener global por instância, CSS injetado, background fixed, hue variável por viewport, proporção/tamanhos fixos e bloqueio de scroll touch.
-- A página pública consultada identifica autor/componente, mas não expôs um texto de licença verificável; o código fornecido também não inclui aviso de licença. **Não atribuir MIT por inferência.** Manter esta atribuição e confirmar a licença exata do artefato antes de publicação. A implementação permanece local e a seção editorialmente pendente permanece fora da produção.
+- A página pública consultada identifica autor/componente, mas não expôs um texto de licença verificável; o código fornecido também não inclui aviso de licença. **Não atribuir MIT por inferência.** Manter esta atribuição e confirmar a licença exata do artefato antes de publicação. O componente é consumido pela implementação comercial aprovada localmente (Home/Serviços/Cases conforme composição). A aprovação editorial não resolve a licença; publicação permanece bloqueada por essa confirmação.
 
 
 ## FLX-HOME-03 — SkewCards / Gradient Card Showcase
@@ -80,7 +80,7 @@ SOFTWARE.
 - Referência: https://21st.dev/@minhxthanh/components/gradient-card-showcase
 - Fonte efetiva: componente React completo fornecido pelo responsável no chat em 29/11/2026 (sem cabeçalho de licença).
 - Adaptado em `SkewGlassCard.tsx`/`skew-glass-card.css`; composição/demo e paleta de exemplo descartadas. Preservados planos a 15°, camada difusa, superfície frontal, expansão/deslocamento e blocos de vidro. Ativação por scroll solicitada posteriormente; blob infinito convertido em ciclo finito.
-- A página pública e o material fornecido não informam a licença específica. O registry público exigiu autenticação (403); não se contornou o bloqueio. Consulta aos [termos da plataforma](https://21st.dev/terms) não estabelece uma licença MIT para este componente. **Licença específica não confirmada**; preservar atribuição e obter confirmação antes de publicação. Uso atual restrito ao preview editorial local. Nenhuma mídia de demonstração foi incorporada.
+- A página pública e o material fornecido não informam a licença específica. O registry público exigiu autenticação (403); não se contornou o bloqueio. Consulta aos [termos da plataforma](https://21st.dev/terms) não estabelece uma licença MIT para este componente. **Licença específica não confirmada**; preservar atribuição e obter confirmação antes de publicação. Componente presente na implementação comercial aprovada localmente; publicação bloqueada por licença específica não confirmada. Nenhuma mídia de demonstração foi incorporada.
 
 
 ## FLX-HOME-04 — Macbook Pro / Ali Imam
@@ -120,7 +120,7 @@ SOFTWARE.
 - Autor creditado no código fornecido pelo responsável: **Louis Studios** (`https://studios.lou15.com/?ref=21st-code`, `https://21st.dev/@louisstudios/components/warp-carousel`).
 - Adaptação efetiva em `components/home/TestimonialWarpStage.tsx`, `components/home/testimonial-card-painter.ts` e `components/home/testimonial-carousel-state.ts`: preservados o shader WebGL2 de lente grande-angular nas bordas laterais (`lensH`, `lensS`, dispersão cromática em 3 canais e `glowAt`), o fallback Canvas 2D em faixas afins, a interpolação B-spline de malha e a curva Hermite `spin` + drag com mola.
 - Alterações para a identidade FLUXO: geometria horizontal editorial (`412 × 240`), malhas B-spline na paleta oficial *Mineral Flow*, suporte a canal alpha pré-multiplicado para o recorte negativo ("mordida") do símbolo oficial *Systema* (`01-Simbolo-colorido.png`) no canto superior direito, retrato `1000 × 1500` aplicado diretamente na base do card sem sub-container, rotação automática a cada `15s` sem loop de `requestAnimationFrame` durante o repouso e suspensão automática fora da viewport/aba oculta/`prefers-reduced-motion`.
-- O código fornecido pelo responsável não inclui bloco textual explícito de licença; manter atribuição ao autor e confirmar a licença específica do componente antes da publicação em produção.
+- A página oficial do distribuidor [Warp Carousel](https://docs.21st.dev/@louisstudios/components/warp-carousel), consultada em 04/12/2026, declara MIT License. Preservar atribuição Louis Studios e o texto MIT integral desta documentação. O código de depoimentos permanece sem conteúdo público aprovado; licença permissiva não autoriza depoimentos ou retratos.
 
 
 ---
@@ -243,3 +243,19 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+## Revisão de release — Lote 04 — 04/12/2026
+
+Inventário consolidado por pacote e arquivo: [npm-licenses.json](evidence/seo-release-readiness/npm-licenses.json), [textos de licença encontrados](evidence/seo-release-readiness/npm-notices.txt) e [ativos, origem e direitos](evidence/seo-release-readiness/assets.json). São 492 entradas do lockfile, com versão, caminho, licença declarada, escopo dev/direto, repositório quando disponível, hashes dos textos encontrados e obrigações. Pacotes opcionais não instalados podem não ter texto local: a licença declarada não substitui o exame da distribuição real.
+
+- Dependências diretas: clsx, Framer Motion, Next, next-intl, React, React DOM, Resend, ESLint/config, Tailwind/PostCSS e tipos sob MIT; lucide-react sob ISC; TypeScript sob Apache-2.0. Preservar notices na distribuição. Não houve alteração de dependências.
+- Transientes incluem LGPL (binários/libvips), MPL e CC-BY: uso comercial não equivale a ausência de obrigações. Conferir fontes correspondentes/relinking, arquivos cobertos, NOTICE e atribuição no pacote efetivamente distribuído. O inventário identifica essas entradas para revisão específica; não há declaração de conformidade global.
+- [Tool Wheel](https://docs.21st.dev/@louisstudios/components/tool-wheel) e Warp Carousel: MIT declarada pelo distribuidor, reconfirmada em 04/12/2026. [ScrollX UI](https://github.com/Adityakishore0/SCROLLX-UI) e [GradFlow](https://github.com/meerbahadin/gradflow): MIT no repositório oficial; notices existentes preservados.
+- Macbook Pro: evidência histórica do distribuidor e aviso MIT já registrados; sem nova versão/copiação. ParticleTitle: registro histórico MIT preservado, mas URL pública específica não foi recuperada nesta rodada; arquivar a evidência original antes do release, sem fingir reconfirmação atual.
+- Spotlight e SkewCards: **BLOCKED** por licença específica não verificada; páginas públicas e termos genéricos não bastam. Não foram obtidos códigos autenticados nem contornado bloqueio.
+- Inter: OFL local; ícones Lucide: ISC; WhatsApp/Instagram SVGs locais representam marcas de terceiros, sem presumir autorização de marca a partir da licença do desenho. Conferir diretrizes dos respectivos titulares.
+- Kit FLUXO, logos de empresas, capturas de produtos, fotografias CTA e retratos: ver inventário individual. Aprovação de conteúdo e métricas não é recibo de cessão/licença de imagem. Nenhum ativo foi removido, recriado ou substituído. Nenhuma imagem nova foi gerada no lote.
+- Geografia: world-atlas/Natural Earth com avisos locais. Elementos Systema, shaders e ilustrações locais derivados têm referências nos blocos acima; as cores de interfaces Alfa/UNE permanecem exceções artísticas documentadas, sem nova cor institucional.
+
+A revisão técnica não concede direitos ausentes. Plano de regularização e impedimentos em [seo-release-readiness](handoffs/seo-release-readiness.md).

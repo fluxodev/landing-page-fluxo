@@ -1,8 +1,14 @@
+> **Encerramento técnico de SEO, AEO e GEO — 05/12/2026:** implementação local encerrada no escopo autorizado. Resultado por requisito, evidências reutilizadas, dependências externas e checklist pós-deploy na [seção 19](#19-encerramento-técnico-de-seo-aeo-e-geo--05122026). Os diagnósticos e checklists de lançamento anteriores são históricos; encerramento local não significa homologação integral para produção.
+
+> **Lote 04 — 04/12/2026:** preferências PT/EN, proposta jurídica local, auditoria de licenças/segurança, medições antes/depois e QA consolidados em [seo-release-readiness](handoffs/seo-release-readiness.md). Produção **BLOCKED** por dependências vulneráveis, direitos/privacidade e budgets/motion. GA4 permanece desativado; sem Git/deploy. Registros anteriores são históricos.
+
+> **Estado vigente — Lote 03 — 04/12/2026:** decisões do fundador aplicadas e integração e verificações locais concluídas. Escopo, evidências, estados individuais das 17 issues e pendências externas estão no [relatório seo-integration](handoffs/seo-integration.md). Os planos/prompts e pendências históricas abaixo não desfazem aprovações supervenientes. Master Strategy preservada. Sem deploy/coleta real/Git.
+
 # FLUXO 2.0 — Plano de implementação SEO, AEO e GEO
 
 **Data:** 02/12/2026 · America/Sao_Paulo
 
-**Estado:** proposta técnica para aprovação explícita do fundador; nenhuma implementação autorizada por este documento.
+**Estado:** plano histórico aprovado em direcionamento; execução limitada de SEO-002 → G1 → SEO-005 → SEO-009a autorizada por dois pedidos posteriores do fundador em 02/12/2026. Demais recomendações R/validações V não aprovadas implicitamente. Ver atualização de execução ao final.
 
 **Checkout analisado:** `C:\Users\Pichau\Desktop\Fluxo\landing-page-fluxo`
 
@@ -692,3 +698,122 @@ Revalidação técnica de fontes oficiais em 02/12/2026, usada para orientar rec
 - [Google — versões localizadas](https://developers.google.com/search/docs/specialty/international/localized-versions): relações de idioma precisam apontar de volta para as versões correspondentes.
 
 **Passagem de bastão desta etapa:** somente este plano criado; nenhum componente, token, animação, rota, configuração, dependência ou documento existente alterado. Sem commit/push/merge/deploy. Baseline atual: 141/142 testes TS; API bloqueada no import de Resend; typecheck TS2307; lint com 14 erros/1 aviso em marketing; build/runtime/produção não homologados nesta rodada. Próximo agente recomendado: **Codex em SEO-002, somente após aprovação explícita do fundador**. SEO-017 permanece fora do escopo.
+
+
+## 14. Execução autorizada — Codex — 02/12/2026
+
+Esta seção prevalece sobre o snapshot histórico de execução/atribuição anterior; não altera a Master Strategy nem aprova o restante do backlog. Codex executou sozinho as responsabilidades técnicas do lote, preservando a autoria histórica dos trabalhos existentes.
+
+| Etapa | Classificação atual | Evidência / critério restante |
+|---|---|---|
+| SEO-002 | Concluída | Resend 6.9.1 já instalado neste Linux; 143/143 testes da baseline, 17/17 API mocks, typecheck e lint limpos, build Webpack na baseline e Turbopack no fechamento. Nenhuma instalação/manifest alterado. |
+| G1 | Concluída | [Contratos de arquitetura](SEO-ARCHITECTURE-CONTRACTS.md), registro existente reconciliado, fronteiras de locale/conteúdo/SEO/contato preservadas. |
+| SEO-005 | Parcialmente concluída | Três páginas e URLs por idioma estruturadas; placeholders removidos; quote permanece 404; serviços 200/noindex, incompleto. Copy integral, revisão da composição e mapa de migração dependem de aprovação; nenhum redirect permanente de migração ativo. |
+| SEO-009a | Concluída no escopo técnico | next-intl 4.5.7 existente; PT raiz/EN reservado, URL sem detecção por navegador/cookie, layout estático com lang, mensagens e navegação por locale, EN bloqueado por publicação, sem alternates automáticos. |
+| SEO-009b / SEO-009 integral | Pendente de aprovação / parcialmente concluída | Tradução e revisão integral de conteúdo, footer, form, 404 e metadata não executadas. Nenhuma página inglesa incompleta publicada. |
+
+**Estado verificado:** `feat/fluxo-2.0-homepage`, HEAD `76705d5`, working tree inicial limpo — os 23 caminhos do plano foram incorporados por commits posteriores. Não repetir nem reverter esse trabalho. Metadados existentes PT movidos intactos; únicas exceções mínimas: noindex de Serviços e documento 404 global. SEO-006/010/011 não concluídas. Fonte de URLs continua `lib/seo/routes.ts`; não existe segundo registro independente.
+
+**Validação final:** typecheck PASS; lint global PASS (0 erros/0 avisos ESLint, aviso informativo Baseline antigo); conteúdo/SEO/home/cases/componentes/locale PASS (149/149); API mocks PASS (17/17); build padrão Turbopack PASS; HTTP local PASS (4/4 grupos); Chrome responsivo 320/390/768/1440, navegação e smoke Genesis PASS. Budgets/CWV, Safari/Firefox, dispositivos reais e produção: NOT RUN. Detalhes, causas, comandos, riscos e inventário exato em [handoff do lote](handoffs/seo-foundation.md); logs/capturas em `docs/evidence/seo-foundation/`.
+
+**Limitações materiais:** `globalNotFound` experimental do Next 16.1.5 usado para preservar HTML/status do 404 sob raiz por locale; QA executado com `--hostname localhost` por divergência de origem interna quando iniciado em 127.0.0.1. Confirmar proxy/host real antes de deploy. O build lista caminhos internos de SSG, incluindo artefatos 404 de EN; eles não representam páginas comerciais publicadas. Sitemap permanece com `/` e `/cases`.
+
+**Próxima dependência recomendada, sem iniciar:** SEO-007 para copy de Serviços após nova autorização; fundador valida composição, slugs EN e mapa de migração. SEO-003/004 seguem P0 do lançamento. Nenhum commit, push, merge ou deploy; nenhum e-mail real. Execução encerrada no limite autorizado.
+
+
+## 15. Lote 02 — Conteúdo comercial, AEO, autoridade e tradução — 02/12/2026
+
+Autorização posterior do fundador: SEO-007, SEO-012, SEO-003 somente auditoria/preparação e SEO-009b preliminar. Codex executor único, assumindo as responsabilidades editoriais anteriormente distribuídas, sem alterar autoria histórica. A aceitação técnica de SEO-002/G1/SEO-009a não é aprovação comercial. SEO-005 continua parcial.
+
+| ID | Técnica/conteúdo preparado | Aceites pendentes | Estado |
+|---|---|---|---|
+| SEO-007 | Seis grupos/IDs em catálogo único; copy PT/EN; composição de Serviços no preview; home proposta em dados | Revisão PT/EN, aprovação artística, condições contratuais e publicação própria | Parcialmente concluída |
+| SEO-012 | 24 FAQs com traduções propostas; seleção candidata 4 home/11 serviços; 10 itens no HTML de Serviços; Accordion existente | Seleção/redação, tradução revisada e decisão de IP (pending). Nove FAQs públicas da home preservadas | Parcialmente concluída |
+| SEO-003 | Auditoria dos quatro nomes, três demos, 12 KPIs de cases, três totais da home e métricas das capturas; alternativas factuais PT/EN | Natureza/papel/escopo, fontes/método/período, autorização externa e tratamento final dos números | Parcialmente concluída |
+| SEO-009b | Tradução preliminar de institucional, serviços, FAQ, cases, navegação, headings, CTAs, footer, 404 e interfaces; contato separado para SEO-008 | Revisão editorial/factual, ativos em imagem EN, citações reais/autorizadas, integração e QA próprios antes da publicação | Parcialmente concluída |
+
+**Única interface de revisão:** [FLUXO-CONTENT-APPROVAL.md](FLUXO-CONTENT-APPROVAL.md), com atual/proposto PT/EN, IDs, justificativa, estado e aprovação. Não registrar decisões de copy em handoffs paralelos. [Relatório técnico e inventário](handoffs/seo-content.md).
+
+**Gates preservados:** sem novos textos públicos; home/Cases mantêm cópia, métricas e movimento. Serviços noindex, EN 404/sem sitemap/hreflang/seletor, nenhum redirect ativado nem rota adicionada. API/backend e sete opções atuais de contato intactos. O ajuste server→client de ContactForm elimina importação de catálogos/drafts nos chunks, sem alterar seu comportamento.
+
+**Verificações locais:** typecheck/lint, 157 testes de conteúdo/SEO/i18n/home/cases/componentes, 17 API com mocks, build e teste de chunks, sete grupos HTTP produção/três preview e navegação/capturas Chrome 320/390/768/1440. Resultados e limitações evidenciados no handoff. Budgets/CWV, Safari/Firefox, dispositivos reais, revisão nativa EN, medição externa e produção não homologados.
+
+**Estado inicial:** mesma branch/HEAD 76705d5, 84 caminhos locais do Lote 01 preservados, índice vazio. Nenhum commit/push/merge/deploy/instalação ou nova worktree/branch. Não executar SEO-006/010/011/015, SEO-008, publicação ou qualquer outro ID neste lote. Próximo passo é a revisão por ID do fundador e as evidências, sem presumir aprovação por ausência de resposta.
+
+
+## Lote 03 — integração autorizada e decisões supervenientes — 04/12/2026
+
+Codex assumiu as responsabilidades dos quatro agentes, sem delegação. Aprovados textos PT/EN, composição de Serviços, seis cards, FAQ 4/14, resposta de propriedade intelectual, preservação das métricas, slugs, migrações, GA4 e GSC. Implementados conteúdo → contato/idiomas → SEO/GEO → eventos desativados → arquitetura/QA local, conforme dependências.
+
+A classificação vigente das 17 issues e critérios atendidos/pendentes está no [handoff de integração](handoffs/seo-integration.md), sem duplicar decisões editoriais do [documento central](FLUXO-CONTENT-APPROVAL.md). SEO-003 permanece parcial por classificações/autorizações/documentação, com confirmação do fundador preservando indicadores. SEO-004/013/016 continuam reservadas; SEO-017 adiada. Host externo, propriedade GSC, política de treinamento e ativação de GA4 não foram presumidos nem alterados. Nenhuma autorização deste lote permite publicação externa.
+
+
+## 19. Encerramento técnico de SEO, AEO e GEO — 05/12/2026
+
+### 19.1. Escopo e base do aceite
+
+Encerramento solicitado pelo fundador após os Lotes 01–04, limitado à implementação de SEO, AEO e GEO. Referências: Master Strategy §§10–14, 17–22, 24 e 29; critérios das issues SEO-005–012, 014 e 015 e requisitos de SEO do §18 deste plano. Aprovações posteriores de textos, slugs, migrações e métricas no Lote 03 prevalecem sobre propostas e diagnósticos anteriores. Não foram reabertas decisões editoriais ou investigações de outras áreas.
+
+**Classificações:** “Concluído localmente” indica comportamento implementado e evidenciado no projeto; “Parcialmente concluído” separa infraestrutura pronta de requisitos externos ainda pendentes; “Dependente de validação externa” exige conta, hospedagem, publicação ou observação fora do checkout. Nenhuma classificação presume indexação, ranking, rich result, citação por IA ou coleta real.
+
+### 19.2. Resultado individual dos critérios
+
+| Requisito | Critério de aceite aplicado | Resultado | Implementação / evidência existente |
+|---|---|---|---|
+| SEO on-page | Três páginas conceituais, seis URLs completas; conteúdo principal e links no HTML, oferta factual, sem páginas extras ou placeholders indexáveis. | **Concluído localmente** | `/`, `/servicos`, `/cases`, `/en`, `/en/services`, `/en/cases`; registro único em `lib/seo/routes.ts`. HTML/FAQ/404 e navegação aprovados em [HTTP final](evidence/seo-release-readiness/http-chunks.txt) e [Chrome integrado](evidence/seo-release-readiness/browser.json). |
+| Titles e descriptions | Campos próprios por página/idioma, marca FLUXO, builders efetivamente integrados, sem metadata legada ou keywords artificiais. | **Concluído localmente** | `content/page-editorial.ts` aprovado e `lib/seo/metadata.ts` consumidos nas páginas. Seis respostas HTML verificadas no HTTP final. |
+| Headings | Um H1 por página, H1 aprovado da home preservado; seções/serviços com headings e conteúdo equivalente PT/EN. | **Concluído localmente** | Home “Software sob medida. Negócios em evolução.”; hierarquia das composições existentes, seis grupos comerciais. Matriz Chrome de seis rotas × quatro larguras e [validação de conteúdo](CONTENT-VALIDATION.md). |
+| Canonical | Cada URL final autocanônica, absoluta e limpa, sem query ou fragmento; nenhuma canonical de idioma apontando indiscriminadamente à raiz. | **Concluído localmente** | Origem configurada `https://sejafluxo.com`; builders/normalização e HTTP das seis versões. Confirmação operacional apex/www na hospedagem permanece externa, sem mudar o código aprovado neste encerramento. |
+| Hreflang | Alternates autorreferentes/recíprocos apenas para equivalentes completos, pt-BR/en e x-default coerente; sem header Link conflitante. | **Concluído localmente** | `getRouteLanguages`, x-default na versão PT correspondente; `alternateLinks:false` em `i18n/routing.ts`. HTML/XML e testes existentes de metadata/idiomas. |
+| Sitemap | Somente seis URLs canônicas publicadas; sem fragmentos, legados, API, futuros ou datas artificiais; equivalentes de idioma. | **Concluído localmente** | `app/sitemap.ts` → builder; seis entradas no build de produção, sitemap vazio em preview. [HTTP final](evidence/seo-release-readiness/http-chunks.txt) e [preview](evidence/seo-release-readiness/preview-http.json). |
+| Robots.txt / indexabilidade | Páginas públicas rastreáveis; robots com sitemap absoluto, sem bloqueio que impeça ler noindex; preview não indexável. | **Concluído localmente** | `app/robots.ts`, regras genéricas preservadas; exclusões técnicas `/api/` e `/prototype/`; noindex HTML/header e ausência de sitemap em preview. Proteção/acesso efetivo na hospedagem e política específica de bots são dependências externas, descritas abaixo. |
+| Open Graph / Twitter | Campos completos por página/idioma, URL e imagem oficial acessível; sem perda por merge do layout. | **Concluído localmente** | `/og`, PNG 1200×630 com ativo oficial, alt e `summary_large_image`; locale pt_BR/en_US. HTTP e [imagem social já registrada](evidence/seo-integration/og.png). |
+| JSON-LD | Grafo factual e sem duplicação conflitante; IDs estáveis, idiomas e relações corretos; serviços apenas em URLs/âncoras reais. | **Concluído localmente** | Uma Organization/WebSite e página por documento; Cases CollectionPage; Serviços OfferCatalog + seis Service relacionados à Organization. Sem endereço, Person, Review/ratings ou BreadcrumbList sem correspondência visual. Testes e HTML final; validadores hospedados permanecem externos. |
+| SEO local e nacional | Campinas/SP como base e Brasil como atendimento, com coerência entre conteúdo e entidade, sem páginas geográficas/endereço/atuação internacional inventados. | **Concluído localmente** | Conteúdo aprovado, footer PT/EN e `siteConfig`/`areaServed:BR`; dois eixos comerciais e seis grupos integrados. GBP não é requisito técnico desta implementação e não foi criado. |
+| Internacionalização | PT na raiz e EN em `/en`; traduções aprovadas, lang e rotas equivalentes corretos; seletor preserva âncoras conhecidas e descarta dados privados da URL. | **Concluído localmente** | next-intl e registro único; seis URLs e 404 localizado; detecção por idioma/cookie desativada. [Fluxos integrados](evidence/seo-release-readiness/final-interactions.txt). Capturas originais dos produtos preservadas conforme aprovação. |
+| Redirecionamentos / ausentes | Migrações equivalentes aprovadas, sem loops/cadeias locais; destino válido; URLs sem equivalente retornam 404 real. | **Concluído localmente** | `/services` → `/servicos` e `/quote` → `/#contato`, ambos 308; `/about-us` e rotas não autorizadas 404; `/cases` preservada. HTTP final verifica Location/status e fragmento; navegação redundante `/pt-BR` normalizada conforme contrato. |
+| FAQs e AEO | Respostas úteis e aprovadas no HTML, sem texto exclusivo para crawler; accordion acessível e equivalência PT/EN. | **Concluído localmente** | Quatro FAQs na home + quatorze em Serviços por idioma. Texto SSR e teclado verificados. FAQPage é opcional na Master; sua ausência no grafo comercial é deliberada, não falha de implementação. Nenhuma promessa de resposta/rich result. |
+| Identificação da entidade e GEO | Nome, domínio, categoria, localização, área atendida, logo/perfil aprovado e relações consistentes; distinguir pesquisa de treinamento e validar acesso externo. | **Parcialmente concluído** | **Base local concluída:** Organization de ID estável, conteúdo factual, logo oficial e Instagram aprovado; sem llms.txt/schema artificial. [Registro GEO existente](handoffs/seo-integration.md#dados-estruturados-e-identidade-geo). Decisões específicas sobre treinamento, acesso efetivo dos crawlers e sinais/citações externos não são homologados localmente. |
+| Infraestrutura GA4 | Dez eventos permitidos, deduplicação, lead apenas após sucesso contratual, ausência de PII, consentimento e preview sem coleta. | **Parcialmente concluído** | **Infraestrutura local concluída:** `Analytics.tsx`, `events.ts`, transporte e consentimento; [payload transportado com mocks](evidence/seo-release-readiness/transport.json). Measurement ID/configuração da propriedade e aprovação de ativação pendentes. GA4 permanece desativado. |
+| Preparação para Google Search Console | Site tecnicamente inspecionável, URLs/sitemap/canonical coerentes e procedimento de inspeção/envio/monitoramento definido; validar propriedade e dados reais na conta existente. | **Dependente de validação externa** | **Preparação local concluída:** endpoints e sinais já entregues; GSC existente informado pelo fundador. Não se criou propriedade ou token fictício. Acesso, propriedade correspondente ao host, exportação de baseline, inspeção e submissão de sitemap exigem a conta e publicação autorizada. |
+
+Os requisitos agregados de autoridade/cases da Master §29 continuam com as ressalvas documentais já registradas: o fundador confirmou os indicadores, preservados integralmente; as pendências externas de classificação/autorizações/evidências não foram investigadas nem transformadas em alterações de conteúdo neste encerramento.
+
+### 19.3. Funcionalidades entregues e correções deste encerramento
+
+Estão efetivamente integrados: registro das seis URLs; builders de metadata/descoberta; links/âncoras e migrações; conteúdo aprovado e FAQs no HTML; localização PT/EN; imagem social oficial; grafo da entidade e catálogo de serviços; contato somente nas homes e infraestrutura de eventos/consentimento com coleta inativa. As evidências dos Lotes 01/02 registram a preparação, e as dos Lotes 03/04 comprovam a integração final.
+
+**Não foi identificada falha diretamente relacionada à implementação ativa de SEO, AEO ou GEO que exigisse correção de código.** Nenhum componente, token, conteúdo, métrica, imagem, design, animação, dependência ou configuração de analytics foi alterado nesta etapa. A correção estritamente necessária é documental: atualizar o estado vigente do plano, separando implementação local de validação externa e de aceite geral de produção. Os checklists anteriores de lançamento permanecem históricos, sem marcar pendências como resolvidas.
+
+Arquivos alterados neste encerramento: este plano e `docs/AGENT-HANDOFF.md` (registro obrigatório de passagem de estado). Nenhum documento novo de planejamento foi criado.
+
+### 19.4. Validação reutilizada
+
+Reutilizadas as evidências locais existentes de integração e release: HTML/HTTP/XML das seis rotas; 308/404; sitemap/robots/preview; captura OG; matriz Chrome com um H1, navegação e FAQs; testes de metadata/JSON-LD/i18n e transporte de analytics com interceptações. O Lote 04 registrou 169 testes unitários, 19 de API, 11 grupos de HTTP/chunks e as verificações de navegador/preview. Esses são **resultados anteriores**, não novas execuções neste encerramento.
+
+Como não houve correção de código, não foram repetidos build, testes de aplicação, auditorias, navegação ou medições de performance. A conferência atual limita-se à leitura dos critérios, evidências e pontos ativos do código, preservação dos arquivos e consistência documental (`git diff --check` e links locais dos trechos adicionados). Nenhum servidor de QA foi iniciado.
+
+### 19.5. Configurações e validações externas pendentes
+
+1. **Host canônico e hospedagem:** confirmar apex/www e normalização HTTPS contra o domínio canônico aprovado. A consulta pública do Lote 04 registrou redirecionamento para www; isso é evidência daquele site publicado, não validação do build local. Não foi repetida consulta nem alterado DNS/Vercel.
+2. **Search Console existente:** confirmar acesso/propriedade para o domínio final, exportar baseline com período e recortes declarados e, após publicação autorizada, inspecionar as seis URLs e enviar o sitemap. Não presumir indexação ou transportar resultados do site antigo como resultados da nova versão.
+3. **GA4:** fornecer Measurement ID e revisar a propriedade/stream, consentimento e configuração de eventos automáticos/manuais. Manter `NEXT_PUBLIC_GA4_MEASUREMENT_ID`, `NEXT_PUBLIC_ANALYTICS_PRIVACY_APPROVED` e `NEXT_PUBLIC_GA4_MANUAL_EVENTS_CONFIRMED` sem ativação neste encerramento. A coleta real depende de autorização própria e das pendências anteriormente registradas; mocks não homologam a propriedade Google.
+4. **Rastreamento e GEO:** confirmar acesso efetivo por hospedagem/CDN/WAF e decisões específicas do fundador sobre bots de pesquisa/treinamento. Regras genéricas atuais preservadas; nenhuma política de treinamento foi alterada. Sinais de autoridade e citações reais continuam observações externas, sem garantia.
+5. **Validadores externos:** conferir o JSON-LD e a apresentação social do deployment final nos validadores aplicáveis, sem inventar resultado de ferramenta não executada. GBP/Bing e outras contas citadas como recomendações na Master não foram criadas e não constituem código local faltante neste encerramento.
+
+As pendências preexistentes de produção permanecem registradas no [handoff do Lote 04](handoffs/seo-release-readiness.md). Não foram reavaliadas ou resolvidas aqui; seu estado não impede registrar a conclusão da implementação local de SEO/AEO/GEO, nem é apagado por esse registro.
+
+### 19.6. Checklist de SEO pós-deploy
+
+Aplicável somente após publicação expressamente autorizada; nenhuma ação abaixo foi executada neste encerramento.
+
+- [ ] Confirmar HTTPS/host final, seis respostas 200 autocanônicas e ausência de noindex acidental em produção; preservar a não indexação dos previews.
+- [ ] Conferir HTML efetivamente servido: title, description, um H1, lang, canonical, hreflang recíproco/x-default, OG/Twitter e imagem `/og`.
+- [ ] Conferir sitemap com seis URLs finais, robots e acesso de crawlers; verificar as duas migrações 308, fragmento de contato e 404 reais sem loops/cadeias.
+- [ ] Conferir grafo JSON-LD, entidade, seis Service e correspondência com conteúdo/FAQs visíveis; usar validadores aplicáveis e registrar seus resultados reais.
+- [ ] Na propriedade GSC correspondente, inspecionar URLs, enviar o sitemap autorizado e acompanhar descoberta, canonical selecionada e cobertura/indexação; registrar período/consultas/páginas/país/dispositivo, sem prometer indexação imediata.
+- [ ] Manter GA4 desligado até autorização própria; quando houver ativação autorizada, validar consentimento, dez eventos, ausência de duplicação/PII e lead contratual na propriedade real. Não ativar para cumprir este checklist.
+
+### 19.7. Encerramento
+
+**A implementação local de SEO, AEO e GEO está encerrada no escopo autorizado.** As bases técnicas locais de GEO, GA4 e preparação GSC foram entregues; seus aceites externos permanecem identificados acima. Nenhum desenvolvimento adicional é iniciado ou proposto por este registro. Não houve commit, push, deploy, ativação de GA4 ou alteração externa. O encerramento não representa homologação integral para produção nem elimina pendências anteriores.

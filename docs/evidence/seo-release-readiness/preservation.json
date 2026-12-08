@@ -1,0 +1,886 @@
+{
+  "checks": {
+    "content": [
+      {
+        "file": "content/__tests__/editorial.test.ts",
+        "pass": true
+      },
+      {
+        "file": "content/localization.ts",
+        "pass": true
+      },
+      {
+        "file": "content/localized.ts",
+        "pass": true
+      },
+      {
+        "file": "content/messages/en.json",
+        "pass": true
+      },
+      {
+        "file": "content/messages/pt-BR.json",
+        "pass": true
+      },
+      {
+        "file": "content/page-editorial.ts",
+        "pass": true
+      },
+      {
+        "file": "content/project-interface.ts",
+        "pass": true
+      },
+      {
+        "file": "content/services-page.ts",
+        "pass": true
+      },
+      {
+        "file": "content/__tests__/content.test.ts",
+        "pass": true
+      },
+      {
+        "file": "content/__tests__/home-sections.test.ts",
+        "pass": true
+      },
+      {
+        "file": "content/__tests__/register.mjs",
+        "pass": true
+      },
+      {
+        "file": "content/__tests__/resolve-ts.mjs",
+        "pass": true
+      },
+      {
+        "file": "content/about.ts",
+        "pass": true
+      },
+      {
+        "file": "content/cases-stage01.ts",
+        "pass": true
+      },
+      {
+        "file": "content/company-experiences.ts",
+        "pass": true
+      },
+      {
+        "file": "content/faq.ts",
+        "pass": true
+      },
+      {
+        "file": "content/home-sections.ts",
+        "pass": true
+      },
+      {
+        "file": "content/index.ts",
+        "pass": true
+      },
+      {
+        "file": "content/projects.ts",
+        "pass": true
+      },
+      {
+        "file": "content/selectors.ts",
+        "pass": true
+      },
+      {
+        "file": "content/services.ts",
+        "pass": true
+      },
+      {
+        "file": "content/site.ts",
+        "pass": true
+      },
+      {
+        "file": "content/testimonials.ts",
+        "pass": true
+      },
+      {
+        "file": "content/types.ts",
+        "pass": true
+      }
+    ],
+    "assets": [
+      {
+        "file": "app/favicon.ico",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/01-Simbolo-colorido.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/02-Logo-horizontal-colorida.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/03-Logo-vertical-colorida.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/04-Simbolo-monocromatico-escuro.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/05-Simbolo-monocromatico-branco.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/06-Simbolo-contorno.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/07-Icone-app.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/08-Logotipia-escura.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/09-Logo-horizontal-fundos-escuros.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/10-Logo-vertical-fundos-escuros.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/11-Logotipia-branca.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Kit_Logos_PNG/12-Simbolo-contorno-branco.png",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO_Manual_da_Marca_v1.pdf",
+        "pass": true
+      },
+      {
+        "file": "public/Fluxo-5.png",
+        "pass": true
+      },
+      {
+        "file": "public/Fluxo-logo-site.png",
+        "pass": true
+      },
+      {
+        "file": "public/brand/01-Simbolo-colorido.png",
+        "pass": true
+      },
+      {
+        "file": "public/brand/02-Logo-horizontal-colorida.png",
+        "pass": true
+      },
+      {
+        "file": "public/brand/09-Logo-horizontal-fundos-escuros.png",
+        "pass": true
+      },
+      {
+        "file": "public/cases/korus-dashboard.webp",
+        "pass": true
+      },
+      {
+        "file": "public/cases/une-dashboard.webp",
+        "pass": true
+      },
+      {
+        "file": "public/claudio.jpg",
+        "pass": true
+      },
+      {
+        "file": "public/companies/README.md",
+        "pass": true
+      },
+      {
+        "file": "public/companies/alfa-tabelas/logo.png",
+        "pass": true
+      },
+      {
+        "file": "public/companies/korus/logo.svg",
+        "pass": true
+      },
+      {
+        "file": "public/companies/une/Logo.jpg",
+        "pass": true
+      },
+      {
+        "file": "public/companies/zions-vision/logo.webp",
+        "pass": true
+      },
+      {
+        "file": "public/data/geography/README.md",
+        "pass": true
+      },
+      {
+        "file": "public/data/geography/countries-110m.json",
+        "pass": true
+      },
+      {
+        "file": "public/empresa.png",
+        "pass": true
+      },
+      {
+        "file": "public/file.svg",
+        "pass": true
+      },
+      {
+        "file": "public/fonts/OFL.txt",
+        "pass": true
+      },
+      {
+        "file": "public/fonts/inter-latin.woff2",
+        "pass": true
+      },
+      {
+        "file": "public/globe.svg",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-01.jpeg",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-01.webp",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-02.png",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-02.webp",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-03.jpeg",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-03.webp",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-04.jpeg",
+        "pass": true
+      },
+      {
+        "file": "public/home/cta-converse-especialista/fragmento-04.webp",
+        "pass": true
+      },
+      {
+        "file": "public/home/testimonial/matheus-silva.png",
+        "pass": true
+      },
+      {
+        "file": "public/ideia.png",
+        "pass": true
+      },
+      {
+        "file": "public/letra-a.png",
+        "pass": true
+      },
+      {
+        "file": "public/next.svg",
+        "pass": true
+      },
+      {
+        "file": "public/og.png",
+        "pass": true
+      },
+      {
+        "file": "public/vercel.svg",
+        "pass": true
+      },
+      {
+        "file": "public/window.svg",
+        "pass": true
+      }
+    ],
+    "previousEvidence": [
+      {
+        "file": "docs/evidence/seo-content/build.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/bundle-tests.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/contact-api.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/content-before.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/final-git-status.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/initial-snapshot.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/lint.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preservation.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-browser.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-browser.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-http.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-server.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-services-1440-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-services-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-services-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-services-390-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-services-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/preview-services-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/production-browser.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/production-http.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/production-server.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/published-browser.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/published-cases-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/published-cases-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/published-home-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/published-home-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/published-services-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/published-services-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/typecheck.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-content/unit-tests.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-404-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-cases-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-cases-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-cases-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-cases-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-genesis-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-genesis-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-home-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-home-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-home-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-home-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-services-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-services-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-services-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/after-services-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/baseline-lint.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/baseline-tests.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/before-cases-1440.png",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/before-cases-390.png",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/before-home-1440.png",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/before-home-390.png",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/browser-results.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/browser-tests.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-404-browser.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-build.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-contact-api.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-git-status.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-http-tests.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-lint.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-server.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-typecheck.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/final-unit-tests.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/seo002-build-webpack.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/seo002-build.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/seo002-contact-api.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/seo002-lint.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/seo002-tests.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-foundation/seo002-typecheck.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/analytics-gates.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/browser-dev-interactions.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/browser-interactions.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/browser.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/browser.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/build-initial.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/build.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/bundle.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/contact-api.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/content-before.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-cases-1440-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-cases-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-cases-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-cases-390-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-cases-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-cases-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-home-1440-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-home-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-home-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-home-390-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-home-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-home-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-services-1440-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-services-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-services-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-services-390-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-services-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/en-services-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/external-host-readonly.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/facts-preservation.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/final-git-status.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/http.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/initial-snapshot.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/lint.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/motion-preservation.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/og.png",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/preservation.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/preview-http.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/preview-server.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-cases-1440-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-cases-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-cases-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-cases-390-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-cases-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-cases-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-home-1440-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-home-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-home-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-home-390-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-home-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-home-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-services-1440-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-services-1440.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-services-320.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-services-390-fold.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-services-390.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/pt-BR-services-768.jpg",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/seo-pages.json",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/server-initial.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/server.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/typecheck.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/unit-tests-initial.txt",
+        "pass": true
+      },
+      {
+        "file": "docs/evidence/seo-integration/unit-tests.txt",
+        "pass": true
+      }
+    ],
+    "dependencies": [
+      {
+        "file": "package-lock.json",
+        "pass": true
+      },
+      {
+        "file": "package.json",
+        "pass": true
+      }
+    ],
+    "approvedDocuments": [
+      {
+        "file": "docs/FLUXO-CONTENT-APPROVAL.md",
+        "pass": true
+      },
+      {
+        "file": "docs/handoffs/seo-content.md",
+        "pass": true
+      },
+      {
+        "file": "docs/handoffs/seo-foundation.md",
+        "pass": true
+      },
+      {
+        "file": "docs/handoffs/seo-integration.md",
+        "pass": true
+      },
+      {
+        "file": "docs/FLUXO-SEO-AEO-GEO-MASTER-STRATEGY.md",
+        "pass": true
+      }
+    ],
+    "motionCore": [
+      {
+        "file": "components/motion/mineral-motion.ts",
+        "pass": true
+      },
+      {
+        "file": "components/motion/particle-engine.ts",
+        "pass": true
+      },
+      {
+        "file": "components/motion/systema-assembly.ts",
+        "pass": true
+      },
+      {
+        "file": "styles/design-tokens.css",
+        "pass": true
+      },
+      {
+        "file": "styles/systema-genesis.css",
+        "pass": true
+      }
+    ]
+  },
+  "missingInitialPaths": [],
+  "missingFiles": [],
+  "headUnchanged": true,
+  "branchUnchanged": true,
+  "indexEmpty": true,
+  "pass": true
+}

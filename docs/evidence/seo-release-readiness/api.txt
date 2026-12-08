@@ -1,0 +1,35 @@
+▶ POST /api/contact — Fluxo de aceitação e contratos
+  ✔ aceita solicitação válida completa, normaliza campos e usa replyTo com e-mail do visitante (29.194414ms)
+  ✔ aceita solicitação mínima apenas com campos obrigatórios (name, email, message) (3.969826ms)
+✔ POST /api/contact — Fluxo de aceitação e contratos (34.077092ms)
+▶ POST /api/contact — Validação de entrada, limites e tipos
+  ✔ rejeita campos obrigatórios ausentes ou compostos apenas por espaços (1.146315ms)
+  ✔ rejeita endereços de e-mail inválidos (4.311165ms)
+  ✔ rejeita mensagem acima do limite máximo permitido (0.445372ms)
+  ✔ rejeita dados com tipos incorretos, arrays e campos desconhecidos (0.684772ms)
+  ✔ rejeita JSON malformado, corpo vazio e Content-Type incorreto (0.653143ms)
+  ✔ rejeita payload excessivo tanto por Content-Length quanto por stream acima do limite (1.156768ms)
+✔ POST /api/contact — Validação de entrada, limites e tipos (8.854451ms)
+▶ POST /api/contact — Segurança, antispam, encoding e cabeçalhos
+  ✔ bloqueia honeypot preenchido sem acionar o Resend e sem simular sucesso (0.377642ms)
+  ✔ aplica rate limiting em memória por IP e retorna 429 com cabeçalho Retry-After (0.793975ms)
+  ✔ rejeita submissões cross-site com Origin não autorizado (0.239693ms)
+  ✔ preserva caracteres especiais no texto e escapa HTML potencialmente malicioso (0.478051ms)
+  ✔ bloqueia tentativas de injeção de cabeçalhos (CRLF / NUL / separadores de linha) (0.786911ms)
+✔ POST /api/contact — Segurança, antispam, encoding e cabeçalhos (2.876494ms)
+▶ POST /api/contact — Falhas de configuração, falhas do Resend e proibição de sucesso simulado
+  ✔ falha de forma controlada (503) quando variáveis obrigatórias estão ausentes ou inválidas (1.052265ms)
+  ✔ retorna 502 quando o Resend devolve erro de API, sem vazar detalhes internos (0.42207ms)
+  ✔ retorna 502 e NUNCA simula sucesso se o provedor lançar exceção ou não devolver ID (0.66644ms)
+  ✔ rejeita métodos HTTP não suportados com 405 e Allow: POST (0.341377ms)
+✔ POST /api/contact — Falhas de configuração, falhas do Resend e proibição de sucesso simulado (2.647807ms)
+✔ upstream diagnostic names cannot leak provider text or personal data to application logs (1.071561ms)
+✔ upstream arbitrary alphanumeric tokens are not accepted as diagnostic codes (0.359141ms)
+ℹ tests 19
+ℹ suites 4
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 272.799724

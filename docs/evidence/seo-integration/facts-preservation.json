@@ -1,0 +1,118 @@
+{
+  "result": "PASS",
+  "founderConfirmation": "Lote 03: reliability and preservation expressly confirmed; no independent verification inferred",
+  "groups": [
+    "caseStudies",
+    "impactMetrics",
+    "companyExperiences",
+    "projects"
+  ],
+  "caseKpis": [
+    {
+      "caseId": "alfa-tabelas",
+      "id": "alfa-time",
+      "value": 80,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "alfa-tabelas",
+      "id": "alfa-productivity",
+      "value": 5,
+      "prefix": "",
+      "suffix": "x"
+    },
+    {
+      "caseId": "alfa-tabelas",
+      "id": "alfa-monthly",
+      "value": 120,
+      "prefix": "",
+      "suffix": "h"
+    },
+    {
+      "caseId": "alfa-tabelas",
+      "id": "alfa-annual",
+      "value": 1440,
+      "prefix": "",
+      "suffix": "h"
+    },
+    {
+      "caseId": "korus",
+      "id": "case-time",
+      "value": 60,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "korus",
+      "id": "case-stock",
+      "value": 40,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "korus",
+      "id": "case-productivity",
+      "value": 35,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "korus",
+      "id": "case-service",
+      "value": 50,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "une",
+      "id": "une-access",
+      "value": 60,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "une",
+      "id": "une-admin",
+      "value": 50,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "une",
+      "id": "une-sales",
+      "value": 20,
+      "prefix": "",
+      "suffix": "%"
+    },
+    {
+      "caseId": "une",
+      "id": "une-checks",
+      "value": 80,
+      "prefix": "",
+      "suffix": "%"
+    }
+  ],
+  "homeMetrics": [
+    {
+      "id": "queries",
+      "value": 2000000,
+      "prefix": "+",
+      "unit": "consultas"
+    },
+    {
+      "id": "active-users",
+      "value": 1997,
+      "prefix": "+",
+      "unit": "usuários"
+    },
+    {
+      "id": "improvements",
+      "value": 120,
+      "prefix": "+",
+      "unit": "melhorias"
+    }
+  ],
+  "independentVerification": false,
+  "externalClassificationsAndPermissions": "pending where unconfirmed"
+}

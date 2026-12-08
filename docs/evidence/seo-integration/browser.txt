@@ -1,0 +1,9 @@
+Responsive 320: six routes PASS
+Responsive 390: six routes PASS
+Responsive 768: six routes PASS
+Responsive 1440: six routes PASS
+Navigation, locale equivalence, anchors, FAQ keyboard and service preselection PASS
+PT/EN form validation, provider contract, errors, deduplication and lead events with mocks PASS
+English Genesis completion and live reduced-motion toggle PASS
+No-JS content and POST method prevent native form data in URLs PASS
+{"scenarios":24,"errors":[],"externalRequests":0,"result":"PASS"}

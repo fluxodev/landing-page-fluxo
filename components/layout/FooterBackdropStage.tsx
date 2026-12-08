@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ComponentType } from "react";
+import {useMotionActivity} from "@/components/motion/useMotionActivity";
 import type { GlassFoldProps } from "@/components/ui/glass-fold";
 
 /**
@@ -11,11 +12,12 @@ import type { GlassFoldProps } from "@/components/ui/glass-fold";
  */
 export default function FooterBackdropStage() {
   const stageRef = useRef<HTMLDivElement>(null);
+  const {reduced}=useMotionActivity(stageRef);
   const [Renderer, setRenderer] = useState<ComponentType<GlassFoldProps> | null>(null);
 
   useEffect(() => {
     const stage = stageRef.current;
-    if (!stage) return;
+    if (!stage || reduced) return;
 
     let cancelled = false;
     const loadShader = () => {
@@ -45,7 +47,7 @@ export default function FooterBackdropStage() {
       cancelled = true;
       observer.disconnect();
     };
-  }, []);
+  }, [reduced]);
 
   return (
     <div ref={stageRef} className="mineral-footer__backdrop" aria-hidden="true">
@@ -120,7 +122,7 @@ export default function FooterBackdropStage() {
         </svg>
       </div>
 
-      {Renderer && (
+      {Renderer && !reduced && (
         <Renderer
           color1="var(--fluxo-deep)"
           color2="var(--fluxo-obsidian)"

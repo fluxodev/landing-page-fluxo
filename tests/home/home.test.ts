@@ -19,9 +19,9 @@ for (const [name, status, payload] of [
   ["rate limit",429,{ok:false,code:"RATE_LIMITED",message:"Aguarde antes de tentar novamente."}],
   ["provider failure",502,{ok:false,code:"UPSTREAM_EMAIL_ERROR",message:"Não foi possível enviar."}],
 ] as const) test(name, async () => assert.equal((await submitContact(input,mock(status,payload))).state,"error"));
-test("422 preserves field descriptions", async () => {
+test("422 preserves field association without forwarding arbitrary server text", async () => {
   const result = await submitContact(input,mock(422,{ok:false,code:"VALIDATION_ERROR",message:"Revise os campos.",fieldErrors:{email:"Confira o e-mail."}}));
-  assert.equal(result.state,"error"); if(result.state==="error") assert.equal(result.fieldErrors?.email,"Confira o e-mail.");
+  assert.equal(result.state,"error"); if(result.state==="error") assert.equal(result.fieldErrors?.email,"Verifique os campos destacados e tente novamente.");
 });
 test("network failure is not success", async () => assert.equal((await submitContact(input,(async()=>{throw new Error("offline")}) as typeof fetch)).state,"error"));
 test("invalid JSON is not success", async () => assert.equal((await submitContact(input,(async()=>new Response("not json")) as typeof fetch)).state,"error"));

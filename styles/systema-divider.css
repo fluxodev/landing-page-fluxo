@@ -56,17 +56,21 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: view()) {
+  @supports (view-timeline-name: --systema-divider) {
+    .systema-divider--animated {
+      view-timeline-name: --systema-divider;
+    }
+
     .systema-divider--animated .systema-divider__facet {
       animation: systema-divider-plane linear both;
-      animation-timeline: view();
+      animation-timeline: --systema-divider;
       animation-range: entry 0% entry 68%;
     }
 
     .systema-divider--animated .systema-divider__gleam {
       stroke-dasharray: 0.24 1;
       animation: systema-divider-gleam ease-out both;
-      animation-timeline: view();
+      animation-timeline: --systema-divider;
       animation-range: entry 5% entry 82%;
     }
   }

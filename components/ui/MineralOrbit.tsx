@@ -11,7 +11,7 @@ import { useAnchoredPanel } from "./useAnchoredPanel";
 export interface MineralOrbitItem { id: string; name: string; visual: ReactNode; information: ReactNode; surface?: "light" | "dark" | "blue" | "black" }
 export interface MineralOrbitProps {
   id: string; label: string; items: readonly MineralOrbitItem[]; hub: ReactNode; heading?: ReactNode;
-  labels: { close: string };
+  labels: { close: string; carouselRole?: string };
   reduceMotion?: boolean;
 }
 
@@ -75,7 +75,7 @@ export default function MineralOrbit({ id, label, items, hub, heading, labels, r
   }
   if (!items.length) return null;
   const initialPositions = placeWheelItems(0, items.length, (itemIndex) => itemIndex === 0 ? 1 : 0);
-  return <div ref={root} className="mineral-orbit" role="region" tabIndex={0} aria-label={label} aria-roledescription="carrossel" data-running={running} data-moving={moving} data-reduced={activity.reduced}
+  return <div ref={root} className="mineral-orbit" role="region" tabIndex={0} aria-label={label} aria-roledescription={labels.carouselRole ?? "carrossel"} data-running={running} data-moving={moving} data-reduced={activity.reduced}
     style={{"--orbit-active-scale": wheel.activeScale} as CSSProperties}
     onPointerDown={(event) => { if (event.pointerType !== "mouse") setTouching(true); }}
     onPointerUp={() => setTouching(false)}

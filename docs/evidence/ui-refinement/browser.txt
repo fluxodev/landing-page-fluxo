@@ -1,0 +1,39 @@
+(node:116324) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/augusto/landing-page-fluxo/content/selectors.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/augusto/landing-page-fluxo/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS / 320
+PASS /servicos 320
+PASS /cases 320
+PASS /en 320
+PASS /en/services 320
+PASS /en/cases 320
+PASS / 390
+PASS /servicos 390
+PASS /cases 390
+PASS /en 390
+PASS /en/services 390
+PASS /en/cases 390
+PASS / 768
+PASS /servicos 768
+PASS /cases 768
+PASS /en 768
+PASS /en/services 768
+PASS /en/cases 768
+PASS / 1440
+PASS /servicos 1440
+PASS /cases 1440
+PASS /en 1440
+PASS /en/services 1440
+PASS /en/cases 1440
+file:///home/augusto/landing-page-fluxo/tests/ui/refinement.mjs:77
+    assert.equal((await c.cookies()).filter(x=>x.name==='fluxo_privacy'&&decodeURIComponent(x.value).includes('"v":2')).length,0);
+                                                                         ^
+
+URIError: URI malformed
+    at decodeURIComponent (<anonymous>)
+    at file:///home/augusto/landing-page-fluxo/tests/ui/refinement.mjs:77:74
+    at Array.filter (<anonymous>)
+    at file:///home/augusto/landing-page-fluxo/tests/ui/refinement.mjs:77:38
+
+Node.js v25.0.0

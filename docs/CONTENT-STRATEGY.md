@@ -1,3 +1,11 @@
+# Aplicação vigente — decisões supervenientes do Lote 03 — 04/12/2026
+
+Os textos comerciais PT/EN, composição de Serviços, seis cards, FAQs 4/14, slugs e migrações foram aprovados e integrados localmente, conforme [registro editorial](FLUXO-CONTENT-APPROVAL.md) e [relatório de integração](handoffs/seo-integration.md). Hero usa a descrição exata do Lote 03, preservando H1/CTA PT. A identidade continua software house independente em Campinas, dois eixos de igual importância e atendimento nacional.
+
+Métricas e narrativas públicas dos cases permanecem intactas; confiabilidade confirmada expressamente pelo fundador, sem verificação independente inventada. Classificações, autorizações externas e condições contratuais não confirmadas continuam pendentes. Não executar páginas Sobre/Contato/serviço/case individual ou blog citadas em propostas históricas abaixo. A Master Strategy foi preservada; decisões posteriores e registro único de aprovação prevalecem.
+
+## Propostas e contexto históricos
+
 # FLUXO 2.0 — Estratégia e Arquitetura de Conteúdo Institucional (`CONTENT-STRATEGY.md`)
 
 > **Classificação documental**: Diretriz verbal consolidada (`FLX-005`).

@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
+import { getLocalizedTestimonials, getTestimonialCopy } from "../../content/localized";
 import {
   testimonials,
   getTestimonials,
@@ -15,7 +16,7 @@ import {
   wrapTestimonialIndex,
 } from "../../components/home/testimonial-carousel-state";
 
-test("initial preview has 3 structured testimonials starting with Matheus on 1000x1500 portrait", () => {
+test("preview preserves 3 structured testimonials and Matheus's original 1000x1500 portrait", () => {
   const previewItems = getTestimonials("preview");
   assert.equal(previewItems.length, 3);
 
@@ -40,8 +41,26 @@ test("initial preview has 3 structured testimonials starting with Matheus on 100
   }
 });
 
-test("mock and placeholder testimonials never leak into published stage", () => {
-  assert.deepEqual(getTestimonials("published"), []);
+test("only the two founder-approved testimonials publish, with the partner kept anonymous", () => {
+  const published = getTestimonials("published");
+  assert.deepEqual(published.map(item => item.id), ["matheus-silva", "amigo-parceiro-placeholder"]);
+  assert.equal(published[0].role, "Fundador da FLUXO");
+  assert.equal(published[0].photo?.alt, "Matheus Pereira da Silva, fundador da FLUXO");
+  assert.equal(published[1].author, "Parceiro convidado");
+  assert.equal(published[1].role, "Empresa no ramo imobiliário");
+  assert.equal(published[1].photo, undefined);
+  for (const item of published) {
+    assert.equal(item.isPlaceholder, false);
+    assert.equal(item.status, "approved");
+    assert.equal(item.authorization.state, "authorized");
+    if (item.authorization.state === "authorized") assert.match(item.authorization.evidence, /fundador.*07\/12\/2026/);
+  }
+  assert.equal(testimonials[2].isPlaceholder, true);
+  assert.equal(testimonials[2].status, "proposed");
+  assert.equal(testimonials[2].authorization.state, "pending");
+});
+
+test("placeholder, proposed, pending and undocumented testimonials never leak into published stage", () => {
 
   const approvedReal: TestimonialItem = {
     id: "real-client",
@@ -70,10 +89,36 @@ test("mock and placeholder testimonials never leak into published stage", () => 
     getTestimonials("published", [{ ...approvedReal, authorization: { state: "pending" } }]),
     [],
   );
+  assert.deepEqual(getTestimonials("published", [{ ...approvedReal, status: "proposed" }]), []);
+  assert.deepEqual(getTestimonials("published", [{ ...approvedReal, authorization: {state: "authorized", evidence: " "} }]), []);
   assert.deepEqual(
     getTestimonials("preview", [{ ...approvedReal, authorization: { state: "denied" } }]),
     [],
   );
+});
+
+test("PT/EN share approved identities, photos and publication gates with translated copy and controls", () => {
+  const pt = getLocalizedTestimonials("pt-BR");
+  const en = getLocalizedTestimonials("en");
+  assert.deepEqual(en.map(item => item.id), pt.map(item => item.id));
+  assert.equal(en.length, 2);
+  assert.equal(en[0].author, "Matheus Pereira da Silva");
+  assert.equal(en[0].role, "Founder of FLUXO");
+  assert.equal(en[0].photo?.src, pt[0].photo?.src);
+  assert.equal(en[0].photo?.alt, "Matheus Pereira da Silva, founder of FLUXO");
+  assert.equal(en[1].author, "Guest partner");
+  assert.equal(en[1].role, "Real estate company");
+  assert.deepEqual(en.map(item => item.authorization), pt.map(item => item.authorization));
+  assert.deepEqual(en.map(item => [item.fragment, item.glowTone]), pt.map(item => [item.fragment, item.glowTone]));
+  for (let index = 0; index < pt.length; index++) assert.notEqual(en[index].quote, pt[index].quote);
+  assert.match(en[0].quote, /same side of the table/);
+  assert.match(en[1].quote, /technical delivery/);
+  assert.doesNotMatch(JSON.stringify(en), /Luiza|Alfa Tabelas|Cliente parceiro/);
+  assert.equal(getTestimonialCopy("pt-BR").controls.next, "Próximo depoimento");
+  assert.equal(getTestimonialCopy("en").controls.next, "Next testimonial");
+  assert.equal(getTestimonialCopy("en").controls.carouselRole, "carousel");
+  assert.equal(getTestimonialCopy("en").controls.current, "Testimonial");
+  assert.equal(getTestimonialCopy("en").controls.of, "of");
 });
 
 test("carousel pose resolver scales cleanly from 1 to N testimonials", () => {

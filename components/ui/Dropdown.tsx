@@ -15,6 +15,7 @@ export interface DropdownProps {
   options: readonly DropdownOption[];
   placeholder: string;
   defaultValue?: string;
+  value?: string;
   disabled?: boolean;
   "aria-invalid"?: AriaAttributes["aria-invalid"];
   "aria-describedby"?: string;
@@ -22,8 +23,9 @@ export interface DropdownProps {
 }
 
 /** Form compatible listbox with a fully styled Mineral Glass popup. */
-export default function Dropdown({ id, name, options, placeholder, defaultValue = "", disabled, onValueChange, ...aria }: DropdownProps) {
-  const [value, setValue] = useState(defaultValue);
+export default function Dropdown({ id, name, options, placeholder, defaultValue = "", value: controlledValue, disabled, onValueChange, ...aria }: DropdownProps) {
+  const [localValue, setValue] = useState(defaultValue);
+  const value = controlledValue ?? localValue;
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const [placement, setPlacement] = useState<"up" | "down">("down");

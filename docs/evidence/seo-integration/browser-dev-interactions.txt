@@ -1,0 +1,36 @@
+Navigation, locale equivalence, anchors, FAQ keyboard and service preselection PASS
+PT/EN form validation, provider contract, errors, deduplication and lead events with mocks PASS
+English Genesis completion and live reduced-motion toggle PASS
+Native fallback {
+  html: '<p>Enable JavaScript to send this form, or contact us on WhatsApp.<!-- --> <a href="https://wa.me/5519920036598">Contact us on WhatsApp</a></p>',
+  display: 'block',
+  visibility: 'visible',
+  rect: {
+    x: 45,
+    y: 12000.75,
+    width: 300,
+    height: 72,
+    top: 12000.75,
+    right: 345,
+    bottom: 12072.75,
+    left: 45
+  }
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(await nativePage.getByText("Enable JavaScript to send this form, or contact us on WhatsApp.").isVisible())
+
+    at file:///home/augusto/landing-page-fluxo/tests/integration/browser.mjs:105:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v25.0.0

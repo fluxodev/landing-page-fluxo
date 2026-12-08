@@ -1,0 +1,15 @@
+✔ service copy is visible only in development preview and remains noindex (104.28726ms)
+✔ approved homepage copy stays unchanged, with no preview bypass through query parameters (28.136046ms)
+✔ English and additional commercial routes stay blocked in preview and production (58.39681ms)
+✔ PT home and cases stay 200/indexable; services draft is noindex and no forms outside home (33.256703ms)
+✔ unpublished English pages, removed placeholders and forbidden commercial routes return 404 without redirects (64.214718ms)
+✔ URL locale ignores browser language and locale cookies, redundant PT prefix normalizes without a chain (17.267939ms)
+✔ technical endpoints, assets and search discovery preserve existing contracts (20.419226ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 458.22345

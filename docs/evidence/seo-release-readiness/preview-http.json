@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "route": "/",
+      "status": 200,
+      "header": "noindex, nofollow",
+      "state": "PASS"
+    },
+    {
+      "route": "/en/services",
+      "status": 200,
+      "header": "noindex, nofollow",
+      "state": "PASS"
+    },
+    {
+      "route": "/en/unknown",
+      "status": 404,
+      "header": "noindex, nofollow",
+      "state": "PASS"
+    },
+    {
+      "route": "/robots.txt",
+      "state": "PASS",
+      "body": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /prototype/\n\n"
+    },
+    {
+      "route": "/sitemap.xml",
+      "state": "PASS",
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n</urlset>\n"
+    },
+    {
+      "route": "/",
+      "notice": "draft explicitly blocked; eight sections; local review",
+      "state": "PASS"
+    },
+    {
+      "route": "/en",
+      "notice": "draft explicitly blocked; eight sections; local review",
+      "state": "PASS"
+    }
+  ],
+  "collection": "disabled",
+  "mode": "development preview; not an authenticated hosting preview deployment"
+}

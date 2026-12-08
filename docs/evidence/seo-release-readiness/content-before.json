@@ -1,0 +1,2423 @@
+{
+  "site": {
+    "appliedExperience": {
+      "id": "applied-experience",
+      "status": "conditional",
+      "pendingDecision": "Nenhum projeto está autorizado para publicação. Definir quais projetos podem ser exibidos e com quais informações.",
+      "title": "Experiência aplicada",
+      "items": []
+    },
+    "businessProblems": {
+      "id": "business-problems",
+      "status": "proposed",
+      "title": "Sinais de que a operação cresceu além das ferramentas atuais.",
+      "intro": "Muitas empresas convivem diariamente com retrabalho silencioso porque seus processos evoluíram mais rápido do que os sistemas que os sustentam.",
+      "items": [
+        {
+          "id": "fragmented-operation",
+          "status": "proposed",
+          "title": "Operação fragmentada em planilhas e mensagens",
+          "text": "Informações críticas espalhadas entre arquivos paralelos, e-mails e conversas dificultam saber o estado real de pedidos, prazos e aprovações."
+        },
+        {
+          "id": "disconnected-systems",
+          "status": "proposed",
+          "title": "Sistemas que não conversam entre si",
+          "text": "A equipe precisa digitar os mesmos dados em mais de uma plataforma, aumentando erros manuais e atrasando entregas."
+        },
+        {
+          "id": "off-the-shelf-limits",
+          "status": "proposed",
+          "title": "Limites de softwares de prateleira",
+          "text": "Ferramentas prontas atendem o básico, mas travam regras comerciais específicas, cálculos próprios ou fluxos particulares da sua empresa."
+        },
+        {
+          "id": "hard-to-maintain-legacy",
+          "status": "proposed",
+          "title": "Sistemas antigos difíceis de manter",
+          "text": "Plataformas internas criadas há anos, que ninguém consegue atualizar com segurança e que impedem o lançamento de melhorias."
+        }
+      ]
+    },
+    "ctas": [
+      {
+        "id": "talk-to-fluxo",
+        "label": "Converse com a FLUXO",
+        "target": "contact",
+        "status": "approved"
+      },
+      {
+        "id": "see-services",
+        "label": "Conheça os serviços",
+        "target": "services",
+        "status": "proposed"
+      },
+      {
+        "id": "see-methodology",
+        "label": "Veja como trabalhamos",
+        "target": "methodology",
+        "status": "proposed"
+      },
+      {
+        "id": "direct-email",
+        "label": "Escrever por e-mail",
+        "target": "contact",
+        "status": "conditional",
+        "pendingDecision": "Confirmar o endereço de e-mail comercial definitivo e o domínio remetente no Resend."
+      }
+    ],
+    "differentiators": {
+      "id": "differentiators",
+      "status": "proposed",
+      "title": "Decisões de engenharia pensadas para durar.",
+      "items": [
+        {
+          "id": "technology-serves-problem",
+          "status": "proposed",
+          "title": "Tecnologia subordinada ao problema",
+          "text": "Escolhemos stack, banco de dados e infraestrutura pelo que faz sentido para o contexto e a manutenção do cliente, não por modismo."
+        },
+        {
+          "id": "readable-documented-code",
+          "status": "proposed",
+          "title": "Código legível e documentado",
+          "text": "Arquitetura modular que facilita futuras evoluções e evita dependências obscuras."
+        },
+        {
+          "id": "performance-accessibility-security",
+          "status": "proposed",
+          "title": "Performance, acessibilidade e segurança desde a base",
+          "text": "Atenção a tempo de carregamento, responsividade, boas práticas de autenticação, controle de permissões e proteção de dados conforme a LGPD."
+        },
+        {
+          "id": "direct-communication",
+          "status": "proposed",
+          "title": "Comunicação direta com quem constrói",
+          "text": "Alinhamento transparente sobre escopo, escolhas técnicas, riscos e próximos passos."
+        }
+      ]
+    },
+    "finalCta": {
+      "status": "approved",
+      "title": "Tem um processo para destravar ou um produto para construir?",
+      "text": "Conte o cenário atual da sua empresa. A primeira conversa serve para entender o desafio técnico e avaliar o caminho mais adequado.",
+      "primaryCtaId": "talk-to-fluxo",
+      "secondaryCtaId": "direct-email"
+    },
+    "hero": {
+      "status": "approved",
+      "headline": "Software sob medida. Negócios em evolução.",
+      "description": "Desenvolvemos sistemas personalizados, automações e sites profissionais para transformar processos e acompanhar a evolução do seu negócio.",
+      "ctaId": "talk-to-fluxo"
+    },
+    "methodology": {
+      "id": "methodology",
+      "status": "approved",
+      "title": "Processo claro, do diagnóstico à evolução em uso.",
+      "intro": "Você acompanha as decisões técnicas e valida entregas concretas ao longo do projeto, sem caixas-pretas.",
+      "items": [
+        {
+          "id": "immersion-discovery",
+          "status": "approved",
+          "icon": "Search",
+          "title": "Imersão e descoberta",
+          "text": "Antes de escrever a primeira linha de código, buscamos compreender seu negócio, seus processos e os desafios que precisam ser resolvidos. A tecnologia começa pelo entendimento do problema."
+        },
+        {
+          "id": "strategy-design",
+          "status": "approved",
+          "icon": "PenTool",
+          "title": "Estratégia e design",
+          "text": "Transformamos necessidades em um plano de execução, definindo prioridades, arquitetura, funcionalidades e experiências alinhadas aos objetivos do negócio."
+        },
+        {
+          "id": "development",
+          "status": "approved",
+          "icon": "Code2",
+          "title": "Desenvolvimento",
+          "text": "Construímos soluções com propósito, qualidade de engenharia e transparência, permitindo que você acompanhe a evolução do seu projeto ao longo do desenvolvimento."
+        },
+        {
+          "id": "validation-deployment",
+          "status": "approved",
+          "icon": "Rocket",
+          "title": "Validação e implantação",
+          "text": "Validamos funcionalidades, segurança, desempenho e experiência de uso, preparando a solução para sua implantação e operação."
+        },
+        {
+          "id": "continuous-evolution",
+          "status": "approved",
+          "icon": "TrendingUp",
+          "title": "Evolução contínua",
+          "text": "O lançamento não precisa ser o fim da jornada. Planejamos a evolução da tecnologia para acompanhar novas necessidades, oportunidades e o crescimento do negócio."
+        }
+      ]
+    },
+    "presentation": {
+      "status": "proposed",
+      "title": "Engenharia de software próxima da operação real.",
+      "paragraphs": [
+        "A FLUXO é uma software house dedicada a projetar, construir e evoluir sistemas digitais sob demanda. Atuamos ao lado de empresas que precisam organizar operações complexas, conectar informações dispersas ou tirar novos produtos digitais do papel com base técnica sólida.",
+        "Em vez de adaptar a sua rotina a ferramentas rígidas, desenhamos o software a partir das regras, prioridades e fluxos reais do seu negócio."
+      ]
+    },
+    "signature": {
+      "status": "approved",
+      "text": "Ideias em movimento. Negócios em evolução."
+    },
+    "systemaGenesis": {
+      "status": "approved",
+      "message": "Tudo começa com uma ideia."
+    },
+    "valueProposition": {
+      "id": "value-proposition",
+      "status": "proposed",
+      "title": "O software acompanha o seu processo, não o contrário.",
+      "items": [
+        {
+          "id": "rules-first",
+          "status": "proposed",
+          "title": "Regras do seu negócio em primeiro lugar",
+          "text": "O sistema nasce das regras, prioridades e fluxos reais da operação."
+        },
+        {
+          "id": "connected-information",
+          "status": "proposed",
+          "title": "Informação conectada",
+          "text": "Dados que estavam espalhados passam a conversar entre si, com menos redigitação."
+        },
+        {
+          "id": "built-to-evolve",
+          "status": "proposed",
+          "title": "Preparado para evoluir",
+          "text": "Uma base técnica organizada que recebe novas funcionalidades conforme a empresa amadurece."
+        }
+      ]
+    }
+  },
+  "home-sections": {
+    "acceleration": {
+      "id": "acceleration",
+      "status": "approved",
+      "title": "Software e presença digital.",
+      "intro": "Da operação à presença online, tecnologia para o próximo passo do negócio.",
+      "items": [
+        {
+          "id": "custom-software",
+          "status": "approved",
+          "title": "Software sob medida",
+          "text": "Sistemas personalizados para organizar a operação e transformar controles manuais em fluxos de trabalho.",
+          "category": "engineering"
+        },
+        {
+          "id": "integration-automation",
+          "status": "approved",
+          "title": "Integrações e automação",
+          "text": "Conexão entre ferramentas e automação de processos empresariais, conforme a viabilidade de cada integração.",
+          "category": "engineering"
+        },
+        {
+          "id": "digital-products",
+          "status": "approved",
+          "title": "Aplicativos e produtos digitais",
+          "text": "Aplicativos mobile, plataformas SaaS e MVPs com prioridades definidas para o contexto do produto.",
+          "category": "engineering"
+        },
+        {
+          "id": "systems-modernization",
+          "status": "approved",
+          "title": "Manutenção e evolução",
+          "text": "Melhorias em sistemas existentes, avaliação técnica e apoio em Cloud e DevOps conforme contratação.",
+          "category": "engineering"
+        },
+        {
+          "id": "institutional-sites",
+          "status": "approved",
+          "title": "Sites institucionais",
+          "text": "Criação de sites profissionais para apresentar sua empresa, seus serviços e suas formas de contato.",
+          "category": "digital-presence"
+        },
+        {
+          "id": "landing-pages",
+          "status": "approved",
+          "title": "Landing pages",
+          "text": "Páginas focadas em uma oferta ou campanha, com conteúdo e caminhos de contato definidos para seu objetivo.",
+          "category": "digital-presence"
+        }
+      ]
+    },
+    "contactChannels": [
+      {
+        "id": "whatsapp",
+        "status": "approved",
+        "label": "WhatsApp",
+        "value": "(19) 92003-6598",
+        "href": "https://wa.me/5519920036598",
+        "external": true
+      },
+      {
+        "id": "email",
+        "status": "conditional",
+        "pendingDecision": "Confirmar o endereço de e-mail comercial definitivo antes de exibir na seção de contato.",
+        "label": "E-mail",
+        "value": "",
+        "href": ""
+      }
+    ],
+    "contactCopy": {
+      "title": "Onde quer que você esteja, estamos prontos para ajudar.",
+      "titleLead": "Onde quer que você esteja,",
+      "titleAccent": "estamos prontos para ajudar.",
+      "intro": "Conte sobre seu negócio, seus desafios e o que deseja construir. Vamos encontrar o próximo passo juntos.",
+      "leftTitle": "Vamos conectar ideias?",
+      "leftDescription": "A distância não precisa ser uma barreira para transformar seu negócio. A tecnologia nos conecta e boas conversas nos aproximam.",
+      "formTitle": "Conte sobre seu projeto.",
+      "formDescription": "Queremos conhecer o seu desafio.",
+      "legend": "Dados para contato e descrição do projeto",
+      "fields": {
+        "name": "Nome completo",
+        "company": "Empresa",
+        "email": "E-mail",
+        "phone": "WhatsApp",
+        "service": "Solução de interesse",
+        "message": "Como podemos ajudar?"
+      },
+      "placeholders": {
+        "name": "Seu nome",
+        "company": "Nome da empresa",
+        "email": "Seu melhor e-mail",
+        "phone": "(00) 00000-0000",
+        "service": "Selecione uma solução",
+        "message": "Conte um pouco sobre seu negócio e o que deseja construir."
+      },
+      "noScript": "Ative o JavaScript para enviar o formulário ou fale conosco pelo WhatsApp.",
+      "servicePrompt": "Selecione uma solução",
+      "dataUse": "Utilizaremos seus dados para entrar em contato sobre sua solicitação.",
+      "submit": "Enviar minha mensagem",
+      "sending": "Enviando sua mensagem...",
+      "successMessage": "Recebemos sua mensagem! Em breve, entraremos em contato para conversar sobre seu projeto.",
+      "errorGeneric": "Não conseguimos enviar sua mensagem agora. Tente novamente ou fale conosco pelo WhatsApp.",
+      "errorWhatsappLabel": "Falar pelo WhatsApp"
+    },
+    "conversationWhatsApp": {
+      "phone": "5519920036598",
+      "display": "(19) 92003-6598",
+      "message": "Olá! Quero conversar com um especialista da FLUXO."
+    },
+    "footerSocialChannels": [
+      {
+        "id": "instagram",
+        "status": "approved",
+        "label": "Instagram",
+        "accessibleLabel": "Instagram da FLUXO, @sejafluxo",
+        "href": "https://www.instagram.com/sejafluxo/",
+        "external": true
+      },
+      {
+        "id": "email",
+        "status": "conditional",
+        "pendingDecision": "Confirmar o endereço de e-mail comercial definitivo da FLUXO antes de ativar o ícone no rodapé.",
+        "label": "E-mail",
+        "accessibleLabel": "Enviar um e-mail para a FLUXO",
+        "href": ""
+      }
+    ],
+    "homeCaseIds": [
+      "alfa-tabelas",
+      "une",
+      "korus"
+    ],
+    "homeFaqIds": [
+      "faq-what-fluxo-does",
+      "faq-service-area",
+      "faq-how-to-hire",
+      "faq-how-development-works"
+    ],
+    "homeFooter": {
+      "navigationLabel": "Navegação institucional do rodapé",
+      "socialLabel": "Canais diretos da FLUXO",
+      "legalNavigationLabel": "Links finais do rodapé",
+      "homeLabel": "FLUXO, voltar ao início",
+      "headlineLead": "Ideias em movimento.",
+      "headlineAccent": "Negócios em evolução.",
+      "subtitle": "Software e presença digital com base em Campinas e atendimento a empresas de todo o Brasil.",
+      "links": [
+        {
+          "href": "/#inicio",
+          "label": "Início"
+        },
+        {
+          "href": "/#solucoes",
+          "label": "Soluções"
+        },
+        {
+          "href": "/#cases",
+          "label": "Projetos"
+        },
+        {
+          "href": "/#processo",
+          "label": "Como trabalhamos"
+        },
+        {
+          "href": "/#faq",
+          "label": "FAQ"
+        }
+      ],
+      "contactLabel": "Contato",
+      "statement": {
+        "status": "proposed",
+        "text": "Seu próximo movimento começa aqui."
+      },
+      "copyrightBrand": "FLUXO",
+      "copyrightRights": "Todos os direitos reservados."
+    },
+    "homePartners": [
+      {
+        "id": "korus",
+        "name": "Korus"
+      },
+      {
+        "id": "une",
+        "name": "UNE"
+      },
+      {
+        "id": "zions-vision",
+        "name": "Zions Vision"
+      },
+      {
+        "id": "alfa-tabelas",
+        "name": "Alfa Tabelas"
+      }
+    ],
+    "homeReviews": [],
+    "homeSectionCopy": {
+      "partners": {
+        "status": "approved",
+        "title": "Conexões que geram evolução.",
+        "intro": "Tecnologia aplicada a diferentes negócios e desafios."
+      },
+      "cases": {
+        "title": "Soluções que mudaram de patamar.",
+        "intro": "Contextos diferentes. Tecnologia construída em torno de cada negócio.",
+        "cta": "Explorar mais cases"
+      },
+      "reviews": {
+        "title": "Evolução também se constrói em parceria."
+      },
+      "roadmap": {
+        "title": "Código é só uma parte do trabalho.",
+        "intro": "Construímos com propósito para crescer com robustez."
+      },
+      "faq": {
+        "title": "Perguntas frequentes.",
+        "titleLead": "Perguntas",
+        "titleAccent": "frequentes.",
+        "portraitAlt": "Especialista da FLUXO trabalhando no desenvolvimento de soluções digitais sob medida"
+      },
+      "contact": {
+        "eyebrow": "O PRÓXIMO MOVIMENTO",
+        "title": "Uma conversa de 30 minutos pode destravar a operação do seu negócio.",
+        "text": "Vamos entender o que limita sua operação hoje e explorar o próximo passo, juntos.",
+        "cta": "Converse com um especialista",
+        "ctaHint": "abre o WhatsApp em nova aba"
+      },
+      "carousel": {
+        "previous": "Item anterior",
+        "next": "Próximo item",
+        "position": "Posição no carrossel"
+      },
+      "solutionCta": "Conversar sobre esta solução",
+      "caseFields": [
+        [
+          "context",
+          "Contexto"
+        ],
+        [
+          "challenge",
+          "Desafio"
+        ],
+        [
+          "solution",
+          "Solução construída"
+        ],
+        [
+          "value",
+          "Valor percebido"
+        ]
+      ],
+      "caseCta": "Conversar sobre um desafio parecido",
+      "preview": {
+        "label": "Prévia editorial — conteúdo em revisão",
+        "caseNote": "Empresas apresentadas de forma resumida. Detalhes serão trabalhados posteriormente.",
+        "reviewsNote": "O carrossel está preparado para receber depoimentos com autoria e autorização validadas.",
+        "partnersNote": "Empresas indicadas pelo responsável da FLUXO. Logotipos oficiais serão incorporados quando os arquivos forem fornecidos."
+      }
+    }
+  },
+  "services": {
+    "services": [
+      {
+        "id": "custom-software",
+        "groupLabel": "Software sob medida",
+        "homeItemIds": [
+          "erp"
+        ],
+        "slug": "software-sob-medida",
+        "name": "Desenvolvimento de software sob medida",
+        "status": "approved",
+        "offering": "approved",
+        "summary": "Sistemas personalizados para organizar processos, conectar informações e acompanhar as regras do seu negócio.",
+        "description": [
+          "Desenvolvemos sistemas web a partir da rotina de quem vai utilizá-los. O trabalho começa pelo entendimento dos processos, dos acessos necessários e das ferramentas que já fazem parte da operação.",
+          "Transformar planilhas em um sistema é uma possibilidade quando o controle manual deixa de atender ao negócio. A avaliação também considera integrar ou adaptar ferramentas existentes antes de propor uma construção do zero."
+        ],
+        "problems": [
+          {
+            "id": "cs-problem-spreadsheets",
+            "status": "approved",
+            "text": "Informações divididas entre planilhas, e-mails e conversas."
+          },
+          {
+            "id": "cs-problem-rules",
+            "status": "approved",
+            "text": "Regras, cálculos ou permissões que uma ferramenta pronta não atende bem."
+          }
+        ],
+        "applications": [
+          {
+            "id": "cs-app-b2b-portals",
+            "status": "approved",
+            "text": "Portais B2B e áreas de clientes."
+          },
+          {
+            "id": "cs-app-internal",
+            "status": "approved",
+            "text": "Sistemas web de gestão e operação."
+          },
+          {
+            "id": "cs-app-approvals",
+            "status": "approved",
+            "text": "Fluxos de aprovação e painéis de acompanhamento."
+          },
+          {
+            "id": "cs-app-commercial",
+            "status": "approved",
+            "text": "Controles comerciais com regras específicas."
+          }
+        ],
+        "deliverables": [
+          {
+            "id": "cs-del-discovery",
+            "status": "approved",
+            "text": "Mapeamento de processos e prioridades."
+          },
+          {
+            "id": "cs-del-architecture",
+            "status": "approved",
+            "text": "Planejamento técnico e desenvolvimento conforme escopo."
+          },
+          {
+            "id": "cs-del-ui",
+            "status": "approved",
+            "text": "Interface e validações com as pessoas responsáveis pelo uso."
+          },
+          {
+            "id": "cs-del-docs-support",
+            "status": "pending",
+            "text": "Documentação técnica e acompanhamento pós-implantação.",
+            "pendingDecision": "Definir inclusões, condições de suporte e eventual SLA antes de publicar."
+          }
+        ],
+        "faqIds": [
+          "faq-custom-software-types",
+          "faq-when-custom",
+          "faq-timeline",
+          "faq-budget"
+        ],
+        "cta": {
+          "ctaId": "talk-to-fluxo",
+          "topic": "custom-software"
+        },
+        "audience": "Para empresas com fluxos próprios, informações dispersas ou limitações nas ferramentas atuais.",
+        "homeTitle": "Software sob medida",
+        "homeSummary": "Sistemas personalizados para organizar a operação e transformar controles manuais em fluxos de trabalho.",
+        "axis": "engineering",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "name": "Custom software development",
+            "groupLabel": "Custom software",
+            "summary": "Custom business systems that organize processes, connect information and reflect the way your company works.",
+            "description": [
+              "We develop web-based systems around the daily work of their users. We begin by understanding processes, access requirements and the tools already in use.",
+              "Replacing spreadsheets with a system can be appropriate when manual controls no longer meet business needs. We also assess whether integrating or adapting existing tools makes more sense than building from scratch."
+            ],
+            "audience": "For businesses with specific workflows, fragmented information or limitations in their current tools.",
+            "homeTitle": "Custom software",
+            "homeSummary": "Custom business systems that organize operations and turn manual controls into workflows.",
+            "problems": {
+              "cs-problem-spreadsheets": "Information spread across spreadsheets, email and conversations.",
+              "cs-problem-rules": "Business rules, calculations or permissions that off-the-shelf tools do not handle well."
+            },
+            "applications": {
+              "cs-app-b2b-portals": "B2B portals and customer areas.",
+              "cs-app-internal": "Web-based management and operational systems.",
+              "cs-app-approvals": "Approval workflows and operational dashboards.",
+              "cs-app-commercial": "Business management tools with specific rules."
+            },
+            "deliverables": {
+              "cs-del-discovery": "Process mapping and prioritization.",
+              "cs-del-architecture": "Technical planning and development within the agreed scope.",
+              "cs-del-ui": "Interface design and validation with the people who will use it.",
+              "cs-del-docs-support": "Technical documentation and post-launch support."
+            }
+          }
+        }
+      },
+      {
+        "id": "integration-automation",
+        "groupLabel": "Integrações e automações",
+        "homeItemIds": [
+          "integrations",
+          "ai"
+        ],
+        "slug": "integracoes-e-automacao",
+        "name": "Integração de sistemas e automação de processos empresariais",
+        "status": "approved",
+        "offering": "approved",
+        "summary": "Conectamos ferramentas e automatizamos etapas repetitivas para dar continuidade aos fluxos de informação.",
+        "description": [
+          "Avaliamos como os sistemas atuais podem trocar dados por APIs, webhooks ou rotinas de sincronização. A viabilidade depende dos acessos disponíveis, das permissões e das condições das plataformas envolvidas.",
+          "A automação é desenhada em torno do processo: o que inicia uma tarefa, quais regras precisam ser respeitadas e como acompanhar falhas. O uso de IA é avaliado quando fizer sentido para a necessidade identificada."
+        ],
+        "problems": [
+          {
+            "id": "ia-problem-retyping",
+            "status": "approved",
+            "text": "Digitação repetida da mesma informação em ferramentas diferentes."
+          },
+          {
+            "id": "ia-problem-isolated",
+            "status": "approved",
+            "text": "Dados que precisam ser conferidos e sincronizados manualmente."
+          }
+        ],
+        "applications": [
+          {
+            "id": "ia-app-sync",
+            "status": "approved",
+            "text": "Sincronização de cadastros, pedidos e notificações."
+          },
+          {
+            "id": "ia-app-systems",
+            "status": "approved",
+            "text": "Integração de APIs, ERP, CRM e meios de pagamento."
+          },
+          {
+            "id": "ia-app-ai",
+            "status": "approved",
+            "text": "Automação assistida por IA, quando adequada ao processo e aos dados disponíveis."
+          }
+        ],
+        "deliverables": [
+          {
+            "id": "ia-del-apis",
+            "status": "approved",
+            "text": "Conectores e rotinas definidos após avaliação técnica."
+          },
+          {
+            "id": "ia-del-traceability",
+            "status": "approved",
+            "text": "Tratamento de falhas e acompanhamento dos fluxos conforme o escopo."
+          }
+        ],
+        "faqIds": [
+          "faq-integration-keep-systems",
+          "faq-integrations",
+          "faq-timeline",
+          "faq-budget"
+        ],
+        "cta": {
+          "ctaId": "talk-to-fluxo",
+          "topic": "integration-automation"
+        },
+        "audience": "Para equipes que repetem cadastros, conciliam informações entre sistemas ou dependem de tarefas manuais recorrentes.",
+        "homeTitle": "Integrações e automação",
+        "homeSummary": "Conexão entre ferramentas e automação de processos empresariais, conforme a viabilidade de cada integração.",
+        "axis": "engineering",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "name": "System integration and business process automation",
+            "groupLabel": "Integration and automation",
+            "summary": "We connect tools and automate repetitive steps to keep information flowing between systems.",
+            "description": [
+              "We assess how existing systems can exchange data through APIs, webhooks or synchronization routines. Feasibility depends on available access, permissions and the terms of the platforms involved.",
+              "Automation follows the process: what starts a task, which rules apply and how failures are monitored. AI is considered when it fits the identified need."
+            ],
+            "audience": "For teams repeating data entry, reconciling information across systems or relying on recurring manual tasks.",
+            "homeTitle": "Integration and automation",
+            "homeSummary": "Connections between tools and business process automation, subject to technical feasibility.",
+            "problems": {
+              "ia-problem-retyping": "Repeated data entry across different tools.",
+              "ia-problem-isolated": "Data that must be checked and synchronized manually."
+            },
+            "applications": {
+              "ia-app-sync": "Synchronization of records, orders and notifications.",
+              "ia-app-systems": "Integration of APIs, ERP, CRM and payment platforms.",
+              "ia-app-ai": "AI-assisted automation when appropriate for the process and the available data."
+            },
+            "deliverables": {
+              "ia-del-apis": "Connectors and routines defined after technical assessment.",
+              "ia-del-traceability": "Error handling and workflow monitoring within the agreed scope."
+            }
+          }
+        }
+      },
+      {
+        "id": "digital-products",
+        "groupLabel": "Produtos digitais",
+        "homeItemIds": [
+          "apps",
+          "products"
+        ],
+        "slug": "produtos-digitais",
+        "name": "Desenvolvimento de aplicativos e plataformas digitais",
+        "status": "approved",
+        "offering": "approved",
+        "summary": "Aplicativos mobile, plataformas SaaS e MVPs construídos a partir das prioridades do produto.",
+        "description": [
+          "Apoiamos a definição do escopo e o desenvolvimento de produtos digitais. Aplicativos mobile, plataformas web e serviços SaaS são avaliados conforme o público, os recursos necessários e o contexto de uso.",
+          "Um MVP organiza uma primeira versão em torno das hipóteses mais importantes do produto. Funcionalidades, integrações e etapas de validação são combinadas para o projeto, sem prazo universal de lançamento."
+        ],
+        "problems": [
+          {
+            "id": "dp-problem-scope",
+            "status": "approved",
+            "text": "Ideia de produto que precisa ganhar escopo e prioridades."
+          },
+          {
+            "id": "dp-problem-complexity",
+            "status": "approved",
+            "text": "Muitas funcionalidades antes de validar a necessidade principal."
+          }
+        ],
+        "applications": [
+          {
+            "id": "dp-app-saas",
+            "status": "approved",
+            "text": "Plataformas SaaS e áreas de operação."
+          },
+          {
+            "id": "dp-app-web",
+            "status": "approved",
+            "text": "Aplicações web e plataformas de serviços."
+          },
+          {
+            "id": "dp-app-mobile",
+            "status": "approved",
+            "text": "Aplicativos mobile, com plataformas e distribuição definidas no projeto."
+          },
+          {
+            "id": "dp-app-mvp",
+            "status": "approved",
+            "text": "MVPs para avaliar uma proposta de produto com usuários."
+          }
+        ],
+        "deliverables": [
+          {
+            "id": "dp-del-scope",
+            "status": "approved",
+            "text": "Priorização do escopo e dos fluxos principais."
+          },
+          {
+            "id": "dp-del-app",
+            "status": "approved",
+            "text": "Desenvolvimento e validação da versão contratada."
+          }
+        ],
+        "faqIds": [
+          "faq-digital-products-scope",
+          "faq-timeline",
+          "faq-budget",
+          "faq-intellectual-property"
+        ],
+        "cta": {
+          "ctaId": "talk-to-fluxo",
+          "topic": "digital-products"
+        },
+        "audience": "Para empresas e empreendedores que precisam lançar um produto digital ou evoluir uma plataforma existente.",
+        "homeTitle": "Aplicativos e produtos digitais",
+        "homeSummary": "Aplicativos mobile, plataformas SaaS e MVPs com prioridades definidas para o contexto do produto.",
+        "axis": "engineering",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "name": "Mobile app and digital platform development",
+            "groupLabel": "Digital products",
+            "summary": "Mobile apps, SaaS platforms and MVPs built around product priorities.",
+            "description": [
+              "We support product scoping and development. Mobile apps, web platforms and SaaS services are assessed according to their audience, required features and usage context.",
+              "An MVP focuses an initial version on the product’s most important hypotheses. Features, integrations and validation steps are agreed for each project, with no universal launch timeline."
+            ],
+            "audience": "For businesses and founders launching a digital product or evolving an existing platform.",
+            "homeTitle": "Apps and digital products",
+            "homeSummary": "Mobile apps, SaaS platforms and MVPs with priorities defined for the product context.",
+            "problems": {
+              "dp-problem-scope": "A product idea that needs a defined scope and priorities.",
+              "dp-problem-complexity": "Too many features before validating the core need."
+            },
+            "applications": {
+              "dp-app-saas": "SaaS platforms and operational tools.",
+              "dp-app-web": "Web applications and service platforms.",
+              "dp-app-mobile": "Mobile applications, with platforms and distribution agreed for the project.",
+              "dp-app-mvp": "MVPs to evaluate a product proposition with users."
+            },
+            "deliverables": {
+              "dp-del-scope": "Prioritization of scope and key user flows.",
+              "dp-del-app": "Development and validation of the agreed version."
+            }
+          }
+        }
+      },
+      {
+        "id": "systems-modernization",
+        "groupLabel": "Manutenção e evolução",
+        "homeItemIds": [
+          "modernization"
+        ],
+        "slug": "modernizacao-de-sistemas",
+        "name": "Manutenção e evolução de software",
+        "status": "approved",
+        "offering": "approved",
+        "summary": "Avaliação técnica, melhorias e continuidade de sistemas existentes, de acordo com o contexto da operação.",
+        "description": [
+          "Analisamos o código, a arquitetura e as dependências para planejar correções, atualizações e novas funcionalidades. Auditoria técnica e segurança podem integrar a avaliação, com escopo e acessos definidos.",
+          "Infraestrutura Cloud e DevOps podem apoiar implantação, ambientes e rotinas de entrega. Migrações e intervenções são planejadas considerando riscos e dependências; suporte, disponibilidade e eventuais SLAs dependem de contratação específica."
+        ],
+        "problems": [
+          {
+            "id": "sm-problem-legacy",
+            "status": "approved",
+            "text": "Dificuldade para atualizar ou compreender um sistema existente."
+          },
+          {
+            "id": "sm-problem-risk",
+            "status": "approved",
+            "text": "Mudanças técnicas sem clareza sobre riscos e dependências."
+          }
+        ],
+        "applications": [
+          {
+            "id": "sm-app-legacy",
+            "status": "approved",
+            "text": "Modernização gradual de sistemas legados."
+          },
+          {
+            "id": "sm-app-apis",
+            "status": "approved",
+            "text": "Criação ou revisão de APIs e integrações existentes."
+          },
+          {
+            "id": "sm-app-ui",
+            "status": "approved",
+            "text": "Atualização de interfaces e análise de desempenho."
+          },
+          {
+            "id": "sm-app-audit",
+            "status": "approved",
+            "text": "Auditoria técnica e análise de segurança no escopo acordado."
+          },
+          {
+            "id": "sm-app-cloud",
+            "status": "approved",
+            "text": "Infraestrutura Cloud, ambientes e rotinas DevOps."
+          }
+        ],
+        "deliverables": [
+          {
+            "id": "sm-del-diagnosis",
+            "status": "approved",
+            "text": "Diagnóstico e recomendações priorizadas."
+          },
+          {
+            "id": "sm-del-architecture",
+            "status": "approved",
+            "text": "Plano de mudanças e migração, quando aplicável."
+          },
+          {
+            "id": "sm-del-ux",
+            "status": "approved",
+            "text": "Correções e evoluções previstas na proposta."
+          }
+        ],
+        "faqIds": [
+          "faq-modernization-gradual",
+          "faq-existing-systems",
+          "faq-timeline",
+          "faq-maintenance"
+        ],
+        "cta": {
+          "ctaId": "talk-to-fluxo",
+          "topic": "systems-modernization"
+        },
+        "audience": "Para empresas com um software em uso que precisa de manutenção, atualização ou um plano de evolução.",
+        "homeTitle": "Manutenção e evolução",
+        "homeSummary": "Melhorias em sistemas existentes, avaliação técnica e apoio em Cloud e DevOps conforme contratação.",
+        "axis": "engineering",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "name": "Software maintenance and evolution",
+            "groupLabel": "Maintenance and evolution",
+            "summary": "Technical assessment, improvements and ongoing development for existing systems, based on operational needs.",
+            "description": [
+              "We assess code, architecture and dependencies to plan fixes, updates and new features. Technical audits and security assessment may be included, with agreed scope and access.",
+              "Cloud infrastructure and DevOps can support deployment, environments and delivery workflows. Migrations and interventions are planned around risks and dependencies; support, availability and any SLAs require specific contractual terms."
+            ],
+            "audience": "For businesses with software in use that needs maintenance, updates or a plan for further development.",
+            "homeTitle": "Maintenance and evolution",
+            "homeSummary": "Improvements to existing systems, technical assessment and Cloud and DevOps support under agreed terms.",
+            "problems": {
+              "sm-problem-legacy": "Difficulty updating or understanding an existing system.",
+              "sm-problem-risk": "Technical changes with unclear risks and dependencies."
+            },
+            "applications": {
+              "sm-app-legacy": "Gradual modernization of legacy systems.",
+              "sm-app-apis": "Creation or review of APIs and existing integrations.",
+              "sm-app-ui": "Interface updates and performance assessment.",
+              "sm-app-audit": "Technical audits and security assessment within the agreed scope.",
+              "sm-app-cloud": "Cloud infrastructure, environments and DevOps workflows."
+            },
+            "deliverables": {
+              "sm-del-diagnosis": "Assessment and prioritized recommendations.",
+              "sm-del-architecture": "A change and migration plan where applicable.",
+              "sm-del-ux": "Fixes and improvements included in the proposal."
+            }
+          }
+        }
+      },
+      {
+        "id": "institutional-sites",
+        "slug": "sites-institucionais",
+        "name": "Criação de sites institucionais",
+        "groupLabel": "Sites institucionais",
+        "status": "approved",
+        "offering": "approved",
+        "summary": "Sites profissionais para apresentar a empresa, seus serviços e os caminhos de contato com clareza.",
+        "description": [
+          "Planejamos a estrutura e desenvolvemos sites institucionais a partir do público, do conteúdo e das necessidades da empresa. Responsividade, acessibilidade e desempenho são considerados no trabalho, sem promessa de posição em buscadores.",
+          "A criação ou reformulação pode incluir organização do conteúdo, apresentação dos serviços e integrações conforme o escopo contratado."
+        ],
+        "problems": [
+          {
+            "id": "is-problem-presence",
+            "status": "approved",
+            "text": "Apresentação da empresa dispersa ou dependente apenas de redes sociais."
+          },
+          {
+            "id": "is-problem-outdated",
+            "status": "approved",
+            "text": "Site desatualizado ou difícil de utilizar no celular."
+          }
+        ],
+        "applications": [
+          {
+            "id": "is-app-business",
+            "status": "approved",
+            "text": "Sites de apresentação institucional e de serviços."
+          },
+          {
+            "id": "is-app-redesign",
+            "status": "approved",
+            "text": "Reformulação de sites e organização do conteúdo."
+          },
+          {
+            "id": "is-app-contact",
+            "status": "approved",
+            "text": "Integração com WhatsApp, formulário ou outros canais, quando prevista."
+          }
+        ],
+        "deliverables": [
+          {
+            "id": "is-del-structure",
+            "status": "approved",
+            "text": "Estrutura de conteúdo e interface conforme o projeto."
+          },
+          {
+            "id": "is-del-responsive",
+            "status": "approved",
+            "text": "Desenvolvimento e revisão em diferentes tamanhos de tela."
+          },
+          {
+            "id": "is-del-launch",
+            "status": "approved",
+            "text": "Preparação para publicação e orientações acordadas."
+          }
+        ],
+        "faqIds": [
+          "faq-business-websites",
+          "faq-site-vs-landing",
+          "faq-website-budget",
+          "faq-site-whatsapp",
+          "faq-website-maintenance"
+        ],
+        "cta": {
+          "ctaId": "talk-to-fluxo",
+          "topic": "institutional-sites"
+        },
+        "audience": "Para empresas e profissionais que precisam estruturar ou atualizar sua presença digital e apresentar sua atuação.",
+        "homeTitle": "Sites institucionais",
+        "homeSummary": "Criação de sites profissionais para apresentar sua empresa, seus serviços e suas formas de contato.",
+        "axis": "digital-presence",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "name": "Professional website development",
+            "groupLabel": "Business websites",
+            "summary": "Professional websites that clearly present your company, its services and ways to get in touch.",
+            "description": [
+              "We plan and develop business websites around their audience, content and company needs. Responsiveness, accessibility and performance are considered throughout the work, with no promise of search rankings.",
+              "A new website or redesign can include content organization, service presentation and integrations within the agreed scope."
+            ],
+            "audience": "For businesses and professionals establishing or updating their digital presence and presenting their work.",
+            "homeTitle": "Business websites",
+            "homeSummary": "Professional websites that present your business, its services and ways to get in touch.",
+            "problems": {
+              "is-problem-presence": "A fragmented company presence or reliance on social media alone.",
+              "is-problem-outdated": "An outdated website or one that is difficult to use on mobile."
+            },
+            "applications": {
+              "is-app-business": "Corporate and service presentation websites.",
+              "is-app-redesign": "Website redesign and content organization.",
+              "is-app-contact": "WhatsApp, form or other channel integrations where included in the scope."
+            },
+            "deliverables": {
+              "is-del-structure": "Content structure and interface design for the project.",
+              "is-del-responsive": "Development and review across screen sizes.",
+              "is-del-launch": "Launch preparation and agreed guidance."
+            }
+          }
+        }
+      },
+      {
+        "id": "landing-pages",
+        "slug": "landing-pages",
+        "name": "Criação de landing pages",
+        "groupLabel": "Landing pages",
+        "status": "approved",
+        "offering": "approved",
+        "summary": "Páginas orientadas a um objetivo de comunicação e a uma próxima ação, como iniciar uma conversa.",
+        "description": [
+          "Estruturamos landing pages para apresentar uma oferta, serviço ou campanha com uma jornada de leitura focada. Conteúdo, formulário e integrações são definidos a partir do objetivo do projeto.",
+          "A página pode apoiar a captação de contatos, mas o resultado depende também da oferta, do tráfego e do acompanhamento comercial. Mensuração e ferramentas de campanha só são incluídas quando previstas e aprovadas."
+        ],
+        "problems": [
+          {
+            "id": "lp-problem-focus",
+            "status": "approved",
+            "text": "Campanha que leva a uma página sem foco na oferta."
+          },
+          {
+            "id": "lp-problem-contact",
+            "status": "approved",
+            "text": "Dificuldade para explicar o serviço e orientar o próximo passo."
+          }
+        ],
+        "applications": [
+          {
+            "id": "lp-app-campaign",
+            "status": "approved",
+            "text": "Páginas para campanhas e apresentação de serviços."
+          },
+          {
+            "id": "lp-app-leads",
+            "status": "approved",
+            "text": "Formulários ou contato via WhatsApp conforme a estratégia acordada."
+          },
+          {
+            "id": "lp-app-integrations",
+            "status": "approved",
+            "text": "Integrações de contato e mensuração, se contratadas."
+          }
+        ],
+        "deliverables": [
+          {
+            "id": "lp-del-content",
+            "status": "approved",
+            "text": "Estrutura de leitura, interface e chamadas para ação."
+          },
+          {
+            "id": "lp-del-page",
+            "status": "approved",
+            "text": "Desenvolvimento da página e revisão responsiva."
+          },
+          {
+            "id": "lp-del-integration",
+            "status": "approved",
+            "text": "Configuração das integrações previstas no escopo."
+          }
+        ],
+        "faqIds": [
+          "faq-site-vs-landing",
+          "faq-website-budget",
+          "faq-site-whatsapp",
+          "faq-timeline"
+        ],
+        "cta": {
+          "ctaId": "talk-to-fluxo",
+          "topic": "landing-pages"
+        },
+        "audience": "Para empresas e profissionais que precisam apresentar uma oferta específica ou apoiar uma campanha.",
+        "homeTitle": "Landing pages",
+        "homeSummary": "Páginas focadas em uma oferta ou campanha, com conteúdo e caminhos de contato definidos para seu objetivo.",
+        "axis": "digital-presence",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "name": "Landing page development",
+            "groupLabel": "Landing pages",
+            "summary": "Pages focused on a communication goal and a next action, such as starting a conversation.",
+            "description": [
+              "We structure landing pages around an offer, service or campaign with a focused reading journey. Content, forms and integrations follow the project’s objective.",
+              "A landing page can support lead generation, but results also depend on the offer, traffic and sales follow-up. Measurement and campaign tools are included only when specified and approved."
+            ],
+            "audience": "For businesses and professionals presenting a specific offer or supporting a campaign.",
+            "homeTitle": "Landing pages",
+            "homeSummary": "Focused pages for an offer or campaign, with content and contact paths aligned with your objective.",
+            "problems": {
+              "lp-problem-focus": "Campaigns directing visitors to a page that does not focus on the offer.",
+              "lp-problem-contact": "Difficulty explaining a service and guiding the next step."
+            },
+            "applications": {
+              "lp-app-campaign": "Campaign and service presentation pages.",
+              "lp-app-leads": "Forms or WhatsApp contact according to the agreed approach.",
+              "lp-app-integrations": "Contact and measurement integrations where contracted."
+            },
+            "deliverables": {
+              "lp-del-content": "Reading structure, interface design and calls to action.",
+              "lp-del-page": "Page development and responsive review.",
+              "lp-del-integration": "Configuration of integrations included in the scope."
+            }
+          }
+        }
+      }
+    ]
+  },
+  "faq": {
+    "faqItems": [
+      {
+        "id": "faq-what-fluxo-does",
+        "category": "geral",
+        "status": "approved",
+        "question": "O que é a FLUXO?",
+        "answer": "A FLUXO é uma software house independente com base em Campinas. Desenvolvemos software sob medida, integrações, automações, aplicativos, sites institucionais e landing pages para necessidades de empresas e profissionais.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "What is FLUXO?",
+            "answer": "FLUXO is an independent software development company based in Campinas, Brazil. We build custom software, integrations, automation, apps, business websites and landing pages for businesses and professionals."
+          }
+        }
+      },
+      {
+        "id": "faq-ai-agents",
+        "category": "integracoes",
+        "status": "approved",
+        "question": "Vocês desenvolvem agentes de inteligência artificial?",
+        "answer": "Podemos avaliar como a inteligência artificial pode ajudar a sua empresa, seja automatizando tarefas, consultando informações ou auxiliando sua equipe em atividades do dia a dia. O primeiro passo é entender onde essa tecnologia pode gerar valor para o negócio.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Do you develop AI agents?",
+            "answer": "We can assess how artificial intelligence could help your business, from automating tasks and finding information to supporting your team’s daily work. We start by understanding where the technology could create value."
+          }
+        }
+      },
+      {
+        "id": "faq-custom-erp",
+        "category": "geral",
+        "status": "approved",
+        "question": "Vocês desenvolvem sistemas ERP sob medida?",
+        "answer": "Sim. Desenvolvemos sistemas de gestão pensados para a realidade de cada negócio. Podemos conectar áreas como estoque, vendas, financeiro e operações em uma solução adaptada à forma como sua empresa trabalha.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Do you develop custom ERP systems?",
+            "answer": "Yes. We develop management systems around the needs of each business. We can connect areas such as inventory, sales, finance and operations in a solution adapted to the way your company works."
+          }
+        }
+      },
+      {
+        "id": "faq-apps-platforms",
+        "category": "desenvolvimento",
+        "status": "approved",
+        "question": "Vocês desenvolvem aplicativos e plataformas digitais?",
+        "answer": "Desenvolvemos plataformas web sob medida e avaliamos projetos de aplicativos conforme a necessidade do negócio. Podemos ajudar desde a estruturação da ideia até a construção da solução.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Do you develop apps and digital platforms?",
+            "answer": "We develop custom web platforms and assess app projects according to business needs. We can help shape the idea and build the solution."
+          }
+        }
+      },
+      {
+        "id": "faq-timeline",
+        "category": "prazos",
+        "status": "approved",
+        "question": "Quanto tempo demora para desenvolver um software?",
+        "answer": "Depende da complexidade do projeto e das funcionalidades necessárias. Alguns sistemas são mais simples, enquanto outros exigem integrações e etapas adicionais. Depois de entendermos sua necessidade, conseguimos apresentar uma estimativa mais adequada.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "How long does software development take?",
+            "answer": "It depends on the project’s complexity and required features. Some systems are simpler, while others need integrations and additional stages. Once we understand your needs, we can provide a more appropriate estimate."
+          }
+        }
+      },
+      {
+        "id": "faq-budget",
+        "category": "orcamento",
+        "status": "approved",
+        "question": "Quanto custa desenvolver um software sob medida?",
+        "answer": "Cada projeto possui necessidades diferentes. Por isso, o investimento depende do escopo, da complexidade e das tecnologias envolvidas. Nossa primeira conversa serve justamente para entender o que você precisa e definir os próximos passos.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "How much does custom software development cost?",
+            "answer": "Every project has different needs. The investment depends on the scope, complexity and technologies involved. Our initial conversation helps us understand what you need and define the next steps."
+          }
+        }
+      },
+      {
+        "id": "faq-existing-systems",
+        "category": "sistemas-existentes",
+        "status": "approved",
+        "question": "Já tenho um sistema. A FLUXO pode me ajudar?",
+        "answer": "Sim. Não é necessário começar do zero. Podemos avaliar o sistema que sua empresa já utiliza, identificar oportunidades de melhoria e trabalhar na sua modernização, segurança, integração ou evolução.",
+        "translations": {
+          "en": {
+            "status": "proposed",
+            "question": "I already have a system. Can FLUXO help?",
+            "answer": "Yes. You do not have to start from scratch. We can assess your existing system, identify opportunities for improvement and work on its modernization, security, integration or further development."
+          }
+        }
+      },
+      {
+        "id": "faq-how-development-works",
+        "category": "desenvolvimento",
+        "status": "approved",
+        "question": "Como funciona o processo de desenvolvimento?",
+        "answer": "Começamos conhecendo o seu negócio e entendendo o problema. Depois, planejamos a solução, desenvolvemos as funcionalidades e validamos o resultado. A proposta é manter você próximo do projeto e tornar cada etapa clara.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "How does the development process work?",
+            "answer": "We start by learning about your business and understanding the problem. We then plan the solution, develop its features and validate the result. Our approach keeps you involved and makes each stage clear."
+          }
+        }
+      },
+      {
+        "id": "faq-maintenance",
+        "category": "manutencao",
+        "status": "approved",
+        "question": "A FLUXO acompanha o software depois do lançamento?",
+        "answer": "O lançamento é uma etapa importante, mas o software pode continuar evoluindo conforme o negócio cresce. As condições de manutenção, acompanhamento e novas funcionalidades são definidas de acordo com as necessidades de cada projeto.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Does FLUXO support software after launch?",
+            "answer": "Launch is an important stage, but software can continue to evolve as the business grows. Maintenance, ongoing support and new features are agreed according to each project’s needs."
+          }
+        }
+      },
+      {
+        "id": "faq-when-custom",
+        "category": "geral",
+        "status": "proposed",
+        "question": "Quando vale mais a pena criar um software sob medida do que contratar uma ferramenta pronta?",
+        "answer": "Quando a sua operação tem regras comerciais, cálculos, integrações ou fluxos de trabalho específicos que ferramentas padronizadas não atendem bem, gerando planilhas paralelas, retrabalho manual ou limites para crescer. Para processos comuns, já bem resolvidos por softwares de mercado, muitas vezes o melhor caminho é manter a ferramenta pronta e apenas integrá-la.",
+        "translations": {
+          "en": {
+            "status": "proposed",
+            "question": "When is custom software a better choice than an off-the-shelf tool?",
+            "answer": "When your business has specific rules, calculations, integrations or workflows that standard tools do not handle well, leading to parallel spreadsheets, manual rework or growth constraints. For common processes already well served by existing software, keeping and integrating the current tool may be a better choice."
+          }
+        }
+      },
+      {
+        "id": "faq-how-to-hire",
+        "category": "contratacao",
+        "status": "approved",
+        "question": "Como começo uma conversa com a FLUXO?",
+        "answer": "Utilize o formulário da homepage para contar sobre sua empresa, o problema que deseja resolver e as ferramentas que já utiliza. Avaliamos o contexto antes de definir escopo, proposta e condições contratuais. Você não precisa de uma especificação técnica completa para começar.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "How can I start working with FLUXO?",
+            "answer": "Use the contact form on the homepage to tell us about your business, the problem you want to address and any tools you already use. We assess the context before defining scope, a proposal and contractual terms. You do not need a complete technical specification to start."
+          }
+        }
+      },
+      {
+        "id": "faq-integrations",
+        "category": "integracoes",
+        "status": "approved",
+        "question": "É possível integrar o novo sistema com o ERP, CRM ou ferramentas que já usamos?",
+        "answer": "Avaliamos a viabilidade considerando APIs disponíveis, permissões, formatos de dados e requisitos de segurança. A proposta define o que pode ser conectado, as plataformas envolvidas e as dependências de terceiros.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Can FLUXO integrate systems we already use?",
+            "answer": "We assess feasibility based on the available APIs, permissions, data formats and security requirements. The proposal defines what can be connected, the platforms involved and the dependencies on third parties."
+          }
+        }
+      },
+      {
+        "id": "faq-intellectual-property",
+        "category": "propriedade-intelectual",
+        "status": "approved",
+        "question": "A quem pertence o código-fonte e como ficam os dados do projeto?",
+        "answer": "A FLUXO prioriza a entrega do código-fonte ao cliente, proporcionando autonomia para a manutenção e evolução da solução. As condições de propriedade intelectual, acesso aos repositórios, infraestrutura e tratamento dos dados são definidas individualmente em contrato, considerando as características de cada projeto.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Who owns the source code and how is project data handled?",
+            "answer": "FLUXO prioritizes delivering the source code to the client, providing greater autonomy to maintain and evolve the solution. Intellectual property rights, repository access, infrastructure and data handling are defined individually in the contract, based on each project's requirements."
+          }
+        }
+      },
+      {
+        "id": "faq-custom-software-types",
+        "category": "geral",
+        "status": "proposed",
+        "question": "Que tipos de sistema vocês desenvolvem sob medida?",
+        "answer": "Portais B2B e de clientes, plataformas internas de gestão operacional, fluxos de aprovação, painéis de acompanhamento e sistemas comerciais com cálculos ou permissões específicas.",
+        "translations": {
+          "en": {
+            "status": "proposed",
+            "question": "What types of custom systems do you develop?",
+            "answer": "B2B and customer portals, internal operational management platforms, approval workflows, dashboards and business systems with specific calculations or permissions."
+          }
+        }
+      },
+      {
+        "id": "faq-integration-keep-systems",
+        "category": "integracoes",
+        "status": "proposed",
+        "question": "Preciso trocar os sistemas que já uso para automatizar processos?",
+        "answer": "Nem sempre. Pode fazer mais sentido conectar as ferramentas que já estão em uso. A avaliação técnica identifica quais conexões são viáveis e os acessos necessários.",
+        "translations": {
+          "en": {
+            "status": "proposed",
+            "question": "Do I need to replace my current systems to automate processes?",
+            "answer": "Not always. It may be more useful to connect the tools already in use. Technical assessment determines which connections are feasible and what access is needed."
+          }
+        }
+      },
+      {
+        "id": "faq-digital-products-scope",
+        "category": "desenvolvimento",
+        "status": "proposed",
+        "question": "Preciso ter o escopo do produto fechado para começar?",
+        "answer": "Não. Podemos ajudar a definir o escopo inicial e priorizar as funcionalidades necessárias para avaliar a proposta central do produto.",
+        "translations": {
+          "en": {
+            "status": "proposed",
+            "question": "Do I need a complete product specification to get started?",
+            "answer": "No. We can help define the initial scope and prioritize the features needed to evaluate the product’s core proposition."
+          }
+        }
+      },
+      {
+        "id": "faq-modernization-gradual",
+        "category": "sistemas-existentes",
+        "status": "proposed",
+        "question": "É preciso substituir todo o sistema de uma só vez para modernizá-lo?",
+        "answer": "Não necessariamente. Uma abordagem por etapas pode ser adequada, conforme o código, as dependências e as necessidades da operação. O escopo e os riscos da migração são avaliados antes das mudanças.",
+        "translations": {
+          "en": {
+            "status": "proposed",
+            "question": "Does modernization require replacing the entire system at once?",
+            "answer": "Not necessarily. A phased approach may be appropriate, depending on the code, dependencies and operational requirements. The scope and migration risks are assessed before changes begin."
+          }
+        }
+      },
+      {
+        "id": "faq-service-area",
+        "category": "geral",
+        "status": "approved",
+        "question": "Onde a FLUXO atende?",
+        "answer": "Nossa base é Campinas, em São Paulo, e atendemos empresas de outros estados do Brasil. Reuniões locais podem ser combinadas sob agendamento. Para empresas estrangeiras com operação no Brasil, avaliamos a demanda e as condições de atendimento na conversa inicial.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Where does FLUXO work?",
+            "answer": "We are based in Campinas, São Paulo, and work with businesses across Brazil. Local meetings can be arranged by appointment. For foreign companies operating in Brazil, we assess the project and working arrangements during the initial conversation."
+          }
+        }
+      },
+      {
+        "id": "faq-spreadsheets",
+        "category": "desenvolvimento",
+        "status": "approved",
+        "question": "É possível transformar planilhas em um sistema?",
+        "answer": "Sim, quando essa abordagem fizer sentido para a operação. Avaliamos as informações, as regras e as pessoas envolvidas para definir o que deve ser organizado em um sistema e o que pode continuar nas ferramentas atuais.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Can spreadsheets be turned into a business system?",
+            "answer": "Yes, when that approach fits the operation. We assess the information, business rules and users to determine what should move into a system and what can remain in the current tools."
+          }
+        }
+      },
+      {
+        "id": "faq-business-websites",
+        "category": "geral",
+        "status": "approved",
+        "question": "A FLUXO desenvolve sites institucionais?",
+        "answer": "Sim. Desenvolvemos e reformulamos sites profissionais para apresentar empresas, serviços e formas de contato. Estrutura, conteúdo, integrações e preparação para publicação são definidos no escopo do projeto.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Does FLUXO develop business websites?",
+            "answer": "Yes. We develop and redesign professional websites that present companies, services and contact options. Structure, content, integrations and launch preparation are defined in the project scope."
+          }
+        }
+      },
+      {
+        "id": "faq-site-vs-landing",
+        "category": "geral",
+        "status": "approved",
+        "question": "Qual a diferença entre um site e uma landing page?",
+        "answer": "Um site institucional apresenta a empresa e suas diferentes informações e serviços. Uma landing page organiza a comunicação em torno de um objetivo específico, como apresentar uma oferta e iniciar um contato. A escolha depende do público e da finalidade do projeto.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "What is the difference between a business website and a landing page?",
+            "answer": "A business website presents a company and its services and information. A landing page focuses communication on a specific goal, such as presenting an offer and starting a conversation. The right choice depends on the audience and the project’s purpose."
+          }
+        }
+      },
+      {
+        "id": "faq-website-budget",
+        "category": "orcamento",
+        "status": "approved",
+        "question": "Quanto custa desenvolver um site profissional?",
+        "answer": "O orçamento depende da estrutura, do conteúdo, do design, das integrações e das condições de manutenção previstas. Entendemos a necessidade antes de apresentar uma proposta personalizada, sem tabela de preços universal.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "How much does a professional website cost?",
+            "answer": "The estimate depends on structure, content, design, integrations and the agreed maintenance arrangements. We assess your needs before providing a tailored proposal, with no universal price list."
+          }
+        }
+      },
+      {
+        "id": "faq-site-whatsapp",
+        "category": "integracoes",
+        "status": "approved",
+        "question": "É possível integrar um site ao WhatsApp?",
+        "answer": "Sim. O projeto pode incluir um link para iniciar uma conversa no WhatsApp. Fluxos automatizados ou integrações com plataformas de atendimento exigem avaliação própria de viabilidade, acessos e condições de terceiros.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Can a website connect to WhatsApp?",
+            "answer": "Yes. A project can include a link that starts a WhatsApp conversation. Automated workflows or integrations with customer service platforms require their own assessment of feasibility, access and third-party terms."
+          }
+        }
+      },
+      {
+        "id": "faq-website-maintenance",
+        "category": "manutencao",
+        "status": "approved",
+        "question": "A FLUXO oferece manutenção de sites?",
+        "answer": "Oferecemos manutenção e evolução mediante contratação. O trabalho pode abranger ajustes de conteúdo, correções e atualizações técnicas conforme a proposta. Hospedagem, disponibilidade e prazos de atendimento não estão incluídos automaticamente.",
+        "translations": {
+          "en": {
+            "status": "approved",
+            "question": "Does FLUXO offer website maintenance?",
+            "answer": "We offer maintenance and further development under an agreement. Work can include content changes, fixes and technical updates as specified in the proposal. Hosting, availability commitments and response times are not automatically included."
+          }
+        }
+      }
+    ],
+    "faqPlacements": {
+      "home": [
+        "faq-what-fluxo-does",
+        "faq-service-area",
+        "faq-how-to-hire",
+        "faq-how-development-works"
+      ],
+      "services": [
+        "faq-budget",
+        "faq-timeline",
+        "faq-spreadsheets",
+        "faq-integrations",
+        "faq-intellectual-property",
+        "faq-maintenance",
+        "faq-business-websites",
+        "faq-site-vs-landing",
+        "faq-website-budget",
+        "faq-site-whatsapp",
+        "faq-website-maintenance",
+        "faq-custom-erp",
+        "faq-ai-agents",
+        "faq-apps-platforms"
+      ]
+    }
+  },
+  "projects": {
+    "projects": [
+      {
+        "id": "alfa-tabelas",
+        "slug": "alfa-tabelas",
+        "clientName": "Alfa Tabelas",
+        "status": "approved",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Aprovação do responsável da FLUXO para publicação do case em 02/12/2026."
+        },
+        "title": "Tecnologia que simplifica o mercado imobiliário.",
+        "summary": "Inteligência artificial, automação documental e gestão centralizada para simplificar a rotina de imobiliárias e corretores.",
+        "showcase": {
+          "solutionTitle": "Documentos em dados estruturados.",
+          "category": "MERCADO IMOBILIÁRIO · IA & AUTOMAÇÃO",
+          "headline": "Tecnologia que simplifica o mercado imobiliário.",
+          "description": "Inteligência artificial, automação documental e gestão centralizada para simplificar a rotina de imobiliárias e corretores.",
+          "challenge": "Reduzir processos manuais e facilitar o cadastro e a consulta de imóveis com segurança.",
+          "solution": "Processamento de PDFs com IA, extração automática de tabelas e acervo centralizado.",
+          "participation": "Evolução tecnológica da plataforma pela FLUXO.",
+          "relationship": "client",
+          "features": [
+            "Processamento de PDFs com IA",
+            "Gestão centralizada de imóveis",
+            "Automação documental"
+          ],
+          "technologies": [],
+          "logo": {
+            "src": "/companies/alfa-tabelas/logo.png",
+            "alt": "Alfa Tabelas"
+          },
+          "demo": "alfa-tabelas",
+          "reviewOnly": false
+        }
+      },
+      {
+        "id": "une",
+        "slug": "une",
+        "clientName": "UNE",
+        "status": "approved",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Aprovação do responsável da FLUXO para publicação do case em 01/12/2026."
+        },
+        "showcase": {
+          "solutionTitle": "Pessoas. Lugares. Possibilidades.",
+          "category": "ENTRETENIMENTO & EXPERIÊNCIAS",
+          "headline": "O próximo encontro começa com uma descoberta.",
+          "description": "Eventos, horários e cardápios de cada casa reunidos em um mapa. Uma experiência digital para descobrir o que está acontecendo perto de você.",
+          "challenge": "Explorar formas de tornar a descoberta de experiências mais contextual e próxima.",
+          "solution": "Descoberta de lugares, agenda de eventos e cardápios em uma experiência integrada.",
+          "participation": "Autoria e participação institucional em validação.",
+          "relationship": "unconfirmed",
+          "features": [
+            "Descoberta de eventos",
+            "Mapa de experiências",
+            "Agenda e cardápios"
+          ],
+          "technologies": [],
+          "logo": {
+            "src": "/companies/une/Logo.jpg",
+            "alt": "UNE"
+          },
+          "demo": "une",
+          "reviewOnly": false
+        }
+      },
+      {
+        "id": "korus",
+        "slug": "korus",
+        "clientName": "Korus",
+        "status": "approved",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Aprovação do responsável da FLUXO para publicação do case em 01/12/2026."
+        },
+        "showcase": {
+          "solutionTitle": "Gestão que faz conexões.",
+          "category": "ERP PARA LOJAS DE CELULARES",
+          "headline": "Cada parte da operação. Uma visão em comum.",
+          "description": "Um ERP especializado em lojas de celulares, acessórios e assistência técnica. Produtos, estoque, vendas, caixa e serviços em uma visão da operação.",
+          "challenge": "Explorar uma visão centralizada de informações que atravessam diferentes áreas do negócio.",
+          "solution": "Catálogo, caixa e ordens de serviço conectados em um único ambiente.",
+          "participation": "Autoria e participação institucional em validação.",
+          "relationship": "unconfirmed",
+          "features": [
+            "Produtos e estoque",
+            "Vendas e caixa",
+            "Ordens de serviço"
+          ],
+          "technologies": [],
+          "logo": {
+            "src": "/companies/korus/logo.svg",
+            "alt": "Korus"
+          },
+          "demo": "korus",
+          "reviewOnly": false
+        }
+      }
+    ]
+  },
+  "cases-stage01": {
+    "alfaTabelasCase": {
+      "id": "alfa-tabelas",
+      "category": "MERCADO IMOBILIÁRIO · INTELIGÊNCIA ARTIFICIAL · AUTOMAÇÃO",
+      "name": "Alfa Tabelas",
+      "headline": "Tecnologia que simplifica o mercado imobiliário.",
+      "logo": "/companies/alfa-tabelas/logo.png",
+      "demo": "alfa-tabelas",
+      "productLabel": "O ALFA TABELAS POR DENTRO",
+      "productCaption": "Documentos transformados em informações estruturadas.",
+      "statement": [
+        "Menos burocracia. Mais produtividade.",
+        "Mais oportunidades."
+      ],
+      "narrative": [
+        {
+          "title": "O contexto",
+          "paragraphs": [
+            {
+              "before": "Imobiliárias e corretores lidam diariamente com grandes volumes de tabelas, documentos e imagens espalhados na rotina comercial."
+            },
+            {
+              "before": "O Alfa Tabelas centraliza essa operação para tornar o acesso aos imóveis ",
+              "highlight": "mais simples, inteligente e eficiente",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "title": "O desafio",
+          "paragraphs": [
+            {
+              "before": "Reduzir processos manuais, ",
+              "highlight": "facilitar o cadastro e a consulta de imóveis",
+              "after": " e sustentar uma operação em evolução com segurança e confiabilidade."
+            }
+          ]
+        },
+        {
+          "title": "A solução",
+          "paragraphs": [
+            {
+              "before": "Evoluímos a plataforma reunindo processamento de PDFs com IA, ",
+              "highlight": "extração automatizada de dados",
+              "after": " e gestão centralizada de imóveis, imobiliárias, corretores, permissões e pagamentos em nuvem."
+            }
+          ]
+        },
+        {
+          "title": "O resultado",
+          "paragraphs": [
+            {
+              "before": "Menos atividades manuais e informações estruturadas para que os profissionais foquem no que importa: ",
+              "highlight": "atender clientes, negociar e fechar negócios",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "benefits": [
+        {
+          "id": "alfa-time",
+          "title": "Menos tempo operacional",
+          "description": "No cadastro de imóveis por meio da automação.",
+          "icon": "time",
+          "featured": true,
+          "value": 80,
+          "prefix": "",
+          "suffix": "%"
+        },
+        {
+          "id": "alfa-productivity",
+          "title": "Mais produtividade",
+          "description": "Na capacidade de processamento e cadastro de imóveis.",
+          "icon": "productivity",
+          "value": 5,
+          "prefix": "",
+          "suffix": "x"
+        },
+        {
+          "id": "alfa-monthly",
+          "title": "Economia mensal",
+          "description": "Em atividades manuais e repetitivas.",
+          "icon": "calendar",
+          "value": 120,
+          "prefix": "",
+          "suffix": "h"
+        },
+        {
+          "id": "alfa-annual",
+          "title": "Economia anual",
+          "description": "De trabalho operacional.",
+          "icon": "growth",
+          "value": 1440,
+          "prefix": "",
+          "suffix": "h"
+        }
+      ]
+    },
+    "caseStudies": [
+      {
+        "id": "alfa-tabelas",
+        "category": "MERCADO IMOBILIÁRIO · INTELIGÊNCIA ARTIFICIAL · AUTOMAÇÃO",
+        "name": "Alfa Tabelas",
+        "headline": "Tecnologia que simplifica o mercado imobiliário.",
+        "logo": "/companies/alfa-tabelas/logo.png",
+        "demo": "alfa-tabelas",
+        "productLabel": "O ALFA TABELAS POR DENTRO",
+        "productCaption": "Documentos transformados em informações estruturadas.",
+        "statement": [
+          "Menos burocracia. Mais produtividade.",
+          "Mais oportunidades."
+        ],
+        "narrative": [
+          {
+            "title": "O contexto",
+            "paragraphs": [
+              {
+                "before": "Imobiliárias e corretores lidam diariamente com grandes volumes de tabelas, documentos e imagens espalhados na rotina comercial."
+              },
+              {
+                "before": "O Alfa Tabelas centraliza essa operação para tornar o acesso aos imóveis ",
+                "highlight": "mais simples, inteligente e eficiente",
+                "after": "."
+              }
+            ]
+          },
+          {
+            "title": "O desafio",
+            "paragraphs": [
+              {
+                "before": "Reduzir processos manuais, ",
+                "highlight": "facilitar o cadastro e a consulta de imóveis",
+                "after": " e sustentar uma operação em evolução com segurança e confiabilidade."
+              }
+            ]
+          },
+          {
+            "title": "A solução",
+            "paragraphs": [
+              {
+                "before": "Evoluímos a plataforma reunindo processamento de PDFs com IA, ",
+                "highlight": "extração automatizada de dados",
+                "after": " e gestão centralizada de imóveis, imobiliárias, corretores, permissões e pagamentos em nuvem."
+              }
+            ]
+          },
+          {
+            "title": "O resultado",
+            "paragraphs": [
+              {
+                "before": "Menos atividades manuais e informações estruturadas para que os profissionais foquem no que importa: ",
+                "highlight": "atender clientes, negociar e fechar negócios",
+                "after": "."
+              }
+            ]
+          }
+        ],
+        "benefits": [
+          {
+            "id": "alfa-time",
+            "title": "Menos tempo operacional",
+            "description": "No cadastro de imóveis por meio da automação.",
+            "icon": "time",
+            "featured": true,
+            "value": 80,
+            "prefix": "",
+            "suffix": "%"
+          },
+          {
+            "id": "alfa-productivity",
+            "title": "Mais produtividade",
+            "description": "Na capacidade de processamento e cadastro de imóveis.",
+            "icon": "productivity",
+            "value": 5,
+            "prefix": "",
+            "suffix": "x"
+          },
+          {
+            "id": "alfa-monthly",
+            "title": "Economia mensal",
+            "description": "Em atividades manuais e repetitivas.",
+            "icon": "calendar",
+            "value": 120,
+            "prefix": "",
+            "suffix": "h"
+          },
+          {
+            "id": "alfa-annual",
+            "title": "Economia anual",
+            "description": "De trabalho operacional.",
+            "icon": "growth",
+            "value": 1440,
+            "prefix": "",
+            "suffix": "h"
+          }
+        ]
+      },
+      {
+        "id": "korus",
+        "logo": "/companies/korus/logo.svg",
+        "image": {
+          "src": "/cases/korus-dashboard.webp",
+          "alt": "Visão geral do Korus com produtos ativos e gráficos de criação de produtos e movimentações de estoque.",
+          "width": 800,
+          "height": 333
+        },
+        "productLabel": "O KORUS POR DENTRO",
+        "productCaption": "Uma visão mais clara da operação.",
+        "statement": [
+          "Informação conectada.",
+          "Gestão com mais perspectiva."
+        ],
+        "category": "GESTÃO EMPRESARIAL · VAREJO · TRANSFORMAÇÃO DIGITAL",
+        "name": "Korus",
+        "headline": "Menos complexidade. Mais controle para crescer.",
+        "narrative": [
+          {
+            "title": "O contexto",
+            "paragraphs": [
+              {
+                "before": "Lojas de celulares, acessórios e assistências técnicas precisam administrar produtos, estoques, atendimentos e diferentes processos operacionais."
+              },
+              {
+                "before": "Quando essas informações estão espalhadas entre planilhas e controles manuais, ",
+                "highlight": "decisões simples se tornam complexas",
+                "after": " e o crescimento do negócio passa a exigir cada vez mais esforço."
+              }
+            ]
+          },
+          {
+            "title": "O desafio",
+            "paragraphs": [
+              {
+                "before": "Conectar diferentes áreas da operação sem tornar a gestão mais complicada, oferecendo aos gestores maior clareza sobre seus negócios e ",
+                "highlight": "reduzindo a dependência de processos manuais",
+                "after": "."
+              }
+            ]
+          },
+          {
+            "title": "A solução",
+            "paragraphs": [
+              {
+                "before": "O Korus reúne produtos, estoques, movimentações e serviços em ",
+                "highlight": "um único ambiente digital",
+                "after": ", conectando pessoas e processos para proporcionar uma gestão mais organizada."
+              }
+            ]
+          },
+          {
+            "title": "O resultado",
+            "paragraphs": [
+              {
+                "before": "Uma plataforma que estabelece as bases para uma operação integrada, rastreável e preparada para ",
+                "highlight": "acompanhar o crescimento do negócio",
+                "after": "."
+              }
+            ]
+          }
+        ],
+        "benefits": [
+          {
+            "id": "case-time",
+            "title": "Menos tempo operacional",
+            "description": "Em rotinas administrativas e controles manuais da loja.",
+            "icon": "time",
+            "featured": true,
+            "value": 60,
+            "prefix": "",
+            "suffix": "%"
+          },
+          {
+            "id": "case-stock",
+            "title": "Menos divergências no estoque",
+            "description": "Mais precisão no registro de entradas, saídas e movimentações.",
+            "icon": "stock",
+            "value": 40,
+            "prefix": "",
+            "suffix": "%"
+          },
+          {
+            "id": "case-productivity",
+            "title": "Mais produtividade na rotina",
+            "description": "Com produtos, vendas, caixa e ordens de serviço integrados.",
+            "icon": "productivity",
+            "value": 35,
+            "prefix": "",
+            "suffix": "%"
+          },
+          {
+            "id": "case-service",
+            "title": "Menos tempo no atendimento",
+            "description": "Mais agilidade nas consultas de produtos, preços e serviços.",
+            "icon": "service",
+            "value": 50,
+            "prefix": "",
+            "suffix": "%"
+          }
+        ]
+      },
+      {
+        "id": "une",
+        "category": "SAAS · ENTRETENIMENTO · GESTÃO OPERACIONAL · INTELIGÊNCIA DE NEGÓCIOS",
+        "name": "UNE",
+        "headline": "O sistema operacional do entretenimento.",
+        "logo": "/companies/une/Logo.jpg",
+        "image": {
+          "src": "/cases/une-dashboard.webp",
+          "alt": "Dashboard da UNE: visão geral de eventos, filtros por período e indicadores de receita, ingressos vendidos e compradores. A captura mostra uma operação sem compras no período.",
+          "width": 1280,
+          "height": 630
+        },
+        "productLabel": "A UNE POR DENTRO",
+        "productCaption": "Toda a jornada. Uma única visão.",
+        "statement": [
+          "Menos complexidade operacional.",
+          "Mais controle. Melhores decisões."
+        ],
+        "narrative": [
+          {
+            "title": "O contexto",
+            "paragraphs": [
+              {
+                "before": "Produtoras de eventos e casas de show lidam com vendas, pagamentos, equipes e públicos em ferramentas diferentes."
+              },
+              {
+                "before": "A UNE conecta essa jornada, ",
+                "highlight": "centralizando a gestão do entretenimento",
+                "after": " em uma única plataforma para produtores, estabelecimentos e consumidores."
+              }
+            ]
+          },
+          {
+            "title": "O desafio",
+            "paragraphs": [
+              {
+                "before": "Ir ",
+                "highlight": "além da comercialização de ingressos",
+                "after": ": integrar divulgação, vendas, controle de acesso e gestão financeira, atendendo diferentes estabelecimentos com uma experiência simples e segura."
+              }
+            ]
+          },
+          {
+            "title": "A solução",
+            "paragraphs": [
+              {
+                "before": "A UNE reúne eventos, ingressos, pagamentos, divisão de recebíveis e acesso por QR Code em ",
+                "highlight": "um único ecossistema",
+                "after": ". Equipes, listas VIP, cortesias, cardápios digitais e descoberta de eventos completam a operação."
+              }
+            ]
+          },
+          {
+            "title": "O resultado",
+            "paragraphs": [
+              {
+                "before": "Uma operação integrada, com informações comerciais e financeiras acessíveis para ",
+                "highlight": "decisões mais claras",
+                "after": ". Menos ferramentas desconectadas e mais controle sobre cada etapa do evento."
+              }
+            ]
+          }
+        ],
+        "benefits": [
+          {
+            "id": "une-access",
+            "title": "Menos tempo no credenciamento",
+            "description": "Validação rápida de ingressos e listas com leitura por QR Code.",
+            "icon": "time",
+            "featured": true,
+            "value": 60,
+            "prefix": "",
+            "suffix": "%"
+          },
+          {
+            "id": "une-admin",
+            "title": "Menos tempo administrativo",
+            "description": "Eventos, equipes, cortesias e financeiro em uma única plataforma.",
+            "icon": "productivity",
+            "value": 50,
+            "prefix": "",
+            "suffix": "%"
+          },
+          {
+            "id": "une-sales",
+            "title": "Mais volume de vendas",
+            "description": "Jornada comercial fluida desde a descoberta até o pagamento.",
+            "icon": "service",
+            "value": 20,
+            "prefix": "",
+            "suffix": "%"
+          },
+          {
+            "id": "une-checks",
+            "title": "Menos conferências manuais",
+            "description": "Registro automatizado de vendas, acessos e divisão de recebíveis.",
+            "icon": "stock",
+            "value": 80,
+            "prefix": "",
+            "suffix": "%"
+          }
+        ]
+      }
+    ],
+    "casesHero": {
+      "eyebrow": "NOSSOS CASES",
+      "description": "Desenvolvemos soluções digitais para desafios reais. Conheça empresas que conectam pessoas, simplificam operações e transformam necessidades de negócio em novas oportunidades."
+    },
+    "korusCase": {
+      "id": "korus",
+      "logo": "/companies/korus/logo.svg",
+      "image": {
+        "src": "/cases/korus-dashboard.webp",
+        "alt": "Visão geral do Korus com produtos ativos e gráficos de criação de produtos e movimentações de estoque.",
+        "width": 800,
+        "height": 333
+      },
+      "productLabel": "O KORUS POR DENTRO",
+      "productCaption": "Uma visão mais clara da operação.",
+      "statement": [
+        "Informação conectada.",
+        "Gestão com mais perspectiva."
+      ],
+      "category": "GESTÃO EMPRESARIAL · VAREJO · TRANSFORMAÇÃO DIGITAL",
+      "name": "Korus",
+      "headline": "Menos complexidade. Mais controle para crescer.",
+      "narrative": [
+        {
+          "title": "O contexto",
+          "paragraphs": [
+            {
+              "before": "Lojas de celulares, acessórios e assistências técnicas precisam administrar produtos, estoques, atendimentos e diferentes processos operacionais."
+            },
+            {
+              "before": "Quando essas informações estão espalhadas entre planilhas e controles manuais, ",
+              "highlight": "decisões simples se tornam complexas",
+              "after": " e o crescimento do negócio passa a exigir cada vez mais esforço."
+            }
+          ]
+        },
+        {
+          "title": "O desafio",
+          "paragraphs": [
+            {
+              "before": "Conectar diferentes áreas da operação sem tornar a gestão mais complicada, oferecendo aos gestores maior clareza sobre seus negócios e ",
+              "highlight": "reduzindo a dependência de processos manuais",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "title": "A solução",
+          "paragraphs": [
+            {
+              "before": "O Korus reúne produtos, estoques, movimentações e serviços em ",
+              "highlight": "um único ambiente digital",
+              "after": ", conectando pessoas e processos para proporcionar uma gestão mais organizada."
+            }
+          ]
+        },
+        {
+          "title": "O resultado",
+          "paragraphs": [
+            {
+              "before": "Uma plataforma que estabelece as bases para uma operação integrada, rastreável e preparada para ",
+              "highlight": "acompanhar o crescimento do negócio",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "benefits": [
+        {
+          "id": "case-time",
+          "title": "Menos tempo operacional",
+          "description": "Em rotinas administrativas e controles manuais da loja.",
+          "icon": "time",
+          "featured": true,
+          "value": 60,
+          "prefix": "",
+          "suffix": "%"
+        },
+        {
+          "id": "case-stock",
+          "title": "Menos divergências no estoque",
+          "description": "Mais precisão no registro de entradas, saídas e movimentações.",
+          "icon": "stock",
+          "value": 40,
+          "prefix": "",
+          "suffix": "%"
+        },
+        {
+          "id": "case-productivity",
+          "title": "Mais produtividade na rotina",
+          "description": "Com produtos, vendas, caixa e ordens de serviço integrados.",
+          "icon": "productivity",
+          "value": 35,
+          "prefix": "",
+          "suffix": "%"
+        },
+        {
+          "id": "case-service",
+          "title": "Menos tempo no atendimento",
+          "description": "Mais agilidade nas consultas de produtos, preços e serviços.",
+          "icon": "service",
+          "value": 50,
+          "prefix": "",
+          "suffix": "%"
+        }
+      ]
+    },
+    "uneCase": {
+      "id": "une",
+      "category": "SAAS · ENTRETENIMENTO · GESTÃO OPERACIONAL · INTELIGÊNCIA DE NEGÓCIOS",
+      "name": "UNE",
+      "headline": "O sistema operacional do entretenimento.",
+      "logo": "/companies/une/Logo.jpg",
+      "image": {
+        "src": "/cases/une-dashboard.webp",
+        "alt": "Dashboard da UNE: visão geral de eventos, filtros por período e indicadores de receita, ingressos vendidos e compradores. A captura mostra uma operação sem compras no período.",
+        "width": 1280,
+        "height": 630
+      },
+      "productLabel": "A UNE POR DENTRO",
+      "productCaption": "Toda a jornada. Uma única visão.",
+      "statement": [
+        "Menos complexidade operacional.",
+        "Mais controle. Melhores decisões."
+      ],
+      "narrative": [
+        {
+          "title": "O contexto",
+          "paragraphs": [
+            {
+              "before": "Produtoras de eventos e casas de show lidam com vendas, pagamentos, equipes e públicos em ferramentas diferentes."
+            },
+            {
+              "before": "A UNE conecta essa jornada, ",
+              "highlight": "centralizando a gestão do entretenimento",
+              "after": " em uma única plataforma para produtores, estabelecimentos e consumidores."
+            }
+          ]
+        },
+        {
+          "title": "O desafio",
+          "paragraphs": [
+            {
+              "before": "Ir ",
+              "highlight": "além da comercialização de ingressos",
+              "after": ": integrar divulgação, vendas, controle de acesso e gestão financeira, atendendo diferentes estabelecimentos com uma experiência simples e segura."
+            }
+          ]
+        },
+        {
+          "title": "A solução",
+          "paragraphs": [
+            {
+              "before": "A UNE reúne eventos, ingressos, pagamentos, divisão de recebíveis e acesso por QR Code em ",
+              "highlight": "um único ecossistema",
+              "after": ". Equipes, listas VIP, cortesias, cardápios digitais e descoberta de eventos completam a operação."
+            }
+          ]
+        },
+        {
+          "title": "O resultado",
+          "paragraphs": [
+            {
+              "before": "Uma operação integrada, com informações comerciais e financeiras acessíveis para ",
+              "highlight": "decisões mais claras",
+              "after": ". Menos ferramentas desconectadas e mais controle sobre cada etapa do evento."
+            }
+          ]
+        }
+      ],
+      "benefits": [
+        {
+          "id": "une-access",
+          "title": "Menos tempo no credenciamento",
+          "description": "Validação rápida de ingressos e listas com leitura por QR Code.",
+          "icon": "time",
+          "featured": true,
+          "value": 60,
+          "prefix": "",
+          "suffix": "%"
+        },
+        {
+          "id": "une-admin",
+          "title": "Menos tempo administrativo",
+          "description": "Eventos, equipes, cortesias e financeiro em uma única plataforma.",
+          "icon": "productivity",
+          "value": 50,
+          "prefix": "",
+          "suffix": "%"
+        },
+        {
+          "id": "une-sales",
+          "title": "Mais volume de vendas",
+          "description": "Jornada comercial fluida desde a descoberta até o pagamento.",
+          "icon": "service",
+          "value": 20,
+          "prefix": "",
+          "suffix": "%"
+        },
+        {
+          "id": "une-checks",
+          "title": "Menos conferências manuais",
+          "description": "Registro automatizado de vendas, acessos e divisão de recebíveis.",
+          "icon": "stock",
+          "value": 80,
+          "prefix": "",
+          "suffix": "%"
+        }
+      ]
+    }
+  },
+  "company-experiences": {
+    "companyExperiences": [
+      {
+        "id": "alfa-tabelas",
+        "name": "Alfa Tabelas",
+        "alt": "Alfa Tabelas",
+        "description": "Plataforma imobiliária que centraliza informações sobre imóveis de alto padrão na Baixada Santista, conectando investidores e imobiliárias da região.",
+        "logo": {
+          "src": "/companies/alfa-tabelas/logo.png",
+          "alt": "Alfa Tabelas",
+          "width": 500,
+          "height": 500,
+          "reviewOnly": false,
+          "surface": "blue",
+          "authorization": {
+            "state": "authorized",
+            "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+          }
+        },
+        "status": "approved",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+        }
+      },
+      {
+        "id": "une",
+        "name": "UNE",
+        "alt": "UNE",
+        "description": "Plataforma de tecnologia para o setor de eventos, que transforma dados em informações estratégicas para auxiliar produtoras e casas de shows na tomada de decisões.",
+        "logo": {
+          "src": "/companies/une/Logo.jpg",
+          "alt": "UNE",
+          "width": 257,
+          "height": 257,
+          "reviewOnly": false,
+          "surface": "black",
+          "authorization": {
+            "state": "authorized",
+            "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+          }
+        },
+        "status": "approved",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+        }
+      },
+      {
+        "id": "korus",
+        "name": "Korus",
+        "alt": "Korus",
+        "description": "Sistema de gestão empresarial (ERP) voltado a lojas de celulares, acessórios e assistências técnicas, centralizando a gestão de produtos, estoques, custos e preços para proporcionar maior controle operacional e financeiro.",
+        "logo": {
+          "src": "/companies/korus/logo.svg",
+          "alt": "Korus",
+          "width": 1500,
+          "height": 1500,
+          "reviewOnly": false,
+          "surface": "dark",
+          "authorization": {
+            "state": "authorized",
+            "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+          }
+        },
+        "status": "approved",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+        }
+      },
+      {
+        "id": "zions-vision",
+        "name": "Zions Vision",
+        "alt": "Zions Vision",
+        "description": "Empresa especializada em inteligência artificial para cidades inteligentes e grandes operações de segurança, transformando câmeras em ferramentas de monitoramento inteligente e proteção ativa.",
+        "logo": {
+          "src": "/companies/zions-vision/logo.webp",
+          "alt": "Zions Vision",
+          "width": 554,
+          "height": 250,
+          "reviewOnly": false,
+          "surface": "dark",
+          "authorization": {
+            "state": "authorized",
+            "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+          }
+        },
+        "status": "approved",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Aprovação do responsável da FLUXO para exibição das empresas e marcas na homepage em 02/12/2026."
+        }
+      }
+    ],
+    "experienceCopy": {
+      "label": "Empresas e experiências",
+      "guideEyebrow": "CADA CONEXÃO, UM CONTEXTO",
+      "guideTitle": "Diferentes negócios. Novas possibilidades.",
+      "guideText": "Explore as conexões ao redor da FLUXO.",
+      "instruction": "Passe o cursor, use o teclado ou toque para explorar.",
+      "previous": "Conexão anterior",
+      "next": "Próxima conexão",
+      "pause": "Pausar rotação",
+      "play": "Reproduzir rotação",
+      "close": "Fechar informações",
+      "paused": "Rotação pausada",
+      "playing": "Rotação automática",
+      "reduced": "Movimento reduzido",
+      "position": "Conexão em destaque",
+      "segment": "Segmento",
+      "relationship": "Relação com a FLUXO",
+      "pending": "A confirmar",
+      "pendingDescription": "Informações desta experiência aguardam validação editorial.",
+      "preview": "Nomes em revisão. Marcas, imagens e relações institucionais aguardam validação e autorização.",
+      "impactEyebrow": "EVOLUÇÃO EM PERSPECTIVA",
+      "impactTitle": "O impacto de cada movimento.",
+      "metricPending": "Em validação",
+      "metricNote": "Valores, períodos e fontes serão apresentados após confirmação."
+    },
+    "impactMetrics": [
+      {
+        "status": "approved",
+        "source": "Responsável da FLUXO — confirmação direta no chat em 29/11/2026",
+        "approval": {
+          "state": "authorized",
+          "evidence": "Responsável confirmou +1997 usuários ativos, +2 milhões de dados consultados e +120 melhorias em 29/11/2026. Período e escopo detalhado não informados."
+        },
+        "id": "queries",
+        "value": 2000000,
+        "prefix": "+",
+        "title": "Dados consultados",
+        "description": "Informação que apoia o dia a dia.",
+        "unit": "consultas",
+        "variant": "deep"
+      },
+      {
+        "status": "approved",
+        "source": "Responsável da FLUXO — confirmação direta no chat em 29/11/2026",
+        "approval": {
+          "state": "authorized",
+          "evidence": "Responsável confirmou +1997 usuários ativos, +2 milhões de dados consultados e +120 melhorias em 29/11/2026. Período e escopo detalhado não informados."
+        },
+        "id": "active-users",
+        "value": 1997,
+        "prefix": "+",
+        "title": "Usuários ativos",
+        "description": "Pessoas que utilizam as soluções.",
+        "unit": "usuários",
+        "variant": "obsidian"
+      },
+      {
+        "status": "approved",
+        "source": "Responsável da FLUXO — confirmação direta no chat em 29/11/2026",
+        "approval": {
+          "state": "authorized",
+          "evidence": "Responsável confirmou +1997 usuários ativos, +2 milhões de dados consultados e +120 melhorias em 29/11/2026. Período e escopo detalhado não informados."
+        },
+        "id": "improvements",
+        "value": 120,
+        "prefix": "+",
+        "title": "Melhorias entregues",
+        "description": "Evolução contínua em cada entrega.",
+        "unit": "melhorias",
+        "variant": "white"
+      }
+    ]
+  },
+  "testimonials": {
+    "testimonialSectionCopy": {
+      "id": "reviews",
+      "status": "approved",
+      "title": "Evolução também se constrói em parceria.",
+      "intro": "Mais do que entregar software, caminhamos ao lado de quem constrói, opera e evolui negócios reais.",
+      "controls": {
+        "regionLabel": "Depoimentos de parceiros e clientes da FLUXO",
+        "previous": "Depoimento anterior",
+        "next": "Próximo depoimento",
+        "goTo": "Ver depoimento",
+        "photoPlaceholderLabel": "Retrato 1000 × 1500"
+      }
+    },
+    "testimonials": [
+      {
+        "id": "matheus-silva",
+        "status": "proposed",
+        "isPlaceholder": true,
+        "quote": "A FLUXO nasceu porque tecnologia só faz sentido quando caminha junto com quem vive a operação. Nosso compromisso nunca foi apenas entregar código, mas sentar do mesmo lado da mesa, entender o negócio de verdade e construir soluções que evoluem em parceria real.",
+        "author": "Matheus Pereira da Silva",
+        "role": "Co-fundador UNE",
+        "photo": {
+          "src": "/home/testimonial/matheus-silva.png",
+          "alt": "Matheus Pereira da Silva, Co-fundador da UNE",
+          "width": 1000,
+          "height": 1500,
+          "objectPosition": "50% 14%"
+        },
+        "fragment": "arm",
+        "glowTone": "mint",
+        "authorization": {
+          "state": "authorized",
+          "evidence": "Autorizado pelo Matheus"
+        }
+      },
+      {
+        "id": "amigo-parceiro-placeholder",
+        "status": "proposed",
+        "isPlaceholder": true,
+        "quote": "Trabalhar com a FLUXO trouxe uma confiança que vai muito além da entrega técnica. Existe escuta genuína, visão prática de negócio e uma execução próxima em cada decisão importante do projeto.",
+        "author": "Parceiro convidado",
+        "role": "Empresa no ramo imobiliário",
+        "fragment": "fold",
+        "glowTone": "teal",
+        "authorization": {
+          "state": "pending",
+          "pendingDecision": "Substituir placeholder pelo depoimento, atribuição, foto 1000x1500 e consentimento real."
+        }
+      },
+      {
+        "id": "terceira-pessoa-placeholder",
+        "status": "proposed",
+        "isPlaceholder": true,
+        "quote": "Desde o primeiro alinhamento tivemos clareza sobre cada etapa e acompanhamento constante na evolução do sistema. A proximidade do time transformou uma necessidade complexa em um resultado concreto para a nossa rotina.",
+        "author": "Cliente parceiro",
+        "role": "Diretor comercial do setor frigorífico",
+        "fragment": "crossbar",
+        "glowTone": "deep",
+        "authorization": {
+          "state": "pending",
+          "pendingDecision": "Substituir placeholder pelo depoimento, atribuição, foto 1000x1500 e consentimento real."
+        }
+      }
+    ]
+  }
+}

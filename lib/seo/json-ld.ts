@@ -1,7 +1,8 @@
+import { getServices } from "../../content/selectors";
+import { DEFAULT_LOCALE, type Locale } from "../../i18n/locales";
 import { siteConfig } from "./config";
 import {
   getBreadcrumbTrail,
-  getChildRoutes,
   getRoute,
   type PageSchemaType,
   type RouteDefinition,
@@ -88,7 +89,7 @@ export function buildWebSiteSchema(): JsonLdNode {
     url: absoluteUrl("/"),
     name: siteConfig.name,
     description: siteConfig.description,
-    inLanguage: siteConfig.language,
+    inLanguage: ["pt-BR", "en"],
     publisher: ref(ORGANIZATION_ID),
   };
 }
@@ -101,6 +102,7 @@ export type WebPageSchemaInput = {
   /** Inclui referência ao BreadcrumbList da mesma página. */
   breadcrumb?: boolean;
   mainEntity?: JsonLdReference | JsonLdNode;
+  locale?: Locale;
 };
 
 /** WebPage e subtipos (AboutPage, ContactPage, CollectionPage). */
@@ -112,7 +114,7 @@ export function buildWebPageSchema(input: WebPageSchemaInput): JsonLdNode {
     url: absoluteUrl(input.path),
     name: input.name,
     description: input.description,
-    inLanguage: siteConfig.language,
+    inLanguage: input.locale ?? DEFAULT_LOCALE,
     isPartOf: ref(WEBSITE_ID),
     publisher: ref(ORGANIZATION_ID),
     about: type === "AboutPage" ? ref(ORGANIZATION_ID) : undefined,
@@ -126,15 +128,18 @@ export type ServiceSchemaInput = {
   name: string;
   serviceType: string;
   description: string;
+  id?: string;
+  locale?: Locale;
 };
 
 /** Service com provider referenciando a Organization por `@id`. */
 export function buildServiceSchema(input: ServiceSchemaInput): JsonLdNode {
   return {
     "@type": "Service",
-    "@id": jsonLdIds.service(input.path),
+    "@id": input.id ?? jsonLdIds.service(input.path),
     name: input.name,
     serviceType: input.serviceType,
+    inLanguage: input.locale ?? DEFAULT_LOCALE,
     description: input.description,
     url: absoluteUrl(input.path),
     provider: ref(ORGANIZATION_ID),
@@ -216,38 +221,25 @@ export function buildJsonLdGraph(nodes: readonly (JsonLdNode | undefined | null 
  */
 export function buildRouteJsonLd(path: RoutePath, options: { faq?: readonly FaqItem[] } = {}): JsonLdGraph {
   const route = getRoute(path);
-  const breadcrumb = buildBreadcrumbListSchema(route.path);
-  const service = route.service
-    ? buildServiceSchema({ path: route.path, description: route.description, ...route.service })
-    : undefined;
-  const itemList =
-    route.schemaType === "CollectionPage"
-      ? buildItemListSchema(
-          route.path,
-          getChildRoutes(route.path).filter((child) => child.status === "published"),
-        )
-      : undefined;
-
-  const mainEntity = service
-    ? ref(jsonLdIds.service(route.path))
-    : itemList
-      ? ref(jsonLdIds.itemList(route.path))
-      : undefined;
-
+  // No BreadcrumbList without a matching visible breadcrumb; no case/client claims.
+  const services = route.id === "services" && route.status === "published" ? getServices("published", route.locale) : [];
+  const serviceNodes = services.map(service => buildServiceSchema({
+    path: `${route.path}#${service.slug}`, id: `${absoluteUrl(route.path)}#${service.slug}`,
+    name: service.name, description: service.summary, serviceType: service.groupLabel!, locale: route.locale,
+  }));
+  // absoluteUrl intentionally strips fragments for canonicals, so service URLs add only real anchors afterward.
+  const offerings = serviceNodes.map((node, index) => ({...node, url: `${absoluteUrl(route.path)}#${services[index].slug}`}));
+  const catalog: JsonLdNode | undefined = offerings.length ? {
+    "@type": "OfferCatalog", "@id": `${absoluteUrl(route.path)}#catalog`,
+    name: route.label, inLanguage: route.locale,
+    itemListElement: offerings.map(service => ({"@type": "Offer", itemOffered: ref(service["@id"]!)})),
+  } : undefined;
   return buildJsonLdGraph([
-    buildOrganizationSchema(),
-    buildWebSiteSchema(),
-    buildWebPageSchema({
-      path: route.path,
-      name: route.title,
-      description: route.description,
-      type: route.schemaType,
-      breadcrumb: Boolean(breadcrumb),
-      mainEntity,
-    }),
-    breadcrumb,
-    service,
-    itemList,
+    buildOrganizationSchema(), buildWebSiteSchema(),
+    buildWebPageSchema({path: route.path, name: route.title, description: route.description,
+      type: route.schemaType, locale: route.locale, mainEntity: catalog ? ref(catalog["@id"]!) : undefined}),
+    catalog, ...offerings,
+    // FAQ rich results are not a justified target for this commercial site; visible semantic FAQs suffice.
     options.faq ? buildFaqPageSchema(route.path, options.faq) : undefined,
   ]);
 }

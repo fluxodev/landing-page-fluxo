@@ -1,0 +1,2072 @@
+{
+  "head": "76705d5435dbc4ef1996adefff26c4bde6cc0552",
+  "branch": "feat/fluxo-2.0-homepage",
+  "index": "",
+  "initialDirtyPaths": 239,
+  "finalDirtyPaths": 411,
+  "entries": [
+    {
+      "state": " D",
+      "file": "app/about-us/page.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " D",
+      "file": "app/cases/page.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "app/globals.css",
+      "category": "code/config"
+    },
+    {
+      "state": " D",
+      "file": "app/layout.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " D",
+      "file": "app/not-found.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " D",
+      "file": "app/page.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "app/robots.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " D",
+      "file": "app/services/page.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "app/sitemap.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/brand/BrandLogo.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/cases/CasesHero.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/cases/ProductCase.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/contact/ContactForm.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/contact/submit-contact.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/home/HomeExperience.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/home/HomeSections.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/home/SystemaGenesis.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/layout/Footer.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/layout/FooterBackdropStage.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/layout/Header.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/layout/HeroSection.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/layout/MineralGlassFloor.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/layout/MobileNavigation.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/layout/NotFound.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/motion/genesis-config.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/projects/ProjectDescription.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/projects/ProjectPreviews.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/projects/ProjectShowcaseSection.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/projects/ScrollProjectShowcase.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/sections/CompanyCloud.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/sections/ContactSection.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/sections/ImpactMetrics.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/sections/SectionShell.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/sections/ServiceCard.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/sections/ServicesSection.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/ui/Button.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/ui/Dropdown.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/ui/HorizontalScrollSection.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "components/ui/MineralOrbit.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "content/__tests__/content.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "content/faq.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "content/home-sections.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "content/selectors.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "content/services.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "content/site.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "content/types.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "docs/AGENT-HANDOFF.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "docs/CONTENT-STRATEGY.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "docs/CONTENT-VALIDATION.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "docs/FLUXO-SEO-AEO-GEO-IMPLEMENTATION-PLAN.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "docs/MOTION-GUIDELINES.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "docs/QA-CHECKLIST.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "docs/SEO-IMPLEMENTATION.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "docs/THIRD-PARTY-NOTICES.md",
+      "category": "documentation"
+    },
+    {
+      "state": " M",
+      "file": "eslint.config.mjs",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "lib/contact/email-service.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "lib/contact/types.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "lib/navigation.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "lib/seo/__tests__/json-ld.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "lib/seo/__tests__/metadata.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "lib/seo/__tests__/routes.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "lib/seo/config.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "lib/seo/json-ld.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "lib/seo/metadata.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "lib/seo/routes.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "marketing/instagram/src/pieces.jsx",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "next.config.ts",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "styles/cases.css",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "styles/home-sections.css",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "styles/mineral.css",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "styles/project-showcase.css",
+      "category": "code/config"
+    },
+    {
+      "state": " M",
+      "file": "tests/contact/contact-api.test.mjs",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "tests/home/contact-with-globe.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "tests/home/faq-section.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "tests/home/home.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "tests/home/mineral-glass-footer.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": " M",
+      "file": "tests/home/scroll-connection.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "app/[locale]/cases/page.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "app/[locale]/layout.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "app/[locale]/not-found.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "app/[locale]/page.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "app/[locale]/servicos/page.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "app/global-not-found.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "app/og/route.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "components/analytics/Analytics.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "components/layout/LanguageSwitcher.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "components/layout/NotFoundPage.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "components/privacy/PrivacyButton.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "components/privacy/PrivacyControls.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "components/privacy/PrivacyPanel.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "components/projects/ProjectLogo.tsx",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/__tests__/editorial.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "content/localization.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/localized.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/messages/en.json",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/messages/pt-BR.json",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/page-editorial.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/privacy.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/project-interface.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "content/services-page.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "docs/FLUXO-CONTENT-APPROVAL.md",
+      "category": "documentation"
+    },
+    {
+      "state": "??",
+      "file": "docs/SEO-ARCHITECTURE-CONTRACTS.md",
+      "category": "documentation"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/build.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/bundle-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/contact-api.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/content-before.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/final-git-status.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/initial-snapshot.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/lint.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preservation.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-browser.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-browser.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-http.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-services-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-services-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-services-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-services-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-services-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/preview-services-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/production-browser.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/production-http.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/production-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/published-browser.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/published-cases-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/published-cases-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/published-home-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/published-home-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/published-services-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/published-services-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/typecheck.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-content/unit-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-404-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-cases-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-cases-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-cases-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-cases-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-genesis-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-genesis-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-home-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-home-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-home-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-home-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-services-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-services-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-services-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/after-services-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/baseline-lint.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/baseline-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/before-cases-1440.png",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/before-cases-390.png",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/before-home-1440.png",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/before-home-390.png",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/browser-results.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/browser-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-404-browser.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-build.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-contact-api.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-git-status.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-http-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-lint.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-typecheck.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/final-unit-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/seo002-build-webpack.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/seo002-build.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/seo002-contact-api.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/seo002-lint.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/seo002-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-foundation/seo002-typecheck.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/analytics-gates.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/browser-dev-interactions.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/browser-interactions.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/browser.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/browser.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/build-initial.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/build.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/bundle.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/contact-api.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/content-before.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-cases-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-cases-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-cases-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-cases-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-home-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-home-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-home-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-home-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-home-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-home-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-services-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-services-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-services-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-services-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-services-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/en-services-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/external-host-readonly.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/facts-preservation.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/final-git-status.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/http.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/initial-snapshot.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/lint.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/motion-preservation.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/og.png",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/preservation.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/preview-http.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/preview-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-cases-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-cases-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-cases-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-cases-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-home-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-home-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-home-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-home-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-home-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-home-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-services-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-services-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-services-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-services-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-services-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/pt-BR-services-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/seo-pages.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/server-initial.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/typecheck.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/unit-tests-initial.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-integration/unit-tests.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/accessibility.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/accessibility.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-build.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-cases-320-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-cases-768-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-document-assets.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-320-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-768-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-cases-320-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-cases-768-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-services-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-services-320-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-services-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-en-services-768-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-home-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-home-320-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-home-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-home-768-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-performance.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-performance.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-servicos-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-servicos-320-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-servicos-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/after-servicos-768-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/api.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/assets.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-browser.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-build.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-document-assets.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-en-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-en-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-en-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-en-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-en-services-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-en-services-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-home-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-home-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-performance.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-performance.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-servicos-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/baseline-servicos-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/browser.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/content-before.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/diagnostics.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/diff-check.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-cases-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-cases-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-cases-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-cases-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-home-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-home-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-home-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-home-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-home-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-home-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-services-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-services-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-services-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-services-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-services-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/en-services-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/external-components.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/external.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-build.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-client-budget.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-client-budget.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-client-equivalence.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-document-assets.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-interactions.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-privacy-browser.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/final-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis-anchor-en.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis-fresh-en.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis-fresh-pt.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis-mobile.cpuprofile",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis-reduced-en.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis-reload-pt.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/genesis.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/git-final.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/http-chunks.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/initial-snapshot.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/integration-browser.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/inventory.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/lint.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/lot04-files.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/npm-audit.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/npm-licenses.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/npm-notices.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/performance-comparison.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/performance-summary.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/preservation.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/preservation.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/preview-http.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/preview-server.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/preview.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/privacy-en.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/privacy-notice-review-en.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/privacy-notice-review-pt.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/privacy-pt.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/privacy-unit.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-cases-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-cases-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-cases-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-cases-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-cases-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-cases-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-home-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-home-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-home-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-home-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-home-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-home-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-services-1440-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-services-1440.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-services-320.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-services-390-fold.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-services-390.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/pt-BR-services-768.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/public-discovery.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/secrets-review.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/security-advisories-summary.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/servers-stopped.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/text-200-en-services.jpg",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/tls.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/transport.json",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/transport.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/typecheck.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/evidence/seo-release-readiness/unit.txt",
+      "category": "evidence"
+    },
+    {
+      "state": "??",
+      "file": "docs/handoffs/seo-content.md",
+      "category": "documentation"
+    },
+    {
+      "state": "??",
+      "file": "docs/handoffs/seo-foundation.md",
+      "category": "documentation"
+    },
+    {
+      "state": "??",
+      "file": "docs/handoffs/seo-integration.md",
+      "category": "documentation"
+    },
+    {
+      "state": "??",
+      "file": "docs/handoffs/seo-release-readiness.md",
+      "category": "documentation"
+    },
+    {
+      "state": "??",
+      "file": "i18n/locales.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "i18n/request.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "i18n/routing.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "lib/analytics/events.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "lib/analytics/transport.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "lib/contact/messages.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "lib/privacy/consent.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "lib/seo/environment.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "proxy.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "styles/fonts.ts",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "styles/language-switcher.css",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "styles/privacy.css",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "styles/services-page.css",
+      "category": "code/config"
+    },
+    {
+      "state": "??",
+      "file": "tests/content/browser.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/content/bundle.test.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/i18n/browser.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/i18n/content-http.test.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/i18n/http.test.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/i18n/routing.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/integration/analytics.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/integration/browser.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/baseline-assets.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/browser.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/compare-performance.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/final-client.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/genesis.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/http.test.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/inventory.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/performance.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/preservation.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/preview.mjs",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/privacy.test.ts",
+      "category": "tests"
+    },
+    {
+      "state": "??",
+      "file": "tests/release/transport-browser.mjs",
+      "category": "tests"
+    }
+  ],
+  "worktrees": "/home/augusto/landing-page-fluxo                                       76705d5 [feat/fluxo-2.0-homepage]\n/home/augusto/.codex/worktrees/fluxo-mineral-glass/landing-page-fluxo  b9b25c1 (detached HEAD)\n",
+  "counts": {
+    "code/config": 94,
+    "documentation": 14,
+    "tests": 31,
+    "assets": 0,
+    "evidence": 272
+  }
+}

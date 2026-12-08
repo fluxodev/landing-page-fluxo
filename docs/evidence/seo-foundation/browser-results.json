@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "route": "/",
+      "width": 320,
+      "h1": [
+        "Software sob medida.Negócios em evolução."
+      ],
+      "overflow": false,
+      "forms": 1
+    },
+    {
+      "route": "/cases",
+      "width": 320,
+      "h1": [
+        "Solucionamos dorese criamosoportunidades reais."
+      ],
+      "overflow": false,
+      "forms": 0
+    },
+    {
+      "route": "/servicos",
+      "width": 320,
+      "h1": [
+        "Serviços"
+      ],
+      "overflow": false,
+      "forms": 0
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "h1": [
+        "Software sob medida.Negócios em evolução."
+      ],
+      "overflow": false,
+      "forms": 1
+    },
+    {
+      "route": "/cases",
+      "width": 390,
+      "h1": [
+        "Solucionamos dorese criamosoportunidades reais."
+      ],
+      "overflow": false,
+      "forms": 0
+    },
+    {
+      "route": "/servicos",
+      "width": 390,
+      "h1": [
+        "Serviços"
+      ],
+      "overflow": false,
+      "forms": 0
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "h1": [
+        "Software sob medida.Negócios em evolução."
+      ],
+      "overflow": false,
+      "forms": 1
+    },
+    {
+      "route": "/cases",
+      "width": 768,
+      "h1": [
+        "Solucionamos dorese criamosoportunidades reais."
+      ],
+      "overflow": false,
+      "forms": 0
+    },
+    {
+      "route": "/servicos",
+      "width": 768,
+      "h1": [
+        "Serviços"
+      ],
+      "overflow": false,
+      "forms": 0
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "h1": [
+        "Software sob medida.Negócios em evolução."
+      ],
+      "overflow": false,
+      "forms": 1
+    },
+    {
+      "route": "/cases",
+      "width": 1440,
+      "h1": [
+        "Solucionamos dorese criamosoportunidades reais."
+      ],
+      "overflow": false,
+      "forms": 0
+    },
+    {
+      "route": "/servicos",
+      "width": 1440,
+      "h1": [
+        "Serviços"
+      ],
+      "overflow": false,
+      "forms": 0
+    }
+  ],
+  "errors": []
+}

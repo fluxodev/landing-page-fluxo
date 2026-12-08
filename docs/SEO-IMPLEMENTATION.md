@@ -1,3 +1,17 @@
+> **Lote 04 — 04/12/2026:** preferências PT/EN, proposta jurídica local, auditoria de licenças/segurança, medições antes/depois e QA consolidados em [seo-release-readiness](handoffs/seo-release-readiness.md). Produção **BLOCKED** por dependências vulneráveis, direitos/privacidade e budgets/motion. GA4 permanece desativado; sem Git/deploy. Registros anteriores são históricos.
+
+# Integração vigente — Lote 03 — 04/12/2026
+
+A infraestrutura existente em `lib/seo/` está agora integrada às seis versões locais. O relatório [seo-integration](handoffs/seo-integration.md) contém a matriz das 17 issues, metadata por página, JSON-LD, sitemap, robots, migrações, mensuração, evidências e limites. As seções históricas abaixo não descrevem mais o estado atual de publicação.
+
+Registro único por ID/locale; Next Metadata API completa, sem keywords/OG legado; seis canonicals e alternates recíprocos; sitemap sem data artificial. Organization/WebSite/página em grafo único; seis Service e OfferCatalog em âncoras reais, sem subpáginas. Não se emite FAQPage neste site comercial; FAQs semânticas permanecem no HTML. Logo oficial e imagem social Mineral Flow ativos.
+
+Somente três páginas conceituais, contato nas homes, idiomas resolvidos por URL, seletor com hashes conhecidos e queries descartadas. Redirects aprovados ativos e 404 real localizado. Desenvolvimento/preview têm noindex em metadata/header, sitemap vazio e acesso para leitura das diretivas. Configuração externa de www/apex, GSC e WAF não foi alterada nem homologada.
+
+Textos/idiomas/composição aprovados não encerram conformidade, licenças, performance ou release. GA4 implementado com coleta desativada; faltam ID e condições de ativação. Não há deploy, criação de propriedade Google, GBP, blog ou llms.txt.
+
+## Implementação histórica da biblioteca — antes da integração
+
 # FLUXO 2.0 — Implementação da Infraestrutura de SEO, AEO e GEO (`SEO-IMPLEMENTATION.md`)
 
 > **Tarefas**: `FLX-022` (metadata), `FLX-023` (JSON-LD), `FLX-024` (registro de rotas), `FLX-025` (testes).

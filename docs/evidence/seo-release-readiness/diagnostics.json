@@ -1,0 +1,6 @@
+{
+  "previewInitial": "Connection refused after prior local process ended; preview server restarted. No external configuration changed.",
+  "previewStrictMode": "Privacy listener was registered, but dialog disappeared because cleanup queued a native close event; guard now ignores queued close when dialog is reopened. PT/EN development and final production checks passed.",
+  "measurementResume": "After process ended with 33 successful final measurements, remaining 3 were resumed with identical method/build. All 36 successful records retained.",
+  "finalBundleAccounting": "A first static-document sum included noModule polyfills not downloaded by modern Chrome. Final accounting excludes noModule and keeps network-based definition. Final JS differs by -2 gzip bytes per route; CSS identical; budget classifications unchanged. No extra timing runs invented."
+}

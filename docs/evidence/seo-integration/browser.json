@@ -1,0 +1,202 @@
+{
+  "results": [
+    {
+      "path": "/",
+      "locale": "pt-BR",
+      "width": 320,
+      "overflow": false,
+      "h1": "Software sob medida.\nNegócios em evolução.",
+      "forms": 1
+    },
+    {
+      "path": "/servicos",
+      "locale": "pt-BR",
+      "width": 320,
+      "overflow": false,
+      "h1": "Software sob medida e presença digital para o seu negócio.",
+      "forms": 0
+    },
+    {
+      "path": "/cases",
+      "locale": "pt-BR",
+      "width": 320,
+      "overflow": false,
+      "h1": "Solucionamos dores\ne criamos\noportunidades reais.",
+      "forms": 0
+    },
+    {
+      "path": "/en",
+      "locale": "en",
+      "width": 320,
+      "overflow": false,
+      "h1": "Custom software.\nEvolving businesses.",
+      "forms": 1
+    },
+    {
+      "path": "/en/services",
+      "locale": "en",
+      "width": 320,
+      "overflow": false,
+      "h1": "Custom software and digital presence for your business.",
+      "forms": 0
+    },
+    {
+      "path": "/en/cases",
+      "locale": "en",
+      "width": 320,
+      "overflow": false,
+      "h1": "We address challenges\nand create\nreal opportunities.",
+      "forms": 0
+    },
+    {
+      "path": "/",
+      "locale": "pt-BR",
+      "width": 390,
+      "overflow": false,
+      "h1": "Software sob medida.\nNegócios em evolução.",
+      "forms": 1
+    },
+    {
+      "path": "/servicos",
+      "locale": "pt-BR",
+      "width": 390,
+      "overflow": false,
+      "h1": "Software sob medida e presença digital para o seu negócio.",
+      "forms": 0
+    },
+    {
+      "path": "/cases",
+      "locale": "pt-BR",
+      "width": 390,
+      "overflow": false,
+      "h1": "Solucionamos dores\ne criamos\noportunidades reais.",
+      "forms": 0
+    },
+    {
+      "path": "/en",
+      "locale": "en",
+      "width": 390,
+      "overflow": false,
+      "h1": "Custom software.\nEvolving businesses.",
+      "forms": 1
+    },
+    {
+      "path": "/en/services",
+      "locale": "en",
+      "width": 390,
+      "overflow": false,
+      "h1": "Custom software and digital presence for your business.",
+      "forms": 0
+    },
+    {
+      "path": "/en/cases",
+      "locale": "en",
+      "width": 390,
+      "overflow": false,
+      "h1": "We address challenges\nand create\nreal opportunities.",
+      "forms": 0
+    },
+    {
+      "path": "/",
+      "locale": "pt-BR",
+      "width": 768,
+      "overflow": false,
+      "h1": "Software sob medida.\nNegócios em evolução.",
+      "forms": 1
+    },
+    {
+      "path": "/servicos",
+      "locale": "pt-BR",
+      "width": 768,
+      "overflow": false,
+      "h1": "Software sob medida e presença digital para o seu negócio.",
+      "forms": 0
+    },
+    {
+      "path": "/cases",
+      "locale": "pt-BR",
+      "width": 768,
+      "overflow": false,
+      "h1": "Solucionamos dores\ne criamos\noportunidades reais.",
+      "forms": 0
+    },
+    {
+      "path": "/en",
+      "locale": "en",
+      "width": 768,
+      "overflow": false,
+      "h1": "Custom software.\nEvolving businesses.",
+      "forms": 1
+    },
+    {
+      "path": "/en/services",
+      "locale": "en",
+      "width": 768,
+      "overflow": false,
+      "h1": "Custom software and digital presence for your business.",
+      "forms": 0
+    },
+    {
+      "path": "/en/cases",
+      "locale": "en",
+      "width": 768,
+      "overflow": false,
+      "h1": "We address challenges\nand create\nreal opportunities.",
+      "forms": 0
+    },
+    {
+      "path": "/",
+      "locale": "pt-BR",
+      "width": 1440,
+      "overflow": false,
+      "h1": "Software sob medida.\nNegócios em evolução.",
+      "forms": 1
+    },
+    {
+      "path": "/servicos",
+      "locale": "pt-BR",
+      "width": 1440,
+      "overflow": false,
+      "h1": "Software sob medida e presença digital para o seu negócio.",
+      "forms": 0
+    },
+    {
+      "path": "/cases",
+      "locale": "pt-BR",
+      "width": 1440,
+      "overflow": false,
+      "h1": "Solucionamos dores\ne criamos\noportunidades reais.",
+      "forms": 0
+    },
+    {
+      "path": "/en",
+      "locale": "en",
+      "width": 1440,
+      "overflow": false,
+      "h1": "Custom software.\nEvolving businesses.",
+      "forms": 1
+    },
+    {
+      "path": "/en/services",
+      "locale": "en",
+      "width": 1440,
+      "overflow": false,
+      "h1": "Custom software and digital presence for your business.",
+      "forms": 0
+    },
+    {
+      "path": "/en/cases",
+      "locale": "en",
+      "width": 1440,
+      "overflow": false,
+      "h1": "We address challenges\nand create\nreal opportunities.",
+      "forms": 0
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "keyboard": "PASS",
+  "forms": "PASS (intercepted mocks)",
+  "realEmails": 0,
+  "analyticsRequests": 0
+}

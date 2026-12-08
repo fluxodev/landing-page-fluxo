@@ -1,3 +1,6 @@
+import { getPageHref } from "@/lib/navigation";
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/locales";
+import { getGenesisMessage } from "@/content/localized";
 import { isVisible, systemaGenesis } from "@/content";
 import HeroSection from "@/components/layout/HeroSection";
 import { buildGenesisBootScript } from "@/components/motion/genesis-config";
@@ -12,9 +15,9 @@ import SystemaGenesis from "./SystemaGenesis";
  *  - `SystemaGenesis` smoothly weaves the phrase, holds until all system fonts and homepage
  *    images finish loading, dissolves into the 5 separated Systema planes, and unveils Header + Hero.
  */
-export default function HomeExperience() {
+export default function HomeExperience({locale = DEFAULT_LOCALE}: {locale?: Locale}) {
   const isDev = process.env.NODE_ENV === "development";
-  const stage = isDev ? "preview" : "published";
+  const stage = "published";
   const showGenesis = isVisible(systemaGenesis.status, stage);
 
   return (
@@ -22,16 +25,16 @@ export default function HomeExperience() {
       {showGenesis && (
         <>
           <script
-            dangerouslySetInnerHTML={{ __html: buildGenesisBootScript(isDev) }}
+            dangerouslySetInnerHTML={{ __html: buildGenesisBootScript(isDev, getPageHref("home", locale)) }}
           />
           <noscript>
             <style>{`.systema-genesis{display:none!important}.mineral-home>.mineral-header{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translateX(-50%)!important}.mineral-home .systema-art{opacity:1!important}`}</style>
           </noscript>
         </>
       )}
-      <HeroSection />
-      {showGenesis && <SystemaGenesis message={systemaGenesis.message} />}
-      <HomeSections stage={stage} />
+      <HeroSection locale={locale} />
+      {showGenesis && <SystemaGenesis homePath={getPageHref("home", locale)} message={getGenesisMessage(locale)} />}
+      <HomeSections stage={stage} locale={locale} />
     </>
   );
 }

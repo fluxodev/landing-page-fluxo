@@ -1,0 +1,148 @@
+[
+  {
+    "name": "Tool Wheel / Louis Studios",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "MIT verified distributor",
+    "paths": [
+      "components/ui/MineralOrbit.tsx",
+      "components/ui/OrbitHub.tsx",
+      "components/motion/orbit-controller.ts",
+      "components/motion/tool-wheel-geometry.ts",
+      "components/motion/tool-wheel-painter.ts"
+    ],
+    "origin": "https://docs.21st.dev/@louisstudios/components/tool-wheel",
+    "state": "PASS notices retained",
+    "commercial": "Yes subject to license/copyright retention",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "Spotlight Card / Hossain Jahed",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "UNVERIFIED",
+    "paths": [
+      "components/ui/SpotlightCard.tsx",
+      "styles/spotlight-card.css"
+    ],
+    "origin": "https://21st.dev/@jahed/components/spotlight-card",
+    "state": "BLOCKED exact license",
+    "commercial": "No general commercial permission inferred",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "SkewCards / Le Thanh",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "UNVERIFIED",
+    "paths": [
+      "components/ui/SkewGlassCard.tsx",
+      "styles/skew-glass-card.css"
+    ],
+    "origin": "https://21st.dev/@minhxthanh/components/gradient-card-showcase",
+    "state": "BLOCKED exact license",
+    "commercial": "No general commercial permission inferred",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "Macbook Pro / Ali Imam",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "MIT historical distributor evidence",
+    "paths": [
+      "components/ui/macbook-pro.tsx",
+      "styles/device-frames.css"
+    ],
+    "origin": "https://docs.21st.dev/@designali-in/components/macbook-pro",
+    "state": "PASS existing notice; archive exact artifact evidence",
+    "commercial": "Yes subject to license/copyright retention",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "Warp Carousel / Louis Studios",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "MIT verified distributor",
+    "paths": [
+      "components/home/TestimonialWarpStage.tsx",
+      "components/home/testimonial-card-painter.ts",
+      "components/home/testimonial-carousel-state.ts"
+    ],
+    "origin": "https://docs.21st.dev/@louisstudios/components/warp-carousel",
+    "state": "PASS license; unpublished content separate",
+    "commercial": "Yes subject to license/copyright retention",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "GlassFold / GradFlow / Meer Bahadin",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "MIT official repository",
+    "paths": [
+      "components/ui/glass-fold.tsx",
+      "components/motion/glass-fold-config.ts"
+    ],
+    "origin": "https://github.com/meerbahadin/gradflow",
+    "state": "PASS existing full notice",
+    "commercial": "Yes subject to license/copyright retention",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "ScrollX UI / Aditya Kishore",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "MIT official repository",
+    "paths": [
+      "components/ui/GlobeWireframe.tsx",
+      "components/motion/globe-projection.ts"
+    ],
+    "origin": "https://github.com/Adityakishore0/SCROLLX-UI",
+    "state": "PASS existing full notice",
+    "commercial": "Yes subject to license/copyright retention",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "ParticleTitle / saki",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "MIT historical registry; not independently reconfirmed this round",
+    "paths": [
+      "components/motion/particle-engine.ts"
+    ],
+    "origin": "https://21st.dev",
+    "state": "BLOCKED archive original artifact evidence",
+    "commercial": "Yes subject to license/copyright retention",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "Glass Icon Reveal / Zanwei",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "MIT historical notice; experimental reference only",
+    "paths": [
+      "experimental worktree, not shipped in official app"
+    ],
+    "origin": "https://github.com/zanwei/glass-icon-reveal",
+    "state": "PASS reference attribution; no promotion",
+    "commercial": "Yes subject to license/copyright retention",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "WhatsApp and Instagram icon drawings",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "Local SVG; trademark usage separate",
+    "paths": [
+      "components/ui/WhatsAppIcon.tsx",
+      "components/ui/InstagramIcon.tsx"
+    ],
+    "origin": "local source; respective trademark owners",
+    "state": "BLOCKED confirm brand-guideline use",
+    "commercial": "No general commercial permission inferred",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  },
+  {
+    "name": "Systema / generated local geometry / conceptual UI",
+    "version": "Unversioned supplied/adapted source; repository snapshot defines implementation",
+    "license": "Official FLUXO source geometry and locally authored code",
+    "paths": [
+      "components/motion/systema-assembly.ts",
+      "components/brand/LogoOutline.tsx",
+      "components/projects/ProjectPreviews.tsx"
+    ],
+    "origin": "docs/HOME-IMPLEMENTATION.md and brand manual",
+    "state": "PASS technical origin; third-party product brands separate",
+    "commercial": "No general commercial permission inferred",
+    "attribution": "Existing full notices in docs/THIRD-PARTY-NOTICES.md; preserve original author; exact missing terms require confirmation"
+  }
+]

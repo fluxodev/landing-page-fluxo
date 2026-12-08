@@ -1,5 +1,7 @@
 "use client";
 
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/locales";
+
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { useMotionValue, useMotionValueEvent, useScroll, useTransform } from "framer-motion";
 import { useMotionActivity } from "@/components/motion/useMotionActivity";
@@ -7,7 +9,7 @@ import { projectAtProgress, progressForProject, showcaseDistance, showcaseMotion
 import { MacbookPro } from "@/components/ui/macbook-pro";
 import { IphoneFrame } from "@/components/ui/iphone-frame";
 import { BrowserFrame } from "@/components/ui/browser-frame";
-import { ProjectLogo } from "./ProjectPreviews";
+import { ProjectLogo } from "./ProjectLogo";
 
 export interface ScrollProjectShowcaseProps {
   id: string;
@@ -16,10 +18,11 @@ export interface ScrollProjectShowcaseProps {
   panels: ReactNode[];
   action?: ReactNode;
   reduceMotion?: boolean;
+  locale?: Locale;
 }
 
 /** The mechanism knows collection positions, never a project's identity or demo. */
-export default function ScrollProjectShowcase({ id, heading, items, panels, action, reduceMotion = false }: ScrollProjectShowcaseProps) {
+export default function ScrollProjectShowcase({ id, heading, items, panels, action, locale = DEFAULT_LOCALE, reduceMotion = false }: ScrollProjectShowcaseProps) {
   const host = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
   const tabs = useRef<HTMLDivElement>(null);
@@ -106,7 +109,7 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, acti
       <div className="showcase-device">
         <MacbookPro width={1300} height={800}>
           <IphoneFrame>
-            <BrowserFrame label="Apresentação dos projetos" tabs={<div ref={tabs} className="project-tabs" role={geometry.enhanced ? "tablist" : undefined} aria-label="Selecionar projeto"
+            <BrowserFrame label={locale === "en" ? "Project showcase" : "Apresentação dos projetos"} tabs={<div ref={tabs} className="project-tabs" role={geometry.enhanced ? "tablist" : undefined} aria-label={locale === "en" ? "Select a project" : "Selecionar projeto"}
               onKeyDown={event => {
                 if (!geometry.enhanced || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
                 event.preventDefault();
@@ -126,7 +129,7 @@ export default function ScrollProjectShowcase({ id, heading, items, panels, acti
         </MacbookPro>
       </div>
       {(items.length > 1 || action) && <div className="project-showcase__footer">
-        {items.length > 1 && <nav className="project-progress" aria-label="Projetos disponíveis">{items.map((item, index) => <a key={item.id} href={`#${panelId(index)}`} aria-label={`Ver ${item.name}`} aria-current={geometry.enhanced && selected === index ? "step" : undefined} onClick={event => { if (geometry.enhanced) { event.preventDefault(); select(index); } }}><span aria-hidden="true" />{String(index + 1).padStart(2, "0")}</a>)}</nav>}
+        {items.length > 1 && <nav className="project-progress" aria-label={locale === "en" ? "Available projects" : "Projetos disponíveis"}>{items.map((item, index) => <a key={item.id} href={`#${panelId(index)}`} aria-label={`${locale === "en" ? "View" : "Ver"} ${item.name}`} aria-current={geometry.enhanced && selected === index ? "step" : undefined} onClick={event => { if (geometry.enhanced) { event.preventDefault(); select(index); } }}><span aria-hidden="true" />{String(index + 1).padStart(2, "0")}</a>)}</nav>}
         {action && <div className="project-showcase__action">{action}</div>}
       </div>}
     </div>

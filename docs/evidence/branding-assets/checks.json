@@ -1,0 +1,306 @@
+{
+  "base": "http://localhost:3108",
+  "assets": [
+    {
+      "path": "/favicon.ico",
+      "status": 200,
+      "type": "image/x-icon",
+      "bytes": 43106,
+      "sha256": "32d0930cd42ed62ccd7795d1f7611257f5d5f3650c077c52d9c30fb1176b5197"
+    },
+    {
+      "path": "/icon-192.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 19852,
+      "sha256": "6a38943b4e9c0b2a967743d0ac80033ff11e8333e27c40b3d4fc4bfbd106bb45",
+      "width": 192,
+      "height": 192,
+      "opaque": true
+    },
+    {
+      "path": "/icon-512.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 98621,
+      "sha256": "2e5ab03568f75af79a96d36ee79e2dd7af74eb018d17a122dcfc56f508c05029",
+      "width": 512,
+      "height": 512,
+      "opaque": true
+    },
+    {
+      "path": "/apple-touch-icon.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 17891,
+      "sha256": "3cec78cc90d6f3b20bc627141d98405a2e8c059587d40977dba744f92778070b",
+      "width": 180,
+      "height": 180,
+      "opaque": true
+    },
+    {
+      "path": "/og.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 246423,
+      "sha256": "f5bf163a85414633793ad15a3ba6ccd78f3ea5e1c81537df97d1b06cfb658ab5",
+      "width": 1200,
+      "height": 630,
+      "opaque": true
+    },
+    {
+      "path": "/twitter-card.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 246423,
+      "sha256": "f5bf163a85414633793ad15a3ba6ccd78f3ea5e1c81537df97d1b06cfb658ab5",
+      "width": 1200,
+      "height": 630,
+      "opaque": true
+    }
+  ],
+  "faviconFrames": [
+    16,
+    32,
+    48,
+    96,
+    256
+  ],
+  "legacyOgAliasMatches": true,
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    },
+    {
+      "route": "/en",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    },
+    {
+      "route": "/servicos",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    },
+    {
+      "route": "/en/services",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    },
+    {
+      "route": "/cases",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    },
+    {
+      "route": "/en/cases",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    },
+    {
+      "route": "/contato",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    },
+    {
+      "route": "/en/contact",
+      "status": 200,
+      "icons": [
+        {
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "16x16 32x32 48x48 96x96 256x256"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-192.png",
+          "sizes": "192x192"
+        },
+        {
+          "rel": "icon",
+          "href": "/icon-512.png",
+          "sizes": "512x512"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png",
+          "sizes": "180x180"
+        }
+      ],
+      "og": "https://sejafluxo.com/og.png",
+      "twitter": "https://sejafluxo.com/twitter-card.png"
+    }
+  ],
+  "viewportPreviews": [
+    1200,
+    390
+  ],
+  "manifest": "absent; no new manifest introduced",
+  "build": "PASS (Turbopack outside restricted sandbox)",
+  "typecheck": "PASS",
+  "lint": "0 errors, 4 pre-existing warnings in .github/modernize",
+  "unitTests": 26,
+  "httpTestGroups": 2
+}

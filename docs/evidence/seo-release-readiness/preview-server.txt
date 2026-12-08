@@ -1,0 +1,38 @@
+
+> landing-page-fluxo@0.1.0 dev
+> next dev --hostname localhost --port 3001
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+▲ Next.js 16.1.5 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://localhost:3001
+- Environments: .env.local
+- Experiments (use with caution):
+  ✓ globalNotFound
+
+✓ Starting...
+✓ Ready in 1672ms
+ GET / 200 in 10.1s (compile: 3.4s, proxy.ts: 237ms, generate-params: 612ms, render: 6.4s)
+ GET /en/services 200 in 2.5s (compile: 1923ms, proxy.ts: 13ms, generate-params: 993ms, render: 608ms)
+ GET /en/unknown 404 in 1032ms (compile: 605ms, proxy.ts: 9ms, generate-params: 65ms, render: 418ms)
+ GET /en/unknown 404 in 1032ms (compile: 605ms, proxy.ts: 9ms, generate-params: 65ms, render: 418ms)
+ GET /robots.txt 200 in 163ms (compile: 137ms, render: 26ms)
+ GET /sitemap.xml 200 in 70ms (compile: 61ms, render: 9ms)
+ GET / 200 in 1464ms (compile: 94ms, proxy.ts: 7ms, generate-params: 83ms, render: 1363ms)
+ GET / 200 in 382ms (compile: 53ms, proxy.ts: 7ms, generate-params: 43ms, render: 322ms)
+ GET /en/services 200 in 221ms (compile: 32ms, proxy.ts: 3ms, generate-params: 27ms, render: 186ms)
+ GET /en/unknown 404 in 136ms (compile: 59ms, proxy.ts: 5ms, generate-params: 37ms, render: 72ms)
+ GET /en/unknown 404 in 136ms (compile: 59ms, proxy.ts: 5ms, generate-params: 37ms, render: 72ms)
+ GET /robots.txt 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /sitemap.xml 200 in 5ms (compile: 1600µs, render: 4ms)
+ GET / 200 in 499ms (compile: 52ms, proxy.ts: 15ms, generate-params: 45ms, render: 431ms)
+ GET / 200 in 530ms (compile: 70ms, proxy.ts: 2ms, generate-params: 31ms, render: 458ms)
+ GET /en/services 200 in 337ms (compile: 69ms, proxy.ts: 2ms, generate-params: 33ms, render: 265ms)
+ GET /en/unknown 404 in 101ms (compile: 44ms, proxy.ts: 3ms, generate-params: 29ms, render: 54ms)
+ GET /en/unknown 404 in 101ms (compile: 44ms, proxy.ts: 3ms, generate-params: 29ms, render: 54ms)
+ GET /robots.txt 200 in 4ms (compile: 1467µs, render: 3ms)
+ GET /sitemap.xml 200 in 5ms (compile: 1585µs, render: 4ms)
+ GET / 200 in 513ms (compile: 37ms, proxy.ts: 4ms, generate-params: 32ms, render: 473ms)
+ GET /en 200 in 437ms (compile: 44ms, proxy.ts: 3ms, generate-params: 38ms, render: 391ms)
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[?25h

@@ -127,7 +127,11 @@ export default function HorizontalScrollSection({ id, label, heading, children, 
       <div ref={viewport} className="horizontal-scroll__viewport" role="region" aria-label={label} tabIndex={0}
         onScroll={() => { if (!geometry.sticky && viewport.current) nativeProgress.set(geometry.distance ? viewport.current.scrollLeft / geometry.distance : 0); }}
         onFocusCapture={event => {
-          const item = (event.target as HTMLElement).closest<HTMLElement>(".horizontal-scroll__item");
+          const target = event.target as HTMLElement;
+          // Pointer focus must not move the link between pointerdown and click.
+          // Keyboard focus retains the existing reveal behavior.
+          if (!target.matches(":focus-visible")) return;
+          const item = target.closest<HTMLElement>(".horizontal-scroll__item");
           if (item) reveal(Number(item.dataset.index));
         }}
         onKeyDown={event => {

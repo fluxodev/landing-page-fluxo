@@ -24,6 +24,9 @@ export interface TestimonialCarouselLabels {
   next: string;
   goTo: string;
   photoPlaceholderLabel: string;
+  carouselRole: string;
+  current: string;
+  of: string;
 }
 
 export interface TestimonialCarouselProps {
@@ -117,7 +120,7 @@ export default function TestimonialCarousel({
       ref={carouselRef}
       className="testimonial-carousel"
       role="region"
-      aria-roledescription="carrossel"
+      aria-roledescription={labels.carouselRole}
       aria-label={labels.regionLabel}
       data-glow={activeItem?.glowTone ?? "mint"}
       onKeyDown={handleKeyDown}
@@ -226,7 +229,7 @@ export default function TestimonialCarousel({
 
       <p className="flow-visually-hidden" aria-live="polite" aria-atomic="true">
         {hasInteracted && activeItem
-          ? `Depoimento ${String(safeIndex + 1).padStart(2, "0")} de ${String(count).padStart(2, "0")}: ${activeItem.author}, ${activeItem.role}.`
+          ? `${labels.current} ${String(safeIndex + 1).padStart(2, "0")} ${labels.of} ${String(count).padStart(2, "0")}: ${activeItem.author}, ${activeItem.role}.`
           : ""}
       </p>
     </div>

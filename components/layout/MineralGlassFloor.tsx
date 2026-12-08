@@ -28,7 +28,7 @@ export default function MineralGlassFloor({
         {links.length > 0 && (
           <nav aria-label={legalNavigationLabel} className="mineral-floor__links">
             {links.map((link) => (
-              <Link key={link.href} href={link.href} className="mineral-floor__link">
+              <Link prefetch={false} key={link.href} href={link.href} className="mineral-floor__link">
                 {link.label}
               </Link>
             ))}

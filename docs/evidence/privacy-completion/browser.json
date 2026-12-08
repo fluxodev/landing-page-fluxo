@@ -1,0 +1,90 @@
+{
+  "results": [
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "locale": "pt-BR",
+      "width": 390,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "locale": "pt-BR",
+      "width": 768,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1440,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "locale": "en",
+      "width": 320,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "entrypoints": 3,
+      "policySections": 12,
+      "internalScroll": true,
+      "focusRestored": true,
+      "oldPreferenceRejected": true,
+      "acceptRevokePersist": "PASS"
+    },
+    {
+      "check": "notice after actual natural Genesis completion",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "analyticsRequests": []
+}

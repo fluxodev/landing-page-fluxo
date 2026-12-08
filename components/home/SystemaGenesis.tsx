@@ -36,6 +36,7 @@ declare global {
 
 export interface SystemaGenesisProps {
   readonly message: string;
+  readonly homePath?: string;
 }
 
 function clearBypassStyleSheet() {
@@ -92,7 +93,7 @@ function readNavigationMeta(): { navigationType?: string; initialEntryPathname?:
   return { navigationType: nav.type, initialEntryPathname };
 }
 
-export default function SystemaGenesis({ message }: SystemaGenesisProps) {
+export default function SystemaGenesis({ message, homePath = "/" }: SystemaGenesisProps) {
   const overlayRef = useRef<HTMLDivElement>(null);
   const backdropRef = useRef<HTMLDivElement>(null);
   const glowRef = useRef<HTMLDivElement>(null);
@@ -138,6 +139,7 @@ export default function SystemaGenesis({ message }: SystemaGenesisProps) {
     const eligibility = forcedDevReplay
       ? evaluateGenesisEligibility({
           pathname: window.location.pathname,
+          homePath,
           search: "?genesis=1",
           hash: "",
           scrollY: window.scrollY,
@@ -148,6 +150,7 @@ export default function SystemaGenesis({ message }: SystemaGenesisProps) {
         })
       : evaluateGenesisEligibility({
           pathname: window.location.pathname,
+          homePath,
           search: window.location.search,
           hash: window.location.hash,
           scrollY: window.scrollY,
@@ -360,7 +363,7 @@ export default function SystemaGenesis({ message }: SystemaGenesisProps) {
       engine?.destroy();
       markRootGenesisDone();
     };
-  }, [message, replayNonce]);
+  }, [message, replayNonce, homePath]);
 
   return (
     <>

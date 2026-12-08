@@ -1,0 +1,177 @@
+{
+  "status": "PASS",
+  "scope": "Actual application transport and command queue; vendor gtag replaced with deterministic mock. All requests intercepted; no Google connection. Future real vendor behavior requires property QA before activation.",
+  "network": [
+    {
+      "script": "https://www.googletagmanager.com/gtag/js?id=G-UNITTEST"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"page_view\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"cta_click\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"service_click\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"case_view\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"form_start\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"form_submit\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"generate_lead\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"whatsapp_click\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"email_click\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"language_change\",\"payload\":{\"page_id\":\"home\",\"locale\":\"pt-BR\",\"page_location\":\"https://sejafluxo.com/\",\"page_referrer\":\"\",\"service_id\":\"institutional-sites\",\"case_id\":\"korus\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"page_view\",\"payload\":{\"page_id\":\"services\",\"locale\":\"en\",\"page_location\":\"https://sejafluxo.com/en/services\",\"page_referrer\":\"\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect",
+      "method": "POST",
+      "postData": "{\"event\":\"page_view\",\"payload\":{\"page_id\":\"services\",\"locale\":\"en\",\"page_location\":\"https://sejafluxo.com/en/services\",\"page_referrer\":\"\"}}",
+      "headers": {
+        "accept": "*/*",
+        "content-type": "text/plain;charset=UTF-8",
+        "origin": "http://localhost:3000",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Chromium\";v=\"152\", \"Not?A_Brand\";v=\"24\", \"Google Chrome\";v=\"152\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      }
+    }
+  ]
+}

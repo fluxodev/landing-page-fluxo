@@ -1,0 +1,489 @@
+{
+  "closedOn": "2026-12-04",
+  "timezone": "America/Sao_Paulo",
+  "branch": "feat/fluxo-2.0-homepage",
+  "head": "76705d5435dbc4ef1996adefff26c4bde6cc0552",
+  "baselineFileCount": 562,
+  "unchangedBaselineFileCount": 487,
+  "modifiedBaselineFiles": [
+    {
+      "path": "app/[locale]/cases/page.tsx",
+      "before": "d04df5aa4a252b7b28e41ad2e43bf398b3d14182677872810ca8ee2c58560330",
+      "after": "9a61633c3b3a3839b368f049f273ba6190d23bb814bbb01549ca47f67e35e1f3"
+    },
+    {
+      "path": "app/[locale]/layout.tsx",
+      "before": "1ab5fee775b2acdf9f41893b03d2dd396077b0f3e1b791e586a9c76838470fa5",
+      "after": "35cc5b04e07422071cc26d7cc68810ff1080f0dd378103ce1fc4e6c9e3ac9f91"
+    },
+    {
+      "path": "app/[locale]/not-found.tsx",
+      "before": "4630f6c810bcfb890db9f5c0f34e7bc949363be459c01b0637566f57bb61e9c0",
+      "after": "c740053cc843a94fa6a0ed9548bd537852a323899187a92ff0069d0856257758"
+    },
+    {
+      "path": "app/[locale]/page.tsx",
+      "before": "5a60edaaf8455c485e8aad66d8c3eadbd015ca487428319942d3575a330a2335",
+      "after": "bd935850da35b9bbeff8dc833d4ff57ef8d4c93cd02bcde88330652a46ffcaa5"
+    },
+    {
+      "path": "app/[locale]/servicos/page.tsx",
+      "before": "db3d2fb605e00396f9a7e19f89f979c9553165f20fe3aee5e2a0dcc5f37efc2b",
+      "after": "15f33d266b5f28b2410870ac26b74d65560736cc6123efe5fbd6ee6da687d389"
+    },
+    {
+      "path": "app/global-not-found.tsx",
+      "before": "20f057643fa17eb08238b88b89ba86fc4bd8cb1186d34346cc65af85efafd8a3",
+      "after": "b372451930131daa3e4937e8884bc6a04018fc795d43aed7b51153344c49a833"
+    },
+    {
+      "path": "app/robots.ts",
+      "before": "f87ae317e49ce3d433c95ccac7f75d936297c21aa5b34cbf3d94f7f3d6988850",
+      "after": "154905159d03bedf06dddcc3b1541e049b0e90d75a96db78dc12c1a013d8dfe3"
+    },
+    {
+      "path": "app/sitemap.ts",
+      "before": "e100a305701f091f5da84fb97b58effabfc6ff55de6a53e223973cc578641520",
+      "after": "3c0f36b1fbac3cbb534a879a030717e89e1d1c9c5c22e4f4c1e6a0802443426b"
+    },
+    {
+      "path": "components/brand/BrandLogo.tsx",
+      "before": "ef4e01e64baf6188d9611cb4d5b427412bd6568b88f97ce1291963f0df36493c",
+      "after": "98332c053018c040c4280b312563c5799c4a475f2be2ab70a1938981f50c7649"
+    },
+    {
+      "path": "components/cases/CasesHero.tsx",
+      "before": "6cb82ca72469996c0e90fba30141f236321075a3436a65cb6b8e88d0fd0612e8",
+      "after": "504ea37cef6af1960a504c9611637221bc2da4a24d2110ac840e8cf159d947bd"
+    },
+    {
+      "path": "components/cases/ProductCase.tsx",
+      "before": "d400e606139fa69c15556a9bc860cb1f65f05c9411e0939c67fda1e32cfcd18b",
+      "after": "009a5578c77ade0b434b76d465488e3ce95ebc49921c32a499282da1af1fc491"
+    },
+    {
+      "path": "components/contact/ContactForm.tsx",
+      "before": "5d37cc2a2aeb7cb3f460cd4987aee51a0a824ec3c8acba6c1d639e6033cb7a52",
+      "after": "b559a5362caaf83d27ffd01b98249ca7418356686b00cd88ff5eac4c5d7d4b55"
+    },
+    {
+      "path": "components/contact/submit-contact.ts",
+      "before": "9033ae0fda9a6d0ef2c82b8f9f56dd7448fa9cc4dca706af535f0e5b3cd91c4d",
+      "after": "00862d534e4494aea09407578e653157ddfbcc5cba9a2df40714cff907d489bc"
+    },
+    {
+      "path": "components/home/HomeExperience.tsx",
+      "before": "092dea3940c72de3c137c9c876072491596319922ee67accb136973207671f8f",
+      "after": "7777f0aa78d685eeaf6233607d650bc0c2691983b6b979dab2c9f2adfe4bb306"
+    },
+    {
+      "path": "components/home/HomeSections.tsx",
+      "before": "00aad93da51733a219b715ce3eca8f3c9cf522f9c3ce746171307ebe9c2974fd",
+      "after": "9eea99d1717f262aaa19d5b7ad21f9c8caa2823adc0c07e7c866cea7eff40c8a"
+    },
+    {
+      "path": "components/home/SystemaGenesis.tsx",
+      "before": "e0ce1f9b3514c623f9bea2753ba7a7a3c8f2a635f1d176eb477103455399d35d",
+      "after": "5341f52cf96eba307c5555de26447a1e27c2194c832853f08e24c213cb3aeb11"
+    },
+    {
+      "path": "components/layout/Footer.tsx",
+      "before": "1a7590f1565a8c4c4113c3bee88b75c25658ace137f20b59aa112288d5e69c6b",
+      "after": "18231cace9449a246e0fe22e26bf03d403cf1eb1272e697e2d12e7fb1c8f22f6"
+    },
+    {
+      "path": "components/layout/Header.tsx",
+      "before": "d0db4d47eb9fbb4ebb22251cc4ad0f912d8cefeae87a8dc774b0bf5f4d17ee41",
+      "after": "925fd7633d106c5551c4501dc79aa3f02f3fd4b98a618a2094f6d1f7e302a4ef"
+    },
+    {
+      "path": "components/layout/HeroSection.tsx",
+      "before": "c5c08ded7161c3f0ebfa4db9e6369eb61b502f092634aed939e7720280d7a61f",
+      "after": "dc5241677a0b1e1de0713b222db0a778b4ebacfc8e2908b959ce06a7cb002747"
+    },
+    {
+      "path": "components/layout/NotFound.tsx",
+      "before": "0be14babdeffcff03ecb95287072b77ed2cbb8d047c1521b2bd9e81bdeb7cfc2",
+      "after": "5dd5b76305fe866f4a1d2887c34310ed42b89664e79647ea00d73004be770b90"
+    },
+    {
+      "path": "components/layout/NotFoundPage.tsx",
+      "before": "0b53c5911fc54de77fe8fee077ca555b240f87002bb2e0dbfa1f9b9daa62da8e",
+      "after": "eb1fb29365085334eca6ccebb4166dc554fa90e1dfb454f8b67fac332319249a"
+    },
+    {
+      "path": "components/motion/genesis-config.ts",
+      "before": "79b0201101da7c5dc2e393f07a3260e8821b4b00db7785e87a3775e93c047e35",
+      "after": "d05b84c393006d0698efbb2830b007bf37a3f47c27bba250dfc914cecaaae561"
+    },
+    {
+      "path": "components/projects/ProjectDescription.tsx",
+      "before": "0ec884de48d45d42770614ab79d9beba8505711d5939c81731b20e4b8a93b536",
+      "after": "380c133047013c51bd224c3c05c8a5cfbc0ad1019b5148b61754331e7360290f"
+    },
+    {
+      "path": "components/projects/ProjectPreviews.tsx",
+      "before": "d8e81bf472db9a33ed7e7e7ca98f2608042d76cf030094cdaf118f8355f99d07",
+      "after": "2524b1be9f21ba60edb8a9ee9ef9f20dbbc5b731339e6be226c73c9763f9731d"
+    },
+    {
+      "path": "components/projects/ProjectShowcaseSection.tsx",
+      "before": "dfb91db8074575af2aa5264d8e898dde1a79d3cdb9cea23a8e8c350b61ed0252",
+      "after": "d11b63b1f245bf36e4a4e8ec123a2fbc7583977754b01b83a7f6b6767ec729db"
+    },
+    {
+      "path": "components/projects/ScrollProjectShowcase.tsx",
+      "before": "04293150d60c53a0f94a1b419bdd7e8f909d7acc14adbaf1627c3522df6d76f2",
+      "after": "43bb2f958ee1e283a9a3c9114115e1a97bbdf5e4a93dae5e014702e0124f168f"
+    },
+    {
+      "path": "components/sections/CompanyCloud.tsx",
+      "before": "7dbae68232581ea9f3bdc2718dd3103c48a9953379ccfe57e56aaa9ed75d8404",
+      "after": "bc8d12ce7e26e5f6022ef183d010c33b605db49855bd4abf017a2c558135a8d9"
+    },
+    {
+      "path": "components/sections/ContactSection.tsx",
+      "before": "86d989fd5636d4965dffbabebe63721fe41abf2509e9dd6afc9d92e0d53d68c1",
+      "after": "2735fc362cda58056cc78831f4353469795c28d797950a69740d8f83b2aa2c6e"
+    },
+    {
+      "path": "components/sections/ImpactMetrics.tsx",
+      "before": "4e1d5dc12fcc48f62d3b7298f82c993b3a5991401375925d559ef04d065ad478",
+      "after": "197bfbe2387734da4c881c6970c11a1ec8f67f247a6f99cd13ba04a0f5d0cabe"
+    },
+    {
+      "path": "components/sections/ServiceCard.tsx",
+      "before": "a047313e21119a1cfd56e2fee82f664a73a11a2feca4351593306296b2f53195",
+      "after": "2d8ff62a778055407894e3f64a5b175a90600f808a274dc54f99567167b57cfb"
+    },
+    {
+      "path": "components/sections/ServicesSection.tsx",
+      "before": "94387d422b6f1d301386ea7435b593e36e09e67d1193260cd70afcfd54c249bc",
+      "after": "5ab81cdb67aacf814cf9b6d394d13db1cc6d27b0009d4f7b3348857a68e464ec"
+    },
+    {
+      "path": "components/ui/Button.tsx",
+      "before": "a5a469a7de1a82f0742db86836961312a4928a70a667cf231d43c0e38c9ebdf3",
+      "after": "deb875fd28960dcdaf87694ab529d1bb14fcd6845c3fb92e35a99c565d419645"
+    },
+    {
+      "path": "components/ui/Dropdown.tsx",
+      "before": "feb77bdb8f035233d8a19b066353fe1621c9bffecc725d3092c8b920e0034f09",
+      "after": "0560f1b882c2e6fa8e16421d90705f08ee90869ceb6bd9970d6f5e761778a9cf"
+    },
+    {
+      "path": "components/ui/HorizontalScrollSection.tsx",
+      "before": "2b3e2ac460e75bb3dda9d0f57a9d37414cdf849e619ccb2560decbde77ecd8e4",
+      "after": "4ffc2667c270ea3ac41044dca64d55fbfbb89f1ce4fad4cda6df4194eb402ab5"
+    },
+    {
+      "path": "components/ui/MineralOrbit.tsx",
+      "before": "e462c1f2987396aff4458afd177b8c612cc58fd0e9315202897cfcd9818945cd",
+      "after": "3897bec26f10aec8ae963eccb574620c3cb850d216b3dadeed32861788a108cf"
+    },
+    {
+      "path": "content/__tests__/content.test.ts",
+      "before": "8b6887d0d533595feb8650c379d7d283fdfe0d26f76916db9b9c00a6de1c0e54",
+      "after": "30162c2c075ec26bb2601a210c7fb521506f5f497ca027cdd631f3f866b21051"
+    },
+    {
+      "path": "content/__tests__/editorial.test.ts",
+      "before": "66159d82fc39812e910ee557ed4676320dc1a083d2090279488e29a8da504075",
+      "after": "b63bcfbe88c470c34116bfda67a32f152c6a495a9a8efe5197292246f4d51fbc"
+    },
+    {
+      "path": "content/faq.ts",
+      "before": "23dca6185107ba284480d7e39995213bf3849437714c8acccaba001fa33965b6",
+      "after": "483500f1bc73bc2bc43c59f0b9f13a36e31ae24b1fa5f35e49f9835d11a33957"
+    },
+    {
+      "path": "content/home-sections.ts",
+      "before": "ff6557ec72c91f3d4ded28aaaeda57cb7b98d09b85d8a7aed0b6dc513e31ead8",
+      "after": "f10341f2f39fcf4d58aeb0953715175ad10647945f2a1c92c70d67711507c594"
+    },
+    {
+      "path": "content/localization.ts",
+      "before": "467483f234802a3373610d772a8b3083ee3d52c7a950f14061d18d088e6b08f9",
+      "after": "ff905ff070944d9b70d6218235b93f3e841e167832783cef1fd017e106e4ab88"
+    },
+    {
+      "path": "content/messages/en.json",
+      "before": "0dfd2c8ee6c546e9769ede52b6d09e36545fd7f8680b1c4549774ca87bfefb73",
+      "after": "5075d822f32045a5da5be501d14270bf2801d40789782a5be66847c7dd1102e8"
+    },
+    {
+      "path": "content/page-editorial.ts",
+      "before": "add735ec6cbec3577d52ff6538468f7ebb939178207d6ed92170166ecf602f6e",
+      "after": "885d66d7bbd3e7e4b35e62ea6cea8af16c240b7e594c3c6ea69e5ba645fba4b4"
+    },
+    {
+      "path": "content/selectors.ts",
+      "before": "528633363bbc08441394535f589883cc926936bc04ed5c367bc966fbc344d7f8",
+      "after": "48aab07a05e52426f328c19c382830174492d3659189366e529a716be5751a87"
+    },
+    {
+      "path": "content/services-page.ts",
+      "before": "57c5f5cab4e73129bddc629c4e0e022e1655e3062b4f247eb5cefc0e84b3fba4",
+      "after": "3fc0725c44238a8d5dc9e1aa2b47bdbac57365a47f2c2f083e1c1a61f5905389"
+    },
+    {
+      "path": "content/services.ts",
+      "before": "e313200e2abc902b926a9b5a40297a9431417521082df20a036fa7c15995675c",
+      "after": "118713074244118cfe37234e7d2ef21e03660c24ababb152fd800c1662c8b219"
+    },
+    {
+      "path": "content/site.ts",
+      "before": "14045298f1c1f5a0d81df0f9df7dd18cc450559c378e88c593c1ac5826a4dc98",
+      "after": "02fc35609b1f6870b8727c145843986cc293a1d937dcbc4ca41a0da75a9b1f4d"
+    },
+    {
+      "path": "docs/AGENT-HANDOFF.md",
+      "before": "9f560c535add9bef2504d3df2f12b550acca5a22986518841273aa8cbc791b34",
+      "after": "51dcf86dc54881ee711f087cd0ec73a73dec8969c7cef8b2176083e3688e079d"
+    },
+    {
+      "path": "docs/CONTENT-STRATEGY.md",
+      "before": "c554cb25f5d62e6dc644bf7aff8bea6844f70d19087654de0f832944ba3a620e",
+      "after": "13a9a104a658f19d45855421e27f03a9528cf96284afdc9c0b6ae63e26bfb7bd"
+    },
+    {
+      "path": "docs/CONTENT-VALIDATION.md",
+      "before": "5b563d130f81cfc1168b088785a549549a36a3c59fb50bc569e22a8810c98e43",
+      "after": "cc32c2fd2f1edeca04fd24c689acad21ea89a843fead4aa2e1fbd3d21a0099ab"
+    },
+    {
+      "path": "docs/FLUXO-CONTENT-APPROVAL.md",
+      "before": "dfbedf61fbb0c08fe68ae197e61231c0b79bc8fd13110894b70db3382a9621d8",
+      "after": "675be835e3a921e62c09d2950a2d21112199db1165dc598597de85b086cd832d"
+    },
+    {
+      "path": "docs/FLUXO-SEO-AEO-GEO-IMPLEMENTATION-PLAN.md",
+      "before": "bbdf771f600cdf50a4049f8b7ff244d321db949629c20b2537f60db451fc7043",
+      "after": "5345951a6f17c04b8b40300cfee6ede7ca6e9dd3a5a5e79ed40d3161547db088"
+    },
+    {
+      "path": "docs/SEO-ARCHITECTURE-CONTRACTS.md",
+      "before": "66c0f8bd20112bc7ebe159bc1fb0f47cc9e9026ac38aeaf309c9467befc45ad1",
+      "after": "5570e32ecd7014d2869f56b841e82f7316a16c94208cbff8c55f5285eaab18aa"
+    },
+    {
+      "path": "docs/SEO-IMPLEMENTATION.md",
+      "before": "636e26070221191b6e147288ad3fb5d988d2916f4730074b95a99b0a421a3c2b",
+      "after": "982d6a0e93367191f35125ec4286051bd8c25f4b579def72814e2bc6ff5702c7"
+    },
+    {
+      "path": "lib/contact/types.ts",
+      "before": "f114b4357c575dc1266208151fa45af9f4e104152aa5470f084b69ee2257967b",
+      "after": "4ffe56370ef4d3fcc6481ffbc0f9fa52ec1956deff49fcfca80be0a1711acfb3"
+    },
+    {
+      "path": "lib/navigation.ts",
+      "before": "f925515fb4ce18845d670c147571a72c4b65dccd0431603d052511e6a5c705b3",
+      "after": "ae50a01ec779cc73a8daaa6ab7b6b4ebe31d982c3c6fb029120ebf796645be1b"
+    },
+    {
+      "path": "lib/seo/__tests__/json-ld.test.ts",
+      "before": "d19728587d7fbfade7e41fc3b443df3babd8287c46c7c249fdd5cff5e1b5f473",
+      "after": "aa70f95b8e51feb50f1797d982959f58b488c9244388e6223d481a2eeae82efc"
+    },
+    {
+      "path": "lib/seo/__tests__/metadata.test.ts",
+      "before": "5917ccb3b4d1a1630f78f789365aeec4e69df05a83a5f5ebab782f42138eb8a7",
+      "after": "9e86b4331692f31bb1cfcf54cc5b19035bb02c6da0ebc00012820eb7d52e76eb"
+    },
+    {
+      "path": "lib/seo/__tests__/routes.test.ts",
+      "before": "593e532cb9248b8bec0d3e13a9b6faeb7e60511167946d8d1ade152d98595956",
+      "after": "c6382c4315b77b880d00495180e07abed29d316c4532898e88cc99f9c4f3162a"
+    },
+    {
+      "path": "lib/seo/config.ts",
+      "before": "f601a4ed5e49f00cbaf1a36d277342c97a95daa4a73a0fdbb382b911dff94489",
+      "after": "4ebdc7315074e953bf796bdd73cfd1da1946404677a235419ba7e52eb79dc3e9"
+    },
+    {
+      "path": "lib/seo/json-ld.ts",
+      "before": "0801e039a201a0d6ce50c2181dccd857b5ad151bbd7318758bd05322936729c5",
+      "after": "eed1b97b0e3689b445233b145466b47e6c5d4c41ef269c8db5f3baae5b949428"
+    },
+    {
+      "path": "lib/seo/metadata.ts",
+      "before": "32a3004711742f5ed8f43b22471a3a4f375bf2392d22e864957b7e8b608c7430",
+      "after": "2296aa19d84daec400b67256c1c9efa5448b5baa6478b135ce401bc5eadd93c8"
+    },
+    {
+      "path": "lib/seo/routes.ts",
+      "before": "844685880f7e1b9b6a5824199a1c65e715cde9b6007f341c3e1d7c8bc110048c",
+      "after": "e434f0207387762301b64ab22e46c181ef6950d5cf5f282057c68fc26be1bcd5"
+    },
+    {
+      "path": "next.config.ts",
+      "before": "1c658cbe85de4de67723a0d070c8f6b564061be693952aa12c47ca4594c32da6",
+      "after": "6bfbdf8ebea472eee315f49455e637332b4f4a73d705b2bba1f2bbac4b7b0a02"
+    },
+    {
+      "path": "proxy.ts",
+      "before": "a6911a5c67488a4f2e72c92d5d55058d6632714cca8c7e30fb8be81476ae93d6",
+      "after": "b7ebc34d78a4335562abea0d7f8eb6bac9113f1a7369c14a4a9357d61a672588"
+    },
+    {
+      "path": "tests/content/browser.mjs",
+      "before": "66b3948dbb095ca6087b1a5348605dedf1ce5550a63eba28ea0ece259ad1b7c3",
+      "after": "bad24a952b039e5e78ae6a6ebf583a10086c8ebb73b776f4f02210290fb8e77d"
+    },
+    {
+      "path": "tests/content/bundle.test.mjs",
+      "before": "5e17486b19af09ee403a45f1f0651326cf451df4c7cbe512492a896c5bfd1cfe",
+      "after": "e273b80bc70a0fd62e5b2a745a9c5331880ec332bf978fdf3e903d0a8e65a12f"
+    },
+    {
+      "path": "tests/home/contact-with-globe.test.ts",
+      "before": "2b354a2784a963f3d96f0d5d67ab8e103aa9a6debc465032f9763f36b1484473",
+      "after": "e45d28ab9ec0a3ce3a32d0a46759f81dc6d0b7a5c47d9acf2e9d57492ab92a94"
+    },
+    {
+      "path": "tests/home/faq-section.test.ts",
+      "before": "a5ea9361129b4ac6fdfde4d1be2dacc582cc7fa3c1a350cec225cd8f2903b667",
+      "after": "7099434a7b1aa36ebb526434f4de4868e8cefab5c99815c5025075ffee70400f"
+    },
+    {
+      "path": "tests/home/home.test.ts",
+      "before": "c4000a728404d6adf8d9298f632ace0272fdb92a0ade239fec1eb8bd26942e18",
+      "after": "8adfa991a389062c280664ac91b963336019f678e4f62c43b069c6cf9b98550e"
+    },
+    {
+      "path": "tests/home/mineral-glass-footer.test.ts",
+      "before": "d907c7f0c681bd4c276c2fd6292f7279713925a644ce26b16fee6960edde091a",
+      "after": "2417367c76e0efe4054e517d4e2eb654d7dc1a8f90fc5097653108e0b2786aea"
+    },
+    {
+      "path": "tests/home/scroll-connection.test.ts",
+      "before": "d6dea4a5d91bb42840a36f69e316d3deb2b3cbb5a620a95e43f6643dc8bbe670",
+      "after": "d9e129247d4d18421daf935ace16efbf2b100d1f91cc663f5f0fd6fd79aa725a"
+    },
+    {
+      "path": "tests/i18n/browser.mjs",
+      "before": "33e9f1daf7e705acc38d13e5a847fd1a69aea51cf236ac62864b4a46c9e13171",
+      "after": "bad24a952b039e5e78ae6a6ebf583a10086c8ebb73b776f4f02210290fb8e77d"
+    },
+    {
+      "path": "tests/i18n/content-http.test.mjs",
+      "before": "12aa4c1b47a523b59389ff43ddfd7dff7496e31dbb20e92534677ab76bb17980",
+      "after": "acb316cf836e62a349c45111cd53a65b1492cc3e2b87280bdb94cb9d948e8462"
+    },
+    {
+      "path": "tests/i18n/http.test.mjs",
+      "before": "8a4197e4a4c0d24d7ca9be73f31db37bdbb91042b0ca34122b0e50bbf8024939",
+      "after": "0ae002731daed38c992b4f75df71e040c37af7670868e9850307a92359c2573f"
+    },
+    {
+      "path": "tests/i18n/routing.test.ts",
+      "before": "2d551fa053e0fa21d0b57e7e5ab4fc4e1ea613e3916302098df4e3b93f51b845",
+      "after": "df54032a7daed1caef05a93375c4a4cffed8206fa35da78bd8ab6d7ffb7637d9"
+    }
+  ],
+  "newFiles": [
+    "app/og/route.tsx",
+    "components/analytics/Analytics.tsx",
+    "components/layout/LanguageSwitcher.tsx",
+    "components/projects/ProjectLogo.tsx",
+    "content/localized.ts",
+    "content/project-interface.ts",
+    "docs/evidence/seo-integration/analytics-gates.json",
+    "docs/evidence/seo-integration/browser-dev-interactions.txt",
+    "docs/evidence/seo-integration/browser-interactions.txt",
+    "docs/evidence/seo-integration/browser.json",
+    "docs/evidence/seo-integration/browser.txt",
+    "docs/evidence/seo-integration/build-initial.txt",
+    "docs/evidence/seo-integration/build.txt",
+    "docs/evidence/seo-integration/bundle.txt",
+    "docs/evidence/seo-integration/contact-api.txt",
+    "docs/evidence/seo-integration/content-before.json",
+    "docs/evidence/seo-integration/en-cases-1440-fold.jpg",
+    "docs/evidence/seo-integration/en-cases-1440.jpg",
+    "docs/evidence/seo-integration/en-cases-320.jpg",
+    "docs/evidence/seo-integration/en-cases-390-fold.jpg",
+    "docs/evidence/seo-integration/en-cases-390.jpg",
+    "docs/evidence/seo-integration/en-cases-768.jpg",
+    "docs/evidence/seo-integration/en-home-1440-fold.jpg",
+    "docs/evidence/seo-integration/en-home-1440.jpg",
+    "docs/evidence/seo-integration/en-home-320.jpg",
+    "docs/evidence/seo-integration/en-home-390-fold.jpg",
+    "docs/evidence/seo-integration/en-home-390.jpg",
+    "docs/evidence/seo-integration/en-home-768.jpg",
+    "docs/evidence/seo-integration/en-services-1440-fold.jpg",
+    "docs/evidence/seo-integration/en-services-1440.jpg",
+    "docs/evidence/seo-integration/en-services-320.jpg",
+    "docs/evidence/seo-integration/en-services-390-fold.jpg",
+    "docs/evidence/seo-integration/en-services-390.jpg",
+    "docs/evidence/seo-integration/en-services-768.jpg",
+    "docs/evidence/seo-integration/external-host-readonly.json",
+    "docs/evidence/seo-integration/facts-preservation.json",
+    "docs/evidence/seo-integration/final-git-status.txt",
+    "docs/evidence/seo-integration/http.txt",
+    "docs/evidence/seo-integration/initial-snapshot.json",
+    "docs/evidence/seo-integration/lint.txt",
+    "docs/evidence/seo-integration/motion-preservation.json",
+    "docs/evidence/seo-integration/og.png",
+    "docs/evidence/seo-integration/preservation.json",
+    "docs/evidence/seo-integration/preview-http.json",
+    "docs/evidence/seo-integration/preview-server.txt",
+    "docs/evidence/seo-integration/pt-BR-cases-1440-fold.jpg",
+    "docs/evidence/seo-integration/pt-BR-cases-1440.jpg",
+    "docs/evidence/seo-integration/pt-BR-cases-320.jpg",
+    "docs/evidence/seo-integration/pt-BR-cases-390-fold.jpg",
+    "docs/evidence/seo-integration/pt-BR-cases-390.jpg",
+    "docs/evidence/seo-integration/pt-BR-cases-768.jpg",
+    "docs/evidence/seo-integration/pt-BR-home-1440-fold.jpg",
+    "docs/evidence/seo-integration/pt-BR-home-1440.jpg",
+    "docs/evidence/seo-integration/pt-BR-home-320.jpg",
+    "docs/evidence/seo-integration/pt-BR-home-390-fold.jpg",
+    "docs/evidence/seo-integration/pt-BR-home-390.jpg",
+    "docs/evidence/seo-integration/pt-BR-home-768.jpg",
+    "docs/evidence/seo-integration/pt-BR-services-1440-fold.jpg",
+    "docs/evidence/seo-integration/pt-BR-services-1440.jpg",
+    "docs/evidence/seo-integration/pt-BR-services-320.jpg",
+    "docs/evidence/seo-integration/pt-BR-services-390-fold.jpg",
+    "docs/evidence/seo-integration/pt-BR-services-390.jpg",
+    "docs/evidence/seo-integration/pt-BR-services-768.jpg",
+    "docs/evidence/seo-integration/seo-pages.json",
+    "docs/evidence/seo-integration/server-initial.txt",
+    "docs/evidence/seo-integration/server.txt",
+    "docs/evidence/seo-integration/typecheck.txt",
+    "docs/evidence/seo-integration/unit-tests-initial.txt",
+    "docs/evidence/seo-integration/unit-tests.txt",
+    "docs/handoffs/seo-integration.md",
+    "lib/analytics/events.ts",
+    "lib/contact/messages.ts",
+    "lib/seo/environment.ts",
+    "styles/language-switcher.css",
+    "tests/integration/analytics.test.ts",
+    "tests/integration/browser.mjs"
+  ],
+  "removedBaselineFiles": [],
+  "indexEmpty": true,
+  "diffCheck": "PASS",
+  "initialStatusPathCount": 128,
+  "finalStatusPathCount": 239,
+  "protectedFiles": {
+    "docs/FLUXO-SEO-AEO-GEO-MASTER-STRATEGY.md": "unchanged",
+    "package.json": "unchanged",
+    "package-lock.json": "unchanged",
+    "content/cases-stage01.ts": "unchanged",
+    "content/projects.ts": "unchanged",
+    "content/company-experiences.ts": "unchanged",
+    "content/testimonials.ts": "unchanged",
+    "styles/design-tokens.css": "unchanged",
+    "styles/mineral.css": "unchanged",
+    "lib/contact/handler.ts": "unchanged",
+    "lib/contact/security.ts": "unchanged",
+    "lib/contact/validation.ts": "unchanged",
+    "lib/contact/email-service.ts": "unchanged",
+    "app/api/contact/route.ts": "unchanged"
+  },
+  "notes": [
+    "Compara com o início do Lote 03, incluindo untracked dos lotes anteriores.",
+    "Arquivos novos listados sem auto-hash; manifesto e status final incluem seus próprios caminhos.",
+    "Seis exclusões anteriores foram preservadas, nenhuma nova remoção."
+  ]
+}

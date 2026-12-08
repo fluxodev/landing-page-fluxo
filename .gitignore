@@ -40,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Materiais de marketing locais (não publicar no GitHub)
+/marketing/instagram/
+/campaigns/

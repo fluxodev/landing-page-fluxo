@@ -1,0 +1,33 @@
+▶ POST /api/contact — Fluxo de aceitação e contratos
+  ✔ aceita solicitação válida completa, normaliza campos e usa replyTo com e-mail do visitante (26.463771ms)
+  ✔ aceita solicitação mínima apenas com campos obrigatórios (name, email, message) (1.457956ms)
+✔ POST /api/contact — Fluxo de aceitação e contratos (28.801083ms)
+▶ POST /api/contact — Validação de entrada, limites e tipos
+  ✔ rejeita campos obrigatórios ausentes ou compostos apenas por espaços (1.406081ms)
+  ✔ rejeita endereços de e-mail inválidos (8.898887ms)
+  ✔ rejeita mensagem acima do limite máximo permitido (1.374769ms)
+  ✔ rejeita dados com tipos incorretos, arrays e campos desconhecidos (0.61296ms)
+  ✔ rejeita JSON malformado, corpo vazio e Content-Type incorreto (0.658986ms)
+  ✔ rejeita payload excessivo tanto por Content-Length quanto por stream acima do limite (1.053717ms)
+✔ POST /api/contact — Validação de entrada, limites e tipos (14.379618ms)
+▶ POST /api/contact — Segurança, antispam, encoding e cabeçalhos
+  ✔ bloqueia honeypot preenchido sem acionar o Resend e sem simular sucesso (0.620285ms)
+  ✔ aplica rate limiting em memória por IP e retorna 429 com cabeçalho Retry-After (0.941866ms)
+  ✔ rejeita submissões cross-site com Origin não autorizado (0.296133ms)
+  ✔ preserva caracteres especiais no texto e escapa HTML potencialmente malicioso (0.808733ms)
+  ✔ bloqueia tentativas de injeção de cabeçalhos (CRLF / NUL / separadores de linha) (1.612054ms)
+✔ POST /api/contact — Segurança, antispam, encoding e cabeçalhos (4.575932ms)
+▶ POST /api/contact — Falhas de configuração, falhas do Resend e proibição de sucesso simulado
+  ✔ falha de forma controlada (503) quando variáveis obrigatórias estão ausentes ou inválidas (1.052774ms)
+  ✔ retorna 502 quando o Resend devolve erro de API, sem vazar detalhes internos (0.465417ms)
+  ✔ retorna 502 e NUNCA simula sucesso se o provedor lançar exceção ou não devolver ID (0.831022ms)
+  ✔ rejeita métodos HTTP não suportados com 405 e Allow: POST (0.303822ms)
+✔ POST /api/contact — Falhas de configuração, falhas do Resend e proibição de sucesso simulado (2.79422ms)
+ℹ tests 17
+ℹ suites 4
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 261.551593

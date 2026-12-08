@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import { services } from "../../content/services";
 import { test } from "node:test";
 import {
   DEFAULT_GLOBE_ROTATION,
@@ -114,10 +115,13 @@ test("solution options respect editorial stages and satisfy backend API validati
   const published = getContactSolutions("published");
   const preview = getContactSolutions("preview");
 
-  // Pending/proposed capabilities must not auto-publish in production
-  assert.ok(!published.some((opt) => /ERP|inteligência artificial|Aplicativos/i.test(opt.label)));
-  assert.equal(published.length, 5);
-  assert.equal(preview.length, 7);
+  // Handoff §26 approved these options on 01/12; the separate pending
+  // technical descriptions in services.ts must retain their own gates.
+  assert.ok(published.some((opt) => opt.label === "ERP sob medida"));
+  assert.ok(published.some((opt) => opt.label === "Aplicativos e plataformas digitais"));
+  assert.ok(published.some((opt) => opt.label === "Inteligência artificial e agentes de IA"));
+  assert.equal(published.length, 9);
+  assert.equal(preview.length, 9);
 
   for (const option of [...published, ...preview]) {
     const validation = validateContactPayload({
@@ -130,6 +134,20 @@ test("solution options respect editorial stages and satisfy backend API validati
       website: "",
     });
     assert.equal(validation.kind, "valid", `Option "${option.value}" must be valid in API`);
+  }
+});
+
+test("unapproved solution options stay out of production and conditional options stay out of preview", () => {
+  const item = services.find((option) => option.id === "custom-software")!;
+  const original = item.status;
+  try {
+    item.status = "proposed";
+    assert.ok(!getContactSolutions("published").some((option) => option.label === "ERP sob medida"));
+    assert.ok(getContactSolutions("preview").some((option) => option.label === "ERP sob medida"));
+    item.status = "conditional";
+    assert.ok(!getContactSolutions("preview").some((option) => option.label === "ERP sob medida"));
+  } finally {
+    item.status = original;
   }
 });
 

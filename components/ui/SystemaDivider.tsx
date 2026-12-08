@@ -3,9 +3,11 @@ import clsx from "clsx";
 import { logoFragments } from "@/components/brand/logo-fragments";
 import "@/styles/systema-divider.css";
 
+type DividerSurface = "obsidian" | "light" | "paper" | "mineral" | "flow";
+
 export interface SystemaDividerProps {
-  surfaceAbove?: "obsidian" | "light" | "paper" | "mineral";
-  surfaceBelow?: "obsidian" | "light" | "paper" | "mineral";
+  surfaceAbove?: DividerSurface;
+  surfaceBelow?: DividerSurface;
   flip?: boolean;
   animated?: boolean;
   className?: string;
@@ -33,6 +35,7 @@ export default function SystemaDivider({
     light: "var(--background, var(--fluxo-white))",
     paper: "var(--fluxo-surface-paper)",
     mineral: "var(--fluxo-white)",
+    flow: "var(--flow-surface, var(--fluxo-obsidian))",
   };
   const surfaceStyle = {
     "--systema-cap": surfaceColor[surfaceAbove],
@@ -103,6 +106,7 @@ export default function SystemaDivider({
         <path className="systema-divider__facet" d="M0 66C65 30 107 27 153 58C191 84 210 95 242 80C197 110 175 104 139 80C85 46 51 63 0 91Z" fill="var(--fluxo-teal)" fillOpacity="0.22" />
         <path className="systema-divider__facet" d="M242 80C282 61 312 23 360 31C401 37 427 72 480 54V91C425 104 397 68 355 60C313 52 284 77 242 80Z" fill="var(--fluxo-mint)" fillOpacity="0.16" />
         <path d={MOBILE_EDGE} stroke="var(--fluxo-mint)" strokeOpacity="0.78" strokeWidth="1.5" />
+        <path className="systema-divider__gleam" d={MOBILE_EDGE} pathLength={1} stroke="var(--fluxo-white)" strokeWidth="2.4" strokeLinecap="round" />
       </svg>
     </div>
   );

@@ -1,0 +1,743 @@
+{
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "cases": "Cases",
+    "contact": "Contact",
+    "main": "Main navigation",
+    "mobile": "Mobile navigation",
+    "open": "Open menu",
+    "close": "Close menu",
+    "brandHome": "FLUXO — home"
+  },
+  "status": "approved",
+  "content": {
+    "status": "approved",
+    "institutional": {
+      "hero": {
+        "headline": "Custom software. Evolving businesses.",
+        "description": "We develop custom business systems, automation solutions and professional websites to transform processes and support your business as it evolves."
+      },
+      "signature": "Ideas in motion. Businesses evolving.",
+      "genesis": "It all starts with an idea.",
+      "presentation": {
+        "title": "Software engineering grounded in real operations.",
+        "paragraphs": [
+          "FLUXO is a software development company focused on designing, building and evolving custom digital systems. We work with businesses that need to organize complex operations, connect fragmented information or turn digital product ideas into technically sound solutions.",
+          "Rather than fit your daily work into rigid tools, we design software around your business rules, priorities and actual workflows."
+        ]
+      },
+      "ctas": {
+        "talk-to-fluxo": "Talk to FLUXO",
+        "see-services": "Explore our services",
+        "see-methodology": "See how we work",
+        "direct-email": "Email us"
+      },
+      "valueProposition": {
+        "title": "Software follows your process, not the other way around.",
+        "items": {
+          "rules-first": {
+            "title": "Your business rules come first",
+            "text": "The system is built around the rules, priorities and actual workflows of your business."
+          },
+          "connected-information": {
+            "title": "Connected information",
+            "text": "Information spread across separate files starts working together, reducing repeated data entry."
+          },
+          "built-to-evolve": {
+            "title": "Built to evolve",
+            "text": "A structured technical foundation that can accommodate new features as your business matures."
+          }
+        }
+      },
+      "businessProblems": {
+        "title": "Signs your operation has outgrown its current tools.",
+        "intro": "Many businesses experience hidden rework because their processes have evolved faster than the systems supporting them.",
+        "items": {
+          "fragmented-operation": {
+            "title": "Operations fragmented across spreadsheets and messages",
+            "text": "Critical information spread across files, email and conversations makes it difficult to see the current status of orders, deadlines and approvals."
+          },
+          "disconnected-systems": {
+            "title": "Systems that do not work together",
+            "text": "Your team enters the same information on more than one platform, increasing manual errors and slowing deliveries."
+          },
+          "off-the-shelf-limits": {
+            "title": "The limits of off-the-shelf software",
+            "text": "Standard tools cover the basics but may not support specific business rules, calculations or workflows needed for growth."
+          },
+          "hard-to-maintain-legacy": {
+            "title": "Older systems that are difficult to maintain",
+            "text": "Systems built years ago that are difficult to update safely can hold back new business features."
+          }
+        }
+      },
+      "methodology": {
+        "title": "A clear process, from discovery to ongoing development.",
+        "intro": "You follow technical decisions and validate tangible deliverables throughout the project, with no black boxes.",
+        "items": {
+          "immersion-discovery": {
+            "title": "Discovery and understanding",
+            "text": "Before writing the first line of code, we seek to understand your business, its processes and the challenges to address. Technology starts with understanding the problem."
+          },
+          "strategy-design": {
+            "title": "Strategy and design",
+            "text": "We turn needs into an execution plan, defining priorities, architecture, features and experiences aligned with business objectives."
+          },
+          "development": {
+            "title": "Development",
+            "text": "We build purposeful solutions with engineering quality and transparency, allowing you to follow the project as it develops."
+          },
+          "validation-deployment": {
+            "title": "Validation and deployment",
+            "text": "We validate features, security, performance and user experience, preparing the solution for deployment and operation."
+          },
+          "continuous-evolution": {
+            "title": "Ongoing evolution",
+            "text": "Launch does not have to be the end of the journey. We plan how the technology can evolve to support new needs, opportunities and business growth."
+          }
+        }
+      },
+      "differentiators": {
+        "title": "Engineering decisions designed to last.",
+        "items": {
+          "technology-serves-problem": {
+            "title": "Technology follows the problem",
+            "text": "We choose the stack, database and infrastructure to suit the context and the client’s maintenance needs, rather than trends."
+          },
+          "readable-documented-code": {
+            "title": "Readable, documented code",
+            "text": "Modular architecture supports future development and avoids opaque dependencies."
+          },
+          "performance-accessibility-security": {
+            "title": "Performance, accessibility and security from the start",
+            "text": "Attention to loading times, responsive design, authentication, permissions and data protection under Brazil’s LGPD."
+          },
+          "direct-communication": {
+            "title": "Direct communication with the people building",
+            "text": "Transparent discussion of scope, technical choices, risks and next steps."
+          }
+        }
+      },
+      "finalCta": {
+        "title": "A process to improve or a product to build?",
+        "text": "Tell us about your business today. The initial conversation helps us understand the technical challenge and assess the right approach."
+      }
+    },
+    "home": {
+      "partners": {
+        "title": "Connections that create progress.",
+        "intro": "Technology applied to different businesses and challenges."
+      },
+      "cases": {
+        "title": "Solutions that moved to the next level.",
+        "intro": "Different contexts. Technology built around each business.",
+        "cta": "Explore more projects"
+      },
+      "reviews": {
+        "title": "Progress is also built through partnership."
+      },
+      "roadmap": {
+        "title": "Code is only part of the work.",
+        "intro": "We build with purpose and a solid foundation for growth."
+      },
+      "faq": {
+        "title": "Frequently asked questions.",
+        "titleLead": "Frequently asked",
+        "titleAccent": "questions.",
+        "portraitAlt": "A FLUXO professional working on custom digital solutions"
+      },
+      "contact": {
+        "eyebrow": "THE NEXT STEP",
+        "title": "A 30-minute conversation could help your business move forward.",
+        "text": "Let’s understand what is limiting your operation today and explore the next step together.",
+        "cta": "Talk to a specialist",
+        "ctaHint": "opens WhatsApp in a new tab"
+      },
+      "carousel": {
+        "previous": "Previous item",
+        "next": "Next item",
+        "position": "Carousel position"
+      },
+      "solutionCta": "Discuss this solution",
+      "caseCta": "Discuss a similar challenge",
+      "caseFields": {
+        "context": "Context",
+        "challenge": "Challenge",
+        "solution": "The solution",
+        "value": "Perceived value"
+      },
+      "currentSolutions": {
+        "apps": {
+          "title": "Apps and platforms",
+          "text": "Turning ideas into digital experiences and products built to evolve."
+        },
+        "erp": {
+          "title": "Custom ERP",
+          "text": "Bringing information, processes and operations together in a solution adapted to the business."
+        },
+        "ai": {
+          "title": "Artificial intelligence solutions",
+          "text": "Applying artificial intelligence to real business operational needs."
+        },
+        "integrations": {
+          "title": "Integration and automation",
+          "text": "Connecting tools, reducing manual tasks and organizing information flows."
+        },
+        "modernization": {
+          "title": "System modernization",
+          "text": "Evolving existing software with attention to architecture, security and maintenance."
+        },
+        "products": {
+          "title": "Digital products",
+          "text": "Developing platforms, MVPs and digital solutions aligned with business objectives."
+        }
+      },
+      "currentSolutionsHeading": {
+        "title": "How we help your business move forward.",
+        "intro": "Technology that evolves with your operation."
+      }
+    },
+    "footer": {
+      "navigationLabel": "Footer navigation",
+      "socialLabel": "FLUXO channels",
+      "legalNavigationLabel": "Footer links",
+      "homeLabel": "FLUXO, return home",
+      "headlineLead": "Ideas in motion.",
+      "headlineAccent": "Businesses evolving.",
+      "subtitle": "Software and digital presence, based in Campinas and working with businesses across Brazil.",
+      "contactLabel": "Contact",
+      "statement": "Your next step starts here.",
+      "copyrightRights": "All rights reserved.",
+      "links": {
+        "home": "Home",
+        "solutions": "Solutions",
+        "projects": "Projects",
+        "methodology": "How we work",
+        "faq": "FAQ"
+      },
+      "instagramLabel": "FLUXO on Instagram, @sejafluxo",
+      "emailLabel": "Email FLUXO"
+    },
+    "notFound": {
+      "title": "Page not found.",
+      "description": "The page may have moved, or the address may be incorrect.",
+      "homeCta": "Return home",
+      "skip": "Skip to content"
+    },
+    "experience": {
+      "label": "Companies and experience",
+      "guideEyebrow": "EVERY CONNECTION HAS A CONTEXT",
+      "guideTitle": "Different businesses. New possibilities.",
+      "guideText": "Explore the connections around FLUXO.",
+      "instruction": "Hover, use the keyboard or tap to explore.",
+      "previous": "Previous connection",
+      "next": "Next connection",
+      "pause": "Pause rotation",
+      "play": "Resume rotation",
+      "close": "Close information",
+      "paused": "Rotation paused",
+      "playing": "Automatic rotation",
+      "reduced": "Reduced motion",
+      "position": "Featured connection",
+      "segment": "Sector",
+      "relationship": "Relationship with FLUXO",
+      "pending": "To be confirmed",
+      "pendingDescription": "Information about this experience is awaiting editorial review.",
+      "impactEyebrow": "PROGRESS IN PERSPECTIVE",
+      "impactTitle": "The impact of each step.",
+      "metricPending": "Under review",
+      "metricNote": "Values, reporting periods and sources will be presented after confirmation.",
+      "companyDescriptions": {
+        "alfa-tabelas": "A property platform that centralizes information on high-end properties in the Baixada Santista region, connecting investors and local real estate agencies.",
+        "une": "A technology platform for the events sector that turns data into information to support decisions by event producers and venues.",
+        "korus": "An ERP system for mobile phone retailers, accessory shops and repair businesses, centralizing products, inventory, costs and prices to support operational and financial oversight.",
+        "zions-vision": "A company specializing in artificial intelligence for smart cities and large-scale security operations, turning cameras into tools for intelligent monitoring and active protection."
+      },
+      "metrics": {
+        "queries": {
+          "title": "Records queried",
+          "description": "Information that supports daily work.",
+          "unit": "queries"
+        },
+        "active-users": {
+          "title": "Active users",
+          "description": "People using the solutions.",
+          "unit": "users"
+        },
+        "improvements": {
+          "title": "Improvements delivered",
+          "description": "Continuous progress in every delivery.",
+          "unit": "improvements"
+        }
+      }
+    },
+    "cases": {
+      "hero": {
+        "eyebrow": "OUR PROJECTS",
+        "headline": "We address challenges and create real opportunities.",
+        "description": "We develop digital solutions for real challenges. Discover businesses that connect people, simplify operations and turn business needs into new opportunities.",
+        "korusCaption": "Clarity for operations.",
+        "alfaCaption": "Property intelligence.",
+        "uneCaption": "People and possibilities.",
+        "pill": "Ideas taking shape."
+      },
+      "items": {
+        "alfa-tabelas": {
+          "name": "Alfa Tabelas",
+          "category": "PROPERTY MARKET · ARTIFICIAL INTELLIGENCE · AUTOMATION",
+          "headline": "Technology that simplifies the property market.",
+          "productLabel": "INSIDE ALFA TABELAS",
+          "productCaption": "Documents turned into structured information.",
+          "statement": [
+            "Less administration. More productivity.",
+            "More opportunities."
+          ],
+          "narrative": [
+            {
+              "title": "The context",
+              "paragraphs": [
+                {
+                  "before": "Real estate agencies and agents deal daily with large volumes of pricing tables, documents and images scattered throughout their commercial workflow."
+                },
+                {
+                  "before": "Alfa Tabelas brings this operation together to make property information ",
+                  "highlight": "simpler, smarter and more efficient",
+                  "after": " to access."
+                }
+              ]
+            },
+            {
+              "title": "The challenge",
+              "paragraphs": [
+                {
+                  "before": "Reduce manual processes, ",
+                  "highlight": "make it easier to add and find properties",
+                  "after": " and support an evolving operation with security and reliability."
+                }
+              ]
+            },
+            {
+              "title": "The solution",
+              "paragraphs": [
+                {
+                  "before": "We evolved the platform by combining AI-powered PDF processing, ",
+                  "highlight": "automated data extraction",
+                  "after": " and centralized cloud management of properties, agencies, agents, permissions and payments."
+                }
+              ]
+            },
+            {
+              "title": "The outcome",
+              "paragraphs": [
+                {
+                  "before": "Fewer manual tasks and structured information help professionals focus on what matters: ",
+                  "highlight": "serving clients, negotiating and closing deals",
+                  "after": "."
+                }
+              ]
+            }
+          ],
+          "metrics": {
+            "alfa-time": {
+              "title": "Less operational time",
+              "description": "In property registration through automation."
+            },
+            "alfa-productivity": {
+              "title": "Higher productivity",
+              "description": "In property processing and registration capacity."
+            },
+            "alfa-monthly": {
+              "title": "Monthly time savings",
+              "description": "On manual and repetitive tasks."
+            },
+            "alfa-annual": {
+              "title": "Annual time savings",
+              "description": "In operational work."
+            }
+          }
+        },
+        "korus": {
+          "name": "Korus",
+          "category": "BUSINESS MANAGEMENT · RETAIL · DIGITAL TRANSFORMATION",
+          "headline": "Less complexity. More control for growth.",
+          "imageAlt": "Korus overview showing active products and charts for product creation and inventory movements.",
+          "productLabel": "INSIDE KORUS",
+          "productCaption": "A clearer view of operations.",
+          "statement": [
+            "Connected information.",
+            "A broader perspective on management."
+          ],
+          "narrative": [
+            {
+              "title": "The context",
+              "paragraphs": [
+                {
+                  "before": "Mobile phone retailers, accessory shops and repair businesses need to manage products, inventory, customer service and different operational processes."
+                },
+                {
+                  "before": "When this information is scattered across spreadsheets and manual records, ",
+                  "highlight": "simple decisions become complicated",
+                  "after": " and business growth requires increasing effort."
+                }
+              ]
+            },
+            {
+              "title": "The challenge",
+              "paragraphs": [
+                {
+                  "before": "Connect different parts of the operation without making management more complicated, giving managers greater clarity and ",
+                  "highlight": "reducing reliance on manual processes",
+                  "after": "."
+                }
+              ]
+            },
+            {
+              "title": "The solution",
+              "paragraphs": [
+                {
+                  "before": "Korus brings products, inventory, movements and services together in ",
+                  "highlight": "one digital environment",
+                  "after": ", connecting people and processes to support more organized management."
+                }
+              ]
+            },
+            {
+              "title": "The outcome",
+              "paragraphs": [
+                {
+                  "before": "A platform that establishes a foundation for integrated, traceable operations and is prepared to ",
+                  "highlight": "support business growth",
+                  "after": "."
+                }
+              ]
+            }
+          ],
+          "metrics": {
+            "case-time": {
+              "title": "Less operational time",
+              "description": "In administrative routines and manual store processes."
+            },
+            "case-stock": {
+              "title": "Fewer inventory discrepancies",
+              "description": "More accurate recording of incoming stock, outgoing stock and movements."
+            },
+            "case-productivity": {
+              "title": "Higher day-to-day productivity",
+              "description": "With integrated products, sales, register and work orders."
+            },
+            "case-service": {
+              "title": "Less time spent on customer service",
+              "description": "Faster access to product, price and service information."
+            }
+          }
+        },
+        "une": {
+          "name": "UNE",
+          "category": "SAAS · ENTERTAINMENT · OPERATIONAL MANAGEMENT · BUSINESS INTELLIGENCE",
+          "headline": "The operating system for entertainment.",
+          "imageAlt": "UNE dashboard showing an overview of events, date filters, revenue, tickets sold and buyers. The screenshot shows no purchases in the selected period.",
+          "productLabel": "INSIDE UNE",
+          "productCaption": "The whole journey. One view.",
+          "statement": [
+            "Less operational complexity.",
+            "More control. Better decisions."
+          ],
+          "narrative": [
+            {
+              "title": "The context",
+              "paragraphs": [
+                {
+                  "before": "Event producers and live music venues manage sales, payments, teams and audiences using different tools."
+                },
+                {
+                  "before": "UNE connects this journey by ",
+                  "highlight": "centralizing entertainment management",
+                  "after": " in one platform for organizers, venues and consumers."
+                }
+              ]
+            },
+            {
+              "title": "The challenge",
+              "paragraphs": [
+                {
+                  "before": "Go ",
+                  "highlight": "beyond ticket sales",
+                  "after": ": connect promotion, sales, access control and financial management, serving different venues through a simple, secure experience."
+                }
+              ]
+            },
+            {
+              "title": "The solution",
+              "paragraphs": [
+                {
+                  "before": "UNE brings events, tickets, payments, payment splitting and QR code access together in ",
+                  "highlight": "one ecosystem",
+                  "after": ". Teams, VIP lists, complimentary tickets, digital menus and event discovery complete the operation."
+                }
+              ]
+            },
+            {
+              "title": "The outcome",
+              "paragraphs": [
+                {
+                  "before": "An integrated operation with business and financial information available for ",
+                  "highlight": "clearer decisions",
+                  "after": ". Fewer disconnected tools and more control over every stage of an event."
+                }
+              ]
+            }
+          ],
+          "metrics": {
+            "une-access": {
+              "title": "Less check-in time",
+              "description": "Quick ticket and guest-list validation through QR code scanning."
+            },
+            "une-admin": {
+              "title": "Less administrative time",
+              "description": "Events, teams, complimentary tickets and finances in one platform."
+            },
+            "une-sales": {
+              "title": "Higher sales volume",
+              "description": "A smooth sales journey from discovery to payment."
+            },
+            "une-checks": {
+              "title": "Fewer manual checks",
+              "description": "Automated recording of sales, access and payment splits."
+            }
+          }
+        }
+      }
+    },
+    "projects": {
+      "alfa-tabelas": {
+        "title": "Technology that simplifies the property market.",
+        "summary": "Artificial intelligence, document automation and centralized management to simplify daily work for real estate agencies and agents.",
+        "solutionTitle": "Documents into structured data.",
+        "category": "PROPERTY MARKET · AI & AUTOMATION",
+        "headline": "Technology that simplifies the property market.",
+        "description": "Artificial intelligence, document automation and centralized management to simplify daily work for real estate agencies and agents.",
+        "challenge": "Reduce manual work and make it easier to add and find properties securely.",
+        "solution": "AI-powered PDF processing, automated table extraction and a centralized catalog.",
+        "participation": "Technical development of the platform by FLUXO.",
+        "features": [
+          "AI-powered PDF processing",
+          "Centralized property management",
+          "Document automation"
+        ]
+      },
+      "une": {
+        "solutionTitle": "People. Places. Possibilities.",
+        "category": "ENTERTAINMENT & EXPERIENCES",
+        "headline": "Your next outing begins with discovery.",
+        "description": "Events, opening hours and menus from each venue brought together on a map. A digital experience for discovering what is happening nearby.",
+        "challenge": "Explore ways to make experience discovery more relevant and personal.",
+        "solution": "Place discovery, event listings and menus in an integrated experience.",
+        "participation": "Authorship and institutional contribution are under review.",
+        "features": [
+          "Event discovery",
+          "Experience map",
+          "Events and menus"
+        ]
+      },
+      "korus": {
+        "solutionTitle": "Management that connects.",
+        "category": "ERP FOR MOBILE PHONE RETAILERS",
+        "headline": "Every part of the operation. One shared view.",
+        "description": "An ERP for mobile phone retailers, accessory shops and repair businesses. Products, inventory, sales, register and services in one operational view.",
+        "challenge": "Explore a centralized view of information spanning different business functions.",
+        "solution": "Catalog, register and work orders connected in one environment.",
+        "participation": "Authorship and institutional contribution are under review.",
+        "features": [
+          "Products and inventory",
+          "Sales and register",
+          "Work orders"
+        ]
+      }
+    },
+    "projectInterface": {
+      "shared": {
+        "missing": "Demonstration in preparation.",
+        "interfaceAlt": "Interface of {name}",
+        "modules": "Illustrative modules"
+      },
+      "une": {
+        "explore": "Explore",
+        "mapAlt": "A dark demonstration map with experience locations, based on the UNE reference",
+        "mapLabel": "EXPERIENCE MAP",
+        "you": "You",
+        "venue": "Casa Aurora",
+        "venueDescription": "Explore this venue",
+        "open": "Open now",
+        "tags": [
+          "Bar",
+          "Live music venue",
+          "Rooftop"
+        ],
+        "agenda": "Events",
+        "discover": "Discover",
+        "events": [
+          "Neon Friday",
+          "Jazz on the Terrace"
+        ],
+        "footer": "Events, opening hours and menus · demonstration"
+      },
+      "korus": {
+        "connected": "ALL CONNECTED",
+        "overview": "Overview",
+        "products": "Products",
+        "inventory": "Inventory",
+        "sales": "Sales",
+        "register": "Register",
+        "service": "Services",
+        "context": "OPERATIONAL CONTEXT / SELECTED BRANCH",
+        "title": "Operations overview.",
+        "catalog": "CATALOG",
+        "operation": "OPERATIONS",
+        "serviceLabel": "SERVICES",
+        "workOrder": "Work orders",
+        "flows": "Workflows in progress",
+        "row1": [
+          "iPhone 13 · 128 GB",
+          "CATALOG / IDENTIFIED UNIT",
+          "IN STOCK"
+        ],
+        "row2": [
+          "Accessory sale",
+          "SALES / SELECTED REGISTER",
+          "COMPLETED"
+        ],
+        "row3": [
+          "Work order: Screen replacement",
+          "REPAIRS / ESTIMATE",
+          "PENDING"
+        ],
+        "footer": "ERP for mobile phone retailers · illustrative data"
+      },
+      "alfa-tabelas": {
+        "connected": "AI & AUTOMATION",
+        "properties": "Properties",
+        "aiTables": "AI tables",
+        "agencies": "Agencies",
+        "agents": "Agents",
+        "documents": "Documents",
+        "permissions": "Permissions",
+        "context": "PROPERTY MARKET / DOCUMENT AUTOMATION",
+        "title": "Property and pricing table hub.",
+        "extraction": "EXTRACTION",
+        "collection": "CATALOG",
+        "pdfs": "PDFs with AI",
+        "tables": "Tables",
+        "flows": "Centralized processing and catalog",
+        "row1": [
+          "Residential pricing table · PDF",
+          "AI / STRUCTURED UNITS AND VALUES",
+          "PROCESSED"
+        ],
+        "row2": [
+          "Property and media catalog",
+          "CENTRALIZED SEARCH / IMAGES AND DATA",
+          "UPDATED"
+        ],
+        "row3": [
+          "Agencies and agents",
+          "PERMISSIONS / SECURITY AND CONTINUITY",
+          "ACTIVE"
+        ],
+        "platform": "platform",
+        "documentLabel": "DOCUMENTS"
+      }
+    },
+    "testimonials": {
+      "title": "Progress is also built through partnership.",
+      "intro": "Beyond delivering software, we work alongside the people who build, operate and evolve real businesses.",
+      "controls": {
+        "regionLabel": "Testimonials from FLUXO partners and clients",
+        "previous": "Previous testimonial",
+        "next": "Next testimonial",
+        "goTo": "View testimonial",
+        "photoPlaceholderLabel": "Portrait 1000 × 1500",
+        "carouselRole": "carousel",
+        "current": "Testimonial",
+        "of": "of"
+      },
+      "items": {
+        "matheus-silva": {
+          "quote": "FLUXO was born because technology only makes sense when it works alongside the people who live the day-to-day operation. Our commitment has never been just to deliver code, but to sit on the same side of the table, truly understand the business and build solutions that evolve through real partnership.",
+          "role": "Founder of FLUXO",
+          "photoAlt": "Matheus Pereira da Silva, founder of FLUXO"
+        },
+        "amigo-parceiro-placeholder": {
+          "quote": "Working with FLUXO has brought a sense of trust that goes far beyond technical delivery. There is genuine listening, a practical business perspective and close collaboration on every important project decision.",
+          "author": "Guest partner",
+          "role": "Real estate company"
+        }
+      }
+    },
+    "contact": {
+      "title": "Wherever you are, we are ready to help.",
+      "titleLead": "Wherever you are,",
+      "titleAccent": "we are ready to help.",
+      "intro": "Tell us about your business, its challenges and what you want to build. Let’s find the next step together.",
+      "leftTitle": "Shall we connect ideas?",
+      "leftDescription": "Distance does not have to stand in the way of your business. Technology connects us, and good conversations bring us closer.",
+      "formTitle": "Tell us about your project.",
+      "formDescription": "We want to understand your challenge.",
+      "legend": "Contact details and project description",
+      "fields": {
+        "name": "Full name",
+        "company": "Company",
+        "email": "Email",
+        "phone": "WhatsApp",
+        "service": "Solution of interest",
+        "message": "How can we help?"
+      },
+      "placeholders": {
+        "name": "Your name",
+        "company": "Company name",
+        "email": "Your preferred email",
+        "phone": "Phone number with country and area code",
+        "service": "Select a solution",
+        "message": "Tell us a little about your business and what you want to build."
+      },
+      "servicePrompt": "Select a solution",
+      "dataUse": "We will use your details to contact you about your enquiry.",
+      "submit": "Send my message",
+      "sending": "Sending your message...",
+      "successMessage": "We have received your message. We will contact you shortly to discuss your project.",
+      "errorGeneric": "We could not send your message right now. Please try again or contact us on WhatsApp.",
+      "errorWhatsappLabel": "Contact us on WhatsApp",
+      "validation": {
+        "nameMin": "Enter a name with at least {min} characters.",
+        "nameMax": "Your name must have no more than {max} characters.",
+        "emailRequired": "Enter your email address.",
+        "emailInvalid": "Enter a valid email address.",
+        "companyMax": "The company name must have no more than {max} characters.",
+        "phoneInvalid": "Enter a valid WhatsApp or phone number, including country and area codes when applicable.",
+        "serviceMax": "The service name must have no more than {max} characters.",
+        "messageMin": "Enter a message with at least {min} characters.",
+        "messageMax": "Your message must have no more than {max} characters.",
+        "messageRequired": "Briefly describe your project or what you need."
+      },
+      "currentOptions": {
+        "custom-software": "Custom software development",
+        "erp": "Custom ERP",
+        "apps": "Apps and digital platforms",
+        "integration-automation": "Integration and automation",
+        "ai": "Artificial intelligence and AI agents",
+        "systems-modernization": "System modernization",
+        "other": "I am not sure which solution I need yet",
+        "institutional-sites": "Business website development",
+        "landing-pages": "Landing page development"
+      },
+      "whatsappMessage": "Hello! I would like to speak with a FLUXO specialist.",
+      "errors": {
+        "validation": "Please review the highlighted fields.",
+        "rateLimit": "Too many attempts. Please try again later.",
+        "network": "Check your connection and try again, or contact us on WhatsApp.",
+        "provider": "We could not send your message right now. Please try again or contact us on WhatsApp."
+      },
+      "noScript": "Enable JavaScript to send this form, or contact us on WhatsApp."
+    }
+  }
+}

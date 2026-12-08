@@ -1,3 +1,4 @@
+import type { Locale } from "@/i18n/locales";
 import Image from "next/image";
 const assets = {
   dark: "/brand/09-Logo-horizontal-fundos-escuros.png",
@@ -6,16 +7,18 @@ const assets = {
 /** Official, unmodified graphic signature. No typed replacement or colour filters. */
 export default function BrandLogo({
   surface = "dark",
+  locale = "pt-BR",
   priority = false,
   variant = "signature",
   adaptive = false,
 }: {
   surface?: keyof typeof assets;
+  locale?: Locale;
   priority?: boolean;
   variant?: "signature" | "symbol";
   adaptive?: boolean;
 }) {
-  if (variant === "symbol") return <Image className="mineral-brand-symbol" src="/brand/01-Simbolo-colorido.png" alt="FLUXO — símbolo Systema" width={428} height={300} sizes="120px" />;
+  if (variant === "symbol") return <Image className="mineral-brand-symbol" src="/brand/01-Simbolo-colorido.png" alt={locale === "en" ? "FLUXO — Systema symbol" : "FLUXO — símbolo Systema"} width={428} height={300} sizes="120px" />;
   if (adaptive) {
     return (
       <span className="mineral-brand-adaptive">

@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "values": {
+    "GENESIS_TIMING": "unchanged",
+    "MINERAL_FLOW_RGB": "unchanged",
+    "MINERAL_LIGHT_PALETTE": "unchanged",
+    "MINERAL_DARK_PALETTE": "unchanged"
+  },
+  "allowedChanges": [
+    "home path supplied by locale to eligibility and bootstrap",
+    "pointer focus does not reposition a card link during click; keyboard reveal preserved"
+  ],
+  "engineAndOtherMotionFiles": "baseline hashes checked in preservation.json"
+}

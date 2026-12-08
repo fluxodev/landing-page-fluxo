@@ -1,3 +1,5 @@
+> **Checklist vigente de release — Lote 04, 04/12/2026:** [homologação consolidada](handoffs/seo-release-readiness.md). Apenas três páginas/seis URLs; privacidade por diálogo, nenhuma rota legal extra. Produção bloqueada; itens antigos abaixo são histórico e não ampliam escopo.
+
 # FLUXO 2.0 — Checklist de Homologação e Aceite Técnico (`QA-CHECKLIST.md`)
 
 > **Classificação documental**: Critérios normativos de homologação (`FLX-018`).

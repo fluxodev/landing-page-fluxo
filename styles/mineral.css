@@ -1,5 +1,6 @@
 /* Definitive components use prefixed tokens/classes; legacy page styles stay intact. */
-.mineral-home { position: relative; overflow: clip; background: var(--fluxo-obsidian); color: var(--fluxo-white); font-family: var(--fluxo-font-body); }
+/* Contain header margins so the page background reaches the viewport edge. */
+.mineral-home { display: flow-root; position: relative; overflow: clip; background: var(--fluxo-obsidian); color: var(--fluxo-white); font-family: var(--fluxo-font-body); }
 .mineral-home main:focus { outline: none; }
 .mineral-home a, .mineral-header a, .mineral-footer a { text-decoration: none; }
 .mineral-home :focus-visible, .mineral-header :focus-visible, .mineral-footer :focus-visible { outline: 2px solid var(--fluxo-mint); outline-offset: 5px; }
@@ -151,3 +152,7 @@ html { scrollbar-width: thin; scrollbar-color: var(--fluxo-teal) var(--fluxo-obs
 .mineral-not-found h1 { font-size: clamp(32px, 5vw, 64px); line-height: var(--fluxo-title-leading); letter-spacing: -.045em; }
 .mineral-not-found__code { color: var(--fluxo-deep); font-size: 72px; font-weight: var(--fluxo-weight-display); margin: 0; }
 .mineral-not-found > p:not(.mineral-not-found__code) { margin: var(--fluxo-space-6) 0 var(--fluxo-space-8); line-height: 1.65; }
+
+/* Shared privacy entry points in footer and contact form. */
+.fluxo-privacy-trigger { font:inherit; color:inherit; text-decoration:underline; text-underline-offset:var(--fluxo-space-1); cursor:pointer; background:transparent; border:0; padding:var(--fluxo-space-3) var(--fluxo-space-1); min-height:44px; }
+.fluxo-privacy-trigger:focus-visible { outline:2px solid var(--fluxo-mint); outline-offset:var(--fluxo-space-1); }

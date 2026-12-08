@@ -1,3 +1,36 @@
+> **Lote 04 — 04/12/2026:** preferências PT/EN, proposta jurídica local, auditoria de licenças/segurança, medições antes/depois e QA consolidados em [seo-release-readiness](handoffs/seo-release-readiness.md). Produção **BLOCKED** por dependências vulneráveis, direitos/privacidade e budgets/motion. GA4 permanece desativado; sem Git/deploy. Registros anteriores são históricos.
+
+# Estado vigente — Lote 03 — 04/12/2026
+
+O fundador aprovou os textos comerciais e traduções do documento editorial, com os ajustes exatos do Lote 03. A aprovação por ID/campo e seus limites estão em [FLUXO-CONTENT-APPROVAL.md](FLUXO-CONTENT-APPROVAL.md); implementação e evidências em [seo-integration](handoffs/seo-integration.md).
+
+- Seis serviços e seis cards derivados do catálogo, Hero/apoio/footer, composição de Serviços e FAQ 4 home / 14 serviços integrados em PT/EN. Código-fonte priorizado ao cliente, com condições individuais em contrato, conforme resposta expressamente aprovada.
+- Permissões de cases, métricas, narrativas PT e imagens não foram alteradas. A confiabilidade dos indicadores foi confirmada pelo fundador, sem inventar verificação independente. Classificações e autorizações externas pendentes continuam pendentes.
+- `cs-del-docs-support`, e-mail comercial e depoimentos condicionais não foram promovidos. Candidatas não selecionadas não são publicadas automaticamente.
+- Seis versões disponíveis no build local; produção elegível indexável. Desenvolvimento/preview com noindex em metadata/header e sitemap vazio. Publicação externa não executada.
+- `getPageFaq` aplica distribuição aprovada em ambos os estágios; `getServices/getFaq` exigem estados e traduções compatíveis, sem fallback EN→PT. Conteúdo textual EN é projetado sobre fatos canônicos, sem duplicar números, permissões ou JSX.
+- Contato somente nas homes, nove opções com aliases preservados, mensagens PT/EN e sucesso condicionado ao provedor. Coleta GA4 desativada até configuração, privacidade e consentimento; SEO-004/013/016 não foram encerradas.
+
+## Histórico do Lote 02 — supersedido apenas nos campos aprovados
+
+# Validação de conteúdo — estado do Lote 02 em 02/12/2026
+
+A interface única de aprovação editorial é [FLUXO-CONTENT-APPROVAL.md](FLUXO-CONTENT-APPROVAL.md). Este documento descreve contratos/estados; não registra aprovações novas. Relatório técnico: [handoffs/seo-content.md](handoffs/seo-content.md).
+
+- PT publicado da home/Cases continua conforme §§26/29/34 do handoff e snapshot aceito do Lote 01. Hero, CTA, Genesis, cards, metodologia, nove FAQs, footer, marcas e métricas não foram alterados por este lote.
+- Os seis agrupamentos de oferta estão confirmados; os textos detalhados novos e todas as traduções são **proposed**. Sites/landing pages passaram de lacunas pending para texto proposto, sem publicação.
+- Mobile, APIs, automação, SaaS/MVP, auditoria/segurança, consultoria, Cloud/DevOps e presença digital foram confirmados como oferta no Lote 02; isso não aprova os textos nem cria novas rotas/IDs.
+- `cs-del-docs-support` e `faq-intellectual-property` permanecem **pending**. Condições específicas de IP, documentação, suporte e SLAs não foram inventadas. Não converter cláusula genérica proposta em garantia contratual.
+- `getServices(stage, locale)` e `getFaq(stage, filter, locale)` preservam compatibilidade das chamadas existentes. EN exige sua tradução no estado permitido; não há fallback para PT. `getPageFaq`/`getHomeOfferProposal` liberam somente propostas em preview explícito.
+- `FaqItem.proposedCopy` guarda revisão sem sobrescrever a pergunta/resposta aprovada. O item base pending continua invisível, inclusive se houver tradução proposta.
+- Preview local de Serviços usa development; produção conserva somente o conteúdo anterior aprovado e noindex. Inglês fica 404 em ambos os ambientes. Query strings não liberam material.
+- `getUiMessages` envia apenas navigation ao provider. Dados comerciais EN são payload server de revisão; ContactForm recebe os dados já filtrados do servidor. Não há novos textos/opções/validações no formulário.
+- Classificações e resultados de projetos seguem auditoria documental, sem alterações públicas. Autorização interna de exibição não é medição nem documento externo de consentimento. Ver IDs FACT-/METRIC- no documento central.
+
+## Snapshot histórico anterior — preservado para rastreabilidade
+
+O conteúdo abaixo descreve a fundação de novembro e contém pendências superadas por aprovações posteriores; não representa o estado vigente nem pode desfazer decisões registradas.
+
 # FLUXO 2.0 — Validação de Conteúdo (`CONTENT-VALIDATION.md`)
 
 Camada de conteúdo: `content/`. Estados (`ContentStatus`):

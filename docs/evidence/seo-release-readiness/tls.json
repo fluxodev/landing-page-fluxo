@@ -1,0 +1,96 @@
+{
+  "sejafluxo.com": {
+    "protocol": "TLSv1.3",
+    "cipher": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLSv1.3",
+      128
+    ],
+    "subject": [
+      [
+        [
+          "commonName",
+          "sejafluxo.com"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YR2"
+        ]
+      ]
+    ],
+    "notBefore": "Nov 15 16:19:39 2026 GMT",
+    "notAfter": "Feb 13 16:19:38 2027 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "sejafluxo.com"
+      ]
+    ],
+    "verified": true
+  },
+  "www.sejafluxo.com": {
+    "protocol": "TLSv1.3",
+    "cipher": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLSv1.3",
+      128
+    ],
+    "subject": [
+      [
+        [
+          "commonName",
+          "*.sejafluxo.com"
+        ]
+      ]
+    ],
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YR2"
+        ]
+      ]
+    ],
+    "notBefore": "Nov 13 07:33:48 2026 GMT",
+    "notAfter": "Feb 11 07:33:47 2027 GMT",
+    "subjectAltName": [
+      [
+        "DNS",
+        "*.sejafluxo.com"
+      ],
+      [
+        "DNS",
+        "sejafluxo.com"
+      ]
+    ],
+    "verified": true
+  }
+}

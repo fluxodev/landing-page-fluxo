@@ -18,7 +18,7 @@
 .flow-section--deep { background: var(--fluxo-deep); }
 .flow-section__inner { max-width: 1360px; margin-inline: auto; min-width: 0; }
 .flow-section__header { max-width: 860px; margin-bottom: var(--fluxo-space-12); }
-.flow-section h2 { font-size: var(--flow-title-size); font-weight: var(--fluxo-weight-display); letter-spacing: var(--flow-heading-tracking); line-height: var(--flow-heading-leading); margin: 0; text-wrap: balance; }
+.flow-section h2, .flow-section__header h1 { font-size: var(--flow-title-size); font-weight: var(--fluxo-weight-display); letter-spacing: var(--flow-heading-tracking); line-height: var(--flow-heading-leading); margin: 0; text-wrap: balance; }
 .flow-section h3 { font-size: var(--flow-card-title-size); font-weight: var(--fluxo-weight-interface); line-height: var(--flow-heading-leading); letter-spacing: var(--flow-heading-tracking); margin: 0; text-wrap: balance; }
 .flow-eyebrow { color: var(--flow-accent); font-size: var(--fluxo-text-small); font-weight: var(--fluxo-weight-interface); margin: 0 0 var(--fluxo-space-6); }
 .flow-section__intro { max-width: 660px; margin: var(--fluxo-space-6) 0 0; color: var(--flow-muted); font-size: var(--fluxo-text-body); line-height: var(--flow-leading); }

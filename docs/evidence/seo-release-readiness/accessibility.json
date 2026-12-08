@@ -1,0 +1,372 @@
+{
+  "browser": "152.0.7977.64",
+  "tool": "axe-core 4.11.0",
+  "results": [
+    {
+      "route": "/",
+      "width": 320,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "route": "/servicos",
+      "width": 320,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/cases",
+      "width": 320,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 78
+        }
+      ]
+    },
+    {
+      "route": "/en",
+      "width": 320,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "route": "/en/services",
+      "width": 320,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/en/cases",
+      "width": 320,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "route": "/servicos",
+      "width": 390,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/cases",
+      "width": 390,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "route": "/en",
+      "width": 390,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "route": "/en/services",
+      "width": 390,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/en/cases",
+      "width": 390,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 83
+        }
+      ]
+    },
+    {
+      "route": "/servicos",
+      "width": 768,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/cases",
+      "width": 768,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 78
+        }
+      ]
+    },
+    {
+      "route": "/en",
+      "width": 768,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 83
+        }
+      ]
+    },
+    {
+      "route": "/en/services",
+      "width": 768,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/en/cases",
+      "width": 768,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 84
+        }
+      ]
+    },
+    {
+      "route": "/servicos",
+      "width": 1440,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/cases",
+      "width": 1440,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "route": "/en",
+      "width": 1440,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 5
+        },
+        {
+          "id": "color-contrast",
+          "count": 84
+        }
+      ]
+    },
+    {
+      "route": "/en/services",
+      "width": 1440,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 65
+        }
+      ]
+    },
+    {
+      "route": "/en/cases",
+      "width": 1440,
+      "overflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "count": 7
+        },
+        {
+          "id": "color-contrast",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "privacy": true,
+      "violations": []
+    },
+    {
+      "route": "/en",
+      "privacy": true,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "privacy": "PASS",
+  "text200": "PASS"
+}

@@ -41,12 +41,12 @@ describe("identificadores", () => {
 describe("Organization / WebSite", () => {
   it("contém apenas campos confirmados e URLs absolutas", () => {
     const org = parse(buildOrganizationSchema());
-    assert.deepEqual(Object.keys(org).sort(), ["@id", "@type", "areaServed", "description", "name", "slogan", "url"]);
+    assert.deepEqual(Object.keys(org).sort(), ["@id", "@type", "areaServed", "description", "logo", "name", "sameAs", "slogan", "url"]);
     assert.equal(org.name, "FLUXO");
     assert.equal(org.url, "https://sejafluxo.com/");
     const site = parse(buildWebSiteSchema());
     assert.equal(site.publisher["@id"], ORGANIZATION_ID);
-    assert.equal(site.inLanguage, "pt-BR");
+    assert.deepEqual(site.inLanguage, ["pt-BR", "en"]);
     assert.equal(site.potentialAction, undefined);
   });
 });
@@ -84,10 +84,10 @@ describe("ausência de informações institucionais fictícias", () => {
 
   it("configuração institucional não traz dados pendentes de confirmação", () => {
     // Atualizar este teste somente quando os dados forem confirmados por humanos.
-    assert.equal(siteConfig.logo, undefined);
+    assert.equal(siteConfig.logo, "/brand/02-Logo-horizontal-colorida.png");
     assert.equal(siteConfig.contactPoint, undefined);
-    assert.equal(siteConfig.defaultOgImage, undefined);
-    assert.deepEqual(siteConfig.sameAs, []);
+    assert.equal(siteConfig.defaultOgImage?.url, "/og.png");
+    assert.deepEqual(siteConfig.sameAs, ["https://www.instagram.com/sejafluxo/"]);
   });
 });
 
@@ -108,12 +108,11 @@ describe("WebPage / Service / BreadcrumbList", () => {
     assert.equal(service.areaServed, "BR");
   });
 
-  it("rotas de serviço incluem Service como mainEntity", () => {
-    const graph = parse(buildRouteJsonLd("/servicos/integracoes-e-automacao"))["@graph"];
+  it("a página única de serviços não fabrica subpáginas nem Service principal genérico", () => {
+    const graph = parse(buildRouteJsonLd("/servicos"))["@graph"];
     const page = graph.find((n: { "@id": string }) => n["@id"].endsWith("#webpage"));
-    const service = graph.find((n: { "@type": string }) => n["@type"] === "Service");
-    assert.equal(page.mainEntity["@id"], service["@id"]);
-    assert.equal(service.serviceType, "Integração de sistemas e automação de processos");
+    assert.deepEqual(page.mainEntity, {"@id": "https://sejafluxo.com/servicos#catalog"});
+    assert.equal(graph.filter((n: { "@type": string }) => n["@type"] === "Service").length, 6);
   });
 
   it("CollectionPage não lista serviços não publicados", () => {
@@ -122,13 +121,12 @@ describe("WebPage / Service / BreadcrumbList", () => {
   });
 
   it("BreadcrumbList usa posições sequenciais e URLs absolutas; ausente na raiz", () => {
-    const list = parse(buildBreadcrumbListSchema("/servicos/software-sob-medida"));
+    const list = parse(buildBreadcrumbListSchema("/servicos"));
     assert.deepEqual(
       list.itemListElement.map((i: { position: number; item: string }) => [i.position, i.item]),
       [
         [1, "https://sejafluxo.com/"],
         [2, "https://sejafluxo.com/servicos"],
-        [3, "https://sejafluxo.com/servicos/software-sob-medida"],
       ],
     );
     assert.equal(buildBreadcrumbListSchema("/"), undefined);
@@ -173,6 +171,6 @@ describe("serializeJsonLd", () => {
   it("omite campos indefinidos e produz JSON válido com @context schema.org", () => {
     const out = JSON.parse(serializeJsonLd(buildRouteJsonLd("/")));
     assert.equal(out["@context"], "https://schema.org");
-    assert.ok(!serializeJsonLd(buildOrganizationSchema()).includes("logo"));
+    assert.match(serializeJsonLd(buildOrganizationSchema()), /02-Logo-horizontal-colorida/);
   });
 });

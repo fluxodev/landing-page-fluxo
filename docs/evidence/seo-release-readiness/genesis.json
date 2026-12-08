@@ -1,0 +1,6541 @@
+{
+  "method": "Diagnostic only: 4x CPU, 390x844; no network throttle; samples require first paint and unobscured text. These visibility times must not be compared with the baseline raw computed-style polling. Physical GPU/VRAM NOT RUN.",
+  "results": [
+    {
+      "name": "fresh-pt",
+      "url": "/",
+      "reduced": false,
+      "first": {
+        "header": {
+          "at": 9546.200000000186,
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "h1": {
+          "at": 9546.200000000186,
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "cta": {
+          "at": 9546.200000000186,
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        }
+      },
+      "data": {
+        "samples": [
+          {
+            "at": 337.59999999962747,
+            "paint": false,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              }
+            }
+          },
+          {
+            "at": 486.79999999981374,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 680.3999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 821,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 926,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1273.7000000001863,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1515.3999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1590.0999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1678.0999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1779.2000000001863,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1946.7000000001863,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1985.7999999998137,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2078.2999999998137,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2628.5,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2888.2000000001863,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3035.2999999998137,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3106,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3204.399999999441,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3305.5,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3422.899999999441,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3466.5,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3641.7000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3725.2000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3827.2000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3927.2000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4018.2999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4114.5999999996275,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4209,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4285.0999999996275,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4413.200000000186,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4513.299999999814,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4598.5,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4702.700000000186,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4803.299999999814,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4908.700000000186,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5013.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5083,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5192,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5269.0999999996275,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5366.899999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5488.0999999996275,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5583.0999999996275,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5666.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5765.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5864,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5965.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6066.5999999996275,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6167.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6264.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6365.899999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6466.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6564,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6680.5999999996275,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6767,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6865.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6965.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7066.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7183.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7264,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7410.200000000186,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7520.700000000186,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7630.799999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7723.299999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7796.700000000186,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7887.5999999996275,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8014.299999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8115.399999999441,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8220.700000000186,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8311.799999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8405.599999999627,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8527,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8636.399999999441,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8727.799999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8845.299999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9074.599999999627,
+            "phase": "revealingHero",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9428.899999999441,
+            "phase": "revealingHero",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9546.200000000186,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9569.5,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9664.200000000186,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9764,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9865.299999999814,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9965.399999999441,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 10063.899999999441,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 10164.599999999627,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 10280.099999999627,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          }
+        ],
+        "longTasks": [
+          {
+            "start": 526.5999999996275,
+            "duration": 156,
+            "phase": "idle"
+          },
+          {
+            "start": 743.5,
+            "duration": 77,
+            "phase": "idle"
+          },
+          {
+            "start": 869.7000000001863,
+            "duration": 54,
+            "phase": "idle"
+          },
+          {
+            "start": 999.8999999994412,
+            "duration": 248,
+            "phase": "idle"
+          },
+          {
+            "start": 1876.5,
+            "duration": 69,
+            "phase": "idle"
+          },
+          {
+            "start": 2122.2000000001863,
+            "duration": 214,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2342.2000000001863,
+            "duration": 222,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2579.7999999998137,
+            "duration": 50,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2631.0999999996275,
+            "duration": 146,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2807.5999999996275,
+            "duration": 79,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2892.7000000001863,
+            "duration": 83,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2982.5999999996275,
+            "duration": 51,
+            "phase": "gatheringText"
+          },
+          {
+            "start": 3725.5999999996275,
+            "duration": 63,
+            "phase": "gatheringText"
+          },
+          {
+            "start": 4943.399999999441,
+            "duration": 53,
+            "phase": "message"
+          },
+          {
+            "start": 7522,
+            "duration": 51,
+            "phase": "dissolvingText"
+          },
+          {
+            "start": 7574.200000000186,
+            "duration": 56,
+            "phase": "dissolvingText"
+          },
+          {
+            "start": 8729,
+            "duration": 51,
+            "phase": "assemblingFragments"
+          },
+          {
+            "start": 8780.5,
+            "duration": 63,
+            "phase": "assemblingFragments"
+          },
+          {
+            "start": 8895.599999999627,
+            "duration": 178,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 9076,
+            "duration": 183,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 9263.899999999441,
+            "duration": 153,
+            "phase": "complete",
+            "done": "true"
+          },
+          {
+            "start": 9430,
+            "duration": 89,
+            "phase": "complete",
+            "done": "true"
+          }
+        ],
+        "events": [],
+        "canvas": 0,
+        "ready": "complete"
+      }
+    },
+    {
+      "name": "reload-pt",
+      "url": "/",
+      "reduced": false,
+      "first": {
+        "header": {
+          "at": 8711.099999999627,
+          "phase": "complete",
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "h1": {
+          "at": 8711.099999999627,
+          "phase": "complete",
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "cta": {
+          "at": 8711.099999999627,
+          "phase": "complete",
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        }
+      },
+      "data": {
+        "samples": [
+          {
+            "at": 364.70000000018626,
+            "phase": "idle",
+            "paint": false,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 467.79999999981374,
+            "phase": "idle",
+            "paint": false,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 644.0999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 784.8999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 836.3999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 923.5999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1036.8999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1125.5,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1237.0999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1328.7999999998137,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1414.5,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1986,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2162.0999999996275,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2263.5,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2361.399999999441,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2431.899999999441,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2554.2000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2658.2999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2745.399999999441,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2862.2999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2958,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3048.7999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3136,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3263.0999999996275,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3354.0999999996275,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3440.5,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3545.7000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3647.2999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3744,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3822,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3951.2000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4054.399999999441,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4135.5999999996275,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4236.5999999996275,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4336.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4415.0999999996275,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4516,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4633.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4713.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4812.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4914.299999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5042.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5129.0999999996275,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5225,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5314.700000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5418.200000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5534.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5617.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5715.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5817.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5915.200000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6029.899999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6117.200000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6214.200000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6316.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6415.700000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6514.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6615.399999999441,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6740.899999999441,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6890.5,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6990.5,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7078.0999999996275,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7146.799999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7265.799999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7363.299999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7461.5999999996275,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7547.200000000186,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7658.799999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7743.899999999441,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7860.200000000186,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7954.799999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8051.799999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8163.399999999441,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8247.200000000186,
+            "phase": "revealingHero",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8519.700000000186,
+            "phase": "revealingHero",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8711.099999999627,
+            "phase": "complete",
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8808.5,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8908.299999999814,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9008.799999999814,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9109.099999999627,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9208.299999999814,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9318.099999999627,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9408.899999999441,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          }
+        ],
+        "longTasks": [
+          {
+            "start": 236.3999999994412,
+            "duration": 129,
+            "phase": "idle"
+          },
+          {
+            "start": 507,
+            "duration": 87,
+            "phase": "idle"
+          },
+          {
+            "start": 1128.7000000001863,
+            "duration": 72,
+            "phase": "idle"
+          },
+          {
+            "start": 1457.5,
+            "duration": 218,
+            "phase": "dispersing"
+          },
+          {
+            "start": 1676,
+            "duration": 234,
+            "phase": "dispersing"
+          },
+          {
+            "start": 1926.7999999998137,
+            "duration": 60,
+            "phase": "dispersing"
+          },
+          {
+            "start": 1987.0999999996275,
+            "duration": 114,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2165.2999999998137,
+            "duration": 60,
+            "phase": "dispersing"
+          },
+          {
+            "start": 6939,
+            "duration": 50,
+            "phase": "dissolvingText"
+          },
+          {
+            "start": 8248.700000000186,
+            "duration": 115,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 8364.599999999627,
+            "duration": 153,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 8521.599999999627,
+            "duration": 124,
+            "phase": "complete",
+            "done": "true"
+          },
+          {
+            "start": 8646.200000000186,
+            "duration": 62,
+            "phase": "complete",
+            "done": "true"
+          }
+        ],
+        "events": [],
+        "canvas": 0,
+        "ready": "complete"
+      }
+    },
+    {
+      "name": "fresh-en",
+      "url": "/en",
+      "reduced": false,
+      "first": {
+        "header": {
+          "at": 8953.600000000559,
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "h1": {
+          "at": 8953.600000000559,
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "cta": {
+          "at": 8953.600000000559,
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        }
+      },
+      "data": {
+        "samples": [
+          {
+            "at": 311.5,
+            "paint": false,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              }
+            }
+          },
+          {
+            "at": 559.7999999998137,
+            "phase": "idle",
+            "paint": false,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 689.5,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 786.1000000005588,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1096.7000000001863,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1213.5,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1276,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1348.7999999998137,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1459.7000000001863,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1599.5,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1649,
+            "phase": "idle",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2121.4000000003725,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2292,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2392.9000000003725,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2477.9000000003725,
+            "phase": "dispersing",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2579,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2679.600000000559,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2778.9000000003725,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2879.4000000003725,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2988.2999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3065.2000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3190.2000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3294.7000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3394.9000000003725,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3503.100000000559,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3608.100000000559,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3676.2999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3773.2999999998137,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3895.100000000559,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3985.600000000559,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4073.7000000001863,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4193.600000000559,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4269,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4381.9000000003725,
+            "phase": "gatheringText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4485.700000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4543.9000000003725,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4646.100000000559,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4746.600000000559,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4846,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 4948.600000000559,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5047.4000000003725,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5146.700000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5249.299999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5346.4000000003725,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5446.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5545.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5645.700000000186,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5747.4000000003725,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5845.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 5945.299999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6046,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6144.100000000559,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6247.100000000559,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6346.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6444.4000000003725,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6545.799999999814,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6649,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6748.5,
+            "phase": "message",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6897.200000000186,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 6988.799999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7101.4000000003725,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7190.200000000186,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7291.299999999814,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7403.600000000559,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7523.100000000559,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7613.100000000559,
+            "phase": "dissolvingText",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7697.200000000186,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7814.100000000559,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 7893.700000000186,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8009.600000000559,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8090,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8210.299999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8277.799999999814,
+            "phase": "assemblingFragments",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8386,
+            "phase": "revealingHero",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8636.5,
+            "phase": "revealingHero",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8864.400000000373,
+            "phase": "revealingHero",
+            "paint": true,
+            "obscured": true,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 8953.600000000559,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9039.600000000559,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9139.700000000186,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9238.900000000373,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9339.5,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9439,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 9542.900000000373,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          }
+        ],
+        "longTasks": [
+          {
+            "start": 245,
+            "duration": 50,
+            "phase": "idle"
+          },
+          {
+            "start": 354.70000000018626,
+            "duration": 86,
+            "phase": "idle"
+          },
+          {
+            "start": 486.29999999981374,
+            "duration": 74,
+            "phase": "idle"
+          },
+          {
+            "start": 597.2999999998137,
+            "duration": 92,
+            "phase": "idle"
+          },
+          {
+            "start": 835.4000000003725,
+            "duration": 233,
+            "phase": "idle"
+          },
+          {
+            "start": 1517.4000000003725,
+            "duration": 61,
+            "phase": "idle"
+          },
+          {
+            "start": 1724.2000000001863,
+            "duration": 164,
+            "phase": "dispersing"
+          },
+          {
+            "start": 1888.2999999998137,
+            "duration": 180,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2122.9000000003725,
+            "duration": 104,
+            "phase": "dispersing"
+          },
+          {
+            "start": 2294.2999999998137,
+            "duration": 61,
+            "phase": "dispersing"
+          },
+          {
+            "start": 7191.299999999814,
+            "duration": 52,
+            "phase": "dissolvingText"
+          },
+          {
+            "start": 8386.799999999814,
+            "duration": 117,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 8504.200000000186,
+            "duration": 130,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 8637.600000000559,
+            "duration": 120,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 8757.900000000373,
+            "duration": 105,
+            "phase": "revealingHero"
+          },
+          {
+            "start": 8865.100000000559,
+            "duration": 59,
+            "done": "true"
+          }
+        ],
+        "events": [],
+        "canvas": 0,
+        "ready": "complete"
+      }
+    },
+    {
+      "name": "language-navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "anchor-en",
+      "url": "/en#contact",
+      "reduced": false,
+      "first": {
+        "header": {
+          "at": 2644,
+          "done": "true",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "h1": {
+          "at": 617.1999999992549,
+          "phase": "idle",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": false,
+              "pointer": false
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "cta": {
+          "at": 617.1999999992549,
+          "phase": "idle",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": false,
+              "pointer": false
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        }
+      },
+      "data": {
+        "samples": [
+          {
+            "at": 336.19999999925494,
+            "paint": false,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              }
+            }
+          },
+          {
+            "at": 425.19999999925494,
+            "phase": "idle",
+            "paint": false,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 617.1999999992549,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 871.0999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1033.3999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1305.2999999998137,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1425.7999999998137,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1469.5999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1583.199999999255,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1669.5999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1820,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1894.8999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1973.0999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2095.699999999255,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2172.0999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2266.699999999255,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": false
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2644,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2843.5,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2988.399999999441,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3118.399999999441,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3184.899999999441,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3246.7999999998137,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 3347.2999999998137,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          }
+        ],
+        "longTasks": [
+          {
+            "start": 802.1999999992549,
+            "duration": 67,
+            "phase": "idle"
+          },
+          {
+            "start": 1034.0999999996275,
+            "duration": 245,
+            "phase": "idle"
+          },
+          {
+            "start": 2011.3999999994412,
+            "duration": 72,
+            "phase": "idle"
+          },
+          {
+            "start": 2337.699999999255,
+            "duration": 203,
+            "done": "true"
+          },
+          {
+            "start": 2546.199999999255,
+            "duration": 67,
+            "done": "true"
+          },
+          {
+            "start": 2686.2999999998137,
+            "duration": 55,
+            "done": "true"
+          },
+          {
+            "start": 2762.5999999996275,
+            "duration": 75,
+            "done": "true"
+          },
+          {
+            "start": 3012,
+            "duration": 77,
+            "done": "true"
+          }
+        ],
+        "events": [],
+        "canvas": 0,
+        "ready": "complete"
+      }
+    },
+    {
+      "name": "reduced-en",
+      "url": "/en",
+      "reduced": true,
+      "first": {
+        "header": {
+          "at": 594.5999999996275,
+          "phase": "idle",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "h1": {
+          "at": 594.5999999996275,
+          "phase": "idle",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        },
+        "cta": {
+          "at": 594.5999999996275,
+          "phase": "idle",
+          "paint": true,
+          "obscured": false,
+          "visible": {
+            "header": {
+              "visible": true,
+              "pointer": true
+            },
+            "h1": {
+              "visible": true,
+              "pointer": true
+            },
+            "cta": {
+              "visible": true,
+              "pointer": true
+            }
+          }
+        }
+      },
+      "data": {
+        "samples": [
+          {
+            "at": 279.20000000018626,
+            "phase": "idle",
+            "paint": false,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 389.8999999994412,
+            "phase": "idle",
+            "paint": false,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": false,
+                "pointer": true
+              },
+              "h1": {
+                "visible": false,
+                "pointer": true
+              },
+              "cta": {
+                "visible": false,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 594.5999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 713.5,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 917.5999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1241.7000000001863,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1373.7999999998137,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1432.5999999996275,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1510.5,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1602.7000000001863,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1713.8999999994412,
+            "phase": "idle",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 1988.7000000001863,
+            "phase": "idle",
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2027.2999999998137,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2096.5,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2196.0999999996275,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2296.5999999996275,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2396.2000000001863,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          },
+          {
+            "at": 2508.7999999998137,
+            "done": "true",
+            "paint": true,
+            "obscured": false,
+            "visible": {
+              "header": {
+                "visible": true,
+                "pointer": true
+              },
+              "h1": {
+                "visible": true,
+                "pointer": true
+              },
+              "cta": {
+                "visible": true,
+                "pointer": true
+              }
+            }
+          }
+        ],
+        "longTasks": [
+          {
+            "start": 325.20000000018626,
+            "duration": 66,
+            "phase": "idle"
+          },
+          {
+            "start": 459.3999999994412,
+            "duration": 135,
+            "phase": "idle"
+          },
+          {
+            "start": 637,
+            "duration": 76,
+            "phase": "idle"
+          },
+          {
+            "start": 866.2999999998137,
+            "duration": 52,
+            "phase": "idle"
+          },
+          {
+            "start": 933,
+            "duration": 294,
+            "phase": "idle"
+          },
+          {
+            "start": 1625.8999999994412,
+            "duration": 57,
+            "phase": "idle"
+          },
+          {
+            "start": 1800.2000000001863,
+            "duration": 140,
+            "done": "true"
+          }
+        ],
+        "events": [],
+        "canvas": 0,
+        "ready": "complete"
+      }
+    }
+  ]
+}
