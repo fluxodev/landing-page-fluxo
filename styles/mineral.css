@@ -1,5 +1,6 @@
 /* Definitive components use prefixed tokens/classes; legacy page styles stay intact. */
-.mineral-home { position: relative; overflow: clip; background: var(--fluxo-obsidian); color: var(--fluxo-white); font-family: var(--fluxo-font-body); }
+/* Contain header margins so the page background reaches the viewport edge. */
+.mineral-home { display: flow-root; position: relative; overflow: clip; background: var(--fluxo-obsidian); color: var(--fluxo-white); font-family: var(--fluxo-font-body); }
 .mineral-home main:focus { outline: none; }
 .mineral-home a, .mineral-header a, .mineral-footer a { text-decoration: none; }
 .mineral-home :focus-visible, .mineral-header :focus-visible, .mineral-footer :focus-visible { outline: 2px solid var(--fluxo-mint); outline-offset: 5px; }
