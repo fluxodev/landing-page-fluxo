@@ -22,10 +22,14 @@ describe("buildDefaultMetadata", () => {
     assert.equal(meta.keywords, undefined);
   });
 
-  it("usa imagem social Mineral Flow e não referencia a imagem legada", () => {
+  it("usa os assets estáticos Mineral Flow para redes sociais e ícones", () => {
     const meta = plain(buildDefaultMetadata());
-    assert.equal(meta.openGraph.images[0].url, "https://sejafluxo.com/og");
+    assert.equal(meta.openGraph.images[0].url, "https://sejafluxo.com/og.png");
     assert.equal(meta.twitter.card, "summary_large_image");
+    assert.equal(meta.twitter.images[0].url, "https://sejafluxo.com/twitter-card.png");
+    assert.equal(meta.icons.icon[0].url, "/favicon.ico");
+    assert.deepEqual(meta.icons.icon.slice(1).map((icon: {url: string}) => icon.url), ["/icon-192.png", "/icon-512.png"]);
+    assert.equal(meta.icons.apple[0].url, "/apple-touch-icon.png");
   });
 });
 
@@ -41,6 +45,7 @@ describe("buildPageMetadata", () => {
     assert.equal(meta.openGraph.siteName, "FLUXO");
     assert.equal(meta.openGraph.type, "website");
     assert.equal(meta.twitter.title, "Serviços | FLUXO");
+    assert.equal(meta.twitter.images[0].url, "https://sejafluxo.com/twitter-card.png");
     assert.deepEqual(meta.robots, { index: true, follow: true });
   });
 

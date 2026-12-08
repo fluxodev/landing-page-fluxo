@@ -86,7 +86,7 @@ describe("ausência de informações institucionais fictícias", () => {
     // Atualizar este teste somente quando os dados forem confirmados por humanos.
     assert.equal(siteConfig.logo, "/brand/02-Logo-horizontal-colorida.png");
     assert.equal(siteConfig.contactPoint, undefined);
-    assert.equal(siteConfig.defaultOgImage?.url, "/og");
+    assert.equal(siteConfig.defaultOgImage?.url, "/og.png");
     assert.deepEqual(siteConfig.sameAs, ["https://www.instagram.com/sejafluxo/"]);
   });
 });

@@ -18,7 +18,10 @@ local("six complete pages expose localized titles, descriptions, lang, own canon
   assert.equal(meta(html,"description"),route.description);
   assert.equal(meta(html,"og:title"),route.title);assert.equal(meta(html,"twitter:title"),route.title);
   assert.equal(meta(html,"og:locale"),route.locale==="en"?"en_US":"pt_BR");assert.equal(meta(html,"og:site_name"),"FLUXO");
-  assert.equal(meta(html,"og:image"),"https://sejafluxo.com/og");assert.equal(meta(html,"twitter:card"),"summary_large_image");
+  assert.equal(meta(html,"og:image"),"https://sejafluxo.com/og.png");assert.equal(meta(html,"twitter:card"),"summary_large_image");
+  assert.equal(meta(html,"twitter:image"),"https://sejafluxo.com/twitter-card.png");
+  assert.match(html,/<link rel="icon" href="\/favicon.ico"/);
+  assert.match(html,/<link rel="apple-touch-icon" href="\/apple-touch-icon.png"/);
   assert.doesNotMatch(meta(html,"robots"),/noindex/);assert.doesNotMatch(html,/<meta name="keywords"/);
   const canonical=html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];assert.equal(new URL(canonical).href,"https://sejafluxo.com"+route.path);
   const versions=getPublishedRoutes().filter(item=>item.id===route.id);
@@ -26,7 +29,7 @@ local("six complete pages expose localized titles, descriptions, lang, own canon
   for(const version of versions)assert.equal(alternates.get(version.locale),"https://sejafluxo.com"+version.path);
   assert.equal(alternates.get("x-default"),"https://sejafluxo.com"+versions.find(item=>item.locale==="pt-BR").path);
   assert.equal((html.match(/<h1\b/g)??[]).length,1);
-  assert.equal((html.match(/<form\b/g)??[]).length,route.id==="home"?1:0);
+  assert.equal((html.match(/<form\b/g)??[]).length,route.id==="home"||route.id==="contact"?1:0);
   if(route.id==="home"){const form=html.match(/<form[^>]*>/)?.[0]??"";assert.match(form,/method="post"/);assert.match(form,/action="\/api\/contact"/);assert.ok(html.includes("<noscript>"));}
   if(route.locale==="en")assert.doesNotMatch(text(html),/Pular para o conteúdo|Perguntas frequentes|Conte sobre seu projeto|Módulos ilustrativos|Fluxos em acompanhamento|Tecnologia que simplifica o mercado imobiliário/);
  }
@@ -85,5 +88,5 @@ local("sitemap contains exactly six canonical routes with reciprocal languages a
 });
 local("technical endpoints and official assets work without sending contact requests",async()=>{
  const response=await get("/api/contact");assert.equal(response.status,405);assert.equal(response.headers.get("allow"),"POST");
- for(const path of ["/brand/02-Logo-horizontal-colorida.png","/og"]){const response=await get(path);assert.equal(response.status,200,path);assert.match(response.headers.get("content-type"),/image\//);assert.ok((await response.arrayBuffer()).byteLength>500);}
+ for(const path of ["/brand/02-Logo-horizontal-colorida.png","/og","/og.png","/twitter-card.png","/favicon.ico","/icon-192.png","/icon-512.png","/apple-touch-icon.png"]){const response=await get(path);assert.equal(response.status,200,path);assert.match(response.headers.get("content-type"),/image\//);assert.ok((await response.arrayBuffer()).byteLength>500);}
 });

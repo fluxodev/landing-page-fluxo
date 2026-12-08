@@ -26,6 +26,14 @@ export function buildDefaultMetadata(locale: Locale = DEFAULT_LOCALE): Metadata 
     },
     description: route.description,
     applicationName: siteConfig.name,
+    icons: {
+      icon: [
+        { url: "/favicon.ico", type: "image/x-icon", sizes: "16x16 32x32 48x48 96x96 256x256" },
+        { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+        { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
+      ],
+      apple: [{ url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" }],
+    },
     authors: [{ name: siteConfig.name, url: absoluteUrl("/") }],
     creator: siteConfig.name,
     publisher: siteConfig.name,
@@ -39,7 +47,7 @@ export function buildDefaultMetadata(locale: Locale = DEFAULT_LOCALE): Metadata 
     twitter: buildTwitter({
       title: route.title,
       description: route.description,
-      image,
+      image: siteConfig.defaultTwitterImage ?? image,
     }),
     robots: isPreviewEnvironment() ? NOINDEX_ROBOTS : INDEXABLE_ROBOTS,
   };
@@ -80,7 +88,7 @@ export function buildPageMetadata(input: PageMetadataInput): Metadata {
       type: input.openGraphType,
       locale: input.locale,
     }),
-    twitter: buildTwitter({ title: input.title, description: input.description, image }),
+    twitter: buildTwitter({ title: input.title, description: input.description, image: input.image ?? siteConfig.defaultTwitterImage ?? image }),
     robots: input.index === false || isPreviewEnvironment() ? NOINDEX_ROBOTS : INDEXABLE_ROBOTS,
   };
 }
