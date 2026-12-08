@@ -97,3 +97,22 @@ Localizados em `/home/augusto/.codex/worktrees/fluxo-mineral-glass/landing-page-
 ## Promoção local — 28/11/2026
 
 public/brand contém cópias exatas dos ativos 01, 02 e 09. Header usa 09 e Footer usa 02; o grafismo do Hero interpreta a geometria dos ativos 01/06 em SVG, sem substituir a marca. Inter e OFL foram promovidos para public/fonts; next/font/local fornece um único WOFF2 (60.604 bytes). app/favicon.ico foi reexportado do ativo 07 oficial, somente para o contexto de aba (16/32/48/64/128/256 px); validar microescala em telas reais. Kit e manual originais intocados. OG legado continua pendente da etapa SEO pré-publicação.
+
+## Assets de metadata — 07/12/2026 (estado vigente)
+
+Este registro substitui as descrições históricas acima sobre favicon e OG. Na auditoria desta tarefa, o favicon em `app/` já era Systema e o builder social usava `/og` com a assinatura oficial 09; entretanto, `public/og.png` ainda expunha o infinito da identidade antiga. Não existiam Apple touch icon, Twitter PNG dedicado, manifest ou outros arquivos de metadata visual por convenção do Next.js.
+
+| Uso | Arquivo atual | Dimensões | Origem |
+|---|---|---|---|
+| Favicon | `public/favicon.ico` | 16, 32, 48, 96 e 256 px | Símbolo 05 em 16 px; símbolo 01 nas demais entradas; fundo Obsidian |
+| Ícone PNG | `public/icon-192.png` | 192 × 192 | Símbolo 01 centralizado em Obsidian |
+| Ícone PNG | `public/icon-512.png` | 512 × 512 | Mesma composição |
+| Apple touch | `public/apple-touch-icon.png` | 180 × 180 | Mesma composição, sem transparência nem texto pequeno |
+| Open Graph | `public/og.png` | 1200 × 630 | Assinatura 09 íntegra, Inter, tokens Mineral Flow, superfície Mineral Glass e assinatura verbal aprovada |
+| Twitter/X | `public/twitter-card.png` | 1200 × 630 | Mesma composição da OG, sem cortes |
+
+Todas as PNGs são sRGB e opacas. O favicon automático de `app/favicon.ico` foi removido para não disputar a URL `/favicon.ico` com `public/`; `buildDefaultMetadata` declara os ícones explicitamente para PT/EN. `siteConfig` aponta OG e Twitter para suas PNGs; overrides de imagem por página continuam funcionando. `/og` serve os mesmos bytes de `og.png` para compatibilidade. Nenhum manifest foi introduzido, pois não havia manifest/PWA neste projeto.
+
+Reprodução: `node scripts/generate-branding-assets.cjs` usando Sharp já presente e Playwright do runtime existente. No Windows deste ambiente: `$env:FLUXO_BROWSER_CHANNEL='chrome'` antes do comando. Sem instalação ou mudança de dependências. Kit e logotipia não foram redesenhados/recoloridos. O ícone de 512 px deriva de raster com ampliação moderada; continua válida a pendência histórica do vetor mestre para ampliações maiores. Os arquivos `Fluxo-logo-site.png` e `Fluxo-5.png` não têm consumidores em `app/`, `lib/seo/` ou `components/`; não foram usados nos novos assets. Imagens históricas de evidência e outros arquivos sem uso em metadata foram preservados.
+
+Resultados e capturas de conferência local: `docs/evidence/branding-assets/`; registro final em `docs/AGENT-HANDOFF.md`. Critérios consultados: [favicon do Google](https://developers.google.com/search/docs/appearance/favicon-in-search) e [ícones do Next.js](https://nextjs.org/docs/app/api-reference/file-conventions/metadata/app-icons). Nenhum conteúdo de página, title, description, canonical, hreflang, JSON-LD ou métrica foi alterado.

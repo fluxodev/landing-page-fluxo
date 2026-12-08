@@ -1,0 +1,31 @@
+{
+  "base": "http://localhost:3000",
+  "assets": [
+    {
+      "path": "/favicon.ico",
+      "status": 200
+    },
+    {
+      "path": "/icon-192.png",
+      "status": 200
+    },
+    {
+      "path": "/icon-512.png",
+      "status": 200
+    },
+    {
+      "path": "/apple-touch-icon.png",
+      "status": 200
+    },
+    {
+      "path": "/og.png",
+      "status": 200
+    },
+    {
+      "path": "/twitter-card.png",
+      "status": 200
+    }
+  ],
+  "homeStatus": 200,
+  "metadata": "current static assets"
+}
