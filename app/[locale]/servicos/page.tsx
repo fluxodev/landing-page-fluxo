@@ -4,6 +4,7 @@ import JsonLd from "@/lib/seo/JsonLd";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { Fragment } from "react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SectionShell, { SectionHeader } from "@/components/sections/SectionShell";
@@ -11,6 +12,7 @@ import Button from "@/components/ui/Button";
 import FaqSection from "@/components/sections/FaqSection";
 import ServiceIllustration from "@/components/services/ServiceIllustration";
 import SpotlightCard from "@/components/ui/SpotlightCard";
+import SystemaDivider from "@/components/ui/SystemaDivider";
 import { getServicesPageCopy } from "@/content/services-page";
 import { getContactHref, getPageHref } from "@/lib/navigation";
 import { getServices, getPageFaq } from "@/content/selectors";
@@ -56,31 +58,43 @@ export default async function ServicesPage({params}: {params: Promise<{locale: s
           {proposals.map((service,index) => <a key={service.id} href={`#${service.slug}`}><span aria-hidden="true">0{index+1}</span>{service.groupLabel}<span aria-hidden="true">↗</span></a>)}
         </nav>
       </SectionShell>
-      {(["engineering", "digital-presence"] as const).map((axis,axisIndex) => <SectionShell key={axis} className={`services-page__axis services-page__axis--${axis}`} id={axis === "engineering" ? "engenharia-de-software" : "presenca-digital"}>
-        <SectionHeader id={axis === "engineering" ? "engenharia-de-software" : "presenca-digital"} eyebrow={`0${axisIndex+1} / ${copy.axes[axis].title}`} title={copy.axes[axis].title} intro={copy.axes[axis].intro} />
-        <div className="services-page__groups">
-          {proposals.filter(service => service.axis === axis).map((service,index) => <article key={service.id} id={service.slug} data-service-id={service.id} aria-labelledby={`${service.slug}-title`} className="services-page__service">
-            <SpotlightCard variant="form" className="services-page__surface">
-              <div className="services-page__service-top"><span aria-hidden="true">0{axisIndex === 0 ? index+1 : index+5}</span><span>{service.groupLabel}</span></div>
-              <ServiceIllustration serviceId={service.id} />
-              <div className="services-page__service-copy">
-                <SectionHeader id={service.slug} title={service.name} intro={service.summary} as="h3" />
-                <p className="services-page__audience"><strong>{copy.labels.audience}: </strong>{service.audience}</p>
-                <div className="services-page__applications"><h4>{copy.labels.applications}</h4><ul>{service.applications.map(line => <li key={line.id}>{line.text}</li>)}</ul></div>
-                <details className="services-page__details">
-                  <summary>{copy.labels.delivery}<span aria-hidden="true">+</span></summary>
-                  <div className="services-page__expanded">
-                    {service.description.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
-                    <h4>{copy.labels.problems}</h4><ul>{service.problems.map(line => <li key={line.id}>{line.text}</li>)}</ul>
-                    <h4>{copy.labels.delivery}</h4><ul>{service.deliverables.map(line => <li key={line.id}>{line.text}</li>)}</ul>
-                  </div>
-                </details>
-                <Button reloadDocument href={getContactHref(locale, service.id)} tone="mineral" variant="arrow">{copy.labels.serviceCta}</Button>
+      {(["engineering", "digital-presence"] as const).map((axis, axisIndex) => {
+        const isEngineering = axis === "engineering";
+        const sectionId = isEngineering ? "engenharia-de-software" : "presenca-digital";
+        return (
+          <Fragment key={axis}>
+            <SectionShell className={`services-page__axis services-page__axis--${axis}`} id={sectionId}>
+              <SectionHeader id={sectionId} title={copy.axes[axis].title} intro={copy.axes[axis].intro} />
+              <div className="services-page__groups">
+                {proposals.filter(service => service.axis === axis).map((service,index) => <article key={service.id} id={service.slug} data-service-id={service.id} aria-labelledby={`${service.slug}-title`} className="services-page__service">
+                  <SpotlightCard variant="form" className="services-page__surface">
+                    <div className="services-page__service-top"><span aria-hidden="true">0{axisIndex === 0 ? index+1 : index+5}</span><span>{service.groupLabel}</span></div>
+                    <ServiceIllustration serviceId={service.id} />
+                    <div className="services-page__service-copy">
+                      <SectionHeader id={service.slug} title={service.name} intro={service.summary} as="h3" />
+                      <p className="services-page__audience"><strong>{copy.labels.audience}: </strong>{service.audience}</p>
+                      <div className="services-page__applications"><h4>{copy.labels.applications}</h4><ul>{service.applications.map(line => <li key={line.id}>{line.text}</li>)}</ul></div>
+                      <details className="services-page__details">
+                        <summary>{copy.labels.delivery}<span aria-hidden="true">+</span></summary>
+                        <div className="services-page__expanded">
+                          {service.description.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+                          <h4>{copy.labels.problems}</h4><ul>{service.problems.map(line => <li key={line.id}>{line.text}</li>)}</ul>
+                          <h4>{copy.labels.delivery}</h4><ul>{service.deliverables.map(line => <li key={line.id}>{line.text}</li>)}</ul>
+                        </div>
+                      </details>
+                      <Button reloadDocument href={getContactHref(locale, service.id)} tone="mineral" variant="arrow">{copy.labels.serviceCta}</Button>
+                    </div>
+                  </SpotlightCard>
+                </article>)}
               </div>
-            </SpotlightCard>
-          </article>)}
-        </div>
-      </SectionShell>)}
+            </SectionShell>
+            <SystemaDivider
+              surfaceAbove={isEngineering ? "obsidian" : "flow"}
+              surfaceBelow={isEngineering ? "flow" : "obsidian"}
+            />
+          </Fragment>
+        );
+      })}
       <SectionShell id="consultoria" className="services-page__contracting"><SectionHeader id="consultoria" title={copy.contracting.title} intro={copy.contracting.intro} />
         <ol className="services-page__steps">{copy.contracting.steps.map(step => <li key={step.title}><span className="services-page__step-number" aria-hidden="true">0{copy.contracting.steps.indexOf(step)+1}</span><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
         <p>{copy.contracting.conditions}</p>
