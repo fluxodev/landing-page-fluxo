@@ -1,0 +1,58 @@
+[
+  {
+    "locale": "pt",
+    "width": 1440,
+    "status": 200,
+    "testimonials": 2,
+    "nextPrevious": true,
+    "anonymous": true,
+    "geometry": {
+      "sectionWidth": 1440,
+      "viewport": 1440,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "locale": "pt",
+    "width": 390,
+    "status": 200,
+    "testimonials": 2,
+    "nextPrevious": true,
+    "anonymous": true,
+    "geometry": {
+      "sectionWidth": 390,
+      "viewport": 390,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "locale": "en",
+    "width": 1440,
+    "status": 200,
+    "testimonials": 2,
+    "nextPrevious": true,
+    "anonymous": true,
+    "geometry": {
+      "sectionWidth": 1440,
+      "viewport": 1440,
+      "overflow": false
+    },
+    "errors": []
+  },
+  {
+    "locale": "en",
+    "width": 390,
+    "status": 200,
+    "testimonials": 2,
+    "nextPrevious": true,
+    "anonymous": true,
+    "geometry": {
+      "sectionWidth": 390,
+      "viewport": 390,
+      "overflow": false
+    },
+    "errors": []
+  }
+]
